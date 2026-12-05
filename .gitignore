@@ -9,6 +9,12 @@
 /tests/output/
 *.log
 !docs/qa/**/*.log
+!tests/ui/css-redesign-v074-v078-run.log
+!tests/ui/responsive-review-v078-v078-run.log
+!tests/ui/shared-maintained-v078-frontend-contracts-v070.log
+!tests/ui/shared-maintained-v078-workspace-ux-v071.log
+!tests/ui/shared-maintained-v078-workspace-ux-v072.log
+!tests/ui/transaction-review-v078-v078-run.log
 node_modules/
 __pycache__/
 *.pyc

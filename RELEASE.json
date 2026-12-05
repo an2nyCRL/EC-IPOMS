@@ -1,7 +1,7 @@
 {
-  "release": "0.7.10",
-  "runtime_source_sha256": "73bd40ebf2fea7da22bd73622f713dca9616469df7217dee5260cb5e1d92204a",
-  "purpose": "Stable inventory search, automatic classroom inventory and teacher-facing Terminal workflow guides",
+  "release": "0.7.11",
+  "runtime_source_sha256": "25107f707ee59e27b915b8c5c3d77b802421f55b25dc19459c6b9297f7cc3919",
+  "purpose": "Explicit classroom logins for all six roles with published teacher credentials and persistent demo-only access guards",
   "new_password_length": {
     "minimum": 6,
     "maximum": 15
@@ -13,8 +13,13 @@
   "automatic_samples_scope": "development/demo with saved demo billing; usable owner required",
   "existing_v079_samples_preserved": true,
   "schema_migrations_added": false,
+  "teacher_accounts_automatic": false,
+  "teacher_accounts_count": 6,
+  "teacher_accounts_command": "sh setup-teacher-accounts.sh",
+  "teacher_credentials_intentionally_public": true,
+  "teacher_account_access_limited_to_demo": true,
   "sdd": "docs/academic/EC-IPOMS_SDD_v0.7.6_Revised.docx",
   "sdd_reformatted": false,
-  "verification": "docs/qa/v0.7.10/verification.json",
-  "generated_at_utc": "2026-12-05T05:41:03.741166+00:00"
+  "verification": "docs/qa/v0.7.11/verification.json",
+  "generated_at_utc": "2026-12-05T06:26:32.818417+00:00"
 }

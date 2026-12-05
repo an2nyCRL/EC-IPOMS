@@ -1,0 +1,35 @@
+{
+  "kind": "GitHub source publication with revised SDD",
+  "application_release": "0.7.11",
+  "documentation_revision_date": "2026-12-05",
+  "date_timezone": "Asia/Manila",
+  "archive_root": "EC-IPOMS-v0.7.11-GitHub",
+  "repository_url": "https://github.com/an2nyCRL/EC-IPOMS",
+  "classroom_url": "https://ec-ipoms-fresh-host.tail647e8c.ts.net/",
+  "runtime_source_sha256": "25107f707ee59e27b915b8c5c3d77b802421f55b25dc19459c6b9297f7cc3919",
+  "runtime_file_count": 209,
+  "runtime_files_unchanged_from_original_release": true,
+  "current_sdd": {
+    "path": "docs/academic/EC-IPOMS_SDD_v0.7.11_Revised.docx",
+    "sha256": "5ef3f70073c756570f414be1b954cc759a21a72b5b1f9fb47b3c6e65c194dae7",
+    "rendered_pages": 357,
+    "clickable_contents_entries": 25,
+    "existing_template_preserved": true
+  },
+  "historical_sdd": {
+    "path": "docs/academic/EC-IPOMS_SDD_v0.7.6_Revised.docx",
+    "sha256": "61427cec77f19e91a6b4617a93f86fc89b8c128ca0d1ea62dcf562ef137e56d6",
+    "retained_for_original_update_and_packaging_checks": true
+  },
+  "original_release_metadata": "RELEASE.json",
+  "original_content_manifest_sha256": "1f26bd513708f92b4c0d0dd553f84b36dae86ec6954fd72ac755519c686d13ce",
+  "original_checksum_manifest_sha256": "aad33a2999cab892eae68092a136bd176666c11bd75a65317b44d16a967fcce6",
+  "original_release_and_versioned_qa_evidence_preserved": true,
+  "git_ignore_change": "Six exact exceptions retain the original reviewed public UI test-result logs in Git; general log and private-file exclusions remain.",
+  "current_upload_guide": "docs/GITHUB_UPDATE_WITH_SDD_v0.7.11.md",
+  "scope": "Complete original source plus the new SDD and publication documentation. Current content manifests describe this folder. Original RELEASE.json, release notes, SDD change notes and versioned QA describe the original runtime release and its archived evidence.",
+  "application_tests_rerun_for_documentation_update": false,
+  "github_commit_or_push_performed": false,
+  "live_host_modified": false,
+  "teacher_account_setup_still_required_on_host": true
+}

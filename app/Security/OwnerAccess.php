@@ -46,7 +46,8 @@ final class OwnerAccess {
     private function activeCount(?int $except=null):int {
         $n=0;
         foreach($this->db->rows('SELECT * FROM staff WHERE is_owner=1 ORDER BY id')as $u)
-            if(($except===null||(int)$u['id']!==$except)&&self::usable($u,$this->clock,$this->cfg))$n++;
+            if(($except===null||(int)$u['id']!==$except)&&self::usable($u,$this->clock,$this->cfg)
+                &&ClassroomAccess::permitted($this->cfg,$this->db,$u))$n++;
         return $n;
     }
     private function fields(array $errors):void {
@@ -57,7 +58,7 @@ final class OwnerAccess {
         catch(Problem){throw new Problem('VALIDATION','Explain this owner access change.',422,['fields'=>['reason'=>'Enter a reason of 255 characters or fewer.']]);}
     }
     private function item(array $u,int $actor,int $count):array {
-        $usable=self::usable($u,$this->clock,$this->cfg);$removable=!$usable||$count>1;
+        $usable=self::usable($u,$this->clock,$this->cfg)&&ClassroomAccess::permitted($this->cfg,$this->db,$u);$removable=!$usable||$count>1;
         return [...Gate::publicUser($u),'usable'=>$usable,'is_current_staff'=>(int)$u['id']===$actor,
             'can_demote'=>(int)$u['is_owner']===1&&$removable,
             'can_deactivate'=>(int)$u['is_owner']===1&&$u['status']==='active'&&$removable];
@@ -68,7 +69,7 @@ final class OwnerAccess {
             if($this->clock->expired($inv['expires_at']))$status='expired';
             else{
                 $link=$inv['link_id']?$this->db->one('SELECT * FROM account_links WHERE id=?',[$inv['link_id']]):null;
-                try{if(!$link)self::invalid();self::invitationForLink($this->db,$this->cfg,$this->clock,$link);}
+                try{if(!$link)self::invalid();$this->classroomInvitationAllowed(self::invitationForLink($this->db,$this->cfg,$this->clock,$link));}
                 catch(Problem){$status='invalidated';}
             }
         }
@@ -103,7 +104,8 @@ final class OwnerAccess {
             $recipient=$this->db->lock('SELECT * FROM staff WHERE email_key=?',[$key]);
             if($recipient){
                 $role=$this->gate->user((int)$recipient['id'])['role'];
-                if((int)$recipient['is_owner']===1||!self::usable($recipient,$this->clock,$this->cfg)||!in_array($role,self::EMPLOYEE_ROLES,true))
+                if((int)$recipient['is_owner']===1||!self::usable($recipient,$this->clock,$this->cfg)
+                    ||!ClassroomAccess::permitted($this->cfg,$this->db,$recipient)||!in_array($role,self::EMPLOYEE_ROLES,true))
                     throw new Problem('OWNER_RECIPIENT','Invite a new email address or an active, verified employee. Existing owners and unavailable accounts cannot accept another owner invitation.',409,['fields'=>['email'=>'Use a new email address or an active, verified employee account.']]);
             }elseif($this->db->one('SELECT id FROM staff_signups WHERE email_key=? AND staff_id IS NULL',[$key]))
                 throw new Problem('OWNER_RECIPIENT','This email has an unfinished registration. Review employee registration before inviting that account as an owner.',409,['fields'=>['email'=>'This email has an unfinished employee registration.']]);
@@ -139,6 +141,7 @@ final class OwnerAccess {
     }
     public function linkInfo(array $link):array {
         $r=self::invitationForLink($this->db,$this->cfg,$this->clock,$link);
+        $this->classroomInvitationAllowed($r);
         $recipient=$r['recipient']?$this->gate->user((int)$r['recipient']['id']):null;$by=$this->gate->user((int)$r['inviter']['id']);
         return ['purpose'=>'owner_invite','existing_account'=>$r['recipient']!==null,'email'=>$link['recipient'],
             'full_name'=>$recipient['full_name']??'','username'=>$recipient['username']??'','invited_by'=>$by['full_name'],
@@ -147,6 +150,7 @@ final class OwnerAccess {
     public function accept(array $data,string $ip):array {
         $token=is_string($data['token']??null)?$data['token']:'';$link=$this->mail->inspectLink($token,'owner_invite');
         $r=self::invitationForLink($this->db,$this->cfg,$this->clock,$link);$recipient=$r['recipient']?$this->gate->user((int)$r['recipient']['id']):null;$name='';$username='';$hash=null;
+        $this->classroomInvitationAllowed($r);
         if($recipient){
             Input::exactKeys($data,['token','current_password']);
             if(!is_string($data['current_password']??null)||$data['current_password']==='')$this->fields(['current_password'=>'Enter your current password.']);
@@ -162,6 +166,7 @@ final class OwnerAccess {
         return $this->db->transaction(function()use($token,$recipient,$name,$username,$hash){
             $this->state();$link=$this->mail->inspectLink($token,'owner_invite',true);
             $fresh=self::invitationForLink($this->db,$this->cfg,$this->clock,$link,true);$inv=$this->db->record('owner_invitations',(int)$fresh['invitation']['id'],true);$u=$fresh['recipient']?$this->gate->user((int)$fresh['recipient']['id'],true):null;
+            $this->classroomInvitationAllowed($fresh);
             if(($recipient!==null)!==($u!==null))self::invalid();
             if($u){
                 if(!hash_equals($recipient['password_hash'],$u['password_hash']))self::invalid();
@@ -184,6 +189,11 @@ final class OwnerAccess {
     private function history(int $staff,int $actor,string $operation,string $reason,string $from,string $to,string $fromStatus,string $toStatus,int $before,int $after,?int $invitation=null):void {
         $this->db->insert('owner_access_history',['staff_id'=>$staff,'actor_id'=>$actor,'invitation_id'=>$invitation,'operation'=>$operation,'reason'=>$reason,
             'from_role'=>$from,'to_role'=>$to,'from_status'=>$fromStatus,'to_status'=>$toStatus,'previous_access_version'=>$before,'new_access_version'=>$after,'created_at'=>$this->clock->now()]);
+    }
+    /** App-side acceptance has the complete billing config; the mail worker has narrower grants. */
+    private function classroomInvitationAllowed(array $result):void {
+        if(!ClassroomAccess::permitted($this->cfg,$this->db,$result['inviter'])
+            ||($result['recipient']!==null&&!ClassroomAccess::permitted($this->cfg,$this->db,$result['recipient'])))self::invalid();
     }
     public function access(array $actor,array $data):array {
         $this->gate->owner($actor);Input::exactKeys($data,['id','version','operation','role','reason']);

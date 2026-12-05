@@ -21,6 +21,7 @@ final class Gate {
         $pos=$scope==='pos';
         Problem::require(!$pos||$operational,'BACKOFFICE_REQUIRED','Use full account sign-in for this operation. A terminal PIN cannot authorize it.',403);
         $u=$this->user((int)$actor['id'],$lock);
+        ClassroomAccess::check($this->cfg,$this->db,$u);
         Problem::require($u['status']==='active'&&$u['email_verified_at']!==null&&$u['security_ready_at']!==null&&($u['quarantine_until']===null||$this->clock->expired($u['quarantine_until'])),'ACCESS_REVOKED','Sign in again or contact a business owner.',403);
         Problem::require((int)$u['access_version']===(int)$actor['access_version'],'ACCESS_REVOKED','Your access changed. Sign in again.',401);
         // Legacy administrator means owner authority, never any staff record with role_id=1.

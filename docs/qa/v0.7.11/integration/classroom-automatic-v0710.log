@@ -1,0 +1,15 @@
+PASS Automatic installation preparation needs no username and records explicit automatic provenance
+PASS An unusable first owner is skipped; no usable owner defers without creating accounts or stock
+PASS Production, non-demo configuration and a saved real-billing profile never receive automatic samples
+PASS A fresh genuine owner registration stays independent; first successful sign-in prepares stock automatically
+PASS Actual POST login dispatch uses the authenticated owner, while employee login and reads never seed
+PASS Failed sign-in, non-owner, stale scope and revoked authority cannot trigger automatic inventory
+Classroom inventory preparation deferred after successful owner sign-in.
+PASS Sample failure after first-owner registration preserves the account and usable login; next sign-in retries
+Classroom inventory preparation deferred after successful owner sign-in.
+PASS A reserved-name collision preserves inventory and returns a nonblocking owner notice
+PASS Already-loaded v0.7.9 samples and teacher edits survive automatic upgrade and later owner logins
+PASS Inventory-authorized accounts see the same cafe-wide sample rows, independent of who signed in first
+PASS The normal prepare-cafe CLI loads existing classrooms and leaves a fresh ownerless installation empty
+PASS Two concurrent automatic preparations commit one fixture and return the same manifest
+{"passed":12,"failed":0,"output":"\/workspace\/scratch\/000208be0394\/ec-ipoms-v0711\/EC-IPOMS-v0.7.11\/docs\/qa\/v0.7.11\/classroom-automatic-regression-results.json"}

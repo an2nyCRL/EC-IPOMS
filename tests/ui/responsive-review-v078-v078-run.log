@@ -1,0 +1,56 @@
+PASS Moving an open phone cart to a wide layout restores the menu
+PASS Changing a phone cart quantity keeps keyboard focus on that control
+PASS Navigation expansion state resets when its drawer is closed by resizing
+PASS Removing the final phone cart line returns focus to a visible cart control
+PASS Workspace header uses the same Manila date zone as transactions
+PASS The kitchen all-diners shortcut clears a previous table-only service view
+PASS Order search uses one custom-validation path for buttons and form submission
+PASS Tables, receipt settings and payment QR have intentional navigation icons
+{
+  "suite": "responsive-review-v078",
+  "generated_at": "2026-12-05T02:22:37.605Z",
+  "passed": 8,
+  "failed": 0,
+  "total": 8,
+  "scope": "Actual staged app DOM with disposable PHP fixtures. Responsive attributes, focus and navigation are checked; no rendered-browser geometry is claimed.",
+  "sources": {
+    "app.js": "3e62cdc8becc9730ad031569b2368d5f04cf17debc357a5f6407fe25e8508c77",
+    "app.css": "05843243631b0880283ccc0c6926f5445bc9859c9f0d37a122509d1176e4cbc7"
+  },
+  "checks": [
+    {
+      "name": "Moving an open phone cart to a wide layout restores the menu",
+      "pass": true
+    },
+    {
+      "name": "Changing a phone cart quantity keeps keyboard focus on that control",
+      "pass": true
+    },
+    {
+      "name": "Navigation expansion state resets when its drawer is closed by resizing",
+      "pass": true
+    },
+    {
+      "name": "Removing the final phone cart line returns focus to a visible cart control",
+      "pass": true
+    },
+    {
+      "name": "Workspace header uses the same Manila date zone as transactions",
+      "pass": true
+    },
+    {
+      "name": "The kitchen all-diners shortcut clears a previous table-only service view",
+      "pass": true
+    },
+    {
+      "name": "Order search uses one custom-validation path for buttons and form submission",
+      "pass": true
+    },
+    {
+      "name": "Tables, receipt settings and payment QR have intentional navigation icons",
+      "pass": true
+    }
+  ]
+}
+(node:10) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

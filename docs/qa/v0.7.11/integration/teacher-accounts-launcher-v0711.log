@@ -1,0 +1,108 @@
+Accepted completed focused run with matching final source hashes.
+{
+  "release": "0.7.11",
+  "suite": "teacher-accounts-launcher-v0711",
+  "scope": "Real shell launcher; native PHP owner-demo profile creation and verification; mocked Docker discovery, resources and CLI outcome.",
+  "limitations": "No native Docker daemon, real container execution, MySQL service, real email delivery or deployed-site update was exercised.",
+  "checks": [
+    {
+      "name": "Invalid, duplicated or ambiguous target options fail before Docker",
+      "pass": true
+    },
+    {
+      "name": "Help needs no configured installation and performs no Docker call",
+      "pass": true
+    },
+    {
+      "name": "Incomplete current profiles are refused without starting or recreating anything",
+      "pass": true
+    },
+    {
+      "name": "Mismatched current-project markers cannot select another installation",
+      "pass": true
+    },
+    {
+      "name": "Linked current configuration and completion markers are refused",
+      "pass": true
+    },
+    {
+      "name": "Missing current database volume is refused and never recreated",
+      "pass": true
+    },
+    {
+      "name": "Unavailable Docker stops at the readiness check",
+      "pass": true
+    },
+    {
+      "name": "Missing, stopped, ambiguous and malformed app discoveries never reach exec",
+      "pass": true
+    },
+    {
+      "name": "Old running version and failed version reads stop before account setup",
+      "pass": true
+    },
+    {
+      "name": "Current LAN and saved remote profiles use only their exact running app despite Compose overrides",
+      "pass": true
+    },
+    {
+      "name": "Mocked account setup failure propagates its exit status without printing success",
+      "pass": true
+    },
+    {
+      "name": "Default and named owner demos select their exact app and preserve the existing remote caf\u00e9",
+      "pass": true
+    },
+    {
+      "name": "Documented explicit default name and equals-style values are accepted",
+      "pass": true
+    },
+    {
+      "name": "A missing owner-demo profile never falls back to the current caf\u00e9",
+      "pass": true
+    },
+    {
+      "name": "Missing, wrong and linked owner-demo initialization markers fail before Docker",
+      "pass": true
+    },
+    {
+      "name": "Tampered owner-demo target configuration cannot redirect to the current caf\u00e9",
+      "pass": true
+    },
+    {
+      "name": "Real PHP profile verification rejects changed owner-demo identity before app discovery",
+      "pass": true
+    },
+    {
+      "name": "Owner-demo image, database, mail and network ownership mismatches prevent loading",
+      "pass": true
+    },
+    {
+      "name": "Missing owner-demo database is refused without creating an empty replacement",
+      "pass": true
+    },
+    {
+      "name": "An old owner-demo app is refused even when the current caf\u00e9 has the right version",
+      "pass": true
+    },
+    {
+      "name": "Disable selects only the dedicated disable command in the current or explicitly named demo",
+      "pass": true
+    },
+    {
+      "name": "A failed disable propagates failure without a misleading completion message",
+      "pass": true
+    }
+  ],
+  "source_sha256": {
+    "setup-teacher-accounts.sh": "a7712025fcc246130a091a7611dabe38504ae5a58d1af8a3a772767a1931afbd",
+    "VERSION": "a31b9333fc811455780a74afdb25ad77f53df14baf66328c32c750ef71e6a614",
+    "compose.owner-demo.yaml": "4e0e190e2285ac9ef6a126d918c62846691256d3b0f3fef28392e02ba7be97de",
+    "deploy/owner-demo/common.sh": "fc857606885dfb35b96556cef91642d21f36a6727678d31315334e8f3c2cfbc7",
+    "deploy/owner-demo/Profile.php": "8406cd86a30169a1834d1d08477543b201eab2f7d13bbc9bde26403a6971b677",
+    "deploy/owner-demo/profile.php": "1c0e62acdaa224038fda13279c08549ecf2bc6c547f317ab6d622e1eda741c07",
+    "tests/teacher-accounts-launcher-v0711.py": "4169a98898b28e4b3ee2c1263ea6de90443812fa98194529c7479c6f659e7c0e"
+  },
+  "passed": 22,
+  "failed": 0
+}

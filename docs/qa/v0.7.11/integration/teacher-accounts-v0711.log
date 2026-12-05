@@ -1,0 +1,136 @@
+Accepted completed focused run with matching final source hashes.
+{
+  "release": "0.7.11",
+  "generated_at": "2026-12-05T06:25:04+00:00",
+  "passed": 28,
+  "failed": 0,
+  "scope": "Actual application password sign-in, Kernel route dispatch, local CLI and inventory/order/kitchen/report/PIN services with disposable SQLite. Includes real concurrent PHP processes. No live host, Docker, MySQL concurrency, real inbox, payment transfer, native browser or GitHub operation.",
+  "source_sha256": {
+    "app/Tools/ClassroomAccounts.php": "216360e25c742b86e972f6bb6cc778c3cbb24d958e31892272aa5aa025c54d71",
+    "app/Security/ClassroomAccess.php": "f1d88ffb564c239ab66dd87386e823d65ec09ed9570d77516f4437a89f885ab2",
+    "app/Security/Gate.php": "de3965095c40405aa50abbde50af2213a41b217fa5548286670700b4a5bfdfb9",
+    "app/Security/Identity.php": "3d056a8bf1c465ba9eb36b72ec669c99880482ee1d90b141f313b8c70a10734a",
+    "app/Security/OwnerAccess.php": "3dadafddfe896b3031ca314bc575b15118be10cf9849d11de754a139e5ddcbb4",
+    "bin/console.php": "d2cd9fe4776b4bfefecdbed8166ee6a8872a6ff128227352f87405cb8fdcea7e",
+    "database/teacher_accounts.json": "f73d66245e7419b020bb64fd0b02929f2e7d897a075334834eae06fdd8962ff7",
+    "tests/teacher-accounts-v0711.php": "04a9271e023609934a8f51780afd1852dfb9849ba947ba343cd96637c5778e32",
+    "tests/Fixtures.php": "f136a62ca24d7fbbe2b2eb7d92a3930314fa0302bd9ca0220f87225028677cce",
+    "tests/SqlitePdoDriver.php": "aee2e130b7150b0a5f7bc165cf38ba91b339a0f525684d22372a21bd685b498c",
+    "composer.json": "5f729ef2d8069ab8eba27e1e45e84914534e7f4d2f34c406503c20a3d668c8c0"
+  },
+  "source_changed_during_run": [],
+  "checks": [
+    {
+      "name": "Exactly six dedicated role accounts use the documented valid passwords and preserve all existing records",
+      "pass": true
+    },
+    {
+      "name": "Every published teacher credential signs in through actual POST login and returns its real role and capabilities",
+      "pass": true
+    },
+    {
+      "name": "Teacher owner and lead reach operational reports while only the owner reaches staff and owner administration",
+      "pass": true
+    },
+    {
+      "name": "Teacher cashier creates and pays an actual table order with named attribution but cannot enter inventory or management reports",
+      "pass": true
+    },
+    {
+      "name": "Teacher kitchen prepares actual paid work while financial fields and cashier actions remain unavailable",
+      "pass": true
+    },
+    {
+      "name": "Teacher inventory staff can create edit receive and use stock with their identity but cannot sell or administer accounts",
+      "pass": true
+    },
+    {
+      "name": "Teacher inventory viewer sees the same sample stock and inventory report but every mutation stays forbidden",
+      "pass": true
+    },
+    {
+      "name": "Teacher setup requires explicit local confirmation and rejects unexpected arguments without writing",
+      "pass": true
+    },
+    {
+      "name": "Production configuration and saved non-demo billing refuse all teacher-account creation without changes",
+      "pass": true
+    },
+    {
+      "name": "A fresh ownerless installation and unusable existing owners cannot be replaced by a shared teacher owner",
+      "pass": true
+    },
+    {
+      "name": "Reserved username or email collisions refuse the complete roster and retain the existing identity",
+      "pass": true
+    },
+    {
+      "name": "An outstanding personal registration reservation is not overwritten by demo-account setup",
+      "pass": true
+    },
+    {
+      "name": "A failure during roster creation rolls back every new identity and audit entry before a clean retry",
+      "pass": true
+    },
+    {
+      "name": "Repeated preparation preserves changed passwords profiles roles and deactivations and does not republish obsolete passwords",
+      "pass": true
+    },
+    {
+      "name": "Changing environment or effective billing blocks teacher password login active sessions and direct role gates",
+      "pass": true
+    },
+    {
+      "name": "Persisted teacher identity restrictions survive changes to username email password and assigned role",
+      "pass": true
+    },
+    {
+      "name": "Malformed or redirected teacher manifests fail closed without changing any existing identity or history",
+      "pass": true
+    },
+    {
+      "name": "A teacher owner blocked by the environment cannot make the last usable ordinary owner removable",
+      "pass": true
+    },
+    {
+      "name": "Pending owner invitations cannot promote a teacher recipient or use a teacher inviter after demo mode ends",
+      "pass": true
+    },
+    {
+      "name": "Teacher PIN setup uses the normal password flow and existing POS sessions and new unlocks stop outside demo mode",
+      "pass": true
+    },
+    {
+      "name": "Disabling deactivates and revokes only the six tracked accounts while preserving ordinary users credentials and business history",
+      "pass": true
+    },
+    {
+      "name": "Repeated disable and prepare preserve inactive teacher accounts without additional writes or automatic reactivation",
+      "pass": true
+    },
+    {
+      "name": "Disabling shared teacher accounts cannot remove the only remaining usable owner",
+      "pass": true
+    },
+    {
+      "name": "Normal owner sign-in and public reads do not implicitly create any teacher accounts",
+      "pass": true
+    },
+    {
+      "name": "Genuine first-owner creation and ordinary employee verification still work independently of the demo roster",
+      "pass": true
+    },
+    {
+      "name": "The existing enabled legacy demoowner remains usable and its generated credential file is never replaced",
+      "pass": true
+    },
+    {
+      "name": "The actual console creates and disables the roster without a username argument and refuses an ownerless database",
+      "pass": true
+    },
+    {
+      "name": "Two concurrent real console processes create only one six-account roster and one persistent manifest",
+      "pass": true
+    }
+  ]
+}

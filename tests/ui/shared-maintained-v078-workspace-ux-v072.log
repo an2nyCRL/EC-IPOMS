@@ -1,0 +1,30 @@
+PASS A flavor tap adds three pieces and two distinct taps complete one first serving
+PASS Tapping a selected flavor removes its whole portion and permits a replacement
+PASS Group shortcut assigns the two selected flavors to every diner without unit steppers
+PASS Group direct diner counts allow mixed preferences and reject one flavor above the diner count
+PASS Legacy four-plus-two and single-flavor-six choices require explicit correction
+PASS Refills accept one three-piece portion and cap the round at two distinct flavors per selected diner
+PASS Flavor search preserves selection, offers an empty-state reset and escapes flavor names
+PASS Missing or unavailable flavors cannot silently complete a first serving
+PASS Unpaid historical choices route to review before payment instead of failing after collection
+PASS Cancelling Clear order preserves the flavor choices and kitchen note
+PASS Removing the last Unli line clears its first-serving choices before a regular order saves
+PASS Table search, availability filters and clear state remain usable after refresh
+PASS Menu table editor excludes occupied regular visits, not only Unli groups
+PASS Held kitchen orders hide preparation and handoff but retain cancellation
+PASS Day-closing table shortcut opens the table workspace
+PASS Order filters show an inline reversed-date error without sending a search
+PASS Selecting an additional order item starts at one and irrelevant student evidence is hidden
+PASS Cash and noncash payment controls preserve cash tender and never claim receipt verification automatically
+PASS Receipt settings keep an intentionally empty thank-you message and freeze pending edits
+PASS Kitchen polling restores button focus and visibly reports interrupted updates
+PASS An older in-flight kitchen poll cannot overwrite a newer completed action
+PASS Closing refresh preserves the physical count and explanation while requiring fresh confirmation
+PASS A fresh closed-day status suppresses close controls despite a cached-open list
+PASS Stale closing figures disable resubmission and focus an explicit refresh that retains cash
+PASS Changing benefit type resets document-specific details and verification assertions
+PASS Creating a replacement receipt link explains invalidation and waits for confirmation
+PASS Validation opens collapsed menu options before focusing a required field
+{"passed":27,"failed":0}
+(node:10) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

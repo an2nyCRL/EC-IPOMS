@@ -1,0 +1,30 @@
+{
+    "commands": [
+        "keys",
+        "doctor",
+        "sql",
+        "upgrade-check [--db-config=private-migration.env] (read-only; existing installation required)",
+        "migrate [--db-config=private-migration.env]",
+        "prepare-cafe [--fresh=1 --tables=8] (supplied menu and automatic classroom inventory; --fresh adds initial tables/discounts only to an empty cafe)",
+        "configure-lan --host=cafe.example --project=existing-project [--port=8443] [--demo=1] (prepares private profiles only)",
+        "prepare-teacher-accounts --confirm-demo=1 (six public classroom logins; existing owner and demo billing required)",
+        "disable-teacher-accounts --confirm-demo=1 (deactivate only those classroom identities; preserve history)",
+        "seed-demo",
+        "seed-demo-owner (local teaching simulation only)",
+        "seed-classroom-inventory --owner-username=existing-owner --confirm-demo=1 (fictional inventory; development/demo only; repeat preserves teacher changes)",
+        "lint",
+        "mail-worker --worker=private-worker.env [--origin=https://cafe.example] [--limit=20]",
+        "mail-check --worker=private-worker.env (no SMTP connection or send)",
+        "mail-status --worker=private-worker.env (queue counts only)",
+        "expire",
+        "configure-owner --email=owner@example.com (selects first-owner mailbox only; no account or email is created)",
+        "bootstrap-manifest",
+        "bootstrap-seal --witness=private-witness.json",
+        "audit-check",
+        "audit-export --ops=private-archive.env",
+        "backup --ops=private-backup.env --output=/private/new-backup.ecb",
+        "backup-extract --owner=offline-owner.env --input=backup.ecb --directory=/private/new-directory"
+    ],
+    "config": "--config=/private/app.env or ECIPOMS_CONFIG; defaults to the project .env",
+    "safety": "No destructive schema reset, account password override or owner recovery bypass is provided."
+}

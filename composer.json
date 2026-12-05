@@ -47,7 +47,8 @@
       "@php tests/operations-v078.php",
       "@php tests/account-fields-v078.php",
       "@php tests/classroom-inventory-v079.php",
-      "@php tests/classroom-automatic-v0710.php"
+      "@php tests/classroom-automatic-v0710.php",
+      "@php tests/teacher-accounts-v0711.php"
     ],
     "lint": "php bin/console.php lint",
     "doctor": "php bin/console.php doctor",
@@ -74,7 +75,8 @@
     "test:owner-demo-launchers": "python3 tests/owner-demo-launchers-v073.py",
     "test:retirement": "@php tests/SmsRetirementTest.php",
     "test:classroom-inventory": "@php tests/classroom-inventory-v079.php",
-    "test:classroom-automatic": "@php tests/classroom-automatic-v0710.php"
+    "test:classroom-automatic": "@php tests/classroom-automatic-v0710.php",
+    "test:teacher-accounts": "@php tests/teacher-accounts-v0711.php"
   },
   "config": {
     "sort-packages": true,

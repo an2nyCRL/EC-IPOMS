@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "source_key": "teacher-accounts-v0711-v1",
+  "fictional": true,
+  "notice": "PUBLIC CLASSROOM LOGINS. Prepare explicitly only in an existing demonstration installation. These synthetic preapproved accounts do not prove email ownership and must not be used for real business operations.",
+  "accounts": [
+    {
+      "role": "owner",
+      "username": "teacherowner",
+      "email": "teacherowner@example.test",
+      "full_name": "Teacher Demo — Business Owner",
+      "password": "OwnerDemo26!"
+    },
+    {
+      "role": "lead",
+      "username": "teacherlead",
+      "email": "teacherlead@example.test",
+      "full_name": "Teacher Demo — Lead Operator",
+      "password": "LeadDemo26!"
+    },
+    {
+      "role": "cashier",
+      "username": "teachercashier",
+      "email": "teachercashier@example.test",
+      "full_name": "Teacher Demo — Cashier",
+      "password": "CashDemo26!"
+    },
+    {
+      "role": "kitchen",
+      "username": "teacherkitchen",
+      "email": "teacherkitchen@example.test",
+      "full_name": "Teacher Demo — Kitchen Staff",
+      "password": "KitchenDemo26!"
+    },
+    {
+      "role": "inventory",
+      "username": "teacherstock",
+      "email": "teacherstock@example.test",
+      "full_name": "Teacher Demo — Inventory Staff",
+      "password": "StockDemo26!"
+    },
+    {
+      "role": "inventory_viewer",
+      "username": "teacherviewer",
+      "email": "teacherviewer@example.test",
+      "full_name": "Teacher Demo — Inventory Viewer",
+      "password": "ViewDemo26!"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "release": "0.7.11",
+  "checks_pass": true,
+  "runtime_source_sha256": "25107f707ee59e27b915b8c5c3d77b802421f55b25dc19459c6b9297f7cc3919",
+  "required_deliverables_present": [
+    "README.md",
+    "START_HERE.md",
+    "UPDATING_v0.7.11.md",
+    "docs/TEACHER_WALKTHROUGH_v0.7.11.md",
+    "docs/USER_GUIDE_v0.7.11.md",
+    "docs/TEACHER_ACCOUNTS_v0.7.11.md",
+    "docs/OWNER_ACCOUNTS_v0.7.11.md",
+    "docs/OWNER_DEMO_v0.7.11.md",
+    "docs/GITHUB_UPLOAD_v0.7.11.md",
+    "docs/RELEASE_v0.7.11.md",
+    "docs/VERIFICATION_v0.7.11.md",
+    "docs/SDD_CHANGE_NOTE_v0.7.11.md",
+    "setup-teacher-accounts.sh",
+    "app/Tools/ClassroomAccounts.php",
+    "app/Security/ClassroomAccess.php",
+    "database/teacher_accounts.json",
+    "tests/teacher-accounts-v0711.php",
+    "tests/teacher-accounts-launcher-v0711.py",
+    "config/payment-qr/eclissi-receive-money.webp",
+    "docs/academic/EC-IPOMS_SDD_v0.7.6_Revised.docx"
+  ],
+  "current_guide_links_valid": true,
+  "private_runtime_paths_excluded": true,
+  "source_matches_executed_checks": true,
+  "generated_at_utc": "2026-12-05T06:26:32.818417+00:00"
+}

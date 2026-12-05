@@ -24,6 +24,7 @@ final class Identity {
         // Disabling the local showcase immediately invalidates its existing owner sessions.
         Problem::require(!DemoOwner::synthetic($u)||DemoOwner::account($this->cfg,$u),
             'DEMO_DISABLED','The local owner simulation is disabled.',403);
+        ClassroomAccess::check($this->cfg,$this->db,$u);
         Problem::require((int)$u['access_version']===(int)$r['access_version']&&!in_array($u['status'],['inactive','rejected'],true)&&($u['quarantine_until']===null||$this->clock->expired($u['quarantine_until'])),'ACCESS_REVOKED','Access is unavailable. Contact a business owner.',401);
         if($r['scope']==='pos'){
             $t=$this->db->one('SELECT t.*,ps.pin_version,p.pin_version AS current_pin_version,p.enabled FROM pos_sessions ps JOIN pos_terminals t ON t.id=ps.terminal_id JOIN pos_credentials p ON p.id=? WHERE ps.id=?',[$u['id'],$r['id']]);
@@ -60,6 +61,7 @@ final class Identity {
         Problem::require($u['status']==='active'&&$u['email_verified_at']!==null&&($u['quarantine_until']===null||$this->clock->expired($u['quarantine_until'])),'INVALID_LOGIN','Account access is unavailable. Contact a Business Owner.',401);
         Problem::require(!DemoOwner::synthetic($u)||DemoOwner::account($this->cfg,$u),
             'DEMO_DISABLED','The local owner simulation is disabled.',403);
+        ClassroomAccess::check($this->cfg,$this->db,$u);
         $this->rate->credentialSucceeded('account:'.$name);
         return $this->db->transaction(function()use($u,$context){
             $this->audit->record((int)$u['id'],'login.password_verified','staff:'.$u['id']);
