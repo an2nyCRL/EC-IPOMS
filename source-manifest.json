@@ -1,7 +1,7 @@
 {
   "release": "0.7.11",
   "archive_root": "EC-IPOMS-v0.7.11-GitHub",
-  "runtime_source_sha256": "25107f707ee59e27b915b8c5c3d77b802421f55b25dc19459c6b9297f7cc3919",
+  "runtime_source_sha256": "466e1e33fb0172a256207eba327fa99593df0ae9108071f3fc8c9af1dfdfa15f",
   "runtime_file_count": 209,
   "runtime_files": [
     {
@@ -706,13 +706,13 @@
     },
     {
       "path": "deploy/owner-demo/Dockerfile",
-      "sha256": "1ec10555020bae2be857ceefc005bd1f375054380dd8d2161388d4e16350e347",
-      "size_bytes": 1618
+      "sha256": "d42848ba7038bbac52bbf7bdfe067b2da6e5df4e556974b0297841b6fc711053",
+      "size_bytes": 1622
     },
     {
       "path": "deploy/owner-demo/Dockerfile.dockerignore",
-      "sha256": "dd2d1e6d1b4bd890d9d87b664c4b274486e4501c34c7471114d6db09a16be3dd",
-      "size_bytes": 539
+      "sha256": "24cbe8b68b6274b99baa27c0982470ae84ccc9b750a7dd34f16da8248fa9b3ae",
+      "size_bytes": 543
     },
     {
       "path": "deploy/owner-demo/Profile.php",
@@ -721,11 +721,11 @@
     },
     {
       "path": "deploy/owner-demo/common.sh",
-      "sha256": "fc857606885dfb35b96556cef91642d21f36a6727678d31315334e8f3c2cfbc7",
-      "size_bytes": 7974
+      "sha256": "9dd10ab0a184a410895d54206db858efce520efe7b44c635288458f55c3711de",
+      "size_bytes": 8298
     },
     {
-      "path": "deploy/owner-demo/profile.php",
+      "path": "deploy/owner-demo/profile-cli.php",
       "sha256": "1c0e62acdaa224038fda13279c08549ecf2bc6c547f317ab6d622e1eda741c07",
       "size_bytes": 2328
     },
@@ -941,8 +941,8 @@
     },
     {
       "path": "setup-owner-demo.sh",
-      "sha256": "dc781a061a7c45830f5d3740cafc83be6545e2e23b7d0c4b77bd6edb9e06711c",
-      "size_bytes": 5059
+      "sha256": "127f263615dae36a762da2c0cdeaebbca617a1e2899aa5726497bad92803a373",
+      "size_bytes": 5067
     },
     {
       "path": "setup-remote.ps1",
@@ -1050,7 +1050,7 @@
       "size_bytes": 1820
     }
   ],
-  "content_file_count": 1608,
+  "content_file_count": 1617,
   "content_files": [
     {
       "path": ".dockerignore",
@@ -1109,8 +1109,13 @@
     },
     {
       "path": "GITHUB_PUBLICATION.json",
-      "sha256": "f7006474ee831bfa76de478720cfd80529ee456509e8afea6b62d24637d12c95",
-      "size_bytes": 2052
+      "sha256": "0b927715df108940d1b26f3d5a8b0dc6ba68616f23f4d0779ae516e45e8bdcce",
+      "size_bytes": 2212
+    },
+    {
+      "path": "OWNER_DEMO_FILENAME_FIX.json",
+      "sha256": "9b338be22b1fe01171f101164c07b2bd940c73156d0521258f7686cf41e4054f",
+      "size_bytes": 2289
     },
     {
       "path": "PRESENTATION_UPDATE.md",
@@ -1119,8 +1124,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "fa55f2cb15733c4f117c4608c38f321f9edf315365b5f4004bd2b14b25f9ea9b",
-      "size_bytes": 16470
+      "sha256": "981fa77905f0e2294277eab9af77c6a6393613d0cacf8aa2c9aab4c73f4c5f69",
+      "size_bytes": 16867
     },
     {
       "path": "RELEASE.json",
@@ -1904,13 +1909,13 @@
     },
     {
       "path": "deploy/owner-demo/Dockerfile",
-      "sha256": "1ec10555020bae2be857ceefc005bd1f375054380dd8d2161388d4e16350e347",
-      "size_bytes": 1618
+      "sha256": "d42848ba7038bbac52bbf7bdfe067b2da6e5df4e556974b0297841b6fc711053",
+      "size_bytes": 1622
     },
     {
       "path": "deploy/owner-demo/Dockerfile.dockerignore",
-      "sha256": "dd2d1e6d1b4bd890d9d87b664c4b274486e4501c34c7471114d6db09a16be3dd",
-      "size_bytes": 539
+      "sha256": "24cbe8b68b6274b99baa27c0982470ae84ccc9b750a7dd34f16da8248fa9b3ae",
+      "size_bytes": 543
     },
     {
       "path": "deploy/owner-demo/Profile.php",
@@ -1919,11 +1924,11 @@
     },
     {
       "path": "deploy/owner-demo/common.sh",
-      "sha256": "fc857606885dfb35b96556cef91642d21f36a6727678d31315334e8f3c2cfbc7",
-      "size_bytes": 7974
+      "sha256": "9dd10ab0a184a410895d54206db858efce520efe7b44c635288458f55c3711de",
+      "size_bytes": 8298
     },
     {
-      "path": "deploy/owner-demo/profile.php",
+      "path": "deploy/owner-demo/profile-cli.php",
       "sha256": "1c0e62acdaa224038fda13279c08549ecf2bc6c547f317ab6d622e1eda741c07",
       "size_bytes": 2328
     },
@@ -2059,8 +2064,8 @@
     },
     {
       "path": "docs/GITHUB_UPDATE_WITH_SDD_v0.7.11.md",
-      "sha256": "54ea525867e3d5cb7a547a3b07867e13e1679309c33d8ddcaa152dac6a4658f3",
-      "size_bytes": 8139
+      "sha256": "fc8aa0483a531b2116f844816ff5e5fa6e13001d2978ada919b20c3c913fa9f5",
+      "size_bytes": 8298
     },
     {
       "path": "docs/GITHUB_UPLOAD_v0.7.10.md",
@@ -2161,6 +2166,11 @@
       "path": "docs/OWNER_ACCOUNTS_v0.7.9.md",
       "sha256": "8db20e4f32da48728a54012d97fef8b57083d3413e9a3e58f0c7300f786b15a4",
       "size_bytes": 10671
+    },
+    {
+      "path": "docs/OWNER_DEMO_FILENAME_FIX_v0.7.11.md",
+      "sha256": "f6782c9b589b3360b0984763b2a9cd39f3e8e2a9ddc3f0fe57ecf1320ea84e4b",
+      "size_bytes": 8051
     },
     {
       "path": "docs/OWNER_DEMO_v0.7.10.md",
@@ -2643,6 +2653,11 @@
       "size_bytes": 5662
     },
     {
+      "path": "docs/qa/clean-install-verification.json",
+      "sha256": "7666a41582c3d964e3eefb117db2f4937a139d3d59662176801411a896797f9d",
+      "size_bytes": 7886
+    },
+    {
       "path": "docs/qa/clean-install/apache-startup-results.json",
       "sha256": "2bc7118b8bf1f24276277532427e5be9ab8146023dbb86f42312be4084281341",
       "size_bytes": 5513
@@ -2686,11 +2701,6 @@
       "path": "docs/qa/clean-install/remote-launchers-results.json",
       "sha256": "e783a541bcf2be5b899295592e2e3af1baa9a8f17d65d1c01802094102fb34bf",
       "size_bytes": 6671
-    },
-    {
-      "path": "docs/qa/clean-install-verification.json",
-      "sha256": "7666a41582c3d964e3eefb117db2f4937a139d3d59662176801411a896797f9d",
-      "size_bytes": 7886
     },
     {
       "path": "docs/qa/corrective-browser-results.json",
@@ -2803,6 +2813,46 @@
       "size_bytes": 5968
     },
     {
+      "path": "docs/qa/owner-demo-filename-fix/compatibility/reports/classroom-launcher-v079.json",
+      "sha256": "5681e7aba84b94d7ba6d095d90dfc81c59a0f648246fbaef1206c95685a72de8",
+      "size_bytes": 2908
+    },
+    {
+      "path": "docs/qa/owner-demo-filename-fix/compatibility/reports/native-dispatcher-smoke.json",
+      "sha256": "37a02fe8e216e93e03a42612d73ce1e8e8c83536b1f34f59d1bac4f69fafd149",
+      "size_bytes": 2843
+    },
+    {
+      "path": "docs/qa/owner-demo-filename-fix/compatibility/reports/owner-demo-launchers-v073.json",
+      "sha256": "18a80bf832ff586aece453868c69e14aa84eec745c1b836b402343cb935a9d36",
+      "size_bytes": 1764
+    },
+    {
+      "path": "docs/qa/owner-demo-filename-fix/compatibility/reports/owner-demo-profile-v073.json",
+      "sha256": "2db2f41724250f64c2a6b1f027a1de6232d8fcb0d3c108345d6f5dc4b0b0f987",
+      "size_bytes": 1531
+    },
+    {
+      "path": "docs/qa/owner-demo-filename-fix/compatibility/reports/teacher-accounts-launcher-v0711.json",
+      "sha256": "07d91c0de768c51882faa608a0679968960e854ff14671fa7fadf3fdbe6c9616",
+      "size_bytes": 3909
+    },
+    {
+      "path": "docs/qa/owner-demo-filename-fix/compatibility/summary.json",
+      "sha256": "1bb5d0a5de4af89e903b31bd9f1045f18f7cb0582e8ce12f0bdb6473aef0017f",
+      "size_bytes": 5289
+    },
+    {
+      "path": "docs/qa/owner-demo-filename-fix/verification.json",
+      "sha256": "47debf33625436e0e47ed8233f19b423021aee1fd751f172d8820ad41d0e2d93",
+      "size_bytes": 3874
+    },
+    {
+      "path": "docs/qa/presentation-verification.json",
+      "sha256": "9660c93b858859038b945460f92966ce4dfcdd87004f22262cb36183b6e7f813",
+      "size_bytes": 3729
+    },
+    {
       "path": "docs/qa/presentation/native-domain-summary.json",
       "sha256": "05fe938e697ae84c18994652ec16c78372a33c997178b50bcbba1d441d0da505",
       "size_bytes": 1628
@@ -2886,11 +2936,6 @@
       "path": "docs/qa/presentation/source-preservation.json",
       "sha256": "39e5e884a799da7704469f469c4b9e86ce9619336bdd9249b3f14e7bbd8d89b6",
       "size_bytes": 1445
-    },
-    {
-      "path": "docs/qa/presentation-verification.json",
-      "sha256": "9660c93b858859038b945460f92966ce4dfcdd87004f22262cb36183b6e7f813",
-      "size_bytes": 3729
     },
     {
       "path": "docs/qa/remote-access-dialog-results.json",
@@ -7539,8 +7584,8 @@
     },
     {
       "path": "setup-owner-demo.sh",
-      "sha256": "dc781a061a7c45830f5d3740cafc83be6545e2e23b7d0c4b77bd6edb9e06711c",
-      "size_bytes": 5059
+      "sha256": "127f263615dae36a762da2c0cdeaebbca617a1e2899aa5726497bad92803a373",
+      "size_bytes": 5067
     },
     {
       "path": "setup-remote.ps1",
@@ -7724,8 +7769,8 @@
     },
     {
       "path": "tests/classroom-launcher-v079.py",
-      "sha256": "44e4776b17859befe07def01a18d83fc9f6971e27448670345594009887e8f5f",
-      "size_bytes": 24466
+      "sha256": "935edc7a83c138bdd9056a41efc360a8a7c09ba74037bfb328c7657fa3d758bd",
+      "size_bytes": 24478
     },
     {
       "path": "tests/closing-preview-v072-results.json",
@@ -7948,6 +7993,11 @@
       "size_bytes": 1071
     },
     {
+      "path": "tests/http-results.json",
+      "sha256": "e2139da5299a02b3a32f0dbef57988917a968d49ec854dd4d6d2afee74870c30",
+      "size_bytes": 8216
+    },
+    {
       "path": "tests/http/browser_e2e.py",
       "sha256": "5bab51eb27b6a9b6dd532e66df5dff9af766056bf00425eabd1489be87f71e66",
       "size_bytes": 5255
@@ -8011,11 +8061,6 @@
       "path": "tests/http/small-cafe-browser.cjs",
       "sha256": "4ee5bae476ed0b145b2ea881c285a52571d87292dcefa5427a994076e621314a",
       "size_bytes": 17590
-    },
-    {
-      "path": "tests/http-results.json",
-      "sha256": "e2139da5299a02b3a32f0dbef57988917a968d49ec854dd4d6d2afee74870c30",
-      "size_bytes": 8216
     },
     {
       "path": "tests/https-results.json",
@@ -8179,8 +8224,8 @@
     },
     {
       "path": "tests/owner-demo-launchers-v073.py",
-      "sha256": "31019ddd55c816f5de74edd1617ef3fd637c5fe0051c9fe7aae82a008a1605c5",
-      "size_bytes": 18689
+      "sha256": "8272e40eff0af876128ebbdeea6f9b8949ed9542dc4e4aa60d828099fc4caa78",
+      "size_bytes": 18701
     },
     {
       "path": "tests/owner-demo-profile-v073-results.json",
@@ -8474,8 +8519,8 @@
     },
     {
       "path": "tests/teacher-accounts-launcher-v0711.py",
-      "sha256": "4169a98898b28e4b3ee2c1263ea6de90443812fa98194529c7479c6f659e7c0e",
-      "size_bytes": 25897
+      "sha256": "7864870f111cdeb31985f0ae1a25c624b5c4edd39deca5e13eda6e66d8722f6c",
+      "size_bytes": 25913
     },
     {
       "path": "tests/teacher-accounts-v0711.php",
@@ -9093,7 +9138,9 @@
       "size_bytes": 1820
     }
   ],
-  "scope": "Complete GitHub source publication with revised v0.7.11 SDD. Runtime and historical evidence retain their original release scope; see GITHUB_PUBLICATION.json.",
+  "scope": "Current public v0.7.11 source after the owner-demo filename repair. See OWNER_DEMO_FILENAME_FIX.json for patch verification. Original release metadata and versioned QA retain their original scope.",
   "original_release_archive_root": "EC-IPOMS-v0.7.11",
-  "documentation_revision": "2026-12-05; see GITHUB_PUBLICATION.json"
+  "documentation_revision": "2026-12-05; see GITHUB_PUBLICATION.json",
+  "pre_patch_scope": "Complete GitHub source publication with revised v0.7.11 SDD. Runtime and historical evidence retain their original release scope; see GITHUB_PUBLICATION.json.",
+  "source_patch": "OWNER_DEMO_FILENAME_FIX.json"
 }

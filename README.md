@@ -126,12 +126,14 @@ The existing host directory can remain `~/Documents/EC-IPOMS-v0.6.3`. Keep its s
 
 GitHub holds the source. The PHP/MySQL application runs on its configured host; GitHub Pages cannot run it. An upload does not deploy an update to the classroom Mac. If the repository is private, provide the teacher access before submission.
 
+The [owner-demo filename fix](docs/OWNER_DEMO_FILENAME_FIX_v0.7.11.md) gives the command-line helper the distinct name `profile-cli.php`, preventing collisions with `Profile.php` on case-insensitive Macs. Existing owner-demo images remain supported, and applying this source patch preserves owner accounts, private profiles and database volumes.
+
 ## Course documents and scope
 
 The full [current course SDD](docs/academic/EC-IPOMS_SDD_v0.7.11_Revised.docx) is updated for v0.7.11 and retains the supplied template and clickable Table of Contents. It documents the 6–15-character new-password rule, automatic demo inventory, stock-search behavior, all six teacher-account roles, and the distinction between classroom accounts, employee registration and genuine first-owner setup. Its data dictionary, requirements traceability, recorded verification results and revision history are also updated.
 
 The [previous SDD](docs/academic/EC-IPOMS_SDD_v0.7.6_Revised.docx) and [original release change note](docs/SDD_CHANGE_NOTE_v0.7.11.md) remain as historical release references. The separate RTM remains the recovered course document. Confirm the course-specific meaning/template of “RDM” using [submission status](docs/SUBMISSION_STATUS_v0.7.6.md).
 
-The original [RELEASE.json](RELEASE.json) and [QA evidence](docs/VERIFICATION_v0.7.11.md) describe the original runtime release. [GITHUB_PUBLICATION.json](GITHUB_PUBLICATION.json) records this documentation-only publication copy; the application runtime remains v0.7.11.
+The original [RELEASE.json](RELEASE.json) and [QA evidence](docs/VERIFICATION_v0.7.11.md) describe the original runtime release. [GITHUB_PUBLICATION.json](GITHUB_PUBLICATION.json) records the revised SDD and the [owner-demo filename fix](docs/OWNER_DEMO_FILENAME_FIX_v0.7.11.md). The application version remains v0.7.11.
 
 The supplied payment QR, historical staff identities and migration history are retained. Receipt/customer-copy configuration is not a claim of tax registration approval. Attendance and isolated multi-branch tenancy are outside the current scope. Earlier versioned QA files remain historical; use the current verification guide for this release's checks and their limits.

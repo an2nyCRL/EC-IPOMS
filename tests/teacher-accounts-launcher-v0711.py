@@ -76,13 +76,13 @@ if a and a[0] == 'run':
     if not mount.endswith(',readonly') or 'target=/profile' not in mount:
         fail('Profile verification mount was not read-only')
     parts = dict(part.split('=', 1) for part in mount.split(',') if '=' in part)
-    tail = a[a.index('deploy/owner-demo/profile.php') + 1:]
+    tail = a[a.index('deploy/owner-demo/profile-cli.php') + 1:]
     if len(tail) != 3 or tail[:2] != ['verify', '--directory=/profile']:
         fail('Unexpected profile operation')
     if os.environ.get('FAKE_VERIFY_EXIT'):
         fail('Synthetic profile verification failure', int(os.environ['FAKE_VERIFY_EXIT']))
     result = subprocess.run([
-        os.environ['ECIPOMS_PHP'], str(pathlib.Path(os.environ['SOURCE_ROOT']) / 'deploy/owner-demo/profile.php'),
+        os.environ['ECIPOMS_PHP'], str(pathlib.Path(os.environ['SOURCE_ROOT']) / 'deploy/owner-demo/profile-cli.php'),
         'verify', '--directory=' + parts['source'], tail[2]
     ])
     sys.exit(result.returncode)
@@ -205,7 +205,7 @@ class Fixture:
             "MAIL_FROM_NAME=Classroom test\n"
         )
         result = subprocess.run([
-            PHP, str(ROOT / "deploy/owner-demo/profile.php"), "create",
+            PHP, str(ROOT / "deploy/owner-demo/profile-cli.php"), "create",
             "--directory=" + str(profile), "--name=" + name, "--port=8092",
             "--owner-email=teacher@school.edu.ph", "--smtp-from=" + str(sender),
         ], text=True, capture_output=True)
@@ -587,7 +587,7 @@ report = {
     "scope": "Real shell launcher; native PHP owner-demo profile creation and verification; mocked Docker discovery, resources and CLI outcome.",
     "limitations": "No native Docker daemon, real container execution, MySQL service, real email delivery or deployed-site update was exercised.",
     "checks": RESULTS,
-    "source_sha256": {name: hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in FILES + ["deploy/owner-demo/Profile.php", "deploy/owner-demo/profile.php", "tests/teacher-accounts-launcher-v0711.py"]},
+    "source_sha256": {name: hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in FILES + ["deploy/owner-demo/Profile.php", "deploy/owner-demo/profile-cli.php", "tests/teacher-accounts-launcher-v0711.py"]},
     "passed": sum(row["pass"] for row in RESULTS),
     "failed": sum(not row["pass"] for row in RESULTS),
 }

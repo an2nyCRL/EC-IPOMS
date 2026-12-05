@@ -53,13 +53,13 @@ if a and a[0]=='run':
  for i,arg in enumerate(a):
   if arg=='--mount':
    parts=dict(p.split('=',1) for p in a[i+1].split(',') if '=' in p);mounts[parts['target']]=parts['source']
- command=a[a.index('deploy/owner-demo/profile.php')+1:]
+ command=a[a.index('deploy/owner-demo/profile-cli.php')+1:]
  mapped=[]
  for arg in command:
   for target,source in mounts.items():
    if '=' in arg and arg.split('=',1)[1]==target:arg=arg.split('=',1)[0]+'='+source
   mapped.append(arg)
- result=subprocess.run([os.environ['ECIPOMS_PHP'],str(pathlib.Path(os.environ['ECIPOMS_SOURCE_ROOT'])/'deploy/owner-demo/profile.php'),*mapped])
+ result=subprocess.run([os.environ['ECIPOMS_PHP'],str(pathlib.Path(os.environ['ECIPOMS_SOURCE_ROOT'])/'deploy/owner-demo/profile-cli.php'),*mapped])
  sys.exit(result.returncode)
 if a and a[0]=='compose':
  p=a[a.index('-p')+1];envfile=a[a.index('--env-file')+1];f=a[a.index('-f')+1];cmd=a[a.index('-f')+2:];cfg=config(envfile)
@@ -80,7 +80,7 @@ if a and a[0]=='compose':
  if cmd[0]=='run':
   tool=cmd[cmd.index('tools')+1:]
   if p+'-db' not in s['volumes']:fail('Tools started without demo database')
-  if tool[:2]==['deploy/owner-demo/profile.php','initialize']:
+  if tool[:2]==['deploy/owner-demo/profile-cli.php','initialize']:
    marker=profile/'initialized'
    with marker.open('x') as handle:handle.write(p+'\n')
    marker.chmod(0o600)

@@ -76,13 +76,13 @@ if a and a[0] == 'run':
     if not mount.endswith(',readonly') or 'target=/profile' not in mount:
         fail('Profile verification mount was not read-only')
     parts = dict(part.split('=', 1) for part in mount.split(',') if '=' in part)
-    tail = a[a.index('deploy/owner-demo/profile.php') + 1:]
+    tail = a[a.index('deploy/owner-demo/profile-cli.php') + 1:]
     if len(tail) != 3 or tail[:2] != ['verify', '--directory=/profile']:
         fail('Unexpected profile operation')
     if os.environ.get('FAKE_VERIFY_EXIT'):
         fail('Synthetic profile verification failure', int(os.environ['FAKE_VERIFY_EXIT']))
     result = subprocess.run([
-        os.environ['ECIPOMS_PHP'], str(pathlib.Path(os.environ['SOURCE_ROOT']) / 'deploy/owner-demo/profile.php'),
+        os.environ['ECIPOMS_PHP'], str(pathlib.Path(os.environ['SOURCE_ROOT']) / 'deploy/owner-demo/profile-cli.php'),
         'verify', '--directory=' + parts['source'], tail[2]
     ])
     sys.exit(result.returncode)
@@ -205,7 +205,7 @@ class Fixture:
             "MAIL_FROM_NAME=Classroom test\n"
         )
         result = subprocess.run([
-            PHP, str(ROOT / "deploy/owner-demo/profile.php"), "create",
+            PHP, str(ROOT / "deploy/owner-demo/profile-cli.php"), "create",
             "--directory=" + str(profile), "--name=" + name, "--port=8092",
             "--owner-email=teacher@school.edu.ph", "--smtp-from=" + str(sender),
         ], text=True, capture_output=True)

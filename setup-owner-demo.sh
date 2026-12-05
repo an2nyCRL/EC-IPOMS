@@ -45,7 +45,7 @@ docker build --label "org.ecipoms.owner-demo=$ecipoms_demo_project" -t "$ecipoms
 docker run --rm --network none --user "$(id -u):$(id -g)" --entrypoint php \
     --mount "type=bind,source=$ecipoms_demo_profile,target=/profile" \
     --mount "type=bind,source=$ecipoms_demo_smtp,target=/run/ecipoms/smtp-source.env,readonly" \
-    "$ecipoms_demo_image" deploy/owner-demo/profile.php create --directory=/profile --name="$ecipoms_demo_name" --port="$ecipoms_demo_port" --owner-email="$ecipoms_demo_owner_email" --smtp-from=/run/ecipoms/smtp-source.env
+    "$ecipoms_demo_image" deploy/owner-demo/profile-cli.php create --directory=/profile --name="$ecipoms_demo_name" --port="$ecipoms_demo_port" --owner-email="$ecipoms_demo_owner_email" --smtp-from=/run/ecipoms/smtp-source.env
 ecipoms_demo_read_profile
 ecipoms_demo_compose config --quiet
 ecipoms_demo_compose up -d --wait --wait-timeout 180 db
@@ -56,7 +56,7 @@ ecipoms_demo_tools bin/console.php prepare-cafe --fresh=1 --config=/run/ecipoms/
 ecipoms_demo_tools bin/console.php doctor --config=/run/ecipoms/demo/app.env
 ecipoms_demo_tools bin/console.php audit-check --config=/run/ecipoms/demo/app.env
 ecipoms_demo_tools bin/console.php mail-check --worker=/run/ecipoms/demo/worker.env
-ecipoms_demo_tools deploy/owner-demo/profile.php initialize --directory=/run/ecipoms/demo --name="$ecipoms_demo_name"
+ecipoms_demo_tools deploy/owner-demo/profile-cli.php initialize --directory=/run/ecipoms/demo --name="$ecipoms_demo_name"
 sh "$ecipoms_demo_root/start-owner-demo.sh" --name="$ecipoms_demo_name"
 trap - 0
 printf '\n%s\n' 'Fresh owner demo ready. No staff or default owner account was created.' "Open http://localhost:$ecipoms_demo_port in a dedicated private browser window on this Mac." "Choose Set up Business Owner and enter $ecipoms_demo_owner_email." 'Copy the emailed link into that same private window within 5 minutes, then choose your password.' 'The localhost link works on this Mac only; it is not a remote or Tailscale address.'

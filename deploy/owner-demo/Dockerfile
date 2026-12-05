@@ -19,7 +19,7 @@ COPY config/password-blocklist.txt /app/config/
 COPY config/*.example.env /app/config/
 COPY config/payment-qr/ /app/config/payment-qr/
 COPY deploy/lan/apache.conf deploy/lan/entrypoint.sh /app/deploy/lan/
-COPY deploy/owner-demo/Profile.php deploy/owner-demo/profile.php /app/deploy/owner-demo/
+COPY deploy/owner-demo/Profile.php deploy/owner-demo/profile-cli.php /app/deploy/owner-demo/
 RUN composer dump-autoload --no-dev --classmap-authoritative \
     && printf '%s\n' 'expose_php=Off' 'display_errors=Off' 'log_errors=On' 'session.use_strict_mode=1' > /usr/local/etc/php/conf.d/ecipoms.ini \
     && rm -f /etc/apache2/sites-enabled/* \

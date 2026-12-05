@@ -1,0 +1,52 @@
+{
+  "suite": "Owner demo launchers v0.7.3",
+  "passed": 11,
+  "failed": 0,
+  "validation": "Real POSIX shell launchers, mocked Docker CLI, native PHP private profile generation, and static YAML/source contracts. No Docker daemon, container build, MySQL, SMTP, real email, Mac device or browser was used.",
+  "tests": [
+    {
+      "name": "Setup scopes all mutations to a new demo and preserves existing caf\u00e9 files and resources",
+      "pass": true
+    },
+    {
+      "name": "Repeat setup refuses overwrite while a new name and port create independent state",
+      "pass": true
+    },
+    {
+      "name": "Quoted separate argument values work for the documented Mac setup, stop and status commands",
+      "pass": true
+    },
+    {
+      "name": "Stop and resume preserve demo volumes; status never starts services or sends email",
+      "pass": true
+    },
+    {
+      "name": "Startup refuses a missing database instead of creating a replacement",
+      "pass": true
+    },
+    {
+      "name": "Existing demo containers, volume names, network names and image names block setup",
+      "pass": true
+    },
+    {
+      "name": "Unsafe names, symlink destinations and occupied ports are rejected before building",
+      "pass": true
+    },
+    {
+      "name": "Host Compose overrides and tampered target configuration cannot select the main project",
+      "pass": true
+    },
+    {
+      "name": "An interrupted setup cannot start the app and can stop only its partial demo",
+      "pass": true
+    },
+    {
+      "name": "Startup refuses volumes labeled as another installation",
+      "pass": true
+    },
+    {
+      "name": "Compose exposes only localhost app and keeps database, mail, runtime and build inputs separate",
+      "pass": true
+    }
+  ]
+}

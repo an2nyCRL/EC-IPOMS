@@ -1,0 +1,85 @@
+{
+  "suite": "Native PHP owner-demo verification dispatcher smoke",
+  "completed_utc": "2026-12-05T07:54:07.046776+00:00",
+  "source_sha256": {
+    "deploy/owner-demo/common.sh": "9dd10ab0a184a410895d54206db858efce520efe7b44c635288458f55c3711de",
+    "deploy/owner-demo/profile-cli.php": "1c0e62acdaa224038fda13279c08549ecf2bc6c547f317ab6d622e1eda741c07",
+    "deploy/owner-demo/Profile.php": "8406cd86a30169a1834d1d08477543b201eab2f7d13bbc9bde26403a6971b677"
+  },
+  "passed": 7,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "new_only_valid",
+      "pass": true,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "profile_files_unchanged": true,
+      "security_flags_preserved": true,
+      "argv_structure_valid": true,
+      "configuration_valid": true
+    },
+    {
+      "name": "legacy_only_valid",
+      "pass": true,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "profile_files_unchanged": true,
+      "security_flags_preserved": true,
+      "argv_structure_valid": true,
+      "configuration_valid": true
+    },
+    {
+      "name": "both_prefer_new",
+      "pass": true,
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "profile_files_unchanged": true,
+      "security_flags_preserved": true,
+      "argv_structure_valid": true,
+      "configuration_valid": true
+    },
+    {
+      "name": "new_only_tampered_profile_refused",
+      "pass": true,
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "profile_files_unchanged": true,
+      "security_flags_preserved": true,
+      "argv_structure_valid": true,
+      "configuration_valid": false
+    },
+    {
+      "name": "legacy_only_tampered_profile_refused",
+      "pass": true,
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "profile_files_unchanged": true,
+      "security_flags_preserved": true,
+      "argv_structure_valid": true,
+      "configuration_valid": false
+    },
+    {
+      "name": "new_refusal_does_not_fall_back",
+      "pass": true,
+      "exit_code": 73,
+      "expected_exit_code": 73,
+      "profile_files_unchanged": true,
+      "security_flags_preserved": true,
+      "argv_structure_valid": true,
+      "configuration_valid": false
+    },
+    {
+      "name": "no_cli_refused",
+      "pass": true,
+      "exit_code": 255,
+      "expected_exit_code": "nonzero",
+      "profile_files_unchanged": true,
+      "security_flags_preserved": true,
+      "argv_structure_valid": true,
+      "configuration_valid": false
+    }
+  ],
+  "scope": "Real common.sh shell function and its actual php -r dispatcher; native PHP profiles and actual CLI verification; synthetic image-directory layouts and mocked Docker executable.",
+  "limitations": "No actual Docker image/container build or run, native Mac filesystem, MySQL, email or live deployment. All generated private profile fixtures are removed after the checks."
+}

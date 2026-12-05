@@ -25,7 +25,7 @@
 !deploy/lan/entrypoint.sh
 !deploy/owner-demo/
 !deploy/owner-demo/Profile.php
-!deploy/owner-demo/profile.php
+!deploy/owner-demo/profile-cli.php
 **/*.sqlite
 **/*.ecb
 **/.env

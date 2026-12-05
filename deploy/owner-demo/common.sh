@@ -82,9 +82,18 @@ ecipoms_demo_verify_image() {
     [ "$(docker image inspect --format '{{ index .Config.Labels "org.ecipoms.owner-demo" }}' "$ecipoms_demo_image")" = "$ecipoms_demo_project" ] || ecipoms_demo_fail 'The selected owner-demo image is missing or belongs to another project.'
 }
 ecipoms_demo_verify_config() {
+    # Existing demo images may still contain the original CLI filename.
     docker run --rm --network none --user "$(id -u):$(id -g)" --entrypoint php \
         --mount "type=bind,source=$ecipoms_demo_profile,target=/profile,readonly" \
-        "$ecipoms_demo_image" deploy/owner-demo/profile.php verify --directory=/profile --name="$ecipoms_demo_name"
+        "$ecipoms_demo_image" -r '
+            $entry = $argv[1];
+            if (!is_file($entry)) {
+                $entry = "deploy/owner-demo/profile.php";
+            }
+            array_shift($argv);
+            $argv[0] = $entry;
+            require $entry;
+        ' -- deploy/owner-demo/profile-cli.php verify --directory=/profile --name="$ecipoms_demo_name"
 }
 ecipoms_demo_owned_resources() {
     ecipoms_demo_db_label=$(docker volume inspect --format '{{ index .Labels "org.ecipoms.owner-demo" }}' "$ecipoms_demo_project-db" 2>/dev/null) || ecipoms_demo_fail 'The demo database volume is missing. Starting could create an empty replacement, so startup was refused. Preserve the profile and investigate locally.'

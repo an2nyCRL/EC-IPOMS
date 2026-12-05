@@ -2,7 +2,7 @@
 
 This source folder contains the complete v0.7.11 application, all six published teacher-account logins and the fully revised v0.7.11 SDD. It is prepared for a manual Git push to [an2nyCRL/EC-IPOMS](https://github.com/an2nyCRL/EC-IPOMS). These instructions do not mean the repository has already been updated.
 
-The application files are unchanged from the delivered v0.7.11 release. This publication copy updates documentation and its content manifests. [GITHUB_PUBLICATION.json](../GITHUB_PUBLICATION.json) records the revision. Original `RELEASE.json` and versioned QA evidence retain their original release scope. The previous SDD remains in `docs/academic/` because historical packaging and update checks refer to it; the README links to the new SDD for current review.
+This publication copy includes the revised SDD and the [owner-demo filename fix](OWNER_DEMO_FILENAME_FIX_v0.7.11.md), which renames the helper to `profile-cli.php` and supports existing owner-demo images. Use that fix guide when applying only the patch to an existing host or Git clone. [GITHUB_PUBLICATION.json](../GITHUB_PUBLICATION.json) records the current source revision. Original `RELEASE.json` and versioned QA evidence retain their original release scope. The previous SDD remains in `docs/academic/` because historical packaging and update checks refer to it; the README links to the new SDD for current review.
 
 ## 1. Extract the upload package
 

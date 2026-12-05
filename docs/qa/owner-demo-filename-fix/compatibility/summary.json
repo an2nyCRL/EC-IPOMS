@@ -1,0 +1,151 @@
+{
+  "task": "Owner-demo CLI filename case-collision fix",
+  "started_utc": "2026-12-05T07:53:37.710388+00:00",
+  "completed_utc": "2026-12-05T07:53:48.551220+00:00",
+  "source": "/workspace/scratch/000208be0394/owner-demo-casefix/source/EC-IPOMS",
+  "snapshot": "/workspace/scratch/000208be0394/owner-demo-casefix/work/qa/compatibility/source-snapshot",
+  "snapshot_exclusions": [
+    "docs/qa",
+    "tests/*-results.json"
+  ],
+  "source_snapshot_sha256": "/workspace/scratch/000208be0394/owner-demo-casefix/work/qa/compatibility/source-snapshot-sha256.json",
+  "php_runtime": "PHP 8.4.28 (cli) (built: Nov 18 2026 10:55:31) (NTS)",
+  "php_wrapper": "/workspace/scratch/000208be0394/tmp/php",
+  "docker_available_on_path": false,
+  "suites": [
+    {
+      "name": "owner-demo-profile-v073",
+      "command": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/owner-demo-profile-v073.php"
+      ],
+      "exit_code": 0,
+      "passed": 8,
+      "failed": 0,
+      "pass": true,
+      "report": "/workspace/scratch/000208be0394/owner-demo-casefix/work/qa/compatibility/reports/owner-demo-profile-v073.json",
+      "log": "/workspace/scratch/000208be0394/owner-demo-casefix/work/qa/compatibility/logs/owner-demo-profile-v073.log"
+    },
+    {
+      "name": "owner-demo-launchers-v073",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "tests/owner-demo-launchers-v073.py"
+      ],
+      "exit_code": 0,
+      "passed": 11,
+      "failed": 0,
+      "pass": true,
+      "report": "/workspace/scratch/000208be0394/owner-demo-casefix/work/qa/compatibility/reports/owner-demo-launchers-v073.json",
+      "log": "/workspace/scratch/000208be0394/owner-demo-casefix/work/qa/compatibility/logs/owner-demo-launchers-v073.log"
+    },
+    {
+      "name": "teacher-accounts-launcher-v0711",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "tests/teacher-accounts-launcher-v0711.py"
+      ],
+      "exit_code": 0,
+      "passed": 22,
+      "failed": 0,
+      "pass": true,
+      "report": "/workspace/scratch/000208be0394/owner-demo-casefix/work/qa/compatibility/reports/teacher-accounts-launcher-v0711.json",
+      "log": "/workspace/scratch/000208be0394/owner-demo-casefix/work/qa/compatibility/logs/teacher-accounts-launcher-v0711.log"
+    },
+    {
+      "name": "classroom-launcher-v079",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "tests/classroom-launcher-v079.py"
+      ],
+      "exit_code": 0,
+      "passed": 20,
+      "failed": 0,
+      "pass": true,
+      "report": "/workspace/scratch/000208be0394/owner-demo-casefix/work/qa/compatibility/reports/classroom-launcher-v079.json",
+      "log": "/workspace/scratch/000208be0394/owner-demo-casefix/work/qa/compatibility/logs/classroom-launcher-v079.log"
+    }
+  ],
+  "syntax": [
+    {
+      "file": "setup-owner-demo.sh",
+      "check": "sh -n",
+      "pass": true,
+      "output": ""
+    },
+    {
+      "file": "start-owner-demo.sh",
+      "check": "sh -n",
+      "pass": true,
+      "output": ""
+    },
+    {
+      "file": "stop-owner-demo.sh",
+      "check": "sh -n",
+      "pass": true,
+      "output": ""
+    },
+    {
+      "file": "deploy/owner-demo/common.sh",
+      "check": "sh -n",
+      "pass": true,
+      "output": ""
+    },
+    {
+      "file": "setup-teacher-accounts.sh",
+      "check": "sh -n",
+      "pass": true,
+      "output": ""
+    },
+    {
+      "file": "load-classroom-inventory.sh",
+      "check": "sh -n",
+      "pass": true,
+      "output": ""
+    },
+    {
+      "file": "deploy/owner-demo/Profile.php",
+      "check": "PHP -l",
+      "pass": true,
+      "output": "No syntax errors detected in deploy/owner-demo/Profile.php\n"
+    },
+    {
+      "file": "deploy/owner-demo/profile-cli.php",
+      "check": "PHP -l",
+      "pass": true,
+      "output": "No syntax errors detected in deploy/owner-demo/profile-cli.php\n"
+    },
+    {
+      "file": "tests/owner-demo-launchers-v073.py",
+      "check": "Python ast.parse",
+      "pass": true
+    },
+    {
+      "file": "tests/teacher-accounts-launcher-v0711.py",
+      "check": "Python ast.parse",
+      "pass": true
+    },
+    {
+      "file": "tests/classroom-launcher-v079.py",
+      "check": "Python ast.parse",
+      "pass": true
+    }
+  ],
+  "identity_checks": {
+    "class_bytes_unchanged": true,
+    "cli_bytes_unchanged_after_rename": true,
+    "old_lowercase_cli_absent": true
+  },
+  "case_insensitive_path_collisions": [],
+  "snapshot_source_changed_during_run": [],
+  "original_source_changed_during_run": [],
+  "passed": 61,
+  "failed": 0,
+  "pass": true,
+  "limitations": [
+    "Launchers execute as real POSIX shell with mocked Docker discovery, image builds, containers, volumes and command outcomes.",
+    "Profile generation and validation execute on native PHP. Owner registration uses disposable SQLite and file-only test mail.",
+    "No live Docker daemon/build, MySQL server, real SMTP/email, macOS filesystem, browser, deployed host, GitHub writes or live user data were exercised.",
+    "The common.sh verification dispatcher supports the legacy CLI path in existing images; no actual image build, rebuild or live data was changed."
+  ]
+}
