@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-04T16:27:42.563Z",
+  "passed": 19,
+  "failed": 0,
+  "scope": "jsdom runtime/DOM checks of actual ESM application and modules, with mocked HTTP responses generated fresh from disposable PHP/PDO SQLite domain fixtures. No browser layout, real auth session, mail delivery, QR decoding or live payments claimed.",
+  "sources": {
+    "app.js": "a6447361b1aba070fbedc9dc73ebe1c9843bdb09d5e4ff344e7bf7a0cc1f2aab",
+    "auth-v064.js": "29a58fda448e351d7e62587b72d8ee673578ca34f761e23b2be1a81a7e6b4848",
+    "inventory-v064.js": "8979f6160015bc1153e2d7fd5bd2728a41a21b00f47ddd196566c09d4bdbb291",
+    "reports-v064.js": "c840dbc998e6bcb466146c53e7c681d2dbe7c6c146e987227383a9a09f5433f3",
+    "service-v064.js": "4b860f794839a1fe84330600874121825340efbbbb593d2847137b0f524b4a3a",
+    "payment-qr-v064.js": "42d4566e1590f5c447f8f7c2b6bdf0f7a52fa5c82f483b93854f2a493c1efcf2"
+  },
+  "checks": [
+    {
+      "name": "Login blank fields use matching inline errors with no native required popup",
+      "pass": true
+    },
+    {
+      "name": "Password reveal toggles masking, accessible labels and pressed state",
+      "pass": true
+    },
+    {
+      "name": "Password reveal changes the eye icon as requested",
+      "pass": true
+    },
+    {
+      "name": "Homepage employee and owner registration render correct role choices",
+      "pass": true
+    },
+    {
+      "name": "Email reset link removes token from URL and retains completion message",
+      "pass": true
+    },
+    {
+      "name": "owner mounts its permitted navigation and account forms",
+      "pass": true
+    },
+    {
+      "name": "lead mounts its permitted navigation and account forms",
+      "pass": true
+    },
+    {
+      "name": "cashier mounts its permitted navigation and account forms",
+      "pass": true
+    },
+    {
+      "name": "kitchen mounts its permitted navigation and account forms",
+      "pass": true
+    },
+    {
+      "name": "inventory mounts its permitted navigation and account forms",
+      "pass": true
+    },
+    {
+      "name": "inventory_viewer mounts its permitted navigation and account forms",
+      "pass": true
+    },
+    {
+      "name": "Existing table Add order keeps the visit in the POS context",
+      "pass": true
+    },
+    {
+      "name": "Saved unpaid order flavor buttons submit two three-piece portions",
+      "pass": true
+    },
+    {
+      "name": "GCash checkout displays configured image and requires merchant proof",
+      "pass": true
+    },
+    {
+      "name": "Owner QR settings preserve draft after password confirmation without replaying save",
+      "pass": true
+    },
+    {
+      "name": "Inventory receiving dialog sends expiry, supplier and quantity using shared form helpers",
+      "pass": true
+    },
+    {
+      "name": "Repeated report mount runs one closing preview handler",
+      "pass": true
+    },
+    {
+      "name": "Automatic kitchen refresh also refreshes regular food tickets",
+      "pass": true
+    },
+    {
+      "name": "Cashier cannot see a leftover-assessment action reserved for the lead",
+      "pass": true
+    }
+  ]
+}

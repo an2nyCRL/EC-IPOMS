@@ -1,0 +1,47 @@
+{
+  "suite": "v0.7.5 actual SMS HTTP boundary",
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Public SMS options expose capability but no credentials or recovery numbers",
+      "pass": true
+    },
+    {
+      "name": "SMS requests reject missing CSRF and foreign origins before queuing",
+      "pass": true
+    },
+    {
+      "name": "Registration cannot omit required mobile proof or inject ownership fields",
+      "pass": true
+    },
+    {
+      "name": "An authorized request queues encrypted delivery and the injected worker sends once",
+      "pass": true
+    },
+    {
+      "name": "Code redemption is bound to the original browser and cannot be replayed",
+      "pass": true
+    },
+    {
+      "name": "Eligible, unknown and unverified-phone recovery requests have the same public shape",
+      "pass": true
+    },
+    {
+      "name": "SMS reset requires CSRF and session proof, signs out old sessions and permits normal login",
+      "pass": true
+    },
+    {
+      "name": "Recovery-number settings require sign-in and expose only the masked verified number",
+      "pass": true
+    }
+  ],
+  "scope": "Native PHP8.4, loopback HTTP, disposable SQLite, injected fake SMS; no external SMS, browser, SMTP or target database.",
+  "sources": {
+    "app/Http/Kernel.php": "aebbba5b0b3b9422df6c693fb1c26d80e5020a760acb5d47755850fe7783e2c1",
+    "app/Security/SmsVerification.php": "b97996975fb539d97f41f22703f15c0c55627cbfa7a7c9727c048275fb20041a",
+    "app/Security/Onboarding.php": "cfef32259267a842c56d87124dba5bec8364bfa59935b7aaf91473a12894582c",
+    "tests/sms-http-fixture-v075.php": "3264cc08a172992f8b2149cef7c13d2af2f83f70da9fd6a96ae71190ad5c89ae",
+    "tests/sms-http-v075.py": "6b0673cecdaca386ada7ac9d8e70993c3d03716287aaeaf359619613d1d31101"
+  }
+}

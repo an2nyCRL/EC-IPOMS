@@ -1,0 +1,129 @@
+{
+    "scope": "Actual PHP services on isolated SQLite adapter; factors injected only in tests; not MySQL, real MFA or SMTP verification.",
+    "tests": [
+        {
+            "name": "Migration: preserved 001 checksum and additive 002 is repeatable",
+            "pass": true
+        },
+        {
+            "name": "Terminal: unenrolled browser cannot list staff or unlock",
+            "pass": true
+        },
+        {
+            "name": "Terminal: cashier cannot enroll a device",
+            "pass": true
+        },
+        {
+            "name": "Terminal: stale management authentication requires a fresh factor",
+            "pass": true
+        },
+        {
+            "name": "PIN: owner and administrator cannot use operational PIN provisioning",
+            "pass": true
+        },
+        {
+            "name": "PIN: verified self-service stores only a salted, peppered verifier",
+            "pass": true
+        },
+        {
+            "name": "PIN: common sequence rejected without consuming email proof",
+            "pass": true
+        },
+        {
+            "name": "PIN: email proof cannot set a different employee PIN",
+            "pass": true
+        },
+        {
+            "name": "Terminal: enrollment signs out management and stores only token hash",
+            "pass": true
+        },
+        {
+            "name": "Terminal: only enabled operational names are returned, no passwords or email",
+            "pass": true
+        },
+        {
+            "name": "PIN: forged role fields are rejected",
+            "pass": true
+        },
+        {
+            "name": "PIN: successful unlock creates only a pos session without a fresh factor",
+            "pass": true
+        },
+        {
+            "name": "PIN: operator session fails without the matching device cookie",
+            "pass": true
+        },
+        {
+            "name": "PIN: full-login session selector cannot accept a pos session",
+            "pass": true
+        },
+        {
+            "name": "PIN: administrator role cannot be forged into Gate",
+            "pass": true
+        },
+        {
+            "name": "PIN: reauthentication cannot upgrade an operator session",
+            "pass": true
+        },
+        {
+            "name": "PIN: owner settings and full account details remain denied",
+            "pass": true
+        },
+        {
+            "name": "PIN: routine payment works without five-minute MFA while reporting stays private",
+            "pass": true
+        },
+        {
+            "name": "PIN: may request pending-order review but never sign it",
+            "pass": true
+        },
+        {
+            "name": "PIN: independently approved pending cancellation executes and cannot be reused",
+            "pass": true
+        },
+        {
+            "name": "PIN: sensitive refund\/correction and day closing reject pos scope",
+            "pass": true
+        },
+        {
+            "name": "PIN: lock revokes operator while preserving terminal enrollment",
+            "pass": true
+        },
+        {
+            "name": "PIN: switch employee revokes the previous operator session",
+            "pass": true
+        },
+        {
+            "name": "PIN: unlocking a second context revokes every earlier operator on that terminal",
+            "pass": true
+        },
+        {
+            "name": "PIN: background polling cannot extend the two-minute idle lifetime",
+            "pass": true
+        },
+        {
+            "name": "PIN: repeated failures persist through clock-window boundaries",
+            "pass": true
+        },
+        {
+            "name": "PIN: password\/role revocation also invalidates operational access",
+            "pass": true
+        },
+        {
+            "name": "PIN: replacement revokes earlier PIN sessions and old code",
+            "pass": true
+        },
+        {
+            "name": "Terminal: revocation immediately invalidates sessions on it",
+            "pass": true
+        },
+        {
+            "name": "Terminal: expiry requires deliberate re-enrollment, not a PIN bypass",
+            "pass": true
+        },
+        {
+            "name": "Terminal: restored deployment epoch invalidates old terminal proof",
+            "pass": true
+        }
+    ]
+}

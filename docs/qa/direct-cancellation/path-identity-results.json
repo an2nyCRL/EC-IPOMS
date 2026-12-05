@@ -1,0 +1,445 @@
+{
+  "suite": "Filesystem identity guards for pending-order repair revision 3",
+  "wrapper_sha256": "6acf04f3ad2fa491d4deeb80f175c0a0a18a146617a585fc6a9482b7a5e50ac5",
+  "passed": 73,
+  "failed": 0,
+  "scope": "Actual extracted wrapper guard functions and mount predicate in native bash/dash; Linux same-inode directory aliases and genuinely separate case-distinct directories. Docker identity reads are stubbed. No real Docker, macOS/APFS, user files or deployment changes.",
+  "checks": [
+    {
+      "shell": "bash",
+      "name": "app accepts the project root",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "proxy accepts the project root",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "db accepts the project root",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "remote-tunnel accepts the project root",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "database accepts its fresh bootstrap folder",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "tunnel accepts its remote bootstrap folder",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "app accepts a same-inode lower-case parent alias",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "database accepts the observed lower-case bootstrap alias",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "tunnel accepts the observed lower-case bootstrap alias",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "app cannot use the database bootstrap folder",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "proxy cannot use the tunnel bootstrap folder",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "database cannot use the tunnel bootstrap folder",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "tunnel cannot use the database bootstrap folder",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "distinct Documents/documents roots are rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "distinct Documents/documents database folders are rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "distinct Documents/documents tunnel folders are rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "unrelated existing folder is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "missing folder is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "relative dot label is rejected even when it names the same inode",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "relative bootstrap label is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "empty folder label is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "unrecognized service is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "different project remains rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "different reported service remains rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "stopped container remains rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "non-hex container identity remains rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "short container identity remains rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "exact read-only Caddyfile is accepted",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "same-inode parent-case Caddyfile alias is accepted",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "writable Caddyfile mount is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "missing read-only flag is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "different same-content Caddyfile inode is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "last-component Caddyfile symlink is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "missing Caddyfile is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "relative Caddyfile is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "bash",
+      "name": "directory in place of Caddyfile is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "app accepts the project root",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "proxy accepts the project root",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "db accepts the project root",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "remote-tunnel accepts the project root",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "database accepts its fresh bootstrap folder",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "tunnel accepts its remote bootstrap folder",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "app accepts a same-inode lower-case parent alias",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "database accepts the observed lower-case bootstrap alias",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "tunnel accepts the observed lower-case bootstrap alias",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "app cannot use the database bootstrap folder",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "proxy cannot use the tunnel bootstrap folder",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "database cannot use the tunnel bootstrap folder",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "tunnel cannot use the database bootstrap folder",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "distinct Documents/documents roots are rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "distinct Documents/documents database folders are rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "distinct Documents/documents tunnel folders are rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "unrelated existing folder is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "missing folder is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "relative dot label is rejected even when it names the same inode",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "relative bootstrap label is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "empty folder label is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "unrecognized service is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "different project remains rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "different reported service remains rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "stopped container remains rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "non-hex container identity remains rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "short container identity remains rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "exact read-only Caddyfile is accepted",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "same-inode parent-case Caddyfile alias is accepted",
+      "expected": "accept",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "writable Caddyfile mount is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "missing read-only flag is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "different same-content Caddyfile inode is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "last-component Caddyfile symlink is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "missing Caddyfile is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "relative Caddyfile is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "shell": "dash",
+      "name": "directory in place of Caddyfile is rejected",
+      "expected": "reject",
+      "passed": true
+    },
+    {
+      "name": "Existing volume, profile, proxy-only and served-asset checks remain present",
+      "passed": true
+    }
+  ]
+}

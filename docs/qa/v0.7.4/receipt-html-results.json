@@ -1,0 +1,72 @@
+{
+  "suite": "Presentation receipt rendering",
+  "runtime": "8.4.27",
+  "passed": 13,
+  "failed": 0,
+  "scope": "Actual InvoiceDocument::html on synthetic saved snapshots. Dompdf execution is not exercised. No database, physical printer, tax-registration verification or email. Verified/live fixtures exercise display branches and do not claim real registration.",
+  "actual_pdf_required": false,
+  "dompdf_version": null,
+  "pdf_artifacts": [],
+  "cases": [
+    {
+      "name": "Sample copy uses normal sales receipt heading and one compact tax disclosure",
+      "pass": true
+    },
+    {
+      "name": "Unverified registration identifiers are omitted without rewriting the saved serial",
+      "pass": true
+    },
+    {
+      "name": "Business identity, precise amounts, time, options and HTML escaping are preserved",
+      "pass": true
+    },
+    {
+      "name": "Rendering leaves the snapshot byte-equivalent",
+      "pass": true
+    },
+    {
+      "name": "Customer copies still redact buyer, staff and beneficiary details",
+      "pass": true
+    },
+    {
+      "name": "Private beneficiary records and signature collection remain available",
+      "pass": true
+    },
+    {
+      "name": "Non-VAT input-tax restriction and non-VAT calculation remain",
+      "pass": true
+    },
+    {
+      "name": "Penalty keeps its separate acknowledgment classification and no food-sales tax rows",
+      "pass": true
+    },
+    {
+      "name": "Verified rendering retains VAT heading, full registered fields and serial range",
+      "pass": true
+    },
+    {
+      "name": "Verified non-VAT heading and input-tax restriction are preserved",
+      "pass": true
+    },
+    {
+      "name": "Historical registered copies keep saved fields and their historical-review notice",
+      "pass": true
+    },
+    {
+      "name": "Only exact legacy seed display names are cleaned and snapshots remain unchanged",
+      "pass": true
+    },
+    {
+      "name": "Unrecognized billing modes remain explicitly unverified",
+      "pass": true
+    }
+  ],
+  "verification_kind": "HTML generation only; actual PDF rendering was not exercised",
+  "executed_at_utc": "2026-12-02T04:17:53.126988+00:00",
+  "source_sha256": {
+    "app/Modules/InvoiceDocument.php": "56e052b5dfb8176fedc62f29fa1c863d4fe01c0aeabdf7ec5e0390454867efd5",
+    "tests/presentation-receipts.php": "bd35a93712d8ff4bcc4fe3a99c1cbedd7d63125bfdb588290553e4becda56f3e"
+  },
+  "command": "ECIPOMS_REQUIRE_RECEIPT_PDF=0 php tests/presentation-receipts.php",
+  "pdf_limitation": "The locked Dompdf dependency is not installed in this checkout. No actual PDF, browser appearance or physical printing result is claimed."
+}

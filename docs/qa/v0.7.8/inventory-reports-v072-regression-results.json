@@ -1,0 +1,74 @@
+{
+  "tested_release": "0.7.8",
+  "generated_at": "2026-12-05T02:22:02.967635+00:00",
+  "suite": "tests/ui/inventory-reports-v072.cjs",
+  "exit_code": 0,
+  "sha256": {
+    "public/assets/inventory-v064.js": "b07b3dd95ecded6ae058d52e5ddac12cceb0c5bc61b3a250a7f4a46f2caa6873",
+    "public/assets/reports-v064.js": "9f203bf49f7495bc702610a29d773d1d15c27cc46b02cdb40677070d1027b629",
+    "public/assets/payment-qr-v064.js": "61ad677395f878b72a17a6496600430ce0bbf5f32f11cbc321290d789ce43e5d",
+    "public/assets/service-v064.js": "cf7a106eecac2fd57b5256d018ec2f54ee9eb015632703f9847c6d8304b78aeb",
+    "tests/ui/frontend-contracts-v070.cjs": "30d59af8744273f8c1bbe513efeec9e01a40e044e9360c44211ac355482da9c5",
+    "tests/ui/frontend-contract-fixture-v070.php": "a9fd3f16f7797fa848c216117863929665de6facc979f8e5468982c4045d9c58"
+  },
+  "results": {
+    "generated_at": "2026-12-05T02:22:02.948Z",
+    "passed": 13,
+    "failed": 0,
+    "scope": "Focused source/DOM runtime and one disposable PHP service regression. Synthetic data only; no rendered-browser layout claim.",
+    "checks": [
+      {
+        "name": "Receive-stock item changes preserve each item draft and do not transfer quantities between units",
+        "pass": true
+      },
+      {
+        "name": "Archived preferred supplier stays visible until deliberately replaced and stocking item cannot be archived",
+        "pass": true
+      },
+      {
+        "name": "Rejected purchase editor keeps archived supplier and item instead of substituting another record",
+        "pass": true
+      },
+      {
+        "name": "Zero-stock row offers receiving for that item; expired-only stock cannot default to preparation",
+        "pass": true
+      },
+      {
+        "name": "Count history exposes saved notes and offers a fresh count when the observed stock version is stale",
+        "pass": true
+      },
+      {
+        "name": "Expiry review filter includes no-expiry batches when the item now requires dates",
+        "pass": true
+      },
+      {
+        "name": "Batch and stock warnings match current expiry policy and avoid listing unrelated unknown stock under Expired",
+        "pass": true
+      },
+      {
+        "name": "Purchase approval confirmation shows its actual item quantities and cost, and lead self-approval is explained",
+        "pass": true
+      },
+      {
+        "name": "Uncertain purchase edit checks stored contents and does not repeat a committed edit",
+        "pass": true
+      },
+      {
+        "name": "Inventory next-page failure keeps old records labeled and retries that page instead of skipping it",
+        "pass": true
+      },
+      {
+        "name": "Business-day retry requests the failed destination page instead of returning to the old page",
+        "pass": true
+      },
+      {
+        "name": "Report shortcuts expose the selected range and staff-filter help explains inventory snapshots",
+        "pass": true
+      },
+      {
+        "name": "Report enum labels are readable on screen while CSV preserves machine values and all sections",
+        "pass": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-05T02:26:29.758Z",
+  "passed": 24,
+  "failed": 0,
+  "scope": "Focused v0.7.3 Business Owner management and emailed invitation UI tests against the actual auth ES module with synthetic APIs. No rendered browser, production account action, live email or backend-delivery claim.",
+  "sources": {
+    "auth-v064.js": "5b7ab08f96f38068efc244b04d3ac379f9f4deb8f312d3d3741eba0ef2101e98",
+    "auth-v064.css": "b2fa8301081aa36589e0b2af5bfc9fd247fb5b82d1d59d8c9c7ee116bba6f139"
+  },
+  "checks": [
+    {
+      "name": "Owners are a lazy-loaded Staff access section, and employee choices never promote an owner",
+      "pass": true
+    },
+    {
+      "name": "Owner cards use server permissions, distinguish former and inactive owners, and explain last-owner protection",
+      "pass": true
+    },
+    {
+      "name": "Invitation states have human labels, safe actions and a bounded-history notice",
+      "pass": true
+    },
+    {
+      "name": "Inviting an owner validates email, reason and explicit access confirmation uniformly",
+      "pass": true
+    },
+    {
+      "name": "An invitation locks the whole Staff access workspace, blocks duplicate submits and sends only the intended fields",
+      "pass": true
+    },
+    {
+      "name": "Owner invitation errors and password confirmation preserve the draft without automatic retry",
+      "pass": true
+    },
+    {
+      "name": "Rejected invitation email keeps editable entries and shows the server field error",
+      "pass": true
+    },
+    {
+      "name": "Initial owner-list failure can be retried without disturbing employee drafts",
+      "pass": true
+    },
+    {
+      "name": "Demotion collects an employee role, reason and confirmation, then updates both owner and employee views",
+      "pass": true
+    },
+    {
+      "name": "Self-demotion and self-deactivation warn before submission and complete sign-out even after the old view detaches",
+      "pass": true
+    },
+    {
+      "name": "Stale owner access blocks blind retry, retains drafts and requires a fresh confirmation after review",
+      "pass": true
+    },
+    {
+      "name": "The server last-owner guard is reflected after refresh and leaves the proposed change disabled",
+      "pass": true
+    },
+    {
+      "name": "Closing and switching owner changes keeps each reason under the correct action",
+      "pass": true
+    },
+    {
+      "name": "Revocation sends the current version and reason, then removes active actions from the revoked link",
+      "pass": true
+    },
+    {
+      "name": "Replacing an invitation preserves the separate new-invitation draft and respects the per-email cooldown",
+      "pass": true
+    },
+    {
+      "name": "An expired or accepted invitation discovered during revoke is reviewed without retrying a dead action",
+      "pass": true
+    },
+    {
+      "name": "Invalidated invitations can be deliberately reissued by a remaining owner without a public setup shortcut",
+      "pass": true
+    },
+    {
+      "name": "Throttled replacement invitations keep the reason and confirmation without sending another request automatically",
+      "pass": true
+    },
+    {
+      "name": "A saved change followed by a failed list refresh reports the saved state and blocks an accidental repeat",
+      "pass": true
+    },
+    {
+      "name": "A new recipient creates an owner from the bound email with uniform errors and explicit full-access acceptance",
+      "pass": true
+    },
+    {
+      "name": "An existing employee accepts the same account using only its current password, without setting or resetting one",
+      "pass": true
+    },
+    {
+      "name": "Recipient validation errors preserve entries, focus the exact field and mask revealed passwords while pending",
+      "pass": true
+    },
+    {
+      "name": "Expired or revoked owner links explain who can resend them and never offer public owner setup",
+      "pass": true
+    },
+    {
+      "name": "An unknown account link cannot infer or route into public owner setup",
+      "pass": true
+    }
+  ]
+}

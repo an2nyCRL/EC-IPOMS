@@ -1,0 +1,45 @@
+{
+    "suite": "v0.6.0 readiness endpoint through native CLI subprocesses",
+    "php": "8.4.27",
+    "passed": 9,
+    "failed": 0,
+    "scope": "Actual public/health.php included by isolated native PHP child processes with PDO SQLite and disposable configuration. Captures status and exact JSON body and verifies no database mutations. No HTTP socket, actual HTTP headers, Docker healthcheck scheduler, Windows host, physical device or external service is tested.",
+    "cases": [
+        {
+            "name": "Applied008 with matched configuration returns readiness without database writes",
+            "pass": true
+        },
+        {
+            "name": "Closed sales admissions remain ready for authenticated tablet startup",
+            "pass": true
+        },
+        {
+            "name": "An installation marked only through007 cannot report v0.6.0 readiness",
+            "pass": true
+        },
+        {
+            "name": "Started but unapplied008 cannot report readiness",
+            "pass": true
+        },
+        {
+            "name": "A mismatched deployment epoch returns only readiness false",
+            "pass": true
+        },
+        {
+            "name": "Invalid private key returns no configuration or credential details",
+            "pass": true
+        },
+        {
+            "name": "Missing private configuration fails closed",
+            "pass": true
+        },
+        {
+            "name": "Non-GET method returns405 without readiness or database writes",
+            "pass": true
+        },
+        {
+            "name": "Restored matched008 configuration recovers readiness without any operational mutation",
+            "pass": true
+        }
+    ]
+}

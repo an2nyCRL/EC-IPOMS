@@ -1,0 +1,24 @@
+{
+  "release": "0.7.9",
+  "baseline_release": "0.7.8",
+  "generated_at_utc": "2026-12-05T03:24:51.051362+00:00",
+  "runtime_source_sha256": "9e06690511e0dde09f5f9f381d500ec3061790f337d80547c29396689891363d",
+  "runtime_file_count": 205,
+  "changed": [
+    "VERSION",
+    "bin/console.php",
+    "composer.json"
+  ],
+  "added": [
+    "app/Tools/ClassroomInventory.php",
+    "database/classroom_inventory.json",
+    "load-classroom-inventory.sh"
+  ],
+  "removed": [],
+  "unchanged_file_count": 199,
+  "existing_service_source_unchanged": true,
+  "frontend_unchanged": true,
+  "schema_migrations_unchanged": true,
+  "supplied_qr_unchanged": true,
+  "corrected_sdd_unchanged": true
+}

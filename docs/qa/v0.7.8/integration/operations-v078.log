@@ -1,0 +1,7 @@
+(node:228) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS Reports staff selector displays Business Owner and preserves the non-owner administrator label
+PASS A committed QR save survives a failed preview refresh without stale resubmission
+PASS A committed QR removal hides the obsolete receiving image and retries only its read
+PASS Card payment labels are consistent while report CSV preserves the stored method
+{"passed":4,"failed":0,"output":"/workspace/scratch/000208be0394/ec-ipoms-v078/EC-IPOMS-v0.7.8/docs/qa/v0.7.8/operations-dom-results.json"}

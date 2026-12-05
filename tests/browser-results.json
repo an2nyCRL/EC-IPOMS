@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-10-21T21:17:27.378Z",
+  "scope": "Real Chromium UI and actual PHP HTTP kernel. Synthetic SQLite PDO data and explicit test factor provider; local queued-email proofs only. Not live Gmail, real owner hardware or customer data.",
+  "screenshots": "Internal visual QA only; not part of release ZIP.",
+  "passed": 21,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Unenrolled terminal cannot expose employee choices",
+      "pass": true
+    },
+    {
+      "name": "Owner password stays preauthenticated and cannot read business data",
+      "pass": true
+    },
+    {
+      "name": "Owner fixture hardware proof opens the original owner UI",
+      "pass": true
+    },
+    {
+      "name": "Approved employee invitation is queued through Staff access",
+      "pass": true
+    },
+    {
+      "name": "Staff invitation UI verifies the intended mailbox",
+      "pass": true
+    },
+    {
+      "name": "Password plus personal PIN activates approved staff without TOTP or extra review",
+      "pass": true
+    },
+    {
+      "name": "Staff password login opens Lead workspace directly",
+      "pass": true
+    },
+    {
+      "name": "Owner enrolls terminal and is signed out",
+      "pass": true
+    },
+    {
+      "name": "New employee PIN enters all routine operating sections",
+      "pass": true
+    },
+    {
+      "name": "Direct owner-only API calls reject a Lead PIN session",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN records inventory receiving through UI",
+      "pass": true
+    },
+    {
+      "name": "Physical count records variance without changing stock",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN sale commits payment, correct change, and immutable invoice",
+      "pass": true
+    },
+    {
+      "name": "Employee password session hides owner financial controls on a paid order",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN can generate all operational report types",
+      "pass": true
+    },
+    {
+      "name": "Kitchen, sessions, flavor availability and history screens render with Lead scope",
+      "pass": true
+    },
+    {
+      "name": "Balanced close requires physical count and closes from PIN UI",
+      "pass": true
+    },
+    {
+      "name": "Desktop and mobile screens remain within viewport",
+      "pass": true
+    },
+    {
+      "name": "Lock waits for server confirmation, retains device enrollment and switches personal identity",
+      "pass": true
+    },
+    {
+      "name": "PIN employee can switch to their own password account without owner escalation",
+      "pass": true
+    },
+    {
+      "name": "No uncaught JavaScript errors",
+      "pass": true
+    }
+  ]
+}

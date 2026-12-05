@@ -1,0 +1,90 @@
+{
+  "suite": "Presentation delta verifier rejection checks",
+  "generated_at_utc": "2026-12-02T04:17:53.405302+00:00",
+  "passed": 20,
+  "failed": 0,
+  "scope": "Unauthorized-change probes use in-memory source copies and a disposable invalid archive. No runtime file was modified. These check the verifier, not application behavior or visual rendering.",
+  "verifier_sha256": "2e6243e3b2df5ce6ff0656eb01ed43ef9e2fddfe0e5a0bf288c97a7efedf87ce",
+  "cases": [
+    {
+      "name": "Reject PHP outside embedded styles",
+      "pass": true
+    },
+    {
+      "name": "Reject PDF column width changes",
+      "pass": true
+    },
+    {
+      "name": "Reject PHP string escape inside style",
+      "pass": true
+    },
+    {
+      "name": "Reject main JavaScript logic changes",
+      "pass": true
+    },
+    {
+      "name": "Reject an unapproved import version",
+      "pass": true
+    },
+    {
+      "name": "Reject an import module path change",
+      "pass": true
+    },
+    {
+      "name": "Reject JavaScript string escape inside style",
+      "pass": true
+    },
+    {
+      "name": "Reject service JavaScript logic changes",
+      "pass": true
+    },
+    {
+      "name": "Reject shell markup or logic changes",
+      "pass": true
+    },
+    {
+      "name": "Reject non-color manifest changes",
+      "pass": true
+    },
+    {
+      "name": "Reject SVG geometry changes",
+      "pass": true
+    },
+    {
+      "name": "Reject another release version",
+      "pass": true
+    },
+    {
+      "name": "Reject backend security changes",
+      "pass": true
+    },
+    {
+      "name": "Reject database schema changes",
+      "pass": true
+    },
+    {
+      "name": "Reject configuration changes",
+      "pass": true
+    },
+    {
+      "name": "Reject QR image changes",
+      "pass": true
+    },
+    {
+      "name": "Reject a new runtime file",
+      "pass": true
+    },
+    {
+      "name": "Reject a missing runtime file",
+      "pass": true
+    },
+    {
+      "name": "Reject an expected presentation change not applied",
+      "pass": true
+    },
+    {
+      "name": "Reject an unpinned baseline archive",
+      "pass": true
+    }
+  ]
+}

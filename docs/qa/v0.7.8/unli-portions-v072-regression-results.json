@@ -1,0 +1,106 @@
+{
+  "tested_release": "0.7.8",
+  "generated_at": "2026-12-05T02:14:25.381716+00:00",
+  "suite": "tests/unli-portions-v072.php",
+  "exit_code": 0,
+  "sha256": {
+    "app/Modules/OperationalReports.php": "7936832059b477a279c4159221c53017ed0ab93e09aac408fe004377f4646621",
+    "app/Modules/InventoryLots.php": "12b0b897853fb2d51623c40d15f2778cd568b75473692b7ae8db96b4c50cdae6",
+    "app/Modules/Inventory.php": "731739cbde6acd68404442b539a1b362f716532572b6c1f00590b993ef4694b3",
+    "app/Modules/InventoryPurchasing.php": "7834628938e176c64d30c6eeb267995a35db9bfce0389a24773521b25890e067",
+    "app/Modules/TableService.php": "04fe51297f317786784b21214a62518309e7005b96ce7ae6bf29ebf83dd6f1f1",
+    "app/Modules/Sessions.php": "c96dc437a8007d8c1f7bfb03e0d55c25cf684e3d403089dcb9257f25bf825f48",
+    "app/Modules/UnliPortions.php": "0173caf25e9e6696a9b61cc407940ea1c71b91961e054feaa9c6e8f14f0733b7",
+    "app/Modules/PaymentQr.php": "e5ebd48bc7101f4ea0679ac6c382a8d51fcc77cd998470f436b1ec74d353a2c9"
+  },
+  "results": {
+    "suite": "v0.7.2 Unli wing portions and historical continuity",
+    "passed": 19,
+    "failed": 0,
+    "scope": "Actual services with native PHP/PDO SQLite synthetic fixtures. No installed database, browser, live payment or MySQL concurrency was exercised.",
+    "source_sha256": {
+      "app/Modules/UnliPortions.php": "0173caf25e9e6696a9b61cc407940ea1c71b91961e054feaa9c6e8f14f0733b7",
+      "app/Modules/TableService.php": "04fe51297f317786784b21214a62518309e7005b96ce7ae6bf29ebf83dd6f1f1",
+      "app/Modules/Sessions.php": "c96dc437a8007d8c1f7bfb03e0d55c25cf684e3d403089dcb9257f25bf825f48",
+      "tests/unli-portions-v072.php": "eee4903e4c7ed71741c1e0c07d29ce7dfed2f0d2aa0777d0023cc87c9c20db3f"
+    },
+    "checks": [
+      {
+        "name": "One diner selects two three-piece flavors and payment queues them once",
+        "pass": true
+      },
+      {
+        "name": "Four plus two pieces is rejected atomically when saving a new order",
+        "pass": true
+      },
+      {
+        "name": "A single diner cannot receive both first-serving portions in one flavor",
+        "pass": true
+      },
+      {
+        "name": "Incomplete first serving is rejected even when its individual portion is valid",
+        "pass": true
+      },
+      {
+        "name": "Group totals allow a shared flavor across diners without double portions per diner",
+        "pass": true
+      },
+      {
+        "name": "A group cannot assign more portions of one flavor than it has paid diners",
+        "pass": true
+      },
+      {
+        "name": "Repeated flavor entries and malformed piece values cannot bypass the portion rule",
+        "pass": true
+      },
+      {
+        "name": "Unavailable flavors remain rejected before sale or first-serving revision",
+        "pass": true
+      },
+      {
+        "name": "Kitchen edits enforce three-piece portions and preserve the original batch on failure",
+        "pass": true
+      },
+      {
+        "name": "Order and batch writes retain their existing role boundaries",
+        "pass": true
+      },
+      {
+        "name": "An old unpaid four-plus-two plan requires review before payment without partial records",
+        "pass": true
+      },
+      {
+        "name": "Historical paid first servings retain their pieces and can finish without rewriting history",
+        "pass": true
+      },
+      {
+        "name": "Large paid groups have the same portion limits in order and kitchen editing",
+        "pass": true
+      },
+      {
+        "name": "A single three-piece wing refill is allowed and replay creates no second request",
+        "pass": true
+      },
+      {
+        "name": "Two selected refill flavors automatically correspond to six pieces for one diner",
+        "pass": true
+      },
+      {
+        "name": "New refills reject non-portions, duplicate flavor portions and a third flavor for one diner",
+        "pass": true
+      },
+      {
+        "name": "Refill limits use only the selected diners rather than the whole group",
+        "pass": true
+      },
+      {
+        "name": "Expired or held diners cannot use valid portions to bypass service eligibility",
+        "pass": true
+      },
+      {
+        "name": "Accepted historical four-piece refills retain exact replay and finish normally",
+        "pass": true
+      }
+    ]
+  }
+}

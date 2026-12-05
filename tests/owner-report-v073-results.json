@@ -1,0 +1,40 @@
+{
+    "suite": "v0.7.3 owner activity report boundaries",
+    "passed": 8,
+    "failed": 0,
+    "scope": "Native PHP and PDO SQLite with synthetic audit events; checks reporting authorization, attribution, redaction and snapshot retention.",
+    "checks": [
+        {
+            "name": "Owner report distinguishes the inviter, accepting owner and affected staff identity",
+            "pass": true
+        },
+        {
+            "name": "Lead activity report excludes owner and staff access events but retains operational actions",
+            "pass": true
+        },
+        {
+            "name": "Owner report staff filter selects the executor, including acceptance by the recipient",
+            "pass": true
+        },
+        {
+            "name": "Account secrets and arbitrary private payload fields never reach the report or saved snapshot",
+            "pass": true
+        },
+        {
+            "name": "Deactivated and demoted owners remain attributable in historical activity and saved reports",
+            "pass": true
+        },
+        {
+            "name": "Report generation does not modify owner identities, access versions, tokens or financial records",
+            "pass": true
+        },
+        {
+            "name": "A stale owner session cannot read the expanded owner activity report after access is revoked",
+            "pass": true
+        },
+        {
+            "name": "A legacy administrator role without owner authority cannot request owner activity",
+            "pass": true
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+  "historical_migration_files": 9,
+  "historical_migrations_unchanged": true,
+  "changed": [],
+  "shell_syntax": [
+    {
+      "file": "deploy/lan/entrypoint.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "deploy/remote/launch-common.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "deploy/upgrade/dump-database.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "setup-fresh.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "setup-remote.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "start-development.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "start-fresh.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "start-lan.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "start-remote.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "stop-remote.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "file": "upgrade-system.sh",
+      "pass": true,
+      "error": ""
+    }
+  ]
+}

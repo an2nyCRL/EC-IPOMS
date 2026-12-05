@@ -1,0 +1,35 @@
+PASS Owner listing is restricted, bounded and omits credential material
+PASS All owner writes require a current owner and recent password confirmation
+PASS An invitation binds inviter authority and stores only a digest of its five-minute token
+PASS Opening or scanning a valid owner link is read-only and returns the exact recipient contract
+PASS A new recipient creates one owner without replacing any existing owner or signing in automatically
+PASS New owner validation reports all empty fields and preserves the usable link
+PASS Existing active employees prove their current password and retain their identity, password and history
+PASS Existing-account acceptance refuses replacement names, passwords and alternate email fields
+PASS Pending, disabled, unverified, unready, quarantined and unassigned recipients cannot gain ownership
+PASS An unfinished signup is not silently promoted and a live owner invitation reserves its email
+PASS Username conflicts roll back redemption and allow correcting the same invitation
+PASS Resending respects cooldown and supersedes every previous link for that mailbox
+PASS Owner invitations expire at five minutes and invalid links never become public owner setup
+PASS Revocation checks record version, consumes the link and preserves its history
+PASS Inviter password changes, demotion and deactivation invalidate outstanding authorization
+PASS Recipient password, email or access changes invalidate the invitation without restoring earlier access
+PASS A transaction failure rolls back the new owner, consumed link, invitation and audit together
+PASS Demotion retains account credentials, contacts and historical ownership while revoking sessions
+PASS Deactivated owners receive their personal notice but no later owner-only notices
+PASS The last usable owner cannot leave when other owner rows are inactive or unverified
+PASS Self leave signs out the departing owner and a stale second leave cannot remove the survivor
+PASS A sole usable owner can invite a replacement and leave only after that recipient accepts
+PASS Stale owner changes and invalid replacement roles leave the account and history untouched
+PASS Two simultaneous self-removals serialize and leave exactly one usable owner
+PASS MySQL-shaped mutation SQL locks shared state before staff rows and ownership writes
+PASS Active profile, password, recovery, email and staff-review transactions follow owner lock ordering
+PASS Password login, reauthentication and logout lock shared state before account or session mutations
+PASS Active PIN and terminal device transactions take shared state before staff, credentials and sessions
+PASS Employee management and archived governance proposals cannot bypass owner safeguards
+PASS A sealed installation never reopens public owner bootstrap even with zero usable owners
+PASS Mail delivery validates current invitation authority without reading password columns
+PASS The mail worker discards a revoked or no-longer-authorized owner link
+PASS List limits retain current owners first and expose truncation without leaking history secrets
+PASS Migration, SQL export and privilege examples retain history without granting the mail worker secrets
+{"passed":34,"failed":0}

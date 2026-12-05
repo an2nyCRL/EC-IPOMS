@@ -1,0 +1,2 @@
+-- POS Controls retired in v0.6.2. No new control principal or grants are installed.
+-- Existing historical data and private files remain preserved by the upgrade.

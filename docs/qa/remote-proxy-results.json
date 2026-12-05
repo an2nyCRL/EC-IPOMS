@@ -1,0 +1,89 @@
+{
+  "suite": "Remote Caddy routing and headers",
+  "runtime": "v2.11.9 h1:bhZtcRKQOq0fuLvEgCdPYvUxXyGn9kzjG4lh2332DTE=",
+  "scope": "Execute actual Caddy routes against two local HTTP fixtures.\n\nOnly upstream addresses and the listener port are substituted. The supplied\nFunnel headers are synthetic. No provider, Docker, public TLS, PHP or device is\nexercised; application authentication is tested separately.",
+  "passed": 20,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "basic actual Caddy configuration validates",
+      "pass": true
+    },
+    {
+      "name": "basic wrong canonical host is refused",
+      "pass": true
+    },
+    {
+      "name": "basic request without trusted TLS marker is refused",
+      "pass": true
+    },
+    {
+      "name": "basic HTTP marker is refused",
+      "pass": true
+    },
+    {
+      "name": "basic forwards canonical host, TLS and single source IP",
+      "pass": true
+    },
+    {
+      "name": "basic removes CGI header aliases without altering CSRF token",
+      "pass": true
+    },
+    {
+      "name": "basic public IPv6 source remains intact",
+      "pass": true
+    },
+    {
+      "name": "controls actual Caddy configuration validates",
+      "pass": true
+    },
+    {
+      "name": "controls wrong canonical host is refused",
+      "pass": true
+    },
+    {
+      "name": "controls request without trusted TLS marker is refused",
+      "pass": true
+    },
+    {
+      "name": "controls HTTP marker is refused",
+      "pass": true
+    },
+    {
+      "name": "controls forwards canonical host, TLS and single source IP",
+      "pass": true
+    },
+    {
+      "name": "controls removes CGI header aliases without altering CSRF token",
+      "pass": true
+    },
+    {
+      "name": "controls public IPv6 source remains intact",
+      "pass": true
+    },
+    {
+      "name": "control mode preserves independent authentication, receipt, asset and lifecycle routes",
+      "pass": true
+    },
+    {
+      "name": "control mode keeps sales and backoffice routes on app",
+      "pass": true
+    },
+    {
+      "name": "control and receipt routes remain available after actual sales fixture stops",
+      "pass": true
+    },
+    {
+      "name": "unavailable sales API returns the expected JSON 503",
+      "pass": true
+    },
+    {
+      "name": "unavailable sales page redirects to independent controls",
+      "pass": true
+    },
+    {
+      "name": "unavailable control surface returns a clear 503 rather than redirecting forever",
+      "pass": true
+    }
+  ]
+}

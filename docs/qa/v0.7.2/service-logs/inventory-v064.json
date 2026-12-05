@@ -1,0 +1,59 @@
+{
+  "suite": "Inventory and purchasing v0.6.4",
+  "results": [
+    {
+      "name": "Receiving records actual expiry, preserves replay and rejects expired/future receipts",
+      "pass": true
+    },
+    {
+      "name": "Preparation consumes earliest expiry across batches while expired stock remains for waste",
+      "pass": true
+    },
+    {
+      "name": "Unverified old stock cannot be used; classification and splitting preserve total quantity",
+      "pass": true
+    },
+    {
+      "name": "No-expiry packaging is explicit and unknown batches are blocked even before item review",
+      "pass": true
+    },
+    {
+      "name": "A stock count records an observation; independent approval applies it once with lot accounting",
+      "pass": true
+    },
+    {
+      "name": "Count corrections reject changed stock and positive corrections require real expiry details",
+      "pass": true
+    },
+    {
+      "name": "Inventory staff can work, viewers can only read, and cashier/kitchen cannot reach inventory",
+      "pass": true
+    },
+    {
+      "name": "Purchase approval is separate from receipt and Lead Operators cannot approve their own request",
+      "pass": true
+    },
+    {
+      "name": "Partial deliveries update stock once, reject overreceipts, and preserve cancelled remainder history",
+      "pass": true
+    },
+    {
+      "name": "Multi-item receipt is atomic when one batch is invalid and closes after all quantities arrive",
+      "pass": true
+    },
+    {
+      "name": "Reorder recommendations subtract usable stock and approved incoming without inventing orders",
+      "pass": true
+    },
+    {
+      "name": "Supplier edits retain historical names and archive blocks open purchase orders",
+      "pass": true
+    },
+    {
+      "name": "Inventory audit history includes the employee who received, used, counted and reviewed stock",
+      "pass": true
+    }
+  ],
+  "passed": 13,
+  "total": 13
+}

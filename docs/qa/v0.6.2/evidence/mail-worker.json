@@ -1,0 +1,76 @@
+{
+    "generated_at": "2026-11-19T00:02:56+00:00",
+    "passed": 17,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Configuration check validates existing keys and epoch without sending or claiming queue",
+            "status": "PASS"
+        },
+        {
+            "name": "Mismatched private key leaves existing queue and attempt budget intact",
+            "status": "PASS"
+        },
+        {
+            "name": "Wrong deployment epoch leaves queue intact",
+            "status": "PASS"
+        },
+        {
+            "name": "Production rejects development file transport before claiming mail",
+            "status": "PASS"
+        },
+        {
+            "name": "Mail cannot be sent while caller holds a business transaction",
+            "status": "PASS"
+        },
+        {
+            "name": "Encrypted staff invitation writes only to private local sink and clears ciphertext",
+            "status": "PASS"
+        },
+        {
+            "name": "Owner invitation keeps protected hardware enrollment wording",
+            "status": "PASS"
+        },
+        {
+            "name": "Preserved legacy invitations do not incorrectly claim ordinary-staff approval",
+            "status": "PASS"
+        },
+        {
+            "name": "Expired outbox payload is removed without dispatch",
+            "status": "PASS"
+        },
+        {
+            "name": "Consumed email challenge is not delivered again",
+            "status": "PASS"
+        },
+        {
+            "name": "Credential change invalidates queued email proof before delivery",
+            "status": "PASS"
+        },
+        {
+            "name": "Payload recipient tampering is retried with sanitized error and never dispatched",
+            "status": "PASS"
+        },
+        {
+            "name": "Due-time scheduling prevents immediate retries and five failures erase payload",
+            "status": "PASS"
+        },
+        {
+            "name": "Active lease is skipped and an expired lease can be reclaimed",
+            "status": "PASS"
+        },
+        {
+            "name": "Aggregate status reports backlog and distinguishes acceptance from inbox delivery",
+            "status": "PASS"
+        },
+        {
+            "name": "Gmail configuration uses explicit verified TLS modes and no network",
+            "status": "PASS"
+        },
+        {
+            "name": "Gmail missing credentials and sender mismatch are rejected; legacy SMTP_KEY remains compatible",
+            "status": "PASS"
+        }
+    ],
+    "scope": "Real mail worker, encrypted queue, SQLite driver and private local .eml sink. Gmail transport settings checked without SMTP. No Google credentials, SMTP authentication, real email delivery, Windows Task Scheduler, Linux systemd/cron installation or host reboot was tested."
+}

@@ -1,0 +1,17 @@
+services:
+  db:
+    restart: unless-stopped
+  app:
+    restart: unless-stopped
+  mail-worker:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - .:/app
+    command:
+      - sh
+      - -c
+      - 'while true; do php bin/console.php mail-worker --worker=/app/storage/private/worker.env --limit=20; sleep 60; done'

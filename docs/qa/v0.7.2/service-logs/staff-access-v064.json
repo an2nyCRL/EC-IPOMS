@@ -1,0 +1,134 @@
+{
+  "passed": 32,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Blank login fields use one uniform validation response",
+      "pass": true
+    },
+    {
+      "name": "Whitespace-only new password fields use the same blank validation",
+      "pass": true
+    },
+    {
+      "name": "Owner login is conventional password access and retains enrolled factors",
+      "pass": true
+    },
+    {
+      "name": "Actual role IDs remain distinct and client-forged owner fields fail",
+      "pass": true
+    },
+    {
+      "name": "Registration rejects effective role injection and public owner-role requests",
+      "pass": true
+    },
+    {
+      "name": "Registration email is a single hashed link with exactly 300 seconds validity",
+      "pass": true
+    },
+    {
+      "name": "Repeated link previews never consume the link",
+      "pass": true
+    },
+    {
+      "name": "Short or overlong passwords are rejected without burning the email link",
+      "pass": true
+    },
+    {
+      "name": "Cross-browser completion verifies email but waits for owner approval",
+      "pass": true
+    },
+    {
+      "name": "Only an owner approves the role, with optimistic concurrency",
+      "pass": true
+    },
+    {
+      "name": "Read-only inventory roles cannot gain stock-writing or financial report permissions",
+      "pass": true
+    },
+    {
+      "name": "Private contact data is encrypted and readable only by self or owner",
+      "pass": true
+    },
+    {
+      "name": "PIN setup confirms a password and never sends an email verification code",
+      "pass": true
+    },
+    {
+      "name": "Password reauthentication replaces a stale session without a hardware key",
+      "pass": true
+    },
+    {
+      "name": "Password reset requests give identical account-existence responses",
+      "pass": true
+    },
+    {
+      "name": "Resend cooldown is enforced and a later resend invalidates the old link",
+      "pass": true
+    },
+    {
+      "name": "Owner recovery uses the link, preserves authenticators and revokes sessions",
+      "pass": true
+    },
+    {
+      "name": "Expiry is valid at 299 seconds and invalid at exactly 300 seconds",
+      "pass": true
+    },
+    {
+      "name": "A disabled account cannot be revived by an outstanding reset link",
+      "pass": true
+    },
+    {
+      "name": "Trusted link origins reject userinfo and insecure production URLs",
+      "pass": true
+    },
+    {
+      "name": "First-owner setup advertises availability but never exposes installer email",
+      "pass": true
+    },
+    {
+      "name": "An arbitrary website visitor cannot claim the first owner",
+      "pass": true
+    },
+    {
+      "name": "Installer-allowlisted email claims one owner and permanently seals bootstrap",
+      "pass": true
+    },
+    {
+      "name": "Expired/replaced link emails are discarded; worker sends a link, never a code",
+      "pass": true
+    },
+    {
+      "name": "Email changes require the current password and reject an occupied mailbox",
+      "pass": true
+    },
+    {
+      "name": "The current email stays active until the new mailbox is explicitly confirmed",
+      "pass": true
+    },
+    {
+      "name": "A second email-change request invalidates a link sent to another mailbox",
+      "pass": true
+    },
+    {
+      "name": "Email confirmation works across browsers, signs out sessions, and preserves factors",
+      "pass": true
+    },
+    {
+      "name": "Legacy pending employee resumes its existing ID and still needs owner approval",
+      "pass": true
+    },
+    {
+      "name": "Forgot password can finish unverified legacy staff without activating them",
+      "pass": true
+    },
+    {
+      "name": "A legacy continuation cannot reactivate disabled staff or unapproved owners",
+      "pass": true
+    },
+    {
+      "name": "New audit chains still verify after account operations",
+      "pass": true
+    }
+  ]
+}

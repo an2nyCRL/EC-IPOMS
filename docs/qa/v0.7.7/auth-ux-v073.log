@@ -1,0 +1,27 @@
+PASS Owners are a lazy-loaded Staff access section, and employee choices never promote an owner
+PASS Owner cards use server permissions, distinguish former and inactive owners, and explain last-owner protection
+PASS Invitation states have human labels, safe actions and a bounded-history notice
+PASS Inviting an owner validates email, reason and explicit access confirmation uniformly
+PASS An invitation locks the whole Staff access workspace, blocks duplicate submits and sends only the intended fields
+PASS Owner invitation errors and password confirmation preserve the draft without automatic retry
+PASS Rejected invitation email keeps editable entries and shows the server field error
+PASS Initial owner-list failure can be retried without disturbing employee drafts
+PASS Demotion collects an employee role, reason and confirmation, then updates both owner and employee views
+PASS Self-demotion and self-deactivation warn before submission and complete sign-out even after the old view detaches
+PASS Stale owner access blocks blind retry, retains drafts and requires a fresh confirmation after review
+PASS The server last-owner guard is reflected after refresh and leaves the proposed change disabled
+PASS Closing and switching owner changes keeps each reason under the correct action
+PASS Revocation sends the current version and reason, then removes active actions from the revoked link
+PASS Replacing an invitation preserves the separate new-invitation draft and respects the per-email cooldown
+PASS An expired or accepted invitation discovered during revoke is reviewed without retrying a dead action
+PASS Invalidated invitations can be deliberately reissued by a remaining owner without a public setup shortcut
+PASS Throttled replacement invitations keep the reason and confirmation without sending another request automatically
+PASS A saved change followed by a failed list refresh reports the saved state and blocks an accidental repeat
+PASS A new recipient creates an owner from the bound email with uniform errors and explicit full-access acceptance
+PASS An existing employee accepts the same account using only its current password, without setting or resetting one
+PASS Recipient validation errors preserve entries, focus the exact field and mask revealed passwords while pending
+PASS Expired or revoked owner links explain who can resend them and never offer public owner setup
+PASS An unknown account link cannot infer or route into public owner setup
+{"passed":24,"failed":0}
+(node:132) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

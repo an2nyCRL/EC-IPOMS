@@ -1,0 +1,71 @@
+{
+  "suite": "v0.6.3 deployment syntax and proxy configuration",
+  "scope": "Real Linux shell/PHP/PowerShell parsers and Caddy config validation/adaptation. No server startup, public route, mobile access, Windows/macOS filesystem or SMTP claim.",
+  "source_sha256": {
+    "compose.fresh.yaml": "380f89ee2a45fd70c42c29aec5a9acab0ff72148ea3d0a7c5ba85c8381989f03",
+    "compose.remote.yaml": "35d9d19205fcd008231dede1c6fed7fbba1827e7f746d3c1b9997de237a3094e",
+    "deploy/fresh/bootstrap.yaml": "ce446c5ab51c370ed3f482e1256d172ffad61970c7dfd4017da68d4d2a2846b6",
+    "deploy/fresh/configure.php": "f469b45fa98aeac014bb333d3978ba6b1d24b23ec53e053547826cf9a5693f56",
+    "deploy/remote/tunnel-bootstrap.yaml": "91dc94e9b5762e8bd71c7bb71a356563d0b060b7ca83eeade6d6d91e0ec1b5ee",
+    "deploy/remote/launch-common.sh": "bcab0c9a92b859e9d2e2917458f921108907950ad5540366d41400694f49df13",
+    "deploy/remote/launch-common.ps1": "c85108375d2008023c713ee9c06352981211ed77529b870bba46616857b87c7d",
+    "deploy/upgrade/host-files.php": "a5568d1865b020ab1df9cb85c9ce6132bfe85c81b3620c8eb5347041049c16f2",
+    "setup-fresh.sh": "e32d5a3293aead3e646f56866e91a3a5f7a31592b38b98fbd4088b2fd6f638d1",
+    "setup-fresh.ps1": "281400c6387045ea841e4848d8014e30e634169133ab23b120debf002a8f8b6f",
+    "start-fresh.sh": "2e42559a68ec6395630d2f6ba868aa4fc8875072de746d6c462714baaeb32ed1",
+    "start-fresh.ps1": "d74c1f3e095ba08a074621c8b0b02fe5043185d236dcf5542e1f8d24d76db10e",
+    "setup-remote.sh": "81dbf8d5bec36a8207f15c68e24cd7457b4ec90f6f963d5e3affec50d01373e4",
+    "setup-remote.ps1": "0e204eafd6e9b83aed8ddfa3b9ff44029dc9c6d43fbf930604b8c326a409b5cb",
+    "upgrade-system.sh": "32ca0fe6d856db2cdb789cde0185060f6ce40f02ba1e3466e0d632b7bc47f169",
+    "upgrade-system.ps1": "27c1eb662fe600d4fb757f3d1bb7847d1817095debe5372ec03489694fdf8654",
+    "app/Tools/RemoteSetup.php": "06f40501353a42ecd6f8132107e556f20488731f462413697af3ad1279506cb2"
+  },
+  "passed": 11,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "deploy/fresh/configure.php PHP syntax",
+      "pass": true
+    },
+    {
+      "name": "deploy/remote/launch-common.sh shell syntax",
+      "pass": true
+    },
+    {
+      "name": "deploy/upgrade/host-files.php PHP syntax",
+      "pass": true
+    },
+    {
+      "name": "setup-fresh.sh shell syntax",
+      "pass": true
+    },
+    {
+      "name": "start-fresh.sh shell syntax",
+      "pass": true
+    },
+    {
+      "name": "setup-remote.sh shell syntax",
+      "pass": true
+    },
+    {
+      "name": "upgrade-system.sh shell syntax",
+      "pass": true
+    },
+    {
+      "name": "app/Tools/RemoteSetup.php PHP syntax",
+      "pass": true
+    },
+    {
+      "name": "PowerShell parser: all changed launchers/helpers",
+      "pass": true
+    },
+    {
+      "name": "remote Caddy native config validation",
+      "pass": true
+    },
+    {
+      "name": "LAN Caddy native config adaptation",
+      "pass": true
+    }
+  ]
+}

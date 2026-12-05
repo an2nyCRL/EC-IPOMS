@@ -1,0 +1,45 @@
+{
+    "generated_at": "2026-12-05T02:26:11+00:00",
+    "passed": 8,
+    "failed": 0,
+    "scope": "Real PHP services and disposable SQLite database, synthetic data only. No browser layout, live payment, email or supplier delivery assertion.",
+    "sha256": {
+        "app/Modules/OperationalReports.php": "ed785a5861672dfce9e9c461470104d93df71ebf0083b7b572ea4ff947a0f2e5",
+        "app/Modules/InventoryLots.php": "12b0b897853fb2d51623c40d15f2778cd568b75473692b7ae8db96b4c50cdae6",
+        "tests/operations-v078.php": "f618c1733e54b707a43a55a9d3bed34bab9eaf0913d1615bc5028f02f4ec86f9"
+    },
+    "checks": [
+        {
+            "name": "Report staff options label ownership by the owner flag without renaming legacy administrator records",
+            "pass": true
+        },
+        {
+            "name": "Actual purchase requests, review, order placement and delivery appear with each executor",
+            "pass": true
+        },
+        {
+            "name": "Current menu, flavor and inventory-category actions appear in staff activity",
+            "pass": true
+        },
+        {
+            "name": "Owner QR changes are reported without exposing the QR image or widening lead access",
+            "pass": true
+        },
+        {
+            "name": "Individual completion and timed expiry are present in the dining activity section",
+            "pass": true
+        },
+        {
+            "name": "Seven-day expiry warning uses the Manila date at 2026-12-05 00:00:01",
+            "pass": true
+        },
+        {
+            "name": "Seven-day expiry warning uses the Manila date at 2026-12-05 07:59:59",
+            "pass": true
+        },
+        {
+            "name": "Seven-day expiry warning uses the Manila date at 2026-12-05 08:00:00",
+            "pass": true
+        }
+    ]
+}

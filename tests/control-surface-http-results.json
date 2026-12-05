@@ -1,0 +1,283 @@
+{
+  "generated_at": "2026-11-18T11:18:36Z",
+  "scope": "Actual PHP HTTP Kernel(app/control) and SQLite domain modules; real saved password/MFA-test-double and enrolled PIN sessions share one origin. Synthetic saved runner observations only; jobs are queued, no Docker worker/daemon, host power, reverse proxy, native browser or hardware factor tested.",
+  "denied_application_routes": [
+    "GET /api/account",
+    "GET /api/account/pin",
+    "GET /api/account/sessions",
+    "GET /api/adjustments",
+    "GET /api/approvals",
+    "GET /api/auth/bootstrap-manifest",
+    "GET /api/billing/settings",
+    "GET /api/billing/verification-guide",
+    "GET /api/catalog/import-preview",
+    "GET /api/custody/candidate",
+    "GET /api/dashboard",
+    "GET /api/days",
+    "GET /api/days/preview",
+    "GET /api/defense/menu-preview",
+    "GET /api/deployment/access",
+    "GET /api/flavors",
+    "GET /api/inventory",
+    "GET /api/inventory/reconcile",
+    "GET /api/invoice",
+    "GET /api/invoice/pdf",
+    "GET /api/menu",
+    "GET /api/order",
+    "GET /api/orders",
+    "GET /api/orders/discount-review",
+    "GET /api/penalties",
+    "GET /api/penalty",
+    "GET /api/refills",
+    "GET /api/security",
+    "GET /api/sessions",
+    "GET /api/terminals",
+    "GET /api/users",
+    "POST /api/account/email-complete",
+    "POST /api/account/email-request",
+    "POST /api/account/factor-enroll",
+    "POST /api/account/factor-request",
+    "POST /api/account/key-revoke",
+    "POST /api/account/password-complete",
+    "POST /api/account/password-request",
+    "POST /api/account/pin-complete",
+    "POST /api/account/pin-request",
+    "POST /api/account/revoke-session",
+    "POST /api/adjustments",
+    "POST /api/adjustments/status",
+    "POST /api/approvals",
+    "POST /api/approvals/decide",
+    "POST /api/auth/assisted-complete",
+    "POST /api/auth/assisted-request",
+    "POST /api/auth/bootstrap-consent",
+    "POST /api/auth/enroll-complete",
+    "POST /api/auth/enrollment-resume",
+    "POST /api/auth/enrollment-resume-request",
+    "POST /api/auth/reauth",
+    "POST /api/auth/register",
+    "POST /api/auth/register-password",
+    "POST /api/auth/reset-complete",
+    "POST /api/auth/reset-request",
+    "POST /api/auth/totp-confirm",
+    "POST /api/auth/totp-start",
+    "POST /api/auth/verify-email",
+    "POST /api/auth/webauthn-register",
+    "POST /api/billing/settings",
+    "POST /api/billing/settings/defense",
+    "POST /api/catalog",
+    "POST /api/catalog/category",
+    "POST /api/catalog/import",
+    "POST /api/catalog/portion",
+    "POST /api/categories",
+    "POST /api/days/close",
+    "POST /api/days/open",
+    "POST /api/defense/menu-apply",
+    "POST /api/flavors",
+    "POST /api/governance/execute",
+    "POST /api/initial/flavors",
+    "POST /api/initial/status",
+    "POST /api/inventory",
+    "POST /api/inventory/adjust",
+    "POST /api/inventory/count",
+    "POST /api/inventory/edit",
+    "POST /api/inventory/receive",
+    "POST /api/invoices",
+    "POST /api/invoices/qr",
+    "POST /api/invoices/qr-render",
+    "POST /api/orders",
+    "POST /api/orders/buyer",
+    "POST /api/orders/cancel",
+    "POST /api/orders/discount",
+    "POST /api/orders/discount-review",
+    "POST /api/orders/discount-review/execute",
+    "POST /api/orders/edit",
+    "POST /api/orders/status",
+    "POST /api/payments",
+    "POST /api/payments/edit",
+    "POST /api/payments/status",
+    "POST /api/penalties",
+    "POST /api/penalties/void",
+    "POST /api/recovery/dispute",
+    "POST /api/refills",
+    "POST /api/refills/status",
+    "POST /api/reports",
+    "POST /api/sessions/diner-end",
+    "POST /api/sessions/diner-handoff",
+    "POST /api/sessions/diner-name",
+    "POST /api/sessions/diners",
+    "POST /api/sessions/end",
+    "POST /api/sessions/release",
+    "POST /api/suppliers",
+    "POST /api/tables",
+    "POST /api/terminals/enroll",
+    "POST /api/terminals/revoke",
+    "POST /api/users/clear-quarantine",
+    "POST /api/users/invite",
+    "POST /api/users/quarantine",
+    "POST /api/users/review"
+  ],
+  "passed": 40,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Control surface serves only control and receipt page shells with privacy headers",
+      "pass": true
+    },
+    {
+      "name": "Both control and customer receipt assets are reachable",
+      "pass": true
+    },
+    {
+      "name": "App and control surfaces share the same real session and CSRF value at one origin",
+      "pass": true
+    },
+    {
+      "name": "Anonymous callers can read sign-in state but cannot read or queue service control",
+      "pass": true
+    },
+    {
+      "name": "Owner password on the control surface remains in preauthentication",
+      "pass": true
+    },
+    {
+      "name": "Preauthenticated owner cannot read status or queue a service command",
+      "pass": true
+    },
+    {
+      "name": "Control WebAuthn endpoint refuses registration, reauthentication and reset flows",
+      "pass": true
+    },
+    {
+      "name": "Owner login assertion completes through the allowed control authentication routes",
+      "pass": true
+    },
+    {
+      "name": "Control POST rejects missing CSRF and incorrect Origin before a command can run",
+      "pass": true
+    },
+    {
+      "name": "Feature-disabled installation reports its state without exposing operational actions",
+      "pass": true
+    },
+    {
+      "name": "Feature-disabled service command is rejected with CONTROL_DISABLED",
+      "pass": true
+    },
+    {
+      "name": "Every other declared application API is rejected on control even for a valid owner",
+      "pass": true
+    },
+    {
+      "name": "Anonymous saved receipt JSON and PDF remain available on the restricted control surface",
+      "pass": true
+    },
+    {
+      "name": "Restricted control reads and rejected writes preserve all sales and stock records",
+      "pass": true
+    },
+    {
+      "name": "Enabled status requires the matching fresh synthetic runner observation",
+      "pass": true
+    },
+    {
+      "name": "Open business day appears as a concrete stop blocker",
+      "pass": true
+    },
+    {
+      "name": "HTTP stop and restart both refuse unfinished business without queueing work",
+      "pass": true
+    },
+    {
+      "name": "Command rejects stale state version before queueing",
+      "pass": true
+    },
+    {
+      "name": "Command refuses unconfirmed requests and client-selected Docker targets",
+      "pass": true
+    },
+    {
+      "name": "Closed work removes stop blockers without altering paid receipts",
+      "pass": true
+    },
+    {
+      "name": "Normally signed-in Lead Operator queues a stop against its real saved session",
+      "pass": true
+    },
+    {
+      "name": "Queued request is bound to the requesting employee session and immediately closes admission",
+      "pass": true
+    },
+    {
+      "name": "Same HTTP command key returns the existing queued job",
+      "pass": true
+    },
+    {
+      "name": "A different command cannot reuse a key or overtake pending work",
+      "pass": true
+    },
+    {
+      "name": "Control status omits private job/session hashes and Docker container identifiers",
+      "pass": true
+    },
+    {
+      "name": "Closed admission blocks a real app order POST before it writes any order",
+      "pass": true
+    },
+    {
+      "name": "Authentication remains available while normal POS mutations are stopped",
+      "pass": true
+    },
+    {
+      "name": "Public receipt fetching remains available while POS mutation admission is stopped",
+      "pass": true
+    },
+    {
+      "name": "The independent control surface still serves receipt PDF, status and activity while stopped",
+      "pass": true
+    },
+    {
+      "name": "Logout remains available while stopped and revokes subsequent control access",
+      "pass": true
+    },
+    {
+      "name": "Queueing and stopped-service requests preserve closed sales, invoice serials and inventory",
+      "pass": true
+    },
+    {
+      "name": "Enrolled terminal reads the privacy-limited employee roster through control",
+      "pass": true
+    },
+    {
+      "name": "Individual Lead Operator PIN unlocks an enrolled terminal on the control surface",
+      "pass": true
+    },
+    {
+      "name": "Stopped observation exposes Start to the enrolled PIN session",
+      "pass": true
+    },
+    {
+      "name": "Enrolled PIN can queue Start with its own audited POS session identity",
+      "pass": true
+    },
+    {
+      "name": "A copied PIN session cookie without the terminal credential cannot control the POS",
+      "pass": true
+    },
+    {
+      "name": "PIN logout removes the operator while preserving enrolled-device access",
+      "pass": true
+    },
+    {
+      "name": "A fully authenticated Business Owner can queue Start on the same restricted surface",
+      "pass": true
+    },
+    {
+      "name": "All control authentication and queue-only tests retain the closed financial data",
+      "pass": true
+    },
+    {
+      "name": "The HTTP fixture made no Docker invocation and only recorded queued requests",
+      "pass": true
+    }
+  ]
+}

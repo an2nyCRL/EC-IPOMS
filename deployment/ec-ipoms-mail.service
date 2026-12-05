@@ -1,0 +1,17 @@
+[Unit]
+Description=EC-IPOMS encrypted mail outbox batch
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ecipoms-mail
+Group=ecipoms-mail
+WorkingDirectory=/opt/ec-ipoms
+ExecStart=/usr/bin/php -d display_errors=0 -d log_errors=0 /opt/ec-ipoms/bin/console.php mail-worker --worker=/etc/ec-ipoms/worker.env --limit=20
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+TimeoutStartSec=15min
+# SMTP mode does not write local mail files. stdout contains sanitized counts only.

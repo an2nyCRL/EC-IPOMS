@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-11-18T14:24:57.294Z",
+  "scope": "Actual shipped app.js executed in jsdom; synthetic JSON/PDF response fixtures and URL API spies. Tests verify DOM, request method/body, cancellation and resource lifetime. No native browser download, QR camera, Android/iOS hardware or live customer data tested.",
+  "passed": 18,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "QR fragment is removed before the first state or receipt request",
+      "pass": true
+    },
+    {
+      "name": "Legacy root QR fragments still open the customer download page",
+      "pass": true
+    },
+    {
+      "name": "Customer scan provides prominent download and preview links without forcing a download",
+      "pass": true
+    },
+    {
+      "name": "Receipt token is absent from URL query, DOM links, browser storage and PDF referrer",
+      "pass": true
+    },
+    {
+      "name": "Customer landing contains one download surface and no staff navigation or rotation controls",
+      "pass": true
+    },
+    {
+      "name": "Privacy-reduced receipt HTML suppresses identity fields even if an upstream payload includes them",
+      "pass": true
+    },
+    {
+      "name": "Receipt page without a token offers customer code entry without requesting staff data",
+      "pass": true
+    },
+    {
+      "name": "Malformed encoded scans clear history and show a receipt error without any API request",
+      "pass": true
+    },
+    {
+      "name": "Expired or rotated receipt links show a customer explanation and no old receipt data",
+      "pass": true
+    },
+    {
+      "name": "Network failure preserves the code only in memory and retries through a fresh state check",
+      "pass": true
+    },
+    {
+      "name": "PDF preparation failure exposes a retry while retaining the receipt preview",
+      "pass": true
+    },
+    {
+      "name": "Token expiry between preview and PDF fetch removes the preview and refuses a download",
+      "pass": true
+    },
+    {
+      "name": "A non-PDF response is rejected instead of creating a misleading download",
+      "pass": true
+    },
+    {
+      "name": "Concurrent preparation attempts coalesce and a superseded response cannot restore a receipt",
+      "pass": true
+    },
+    {
+      "name": "Prepared blob remains usable while links are visible and is revoked when another receipt opens",
+      "pass": true
+    },
+    {
+      "name": "Leaving the page releases the blob and leaves a fresh preparation action for history restoration",
+      "pass": true
+    },
+    {
+      "name": "Staff PDF preparation retains authenticated GET and clears the blob on workspace lock",
+      "pass": true
+    },
+    {
+      "name": "Receipt UI has no uncaught DOM errors in the exercised paths",
+      "pass": true
+    }
+  ]
+}

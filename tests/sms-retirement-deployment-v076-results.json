@@ -1,0 +1,111 @@
+{
+  "suite": "SMS deployment retirement v0.7.6",
+  "runtime": "Python 3.12.16",
+  "executed_at_utc": "2026-12-04T10:04:15.412350+00:00",
+  "compose_runtime": "Docker Compose version 2.26.1-4",
+  "baseline_comparison_requested": true,
+  "passed": 16,
+  "failed": 0,
+  "scope": "Synthetic local files, executed shell with fake Docker/provider commands, official daemonless Compose parsing and labeled source assertions. No real Docker container, SMS/email, provider account, target installation or native Windows execution.",
+  "source_sha256": {
+    "compose.fresh.yaml": "1f1c7c88b92bb591892a438d90e9905f31b882bf350ccb010158befd695c5f7a",
+    "compose.remote.yaml": "605a7269e4ade39c9fb9047cd69eff3631a7d86ea82577b085c4f06d74025023",
+    "compose.lan.yaml": "60c7d74a9831252ade5fc70982b330457406e084ab1ac8d0d8753a427b9971fd",
+    "deploy/lan/entrypoint.sh": "0566b8573bae6a4b392c96ae2d84ebe7d401e651f8da1db34d6a5e83fff0cd4e",
+    "setup-fresh.sh": "d93c106515e311d53e512ec06e6b8805272b2a4057e141c98d11544f8e99db6d",
+    "setup-fresh.ps1": "bb1d9aa86b3baab2b5f3d17c2a7e32ab3a33a9a852ddc56cb7ed7fe60b35e3ca",
+    ".env.example": "c00e0242baa6342c1f95976f262929a2f9a65798031ad5e53fb061a69ad1230c",
+    "setup-sms.sh": "8140651fca9dc207cd4a123dc7fae2feaa1b05acc6963e1772259dc0f1db7ef4",
+    "setup-sms.ps1": "e59e954b49b509db8c6d400f5cd4594ea56a9495e0487fc5fc7731a8ee9bed22",
+    "config/sms.example.env": "fcad67551cdae0f7e1a2ed9448ec2827143242b41dd2aa009cb5762acdf79da9",
+    "deployment/privileges.example.sql": "02a19049a9abce79cf2d43e535bf2bca31e7208ccbd8d6a8cbc201f75943b85c",
+    "upgrade-system.sh": "e010a13fa041d5c3cfd34a37e8169f254b487daccd2758c34eaffb6d32857381",
+    "upgrade-system.ps1": "52564298c2a7840e16aa44541e082b9e2099cb8266b8d294b6beb183b2cb398e",
+    "start-fresh.sh": "2e42559a68ec6395630d2f6ba868aa4fc8875072de746d6c462714baaeb32ed1",
+    "start-remote.sh": "3c72e3e7d3a2ca7dcd719ee0bab516e186b2a205223d8c303606f885b67cb2b4",
+    "deploy/remote/launch-common.sh": "bcab0c9a92b859e9d2e2917458f921108907950ad5540366d41400694f49df13",
+    "tests/sms-retirement-v076.py": "c585bfffc0d0284bf4a48c14af13b3068a7f730c81013ce3e4d579fe6ac7484b"
+  },
+  "cases": [
+    {
+      "name": "Retired setup is inert with empty settings",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Retired setup is inert with existing settings",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Retired setup is inert with malformed settings",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Retired setup is inert with linked-file settings",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Retired setup is inert with linked-directory settings",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Retired setup is inert with arguments settings",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Fresh status leaves private SMS settings absent",
+      "evidence": "executed shell with Docker/provider commands mocked",
+      "pass": true
+    },
+    {
+      "name": "Fresh startup leaves private SMS settings absent",
+      "evidence": "executed shell with Docker/provider commands mocked",
+      "pass": true
+    },
+    {
+      "name": "Remote status leaves private SMS settings absent",
+      "evidence": "executed shell with Docker/provider commands mocked",
+      "pass": true
+    },
+    {
+      "name": "Remote startup leaves private SMS settings absent",
+      "evidence": "executed shell with Docker/provider commands mocked",
+      "pass": true
+    },
+    {
+      "name": "fresh Compose model defines no SMS service, mount or environment",
+      "evidence": "official daemonless Compose parser",
+      "pass": true
+    },
+    {
+      "name": "remote Compose model defines no SMS service, mount or environment",
+      "evidence": "official daemonless Compose parser",
+      "pass": true
+    },
+    {
+      "name": "lan Compose model defines no SMS service, mount or environment",
+      "evidence": "official daemonless Compose parser",
+      "pass": true
+    },
+    {
+      "name": "Fresh/runtime paths and examples cannot configure or grant SMS access",
+      "evidence": "source-reviewed assertions; Windows not executed",
+      "pass": true
+    },
+    {
+      "name": "Both upgraders target only existing project-matched retired containers",
+      "evidence": "source-reviewed assertions; dynamic failure cases in upgrade-system.py",
+      "pass": true
+    },
+    {
+      "name": "Seven restored deployment files equal the complete v0.7.4 baseline",
+      "evidence": "byte comparison against selected release ZIP",
+      "pass": true
+    }
+  ]
+}

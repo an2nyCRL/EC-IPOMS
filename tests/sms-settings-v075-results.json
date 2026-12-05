@@ -1,0 +1,63 @@
+{
+    "suite": "Private SMS settings isolation",
+    "runtime": "PHP 8.4.28 (cli)",
+    "executed_at_utc": "2026-12-04T02:01:03+00:00",
+    "passed": 12,
+    "failed": 0,
+    "scope": "Synthetic temporary configuration files only; no existing private profile, database, provider connection, SMS or email.",
+    "source_sha256": {
+        "app/Security/SmsSettings.php": "84727cff97f8552b494133ee22b74b8b8379aa341e501786b97f640146520b5d",
+        "app/Security/SemaphoreSmsProvider.php": "e63965fae7cfa2e51f2b51381079c26e1eda562dd0d8bea93574ce0583ae278e",
+        "tests/SmsSettingsTest.php": "92a3a33f88d3b8f9a1de1b3e9f07896c9e563441b8f001bd448347ab2de81d4d"
+    },
+    "cases": [
+        {
+            "name": "Missing optional profile preserves the original configuration",
+            "pass": true
+        },
+        {
+            "name": "Missing explicitly selected profile fails closed",
+            "pass": true
+        },
+        {
+            "name": "Only SMS settings merge while application identity and files remain unchanged",
+            "pass": true
+        },
+        {
+            "name": "The selected environment profile loads without exposing its values",
+            "pass": true
+        },
+        {
+            "name": "An existing profile without SMS_PROVIDER cannot silently disable registration verification",
+            "pass": true
+        },
+        {
+            "name": "An empty existing profile fails closed instead of reverting to disabled",
+            "pass": true
+        },
+        {
+            "name": "Explicit disabled settings are accepted without enabling a provider",
+            "pass": true
+        },
+        {
+            "name": "Application keys cannot be injected through the SMS profile",
+            "pass": true
+        },
+        {
+            "name": "SMTP credentials cannot be injected through the SMS profile",
+            "pass": true
+        },
+        {
+            "name": "A symbolic link to a valid private file is rejected",
+            "pass": true
+        },
+        {
+            "name": "A dangling symbolic link is rejected rather than treated as missing optional settings",
+            "pass": true
+        },
+        {
+            "name": "A directory cannot be used as a private settings file",
+            "pass": true
+        }
+    ]
+}

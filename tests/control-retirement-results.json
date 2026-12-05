@@ -1,0 +1,45 @@
+{
+    "suite": "v0.6.2 POS Controls retirement",
+    "passed": 8,
+    "failed": 0,
+    "environment": {
+        "php": "8.4.27",
+        "database": "native PDO SQLite",
+        "data": "isolated synthetic historical state"
+    },
+    "scope": "Actual PHP construction, migration checksums, retained state, operational blockers and retired CLI execution; source assertions for inert compatibility assets and setup. Real Docker lifecycle and devices are not exercised.",
+    "cases": [
+        {
+            "name": "Applied migration 007 files remain byte-identical for existing databases",
+            "pass": true
+        },
+        {
+            "name": "Retired lifecycle classes cannot load an executable controller",
+            "pass": true
+        },
+        {
+            "name": "Legacy enabled configuration cannot construct a controller or alter retained history",
+            "pass": true
+        },
+        {
+            "name": "Neutral completion checks ignore retired stopped state and still detect the open business day",
+            "pass": true
+        },
+        {
+            "name": "PIN route allowlist no longer exposes service status or command endpoints",
+            "pass": true
+        },
+        {
+            "name": "Compatibility runner exits before loading credentials, database or Docker",
+            "pass": true
+        },
+        {
+            "name": "Old control assets are inert and legacy proxy files route only to the normal application",
+            "pass": true
+        },
+        {
+            "name": "Fresh installation cannot issue new controller setup or grant commands",
+            "pass": true
+        }
+    ]
+}

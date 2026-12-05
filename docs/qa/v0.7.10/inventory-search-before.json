@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-12-05T05:35:01.424Z",
+  "passed": 1,
+  "failed": 11,
+  "scope": "Actual frontend modules with jsdom and synthetic HTTP. Checks connected search control identity, selection, composition, async focus and login result handling. No native browser keyboard/device layout or real login assertion.",
+  "sources": {
+    "public/assets/inventory-v064.js": "b07b3dd95ecded6ae058d52e5ddac12cceb0c5bc61b3a250a7f4a46f2caa6873",
+    "public/assets/auth-v064.js": "5b7ab08f96f38068efc244b04d3ac379f9f4deb8f312d3d3741eba0ef2101e98",
+    "public/assets/app.js": "e0ee7bc3300fad923cf3f8896a442039d0187988fa942ae9ed71ce7462ec9d6c",
+    "tests/ui/inventory-search-v0710.cjs": "985dc463af0ec91d6f3bba2eee7c903d83a8532f29dbe724d1bbf60d25a55a4f"
+  },
+  "checks": [
+    {
+      "name": "owner: continuous typing keeps the same connected search input and filters on every letter",
+      "pass": false,
+      "error": "Search input was detached from the document"
+    },
+    {
+      "name": "inventory: continuous typing keeps the same connected search input and filters on every letter",
+      "pass": false,
+      "error": "Search input was detached from the document"
+    },
+    {
+      "name": "inventory_viewer: continuous typing keeps the same connected search input and filters on every letter",
+      "pass": false,
+      "error": "Search input was detached from the document"
+    },
+    {
+      "name": "Editing, backward selection, pasting and deletion keep caret/selection and immediate results",
+      "pass": false,
+      "error": "Search input was detached from the document"
+    },
+    {
+      "name": "Search returns stock pagination to page one without replacing its toolbar",
+      "pass": false,
+      "error": "Search input was detached from the document"
+    },
+    {
+      "name": "Native search clear and explicit Clear search keep a usable focused input",
+      "pass": false,
+      "error": "Search input was detached from the document"
+    },
+    {
+      "name": "IME composition and final composition text retain the actual editable control",
+      "pass": false,
+      "error": "Search input was detached from the document"
+    },
+    {
+      "name": "Completing an inventory refresh preserves typing and does not restore focus to the old Refresh action",
+      "pass": false,
+      "error": "Search input was detached from the document"
+    },
+    {
+      "name": "Failed refresh preserves current search and focus chosen outside the inventory controls",
+      "pass": false,
+      "error": "Refresh stole the newer user focus choice"
+    },
+    {
+      "name": "Foreign input events cannot change the inventory query after navigation, and remount has one active listener",
+      "pass": false,
+      "error": "An unrelated page changed the saved inventory search\n+ actual - expected\n\n+ 'foreign'\n- 'Sample'\n"
+    },
+    {
+      "name": "An owner automatic-sample warning is shown after successful login without blocking the workspace",
+      "pass": false,
+      "error": "The input did not match the regular expression /Classroom inventory could not be prepared/. Input:\n\n''\n"
+    },
+    {
+      "name": "Successful automatic sample readiness does not add a login notification",
+      "pass": true
+    }
+  ]
+}

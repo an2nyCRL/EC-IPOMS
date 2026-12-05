@@ -1,0 +1,20 @@
+{
+  "release": "0.7.10",
+  "runtime_source_sha256": "73bd40ebf2fea7da22bd73622f713dca9616469df7217dee5260cb5e1d92204a",
+  "purpose": "Stable inventory search, automatic classroom inventory and teacher-facing Terminal workflow guides",
+  "new_password_length": {
+    "minimum": 6,
+    "maximum": 15
+  },
+  "existing_long_passwords_retained": true,
+  "focused_acceptance_checks_pass": true,
+  "deployed_by_this_review": false,
+  "samples_loaded_automatically": true,
+  "automatic_samples_scope": "development/demo with saved demo billing; usable owner required",
+  "existing_v079_samples_preserved": true,
+  "schema_migrations_added": false,
+  "sdd": "docs/academic/EC-IPOMS_SDD_v0.7.6_Revised.docx",
+  "sdd_reformatted": false,
+  "verification": "docs/qa/v0.7.10/verification.json",
+  "generated_at_utc": "2026-12-05T05:41:03.741166+00:00"
+}

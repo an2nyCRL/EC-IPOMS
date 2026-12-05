@@ -1,0 +1,56 @@
+{
+  "suite": "v0.7 table service, initial flavors, kitchen permissions and QR settings",
+  "passed": 12,
+  "failed": 0,
+  "scope": "Native PHP/PDO SQLite with synthetic menus, staff, payments and a one-pixel test image. No live QR or external payment is verified; MySQL concurrent transactions require separate validation.",
+  "checks": [
+    {
+      "name": "Regular order opens one visit and unpaid orders block table release",
+      "pass": true
+    },
+    {
+      "name": "Order replay and payment replay do not duplicate visits or kitchen tickets",
+      "pass": true
+    },
+    {
+      "name": "Regular kitchen must complete before release; actual operators are audited",
+      "pass": true
+    },
+    {
+      "name": "Cancelled unpaid order can release a regular table without deleting history",
+      "pass": true
+    },
+    {
+      "name": "Stale visit rejects a new order after the table has been reused",
+      "pass": true
+    },
+    {
+      "name": "Preselected first flavors transfer atomically when the order is paid",
+      "pass": true
+    },
+    {
+      "name": "Invalid first flavors roll back orders and unavailable flavors roll back payment",
+      "pass": true
+    },
+    {
+      "name": "Add-on orders share the same visit without resetting existing Unli timers",
+      "pass": true
+    },
+    {
+      "name": "Kitchen role can process service but cannot see financial values or collect payments",
+      "pass": true
+    },
+    {
+      "name": "Table release ends expired diners while retaining original start and deadline",
+      "pass": true
+    },
+    {
+      "name": "Repeated close does not duplicate release activity or change original records",
+      "pass": true
+    },
+    {
+      "name": "QR settings reject role forgery, invalid image type and stale updates",
+      "pass": true
+    }
+  ]
+}

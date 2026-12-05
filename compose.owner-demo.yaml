@@ -1,0 +1,88 @@
+# Standalone localhost teaching installation. Never merge with another Compose file.
+name: ${ECIPOMS_OWNER_DEMO_PROJECT:?Use setup-owner-demo.sh first}
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${ECIPOMS_OWNER_DEMO_ROOT_PASSWORD:?Missing demo configuration}
+      MYSQL_DATABASE: ec_ipoms_owner_demo
+      MYSQL_USER: ecipoms_owner_demo
+      MYSQL_PASSWORD: ${ECIPOMS_OWNER_DEMO_DB_PASSWORD:?Missing demo configuration}
+    volumes:
+      - owner_demo_mysql:/var/lib/mysql
+    networks: [owner_demo]
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 4s
+      retries: 36
+  app:
+    image: ${ECIPOMS_OWNER_DEMO_IMAGE:?Missing demo image}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${ECIPOMS_OWNER_DEMO_PORT:?Missing demo port}:8080"
+    volumes:
+      - type: bind
+        source: ${ECIPOMS_OWNER_DEMO_PROFILE:?Missing demo profile}/app.env
+        target: /run/ecipoms/app.env
+        read_only: true
+        bind:
+          create_host_path: false
+      - owner_demo_runtime:/app/storage
+    networks: [owner_demo]
+    healthcheck:
+      test: ["CMD", "php", "/app/bin/container-health.php"]
+      interval: 5s
+      timeout: 5s
+      retries: 36
+      start_period: 15s
+  worker:
+    image: ${ECIPOMS_OWNER_DEMO_IMAGE:?Missing demo image}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - type: bind
+        source: ${ECIPOMS_OWNER_DEMO_PROFILE:?Missing demo profile}/worker.env
+        target: /run/ecipoms/worker.env
+        read_only: true
+        bind:
+          create_host_path: false
+      - owner_demo_mail:/app/storage/mail
+    networks: [owner_demo]
+    command: ["sh", "-c", "while true; do php bin/console.php mail-worker --worker=/run/ecipoms/worker.env --limit=20; sleep 10; done"]
+  tools:
+    profiles: [setup]
+    image: ${ECIPOMS_OWNER_DEMO_IMAGE:?Missing demo image}
+    entrypoint: ["php"]
+    command: ["bin/console.php", "help"]
+    volumes:
+      - type: bind
+        source: ${ECIPOMS_OWNER_DEMO_PROFILE:?Missing demo profile}
+        target: /run/ecipoms/demo
+        bind:
+          create_host_path: false
+    networks: [owner_demo]
+networks:
+  owner_demo:
+    name: ${ECIPOMS_OWNER_DEMO_PROJECT:?Missing demo project}-network
+    labels:
+      org.ecipoms.owner-demo: ${ECIPOMS_OWNER_DEMO_PROJECT}
+volumes:
+  owner_demo_mysql:
+    name: ${ECIPOMS_OWNER_DEMO_PROJECT:?Missing demo project}-db
+    labels:
+      org.ecipoms.owner-demo: ${ECIPOMS_OWNER_DEMO_PROJECT}
+  owner_demo_runtime:
+    name: ${ECIPOMS_OWNER_DEMO_PROJECT:?Missing demo project}-runtime
+    labels:
+      org.ecipoms.owner-demo: ${ECIPOMS_OWNER_DEMO_PROJECT}
+  owner_demo_mail:
+    name: ${ECIPOMS_OWNER_DEMO_PROJECT:?Missing demo project}-mail
+    labels:
+      org.ecipoms.owner-demo: ${ECIPOMS_OWNER_DEMO_PROJECT}

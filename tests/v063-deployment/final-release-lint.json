@@ -1,0 +1,23 @@
+{
+  "suite": "Final updater release metadata syntax check",
+  "scope": "Native shell, PowerShell and PHP syntax parsers after release/display update to 0.6.3.",
+  "passed": 3,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "upgrade-system.sh",
+      "pass": true,
+      "sha256": "0c174eaee8af1b77dba10113472f96bcb50f5c88b1f0d2191761842158852eef"
+    },
+    {
+      "name": "upgrade-system.ps1",
+      "pass": true,
+      "sha256": "703e7c58129e12f20cbb7a6324ac2aebbbb75d708ae21e9b05cad09a5a40b804"
+    },
+    {
+      "name": "deploy/upgrade/host-files.php",
+      "pass": true,
+      "sha256": "9902f76ed95a209b01e50518ceb01ba2d9afa33a858a11f01f7da2e06dbcc77c"
+    }
+  ]
+}

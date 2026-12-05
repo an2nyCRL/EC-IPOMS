@@ -1,0 +1,57 @@
+{
+  "release": "0.7.0",
+  "date_manila": "2026-11-25",
+  "runtime": {
+    "php": "8.4.27",
+    "database": "PDO SQLite disposable fixtures",
+    "node": "v24.22.3",
+    "jsdom": "31.0.1"
+  },
+  "new_service_and_upgrade_checks": 103,
+  "compatible_existing_regressions": 82,
+  "service_total": 185,
+  "service_failures": 0,
+  "frontend_dom": {
+    "passed": 19,
+    "failed": 0,
+    "http": "mocked; fresh PHP fixture responses"
+  },
+  "csv_export": {
+    "passed": 2,
+    "failed": 0
+  },
+  "source": {
+    "passed": 9,
+    "failed": 0,
+    "php_files": 146,
+    "javascript": "all public modules"
+  },
+  "historical_migrations_unchanged": 9,
+  "shell_syntax_files": 11,
+  "legacy_inventory_v062": {
+    "passed": 16,
+    "total": 24,
+    "current_gate": false,
+    "notes": "Five undated-usage expectations, one intentionally invalid migration history, one old demo count, one retired preauth login expectation."
+  },
+  "browser_rendering": {
+    "status": "blocked",
+    "reason": "Chromium process-singleton socket creation denied: Operation not permitted. No browser rendering pass claimed."
+  },
+  "not_executed": [
+    "Real Docker/MySQL startup or concurrent MySQL execution",
+    "Target-host upgrade and backup restoration",
+    "Native Windows/macOS or physical cashier/kitchen device checks",
+    "Live SMTP inbox delivery",
+    "Actual owner GCash QR scanning or payment-provider confirmation"
+  ],
+  "evidence": {
+    "services": "docs/qa/v0.7.0/service-results.json",
+    "frontend": "tests/frontend-contracts-v070-results.json",
+    "syntax": "tests/source-v070-results.json",
+    "upgrade": "tests/upgrade-v070-results.json",
+    "reports": "tests/reports-v064-results.json",
+    "packaging": "docs/qa/v0.7.0/packaging-checks.json"
+  },
+  "runtime_source_sha256": "729f5f41074d3dcd486b41f4711dac03fcb4d4c1e53d617c341de6e952bfe695"
+}

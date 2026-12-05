@@ -1,0 +1,39 @@
+{
+  "scope": "Actual shipped frontend executed in jsdom with synthetic state and PHPservicefixtures. Nativebrowser launch was blocked byruntime socketpolicy; no browser/device/authentication/network evidence claimed.",
+  "passed": 8,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "sign-in has no repeated demo/teacher marker and retains account actions",
+      "pass": true
+    },
+    {
+      "name": "simulated owner shell has contextual security action, no persistent warning, legacylabelonlydisplayedcleanly",
+      "pass": true
+    },
+    {
+      "name": "owner context exposes accurate hardware state in accessible dialog",
+      "pass": true
+    },
+    {
+      "name": "account view retains actual simulated security status",
+      "pass": true
+    },
+    {
+      "name": "unverified settings keep placeholders in closed details and disallow verified mode forsimulatedowner",
+      "pass": true
+    },
+    {
+      "name": "catalog retains explicit contextual assumptions with ordinarysetupbutton",
+      "pass": true
+    },
+    {
+      "name": "phonepitcher grid keepsvariantswithoutperitemdisclaimer",
+      "pass": true
+    },
+    {
+      "name": "context paths produce no uncaught DOM error",
+      "pass": true
+    }
+  ]
+}

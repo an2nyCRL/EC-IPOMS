@@ -1,0 +1,20 @@
+PASS One diner selects two three-piece flavors and payment queues them once
+PASS Four plus two pieces is rejected atomically when saving a new order
+PASS A single diner cannot receive both first-serving portions in one flavor
+PASS Incomplete first serving is rejected even when its individual portion is valid
+PASS Group totals allow a shared flavor across diners without double portions per diner
+PASS A group cannot assign more portions of one flavor than it has paid diners
+PASS Repeated flavor entries and malformed piece values cannot bypass the portion rule
+PASS Unavailable flavors remain rejected before sale or first-serving revision
+PASS Kitchen edits enforce three-piece portions and preserve the original batch on failure
+PASS Order and batch writes retain their existing role boundaries
+PASS An old unpaid four-plus-two plan requires review before payment without partial records
+PASS Historical paid first servings retain their pieces and can finish without rewriting history
+PASS Large paid groups have the same portion limits in order and kitchen editing
+PASS A single three-piece wing refill is allowed and replay creates no second request
+PASS Two selected refill flavors automatically correspond to six pieces for one diner
+PASS New refills reject non-portions, duplicate flavor portions and a third flavor for one diner
+PASS Refill limits use only the selected diners rather than the whole group
+PASS Expired or held diners cannot use valid portions to bypass service eligibility
+PASS Accepted historical four-piece refills retain exact replay and finish normally
+{"passed":19,"failed":0}

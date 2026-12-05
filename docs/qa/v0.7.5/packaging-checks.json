@@ -1,0 +1,28 @@
+{
+  "release": "0.7.5",
+  "generated_at_utc": "2026-12-04T02:04:27.100861+00:00",
+  "checks_pass": true,
+  "runtime_source_sha256": "a3d8151dc89cad7829e9be6f5b0cda84afadef0c45862b6b9d4438c90d8ccb95",
+  "runtime_file_count": 201,
+  "current_evidence_source_hashes_match": true,
+  "private_runtime_files_excluded": true,
+  "required_deliverables_present": [
+    "README.md",
+    "START_HERE.md",
+    "SETUP_DOCKER_TAILSCALE.md",
+    "UPDATING_v0.7.5.md",
+    "docs/SMS_AND_OWNER_SETUP_v0.7.5.md",
+    "docs/RELEASE_v0.7.5.md",
+    "docs/VERIFICATION_v0.7.5.md",
+    "docs/OWNER_ACCOUNTS_v0.7.3.md",
+    "docs/OWNER_DEMO_v0.7.3.md",
+    "database/014_sms_verification.php",
+    "database/014_sms_verification.mysql.sql",
+    "config/payment-qr/eclissi-receive-money.webp",
+    "setup-sms.sh",
+    "setup-sms.ps1"
+  ],
+  "relative_current_guide_links_valid": true,
+  "supplied_qr_unchanged": true,
+  "scope": "Exact source, current evidence, guide links and private-file exclusions checked before packaging. Archive CRC, manifest hashes and source bytes are checked after writing."
+}

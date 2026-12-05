@@ -1,0 +1,159 @@
+{
+  "release": "0.7.6",
+  "generated_at": "2026-12-04T10:05:04.726887+00:00",
+  "scope": "Actual JavaScript modules in jsdom with synthetic PHP-generated data and mocked HTTP. Not rendered browser or live services. Inventory/report v072 includes one PHP filter check also counted in the service report.",
+  "checks_reported": 151,
+  "frontend_checks_excluding_duplicate_php": 150,
+  "failed": 0,
+  "suites_pass": true,
+  "suites": [
+    {
+      "suite": "frontend-contracts-v070",
+      "command": [
+        "node",
+        "--experimental-vm-modules",
+        "tests/ui/frontend-contracts-v070.cjs"
+      ],
+      "exit_code": 0,
+      "passed": 19,
+      "failed": 0,
+      "expected": 19,
+      "fresh_result": true,
+      "evidence": "tests/frontend-contracts-v070-results.json",
+      "log": "docs/qa/v0.7.6/frontend-contracts-v070.log",
+      "pass": true
+    },
+    {
+      "suite": "auth-ux-v071",
+      "command": [
+        "node",
+        "--experimental-vm-modules",
+        "tests/ui/auth-ux-v071.cjs"
+      ],
+      "exit_code": 0,
+      "passed": 16,
+      "failed": 0,
+      "expected": 16,
+      "fresh_result": true,
+      "evidence": "tests/auth-ux-v071-results.json",
+      "log": "docs/qa/v0.7.6/auth-ux-v071.log",
+      "pass": true
+    },
+    {
+      "suite": "inventory-reports-v071",
+      "command": [
+        "node",
+        "--experimental-vm-modules",
+        "tests/ui/inventory-reports-v071.cjs"
+      ],
+      "exit_code": 0,
+      "passed": 13,
+      "failed": 0,
+      "expected": 13,
+      "fresh_result": true,
+      "evidence": "tests/inventory-reports-v071-results.json",
+      "log": "docs/qa/v0.7.6/inventory-reports-v071.log",
+      "pass": true
+    },
+    {
+      "suite": "workspace-ux-v071",
+      "command": [
+        "node",
+        "--experimental-vm-modules",
+        "tests/ui/workspace-ux-v071.cjs"
+      ],
+      "exit_code": 0,
+      "passed": 26,
+      "failed": 0,
+      "expected": 26,
+      "fresh_result": true,
+      "evidence": "tests/workspace-ux-v071-results.json",
+      "log": "docs/qa/v0.7.6/workspace-ux-v071.log",
+      "pass": true
+    },
+    {
+      "suite": "auth-ux-v072",
+      "command": [
+        "node",
+        "--experimental-vm-modules",
+        "tests/ui/auth-ux-v072.cjs"
+      ],
+      "exit_code": 0,
+      "passed": 13,
+      "failed": 0,
+      "expected": 13,
+      "fresh_result": true,
+      "evidence": "tests/auth-ux-v072-results.json",
+      "log": "docs/qa/v0.7.6/auth-ux-v072.log",
+      "pass": true
+    },
+    {
+      "suite": "inventory-reports-v072",
+      "command": [
+        "node",
+        "--experimental-vm-modules",
+        "tests/ui/inventory-reports-v072.cjs"
+      ],
+      "exit_code": 0,
+      "passed": 13,
+      "failed": 0,
+      "expected": 13,
+      "fresh_result": true,
+      "evidence": "tests/inventory-reports-v072-results.json",
+      "log": "docs/qa/v0.7.6/inventory-reports-v072.log",
+      "pass": true
+    },
+    {
+      "suite": "workspace-ux-v072",
+      "command": [
+        "node",
+        "--experimental-vm-modules",
+        "tests/ui/workspace-ux-v072.cjs"
+      ],
+      "exit_code": 0,
+      "passed": 27,
+      "failed": 0,
+      "expected": 27,
+      "fresh_result": true,
+      "evidence": "tests/workspace-ux-v072-results.json",
+      "log": "docs/qa/v0.7.6/workspace-ux-v072.log",
+      "pass": true
+    },
+    {
+      "suite": "auth-ux-v073",
+      "command": [
+        "node",
+        "--experimental-vm-modules",
+        "tests/ui/auth-ux-v073.cjs"
+      ],
+      "exit_code": 0,
+      "passed": 24,
+      "failed": 0,
+      "expected": 24,
+      "fresh_result": true,
+      "evidence": "tests/auth-ux-v073-results.json",
+      "log": "docs/qa/v0.7.6/auth-ux-v073.log",
+      "pass": true
+    }
+  ],
+  "sources": {
+    "public/assets/app.css": "078730d17550bebcbbee4275d4b0e5477c81f5b90edcba33225bee271bd843a0",
+    "public/assets/app.js": "5efe14b02f09cbb987c14ba448bc7ace84201d0c71e1831e5beb3764d88fb7ed",
+    "public/assets/auth-v064.css": "99671d144d51a3d355045e398c71c9b18cd36a54a23d8460f7789a291f400afa",
+    "public/assets/auth-v064.js": "a5d11c912f1ec391d86ce52f2a36cb62af9f67f2f744129709827ee7f95bede8",
+    "public/assets/control.css": "5cb6838741bc096fc13f662a2068cff4058a0c7eee0f4eca80904d85ffea8b1b",
+    "public/assets/control.js": "5cb6838741bc096fc13f662a2068cff4058a0c7eee0f4eca80904d85ffea8b1b",
+    "public/assets/flavor-picker-v072.js": "d823924e98628ea0714dc1aca2c6345d4605a7561f8fd54595229051d38f481a",
+    "public/assets/inventory-v064.css": "0f36bd15b9ecd7f5d4cfe4b0de3d8c1f92c4f2a70fdd5f240873add4f2fca41a",
+    "public/assets/inventory-v064.js": "41f8f808ad2bd8604563b577a12a4c2e3a35518d19d98780455bccf197eabfa2",
+    "public/assets/payment-qr-v064.css": "e95154ab5b5a36588af9357020895b514bd44190d615f36e38d2a0b118cc4ce3",
+    "public/assets/payment-qr-v064.js": "260752fc577d37d752390a0a65a807f4ab7b285dc3e583f9c24c7d7ebbb9f58a",
+    "public/assets/pos-icon.svg": "4073c6ad35047211aab275c8dd7dee02d63b4a6d1254541371b5f6ef3d74bc7f",
+    "public/assets/reports-v064.css": "0fb03101fb17645b410c5db4a1ff6fbaae76c705ce6567e428033096d1c17d3d",
+    "public/assets/reports-v064.js": "29640f93e10f4c1730977cb628beba93b1b7a4522446995c4506b60552ca43da",
+    "public/assets/service-v064.css": "b8bee1ef725c33f40e80a8b11e62fae370189b8f0a3e60825ff2b1c2e9b94d48",
+    "public/assets/service-v064.js": "3e6508c870557682291a68b7529a9466f39987fa84025b9b6210030d962d7f39"
+  },
+  "source_hashes_unchanged": true,
+  "source_changed_during_run": []
+}

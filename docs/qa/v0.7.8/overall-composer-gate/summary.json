@@ -1,0 +1,330 @@
+{
+  "suite": "Complete current composer scripts.test commands, v0.7.8",
+  "started_utc": "2026-12-05T02:18:37.166948+00:00",
+  "completed_utc": "2026-12-05T02:19:23.787633+00:00",
+  "composer_sha256": "7e6157b105a9f2b05c1187fa2a139ece2e915763cd7a07e3a2b8ba732dede725",
+  "composer_commands": [
+    "@php tests/staff-access-v064.php",
+    "@php tests/installer-access-v064.php",
+    "@php tests/inventory-v064.php",
+    "@php tests/reports-v064.php",
+    "@php tests/table-service-v070.php",
+    "@php tests/roles-v070.php",
+    "@php tests/inventory-v060.php",
+    "@php tests/remote-config.php",
+    "@php tests/payment-qr-v071.php",
+    "@php tests/unli-portions-v072.php",
+    "@php tests/discount-review-access-v072.php",
+    "@php tests/closing-preview-v072.php",
+    "@php tests/ui/inventory-review-filter-v072.php",
+    "@php tests/owner-access-v073.php",
+    "@php tests/owner-report-v073.php",
+    "@php tests/owner-demo-profile-v073.php",
+    "@php tests/SmsRetirementTest.php"
+  ],
+  "suites_passed": 17,
+  "suites_failed": 0,
+  "tests_passed": 291,
+  "tests_failed": 0,
+  "scope": "Every command in the current Composer test list was replayed through the supplied PHP8.4 wrapper. These are isolated automated service tests; no live account, external email, browser session, production database or GitHub access. Tests that write historical JSON reports have their fresh artifacts copied here and original bytes restored.",
+  "application_sha256": {
+    "app/Application.php": "3cb455cbdf934c77c75ed762969cd1f3dd019418709b5ee6e8411a2f1af69be7",
+    "app/Core/Audit.php": "90946580784c05ddbcd802a64a99fc0768ca17d95638146f3031ee8e5ff2502f",
+    "app/Core/Clock.php": "2d1654aab950d261dd3822259376d296d57afec3d7ef08ee1b09eebbb0116a14",
+    "app/Core/Config.php": "7707c35172a013a47eefc04471bb3056e68b00107dd71ca08435d14658c9100c",
+    "app/Core/Crypto.php": "db368ba0fc661c2e5f78acc0d1e04a5473c2006e8c4bd387b7031277ec8a37cf",
+    "app/Core/Database.php": "0a3cd699dd03fde9015b6a729afac2b671eaf461cee8f39b9b6c96b66319aa99",
+    "app/Core/Decimal.php": "5d4883fa66d7570420f17788d657fef94cd8171c5448461e1eab2c74d8fb055d",
+    "app/Core/Driver.php": "b6fac6f9b111ba6fdad8f60a2b4171bb0349c2468a799f959ca6d4760a73c42a",
+    "app/Core/Input.php": "f2ff224ca945783a7354b52486740fc02b13612b63cdd18262619808409a6b80",
+    "app/Core/Migrator.php": "ac8f21a054894f9592b1779c4482b21b3eb7090cd7672c824e45895799128e8d",
+    "app/Core/Page.php": "46b32545d471c636eae884fba0a792c99ea2e797a220c57f1b1d5f0e00cd7176",
+    "app/Core/PdoDriver.php": "3a99340ea140240c015c0abea9210d428fd71f4b807337b47b6e95382a242519",
+    "app/Core/Problem.php": "9b760213dfaf4cf444a82337c14051ab3c7f64cab43dd741be4588d7afac9ecb",
+    "app/Http/Kernel.php": "cb71761ea17f17bf852dfb2c9ba093c5010624aac28c3eb4992669914e794d4b",
+    "app/Modules/Billing.php": "a209666104353ad54ab17fa5595d61273672e54e4d1ed9c3170fdd3ae7532b5f",
+    "app/Modules/BillingSettings.php": "0025560d466bbd06de8c28280512f1197161417990000b5d7901eb23b5394aad",
+    "app/Modules/Catalog.php": "334501098be3d65753401b43f86b0b6281872687dca6d83e2f27fb1b5b4650bb",
+    "app/Modules/CatalogImport.php": "504f00b7e9b5db8189cd94f89ab4780f88e9d122457db737611937f969f1b558",
+    "app/Modules/DefenseSetup.php": "b6bc424df8319c197136b3a4392199060afd64b2eadf90ca8e39b364ebc9728e",
+    "app/Modules/DiningGroups.php": "97660928d1dc122a96dbac19f85cfa091a98c493cbb670cb8ae1a61a07279c03",
+    "app/Modules/DiscountVerification.php": "d2f7e01a24fcf7bff76c5da65b9b38496297aef714fbdaf4d415d618c1c942f5",
+    "app/Modules/Finance.php": "6e4828b9944cac5528488f392ee79a94e9c7057dd503c7005040ee2ffa9ad0df",
+    "app/Modules/Inventory.php": "731739cbde6acd68404442b539a1b362f716532572b6c1f00590b993ef4694b3",
+    "app/Modules/InventoryLots.php": "12b0b897853fb2d51623c40d15f2778cd568b75473692b7ae8db96b4c50cdae6",
+    "app/Modules/InventoryPurchasing.php": "7834628938e176c64d30c6eeb267995a35db9bfce0389a24773521b25890e067",
+    "app/Modules/InvoiceDocument.php": "56e052b5dfb8176fedc62f29fa1c863d4fe01c0aeabdf7ec5e0390454867efd5",
+    "app/Modules/MenuOptions.php": "af2204ee419e64e74f9c8d7377a6fef0d0bc1aaeb872a86505e1cfe165f28107",
+    "app/Modules/MenuPresentation.php": "fba3be607372ad1ff3c70023e8570df64317efee97059b984e875a7f42108cac",
+    "app/Modules/OperationalReports.php": "7936832059b477a279c4159221c53017ed0ab93e09aac408fe004377f4646621",
+    "app/Modules/PaymentQr.php": "e5ebd48bc7101f4ea0679ac6c382a8d51fcc77cd998470f436b1ec74d353a2c9",
+    "app/Modules/Penalties.php": "8c8b9ccfeeebdb52f8659e46f6fe12b6d8c7d11fe402d7f375283761e2c245bb",
+    "app/Modules/Pos.php": "04789c3168e2ea7fd8cd8af958a8809161f71684adcded71dabaf1d24a18ce71",
+    "app/Modules/Reports.php": "961d0ed3c321c22e9f189ba008ca44ceb71616d85f7d25a5ba2ad2b1910d53d7",
+    "app/Modules/ServiceControl.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Modules/Sessions.php": "c96dc437a8007d8c1f7bfb03e0d55c25cf684e3d403089dcb9257f25bf825f48",
+    "app/Modules/StockReceiptImages.php": "028ef71982238b0b9f685e6b24761e88c4f0df06295ed23d2948c9a247b60653",
+    "app/Modules/TableService.php": "04fe51297f317786784b21214a62518309e7005b96ce7ae6bf29ebf83dd6f1f1",
+    "app/Modules/UnliPortions.php": "0173caf25e9e6696a9b61cc407940ea1c71b91961e054feaa9c6e8f14f0733b7",
+    "app/Security/AccountPassword.php": "ae88920fd44ec0587203adde7e0f495b1042753a49dd7f03fec60f96446e59d6",
+    "app/Security/BootstrapOwners.php": "514bf5582084ee3bca9dba466de2ebd6609e543b2bfd6f4a57d9ea2289c91fd0",
+    "app/Security/DemoOwner.php": "a973952238a85a7a89b1e4a935ca6f4ef345994e65478b02a9ee9eef5c3dc561",
+    "app/Security/FactorProvider.php": "47f01d41264255f4df2b3aa8af1d1d1907810241c9e0042ed761f61faea5ea36",
+    "app/Security/Factors.php": "0d18720250909edfc9829992e427d42fe5012f0d9db7205218dafe8bef71add5",
+    "app/Security/Gate.php": "e7d2a2cb901d5c0fa3c4d0f495f3dccc0367d0cc614ddeb8e766792058ec8198",
+    "app/Security/Governance.php": "ee7b4b67b85ff25fda921aa5dfaaa533be9fdee741fbd3cc37810af8c9fadfa4",
+    "app/Security/Identity.php": "03e48ed74bab505157bd1b9462cb90146067e58a4ba17c3c64d0b72c88e0b7e8",
+    "app/Security/LibraryFactors.php": "1c59b64176d1684e1d08a7a8a99c096d25c3ebfccfb63df5aa87cd2be3a43e91",
+    "app/Security/MailProofs.php": "17abb0da884e43e7a8e4b11eab233d20681964db63bc75f9f02dd476739113ee",
+    "app/Security/MailWorker.php": "a31f658cd83e2207c4b4aebae9bcebd43fb6b3a58b3ec276db7afa01da3ab0cc",
+    "app/Security/Onboarding.php": "9c1175d41f05e1cf14f5ef6bdf780e3d6c060d4251b1084a36e86a4962e4853f",
+    "app/Security/OwnerAccess.php": "e4f3aae7175968e78137aae83d4b11691e8306f764ffc9cc0b6dae6b9f910410",
+    "app/Security/RateLimiter.php": "c953afc410e0f2639498cc87786d27f3108d2ba9a78159eff7d62710f0279770",
+    "app/Security/Recovery.php": "8ec91f17300ef96d22f2e7831600339b773b21217503b795b0334b9b7a030071",
+    "app/Security/SemaphoreSmsProvider.php": "dca87ce21689dc914ab3594db8e20f7be360a43b71d3aa9d54e8e2ff8d9e713e",
+    "app/Security/SmsProvider.php": "8e08914a929b62413c8e155bcf313cf37ab166766776af4a6d3f5600610fd13a",
+    "app/Security/SmsSettings.php": "0d200523034b68eac640bb9779abfeffd3898a575c298f86c906797cd9276373",
+    "app/Security/SmsVerification.php": "b126bc09c5dffe915b573485ada8dfc95c543bf4bf24f04d1180b194a4588051",
+    "app/Security/TerminalAccess.php": "d03af377be7d46fcde32cead9b5c64cb6527837c3ec3296fbff39538a1e80978",
+    "app/Tools/AppContainerControl.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Tools/CafeCatalogUpgrade.php": "9a92dd645659d069e4fa1dd136b1d2405ad99078539d20a1ea9681d732c81cdc",
+    "app/Tools/ControlSetup.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Tools/DockerAppControl.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Tools/Installer.php": "b1576cb9fd2cdbb6f2fad71acdb35b7aa2630717d1f549afb4f47eb31b221a00",
+    "app/Tools/LanSetup.php": "f7276de361d38c30ec07d7fe0526a38ac076cb92c68f1aa6e33100a3019cc027",
+    "app/Tools/Maintenance.php": "7a9caf1aeae0045cdc55975cc327eaada2f631a16649f170e654f41cd4f4a7c3",
+    "app/Tools/ManualInventorySetup.php": "cec5a1673da5c8201300ddb78963d18a3bfc753a44f8079d70c28aa76cd08bb2",
+    "app/Tools/OperationalState.php": "3f8b3c4623c62c69fa394752d987dfce8870357b393cc8655522fbba58792122",
+    "app/Tools/RemoteSetup.php": "ccac656f08b67947f8ea1139c3be7e1af446ee7d0aeee260da4811644e0e205c",
+    "app/Tools/ServiceControlLock.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Tools/ServiceControlWorker.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4"
+  },
+  "checks": [
+    {
+      "command": "@php tests/staff-access-v064.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/staff-access-v064.php"
+      ],
+      "returncode": 0,
+      "passed": 32,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/01-staff-access-v064.log",
+      "result_artifacts": [],
+      "test_sha256": "4a22d26999a98b02cd44633973c8784fe5c31ad417dda915adab0b81b27b133d"
+    },
+    {
+      "command": "@php tests/installer-access-v064.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/installer-access-v064.php"
+      ],
+      "returncode": 0,
+      "passed": 9,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/02-installer-access-v064.log",
+      "result_artifacts": [],
+      "test_sha256": "1c0dda30978fd77995ff2b3ef24f5b6d545b2334c7363aa5b1214f70f730ebda"
+    },
+    {
+      "command": "@php tests/inventory-v064.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/inventory-v064.php"
+      ],
+      "returncode": 0,
+      "passed": 13,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/03-inventory-v064.log",
+      "result_artifacts": [],
+      "test_sha256": "801c616287014cb21c18ab5a83e57d415319fde69a19899ee9a3e9c16a73134e"
+    },
+    {
+      "command": "@php tests/reports-v064.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/reports-v064.php"
+      ],
+      "returncode": 0,
+      "passed": 15,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/04-reports-v064.log",
+      "result_artifacts": [],
+      "test_sha256": "e43a56702f3055eb3e2d3b0f95ca053077b02fd4d74bcdf10655f5c0a961e662"
+    },
+    {
+      "command": "@php tests/table-service-v070.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/table-service-v070.php"
+      ],
+      "returncode": 0,
+      "passed": 12,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/05-table-service-v070.log",
+      "result_artifacts": [],
+      "test_sha256": "fd11efbc186be3d1620bf3bb484b60a12da374ea04dc1a994e7936d49de272b0"
+    },
+    {
+      "command": "@php tests/roles-v070.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/roles-v070.php"
+      ],
+      "returncode": 0,
+      "passed": 15,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/06-roles-v070.log",
+      "result_artifacts": [],
+      "test_sha256": "ec51366cc8c8880d777499f1527c6bcda054e3466c739d70baa898eaf339e540"
+    },
+    {
+      "command": "@php tests/inventory-v060.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/inventory-v060.php"
+      ],
+      "returncode": 0,
+      "passed": 24,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/07-inventory-v060.log",
+      "result_artifacts": [],
+      "test_sha256": "8d63de2c3731b7f59ca05a96da5e030148c166541ba02e1a2adddc0e7ccd7209"
+    },
+    {
+      "command": "@php tests/remote-config.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/remote-config.php"
+      ],
+      "returncode": 0,
+      "passed": 58,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/08-remote-config.log",
+      "result_artifacts": [],
+      "test_sha256": "92396010ca08d31f69acd52cd82798dad8d5aa9b53e76f0ae3e1a5baef2ed97b"
+    },
+    {
+      "command": "@php tests/payment-qr-v071.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/payment-qr-v071.php"
+      ],
+      "returncode": 0,
+      "passed": 13,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/09-payment-qr-v071.log",
+      "result_artifacts": [],
+      "test_sha256": "0b6dbbb337e5a266e0e60b529f8d17a2af34b2b42fa361fa1df736e30d6f69cb"
+    },
+    {
+      "command": "@php tests/unli-portions-v072.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/unli-portions-v072.php"
+      ],
+      "returncode": 0,
+      "passed": 19,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/10-unli-portions-v072.log",
+      "result_artifacts": [],
+      "test_sha256": "eee4903e4c7ed71741c1e0c07d29ce7dfed2f0d2aa0777d0023cc87c9c20db3f"
+    },
+    {
+      "command": "@php tests/discount-review-access-v072.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/discount-review-access-v072.php"
+      ],
+      "returncode": 0,
+      "passed": 11,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/11-discount-review-access-v072.log",
+      "result_artifacts": [],
+      "test_sha256": "7103768b97b5425f092e8380da9f1c4b006e8f3293c2dee8b7d09c4cb6cb547f"
+    },
+    {
+      "command": "@php tests/closing-preview-v072.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/closing-preview-v072.php"
+      ],
+      "returncode": 0,
+      "passed": 6,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/12-closing-preview-v072.log",
+      "result_artifacts": [],
+      "test_sha256": "7fd62933d465e641a7a219da356106d4c8a3c810e77747b8cdb3cbf553202204"
+    },
+    {
+      "command": "@php tests/ui/inventory-review-filter-v072.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/ui/inventory-review-filter-v072.php"
+      ],
+      "returncode": 0,
+      "passed": 1,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/13-inventory-review-filter-v072.log",
+      "result_artifacts": [],
+      "test_sha256": "714d3625377f7795b041d24826f402c6b4a8019cda95304739ba1127ca6730c6"
+    },
+    {
+      "command": "@php tests/owner-access-v073.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/owner-access-v073.php"
+      ],
+      "returncode": 0,
+      "passed": 34,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/14-owner-access-v073.log",
+      "result_artifacts": [
+        "docs/qa/v0.7.8/overall-composer-gate/artifacts/tests/owner-access-v073-results.json"
+      ],
+      "test_sha256": "24ddcb0f3288d64c923a8a91352ca1cfd47ff969182f001de20e754ba9683f03"
+    },
+    {
+      "command": "@php tests/owner-report-v073.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/owner-report-v073.php"
+      ],
+      "returncode": 0,
+      "passed": 8,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/15-owner-report-v073.log",
+      "result_artifacts": [],
+      "test_sha256": "6235ee6db690716ecb4a8184097e4b694d991982985f32e96e754529beb28c7c"
+    },
+    {
+      "command": "@php tests/owner-demo-profile-v073.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/owner-demo-profile-v073.php"
+      ],
+      "returncode": 0,
+      "passed": 8,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/16-owner-demo-profile-v073.log",
+      "result_artifacts": [],
+      "test_sha256": "dfb890999c0f2133be1779598988c5589940a5b06a74356a346b14930a6d9b23"
+    },
+    {
+      "command": "@php tests/SmsRetirementTest.php",
+      "executed_argv": [
+        "/workspace/scratch/000208be0394/tmp/php",
+        "tests/SmsRetirementTest.php"
+      ],
+      "returncode": 0,
+      "passed": 13,
+      "failed": 0,
+      "log": "docs/qa/v0.7.8/overall-composer-gate/17-SmsRetirementTest.log",
+      "result_artifacts": [
+        "docs/qa/v0.7.8/overall-composer-gate/artifacts/tests/sms-retirement-service-v076-results.json"
+      ],
+      "test_sha256": "9f07dd6bb7b133cbb7cb2be9e691249ef3260538bba0dd607dc1da2f0d9444be"
+    }
+  ],
+  "phase": "Original17-script Composer list after password policy work, before account-field follow-up and v078-suite registration."
+}

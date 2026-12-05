@@ -1,0 +1,25 @@
+{
+  "suite": "Account-field parity follow-up, v0.7.8",
+  "php_followup_passed": 8,
+  "php_followup_failed": 0,
+  "latest_dom_passed": 85,
+  "latest_dom_failed": 0,
+  "dom_suites": {
+    "account-fields-v078": 8,
+    "password-policy-v078": 10,
+    "auth-ux-v071": 16,
+    "auth-ux-v072": 13,
+    "auth-ux-v073": 24,
+    "email-only-v077": 14
+  },
+  "source_sha256": {
+    "app/Security/AccountText.php": "dbe59473103f29d7e244e0f059281c2ee9e3b602f7de2801c257614301072214",
+    "app/Security/Onboarding.php": "60b6726247647cd8ec2b4cb6afb9c8fd5e6eeff7794de772e94d362b5a80b2b6",
+    "app/Security/OwnerAccess.php": "a2ce8e60049c68ae619f43cb961184c4f00c1c860f0db0be122da8ea1cd48461",
+    "public/assets/auth-v064.js": "5b7ab08f96f38068efc244b04d3ac379f9f4deb8f312d3d3741eba0ef2101e98",
+    "tests/account-fields-v078.php": "c270cdece3fa2869044b5bf4c6112b36ed42017b3cfea5de43f53b3c6a9a8169",
+    "tests/ui/account-fields-v078.cjs": "02ca5abcd4289ee106e0eaaa1db1010689f670d653f5ac9da89e72f7e54b14c9",
+    "tests/ui/password-policy-v078.cjs": "0784da3989bc3e8d871e30640d948ef60ddcb188f3ec01866750225a43b2b8cf"
+  },
+  "scope": "Confirmed account-only Unicode text and pasted-phone parity defects corrected. Actual PHP services with disposable native PDO SQLite plus actual account JavaScript module in jsdom. No live server/account, external email or native browser verification. Full original17-suite Composer gate passed291 checks before this follow-up; final integration gate is handled by root after suite registration."
+}

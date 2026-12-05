@@ -1,0 +1,71 @@
+# Standalone LAN stack; do not merge with compose.yaml or local port overrides.
+# COMPOSE_PROJECT_NAME must identify the existing development project when upgrading it.
+name: ${COMPOSE_PROJECT_NAME:-ec-ipoms-development}
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${ECIPOMS_MYSQL_ROOT_PASSWORD:-local_root_development_only}
+      MYSQL_DATABASE: ec_ipoms
+      MYSQL_USER: ${ECIPOMS_MYSQL_USER:-ec_ipoms_dev}
+      MYSQL_PASSWORD: ${ECIPOMS_MYSQL_PASSWORD:-local_development_only}
+    volumes:
+      - ec_ipoms_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+    networks: [backend]
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.lan
+    restart: unless-stopped
+    depends_on:
+      db: {condition: service_healthy}
+    volumes:
+      - ./storage/private/lan-app.env:/run/ecipoms/app.env:ro
+      - ec_ipoms_runtime:/app/storage
+    networks: [backend]
+  mail-worker:
+    environment:
+      ECIPOMS_MAIL_ORIGIN: "https://${ECIPOMS_LAN_HOST:?Prepare the private LAN profile first}:${ECIPOMS_HTTPS_PORT:-8443}"
+    build:
+      context: .
+      dockerfile: Dockerfile.lan
+    restart: unless-stopped
+    depends_on:
+      db: {condition: service_healthy}
+    volumes:
+      - ./storage/private/worker.env:/run/ecipoms/worker.env:ro
+      - ec_ipoms_mail_sink:/app/storage/mail
+    command: ["sh", "-c", "while true; do php bin/console.php mail-worker --worker=/run/ecipoms/worker.env --limit=20; sleep 60; done"]
+    networks: [backend]
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on: [app]
+    environment:
+      ECIPOMS_LAN_HOST: ${ECIPOMS_LAN_HOST:?Prepare the private LAN profile first}
+    ports:
+      - "${ECIPOMS_HTTPS_PORT:-8443}:8443"
+    volumes:
+      - ./deploy/lan/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ec_ipoms_caddy:/data
+      - ec_ipoms_caddy_config:/config
+    networks:
+      backend:
+        ipv4_address: 172.30.85.2
+networks:
+  backend:
+    ipam:
+      config:
+        - subnet: 172.30.85.0/24
+volumes:
+  ec_ipoms_mysql:
+  ec_ipoms_runtime:
+  ec_ipoms_mail_sink:
+  ec_ipoms_caddy:
+  ec_ipoms_caddy_config:

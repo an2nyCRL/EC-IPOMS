@@ -1,0 +1,15 @@
+{
+  "scope": "WeasyPrint static rendering of actual app.js DOM/CSS. Responsive media rules selected and modal isolated. Not native browser, focus, scroll, keyboard, network or physical-device testing.",
+  "views": [
+    {
+      "view": "cancel-unpaid-order",
+      "width": 800,
+      "pages": 1
+    },
+    {
+      "view": "cancel-unpaid-order",
+      "width": 390,
+      "pages": 1
+    }
+  ]
+}

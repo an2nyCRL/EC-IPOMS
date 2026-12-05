@@ -1,0 +1,121 @@
+{
+  "suite": "Remote Compose models",
+  "runtime": "Docker Compose version v5.8.0",
+  "scope": "Actual Compose parser checks; no daemon, account, image or internet deployment.",
+  "passed": 28,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "all modes retain the existing fresh project",
+      "pass": true
+    },
+    {
+      "name": "bootstrap and final tunnel service definitions are identical",
+      "pass": true
+    },
+    {
+      "name": "bootstrap and final networks match the existing fresh network",
+      "pass": true
+    },
+    {
+      "name": "remote conversion retains the existing database service",
+      "pass": true
+    },
+    {
+      "name": "remote conversion retains the original mail worker and profile",
+      "pass": true
+    },
+    {
+      "name": "remote conversion retains the database and runtime volume identities",
+      "pass": true
+    },
+    {
+      "name": "fresh and remote modes use only new clean-project volumes, never the previous failed project",
+      "pass": true
+    },
+    {
+      "name": "fresh and remote MySQL storage is the same new isolated volume",
+      "pass": true
+    },
+    {
+      "name": "tunnel state volume retains one identity across bootstrap and final",
+      "pass": true
+    },
+    {
+      "name": "tunnel uses the reviewed explicit multiarchitecture image digest",
+      "pass": true
+    },
+    {
+      "name": "tunnel uses userspace daemon without an automatic login or serving command",
+      "pass": true
+    },
+    {
+      "name": "tunnel needs no TUN device, extra capability or Docker socket",
+      "pass": true
+    },
+    {
+      "name": "tunnel health checks only socket readiness before authentication",
+      "pass": true
+    },
+    {
+      "name": "tunnel static address is separate from old proxy and automatic allocation",
+      "pass": true
+    },
+    {
+      "name": "bootstrap publishes no host ports",
+      "pass": true
+    },
+    {
+      "name": "basic publishes no host ports",
+      "pass": true
+    },
+    {
+      "name": "retired overlay publishes no host ports",
+      "pass": true
+    },
+    {
+      "name": "basic proxy shares tunnel namespace and no additional network",
+      "pass": true
+    },
+    {
+      "name": "basic proxy requires tunnel daemon readiness",
+      "pass": true
+    },
+    {
+      "name": "retired overlay proxy shares tunnel namespace and no additional network",
+      "pass": true
+    },
+    {
+      "name": "retired overlay proxy requires tunnel daemon readiness",
+      "pass": true
+    },
+    {
+      "name": "base app mounts derived remote profile read-only",
+      "pass": true
+    },
+    {
+      "name": "retired overlay leaves the normal remote stack unchanged",
+      "pass": true
+    },
+    {
+      "name": "app profile mount has no duplicate target after compatibility merge",
+      "pass": true
+    },
+    {
+      "name": "no control service exists in the remote stack",
+      "pass": true
+    },
+    {
+      "name": "no remote service receives Docker socket access",
+      "pass": true
+    },
+    {
+      "name": "no app retains a lifecycle target label",
+      "pass": true
+    },
+    {
+      "name": "compatibility overlay retains normal remote proxy routing",
+      "pass": true
+    }
+  ]
+}

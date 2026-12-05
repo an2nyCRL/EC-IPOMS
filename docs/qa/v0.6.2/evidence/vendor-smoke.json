@@ -1,0 +1,32 @@
+{
+    "generated_at": "2026-11-19T00:03:10+00:00",
+    "passed": 6,
+    "failed": 0,
+    "tests": [
+        {
+            "test": "OTPHP creation, URI, current code and replay gate",
+            "status": "PASS"
+        },
+        {
+            "test": "WebAuthn creation options and serialization",
+            "status": "PASS"
+        },
+        {
+            "test": "QR SVG rendering",
+            "status": "PASS"
+        },
+        {
+            "test": "PHPMailer construction (does not send)",
+            "status": "PASS"
+        },
+        {
+            "test": "Worker Gmail message construction with real PHPMailer (no connection or send)",
+            "status": "PASS"
+        },
+        {
+            "test": "AWS SDK client construction (does not contact storage)",
+            "status": "PASS"
+        }
+    ],
+    "note": "This checks installed API compatibility, NOT real hardware assertions, live SMTP, S3 retention or MySQL races."
+}

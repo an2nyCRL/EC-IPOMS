@@ -1,0 +1,82 @@
+{
+  "executed_at_utc": "2026-11-24T22:59:26.244554+00:00",
+  "runtime": "PHP 8.4.27 / native PDO SQLite",
+  "suites": [
+    {
+      "suite": "accounts",
+      "runner": "tests/staff-access-v064.php",
+      "exit_code": 0,
+      "passed": 32,
+      "failed": 0,
+      "log": "docs/qa/v0.7.0/accounts.log"
+    },
+    {
+      "suite": "installer-worker",
+      "runner": "tests/installer-access-v064.php",
+      "exit_code": 0,
+      "passed": 9,
+      "failed": 0,
+      "log": "docs/qa/v0.7.0/installer-worker.log"
+    },
+    {
+      "suite": "inventory",
+      "runner": "tests/inventory-v064.php",
+      "exit_code": 0,
+      "passed": 13,
+      "failed": 0,
+      "log": "docs/qa/v0.7.0/inventory.log"
+    },
+    {
+      "suite": "table-service",
+      "runner": "tests/table-service-v070.php",
+      "exit_code": 0,
+      "passed": 12,
+      "failed": 0,
+      "log": "docs/qa/v0.7.0/table-service.log"
+    },
+    {
+      "suite": "roles",
+      "runner": "tests/roles-v070.php",
+      "exit_code": 0,
+      "passed": 15,
+      "failed": 0,
+      "log": "docs/qa/v0.7.0/roles.log"
+    },
+    {
+      "suite": "upgrade",
+      "runner": "tests/upgrade-v070.php",
+      "exit_code": 0,
+      "passed": 7,
+      "failed": 0,
+      "log": "docs/qa/v0.7.0/upgrade.log"
+    },
+    {
+      "suite": "inventory-legacy-compatible",
+      "runner": "tests/inventory-v060.php",
+      "exit_code": 0,
+      "passed": 24,
+      "failed": 0,
+      "log": "docs/qa/v0.7.0/inventory-legacy-compatible.log"
+    },
+    {
+      "suite": "remote-preservation",
+      "runner": "tests/remote-config.php",
+      "exit_code": 0,
+      "passed": 58,
+      "failed": 0,
+      "log": "docs/qa/v0.7.0/remote-preservation.log"
+    },
+    {
+      "suite": "reports",
+      "runner": "tests/reports-v064.php",
+      "exit_code": 0,
+      "passed": 15,
+      "failed": 0,
+      "log": "docs/qa/v0.7.0/reports.log"
+    }
+  ],
+  "passed": 185,
+  "failed": 0,
+  "all_exit_zero": true,
+  "completed_at_utc": "2026-11-24T23:03:08.108649+00:00"
+}

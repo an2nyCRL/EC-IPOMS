@@ -1,0 +1,89 @@
+{
+  "release": "0.7.4",
+  "generated_at_utc": "2026-12-02T04:23:50.731728+00:00",
+  "runtime_source_sha256": "2e8b1031f36a51879930f4ede6227491e3b3a36419af039f5c0d8bec94bf3fd7",
+  "current_acceptance_suites_pass": true,
+  "scope": "Current presentation source/CSSOM/actual-module DOM checks and offline document inspection. No native browser, device, live database, deployment, SMTP, payment provider or physical printing claim.",
+  "frontend": {
+    "dom_passed": 150,
+    "runner_checks_reported": 151,
+    "failed": 0,
+    "suites": 8,
+    "evidence": "frontend-results.json"
+  },
+  "css": {
+    "passed": 16,
+    "failed": 0,
+    "rules": 1037,
+    "declarations": 3281,
+    "evidence": "../../../tests/ui/css-redesign-v074-results.json"
+  },
+  "controls": {
+    "screen_count": 104,
+    "unique_role_view_count": 103,
+    "button_instances": 2659,
+    "field_instances": 361,
+    "enumeration_instances": 117,
+    "executed_interaction_count": 129,
+    "error_count": 0,
+    "review_count": 0,
+    "failure_count": 0,
+    "limitations": [
+      {
+        "role": "owner",
+        "view": "sessions:refill-choice",
+        "reason": "Control is absent or disabled for the current fixture state."
+      },
+      {
+        "role": "owner",
+        "view": "sessions:diner-name",
+        "reason": "Control is absent or disabled for the current fixture state."
+      },
+      {
+        "role": "owner",
+        "area": "Approvals and payment-correction decisions",
+        "reason": "Fresh fixture has no decision-ready approval or adjustment records. Page controls were mounted; decision and settlement state branches remain source-reviewed, not executed here."
+      }
+    ]
+  },
+  "syntax": {
+    "passed": 9,
+    "failed": 0,
+    "php_files": 161,
+    "evidence": "source-results.json"
+  },
+  "asset_versions": {
+    "passed": 3,
+    "failed": 0,
+    "all_six_stylesheets_verified_in_css_suite": true
+  },
+  "receipt_html": {
+    "passed": 13,
+    "failed": 0,
+    "actual_pdf_rendered": false,
+    "evidence": "receipt-html-results.json"
+  },
+  "runtime_preservation": {
+    "runtime_files": 192,
+    "byte_identical": 179,
+    "permitted_presentation_changes": 13,
+    "evidence": "presentation-delta.json"
+  },
+  "offline_previews": {
+    "snapshots": 12,
+    "renders": 24,
+    "renderer": "WeasyPrint 70.0",
+    "external_resource_attempts": 0,
+    "browser_equivalence": false,
+    "evidence": "static-visuals/manifest.json"
+  },
+  "supplied_qr_sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f",
+  "schema_migrations_added_since_v073": false,
+  "limitations": [
+    "Native browser geometry, focus/scroll/touch and device appearance remain unverified.",
+    "Offline document previews have recorded flex/grid, SVG, placeholder, dialog and print differences.",
+    "The actual Dompdf dependency was not installed here; only receipt HTML and unchanged PDF geometry are verified.",
+    "Production account, database, payment, SMTP and deployment operations were not executed."
+  ],
+  "historical_evidence": "../v0.7.3/verification.json"
+}

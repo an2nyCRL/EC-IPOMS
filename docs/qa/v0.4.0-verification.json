@@ -1,0 +1,272 @@
+{
+  "release": "EC-IPOMS v0.4.0 Small Café",
+  "generated_at": "2026-10-21T21:21:34.047472+00:00",
+  "source_zip": "EC-IPOMS_POS_v0.4.0_Small_Cafe.zip",
+  "matching_sdd": "EC-IPOMS_SDD_v0.4.0_Small_Cafe.docx",
+  "basis": {
+    "source_archive": "EC-IPOMS_POS_Simplified_v0.3.0(1).zip",
+    "source_archive_sha256": "17fd3501feb20bc2399137102b7c3a07ac2fc76ef81a843029e507fea409307c",
+    "sdd_template": "EC-IPOMS_SDD_v0.3.0_Simplified(1).docx",
+    "sdd_template_sha256": "83fe14587729ae3da7664383b6c289aab3e7a01a93157bff207fac0359c16b55",
+    "accessible_unfinished_v040": "Searched; no recoverable source artifact found. Revision continues from the supplied v0.3.0 project."
+  },
+  "runtime_source_sha256": "98decb74e1daf569ba9a1790421e180526d9d7aac1e85021d6f0eb149edb88b7",
+  "runtime_source_hash_definition": "SHA-256 of sorted SHA-256/path lines for shipped app, bin, config, database, deployment, public, views and runtime/dependency entry files; excludes tests and prose documentation.",
+  "profiles": [
+    "Business Owner",
+    "Lead Operator"
+  ],
+  "attendance_included": false,
+  "environment": {
+    "php": "8.4.27",
+    "database_service_tests": "PDO SQLite (isolated synthetic data)",
+    "database_integration": "MySQL 8.0.46-0ubuntu0.24.04.3 / InnoDB, isolated socket-only server",
+    "deployment_database_target": "MySQL 8.4 (exact target not run)",
+    "browser": "Google Chrome 156.0.8078.47 via Playwright, actual local PHP HTTP kernel",
+    "factor_provider": "Explicit test provider for service/browser/MySQL fixtures; production factory uses LibraryFactors",
+    "mail_transport_tested": "Private development .eml file sink; Gmail SMTP settings and real PHPMailer preSend only; no network SMTP"
+  },
+  "tests": [
+    {
+      "suite": "Domain",
+      "result_file": "tests/last-results.json",
+      "passed": 45,
+      "failed": 0,
+      "sha256": "9abbcd4e5bc80d3711fc1bf29b4cd8f294fde09723a8a8a1848c6546f463ec92",
+      "scope": "Actual PHP services and SQL; isolated PDO SQLite and test factor provider"
+    },
+    {
+      "suite": "Corrective regressions",
+      "result_file": "tests/corrective-results.json",
+      "passed": 21,
+      "failed": 0,
+      "sha256": "7ea0fe67e3493d2dcbbb1b709fe9a8255a4943bf48cf6bd2d71410fd5e9fe72f",
+      "scope": "Actual PHP service/history/idempotency/credential controls"
+    },
+    {
+      "suite": "Security and maintenance",
+      "result_file": "tests/security-results.json",
+      "passed": 14,
+      "failed": 0,
+      "sha256": "70c9a0da60406f65e928bffda8b6b8b74a2429e2a2b7cade6864033f9c872443",
+      "scope": "Actual PHP controls; synthetic encrypted backup input, not full restore"
+    },
+    {
+      "suite": "Terminal access",
+      "result_file": "tests/terminal-results.json",
+      "passed": 31,
+      "failed": 0,
+      "sha256": "c474a028d55736a65000877a2ec5a2c80572232e8e8d4774b0908402f2c7acf8",
+      "scope": "Actual PHP personal PIN and enrolled-device controls"
+    },
+    {
+      "suite": "Small-café revision",
+      "result_file": "tests/small-cafe-results.json",
+      "passed": 21,
+      "failed": 0,
+      "sha256": "d2cff8c406db4afc1d12476be7671ff48e13864817f7751cb43b607f6916e5d2",
+      "scope": "Two profiles, simplified staff onboarding, owner controls, operations and recovery"
+    },
+    {
+      "suite": "Upgrade preflight",
+      "result_file": "tests/upgrade-preflight-results.json",
+      "passed": 9,
+      "failed": 0,
+      "sha256": "1d403a3c781fcc107ab832b97b0ba7b2ad212eaf342b8c1c246e40245085031f",
+      "scope": "Mutation-denying driver, real migration/preflight code and CLI subprocesses on synthetic SQLite"
+    },
+    {
+      "suite": "Mail worker",
+      "result_file": "tests/mail-results.json",
+      "passed": 17,
+      "failed": 0,
+      "sha256": "0c40531210ed72bfcfcb36365a213a308888211c54d9115281f1d71ad97eccca",
+      "scope": "Encrypted queue and private local file sink; no actual SMTP"
+    },
+    {
+      "suite": "Installed vendor smoke",
+      "result_file": "tests/vendor-results.json",
+      "passed": 6,
+      "failed": 0,
+      "sha256": "e024fd51b2f63c4913c411407f2041295f8f4cc7364a9e9c5d6851c03956302b",
+      "scope": "Real libraries, PHPMailer Gmail construction/preSend without network; no hardware assertion"
+    },
+    {
+      "suite": "Native MySQL",
+      "result_file": "tests/mysql-results.json",
+      "passed": 18,
+      "failed": 0,
+      "sha256": "cfd762319334c7e26c2cb5203b194cd1da3cdb696698748ed95865b8428dbfce",
+      "scope": "Disposable MySQL8.0.46, original populated v0.3 baseline, exact app/worker grants, selected multi-process concurrency"
+    },
+    {
+      "suite": "Actual browser and HTTP",
+      "result_file": "tests/browser-results.json",
+      "passed": 21,
+      "failed": 0,
+      "sha256": "b3ffaadd42425c209e938d343d118878acbe3171dadf369885fe46060f223325",
+      "scope": "Chrome UI and real local PHP kernel; synthetic SQLite data and explicit test factor provider"
+    },
+    {
+      "suite": "Source syntax and structure",
+      "result_file": "tests/source-check-results.json",
+      "passed": 8,
+      "failed": 0,
+      "sha256": "c79d724eebde7c6d71c50408f4ccca5892631b3dcf3801ffccafdeb5799d3f1c",
+      "scope": "60 PHP files, JavaScript parsing, autoload/production-factory/public-root structure"
+    }
+  ],
+  "dependencies": {
+    "locked_packages": 47,
+    "composer_lock_sha256": "0666e31e9decafcc3e27f05eea6a0588c43fa1a48d42d4f7c7e367655cd3917b",
+    "strict_validate": "passed",
+    "check_platform_requirements": "passed",
+    "audit_advisories": 0,
+    "audit_abandoned": 0,
+    "audit_result": "tests/dependency-audit.json",
+    "vendor_directory_shipped": false
+  },
+  "preservation": {
+    "original_project_files_retained": 137,
+    "original_files_removed": 0,
+    "unchanged_original_migration_files": [
+      "database/schema.php",
+      "database/001_initial.mysql.sql",
+      "database/002_pos_access.php",
+      "database/002_pos_access.mysql.sql"
+    ],
+    "original_files_revised": [
+      ".env.example",
+      "MANIFEST.sha256",
+      "README.md",
+      "START_HERE.md",
+      "VERSION",
+      "app/Core/Migrator.php",
+      "app/Http/Kernel.php",
+      "app/Modules/Catalog.php",
+      "app/Modules/Finance.php",
+      "app/Modules/Inventory.php",
+      "app/Modules/Penalties.php",
+      "app/Modules/Pos.php",
+      "app/Modules/Reports.php",
+      "app/Security/Factors.php",
+      "app/Security/Gate.php",
+      "app/Security/Governance.php",
+      "app/Security/Identity.php",
+      "app/Security/MailWorker.php",
+      "app/Security/Recovery.php",
+      "app/Security/TerminalAccess.php",
+      "app/Tools/Installer.php",
+      "bin/console.php",
+      "composer.json",
+      "config/worker.example.env",
+      "deployment/privileges.example.sql",
+      "docs/API_ROUTES.md",
+      "docs/CORRECTIVE_RELEASE.md",
+      "docs/IMPLEMENTATION_STATUS.md",
+      "docs/OPERATIONS.md",
+      "docs/SECURITY.md",
+      "docs/SIMPLICITY_RELEASE.md",
+      "docs/TESTING.md",
+      "docs/TRACEABILITY.md",
+      "docs/qa/README.md",
+      "docs/screenshots/README.md",
+      "public/assets/app.css",
+      "public/assets/app.js",
+      "start-development.ps1",
+      "tests/Fixtures.php",
+      "tests/corrective-results.json",
+      "tests/corrective.php",
+      "tests/http/init.php",
+      "tests/http/router.php",
+      "tests/last-results.json",
+      "tests/run.php",
+      "tests/security-and-tools.php",
+      "tests/security-results.json",
+      "tests/source-check-results.json",
+      "tests/terminal-access.php",
+      "tests/terminal-results.json",
+      "tests/vendor-smoke.php",
+      "views/shell.php"
+    ],
+    "new_files_at_verification": [
+      "RELEASE.json",
+      "composer.lock",
+      "database/003_small_cafe.mysql.sql",
+      "database/003_small_cafe.php",
+      "deployment/ec-ipoms-mail.service",
+      "deployment/ec-ipoms-mail.timer",
+      "deployment/install-mail-worker.ps1",
+      "deployment/mail-worker.cron.example",
+      "deployment/remove-mail-worker.ps1",
+      "deployment/run-mail-worker.ps1",
+      "docs/MAIL_SETUP.md",
+      "docs/MYSQL_TESTING.md",
+      "docs/UPGRADE_0.4.0.md",
+      "docs/qa/v0.4.0-verification.json",
+      "tests/SqlitePdoDriver.php",
+      "tests/browser-results.json",
+      "tests/dependency-audit.json",
+      "tests/http/control.php",
+      "tests/http/small-cafe-browser.cjs",
+      "tests/mail-results.json",
+      "tests/mail-worker.php",
+      "tests/mysql-baseline-seed.php",
+      "tests/mysql-results.json",
+      "tests/mysql-upgrade.php",
+      "tests/small-cafe-results.json",
+      "tests/small-cafe.php",
+      "tests/upgrade-preflight-results.json",
+      "tests/upgrade-preflight.php",
+      "tests/vendor-results.json"
+    ],
+    "native_mysql_existing_application_tables_compared": 52,
+    "new_application_table": "inventory_counts",
+    "current_application_tables": 53,
+    "one_time_changes": [
+      "Revoke unrevoked authentication sessions; retain their rows",
+      "Cancel pending approval requests; retain their rows/evidence"
+    ],
+    "preserved": [
+      "Business database records and IDs",
+      "Legacy role rows and staff role IDs",
+      "Password/PIN verifiers and owner authenticators",
+      "Terminal enrollment",
+      "Invoice snapshots and audit history",
+      "Encrypted data and original private-key/epoch continuity"
+    ],
+    "production_database_accessed": false
+  },
+  "ui_review": {
+    "desktop_viewport": "1440 x 1000",
+    "phone_viewport": "390 x 844",
+    "actual_views_inspected": [
+      "Owner overview",
+      "Staff password/PIN invitation setup",
+      "Terminal PIN screen",
+      "Lead inventory and physical counts",
+      "POS",
+      "Reports and closing",
+      "Saved receipt"
+    ],
+    "document_width_overflow_in_tested_views": false,
+    "uncaught_javascript_errors": 0,
+    "fixes_verified": [
+      "Employee password sessions hide owner financial controls",
+      "Readable scrollable phone table cells",
+      "No PIN entry while server sign-out is pending",
+      "Personal operator changes and account-mode transitions preserve Lead authority"
+    ],
+    "screenshots": "Internal QA only; not shipped as new release screenshots"
+  },
+  "remaining_deployment_checks": [
+    "Actual MySQL8.4 host, runtime/DB/OS grants and representative sustained load",
+    "Real existing owner primary/spare hardware and final HTTPS origin/RP behavior",
+    "Business-controlled eligible Gmail/Workspace App Password and actual SMTP/inbox/bounce/quota behavior",
+    "Windows Task Scheduler or Linux service installation, restricted identity/ACLs, one-minute schedule and reboot",
+    "Full authenticated backup-to-clean-MySQL restore, later-revocation reconciliation and independent audit storage",
+    "Actual business/fiscal settings, noncash merchant procedures, printing and user acceptance",
+    "Docker build and actual web-server/network deployment"
+  ],
+  "historical_evidence": "Other docs/qa JSON/screenshots and older captured-response UI harness results were retained from the supplied project, not counted as current v0.4.0 passes."
+}

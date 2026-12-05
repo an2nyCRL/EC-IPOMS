@@ -1,0 +1,69 @@
+{
+    "before_expiry": {
+        "session": {
+            "id": 1,
+            "status": "active",
+            "start_time": "2026-10-20 01:00:00",
+            "deadline": "2026-10-20 03:00:00",
+            "end_time": null,
+            "released_at": null
+        },
+        "old_picker_ids": [
+            1
+        ],
+        "table_status": "occupied"
+    },
+    "at_7200_before_worker": {
+        "session": {
+            "id": 1,
+            "status": "active",
+            "start_time": "2026-10-20 01:00:00",
+            "deadline": "2026-10-20 03:00:00",
+            "end_time": null,
+            "released_at": null
+        },
+        "old_picker_ids": [
+            1
+        ],
+        "table_status": "occupied"
+    },
+    "expiry_worker": {
+        "sessions": 0,
+        "invitations": 0,
+        "receipt_grants": 0,
+        "dining_sessions": 1,
+        "mail": 0
+    },
+    "at_7200_after_worker": {
+        "session": {
+            "id": 1,
+            "status": "ended",
+            "start_time": "2026-10-20 01:00:00",
+            "deadline": "2026-10-20 03:00:00",
+            "end_time": "2026-10-20 03:00:00",
+            "released_at": null
+        },
+        "old_picker_ids": [
+            1
+        ],
+        "table_status": "occupied"
+    },
+    "after_7200": {
+        "session": {
+            "id": 1,
+            "status": "ended",
+            "start_time": "2026-10-20 01:00:00",
+            "deadline": "2026-10-20 03:00:00",
+            "end_time": "2026-10-20 03:00:00",
+            "released_at": null
+        },
+        "old_picker_ids": [
+            1
+        ],
+        "table_status": "occupied"
+    },
+    "old_assess_after_expiry": {
+        "id": 1,
+        "amount": 5000
+    }
+}

@@ -1,0 +1,69 @@
+{
+    "suite": "EC-IPOMS role and payload boundaries v0.7.0",
+    "driver": "SQLite fixtures",
+    "passed": 15,
+    "total": 15,
+    "checks": [
+        {
+            "name": "Stored roles and owner flag override forged client role information",
+            "pass": true
+        },
+        {
+            "name": "Cashier and Lead can read sales while kitchen and inventory roles cannot",
+            "pass": true
+        },
+        {
+            "name": "Cashier can read discount guidance without receiving receipt settings or adjustments",
+            "pass": true
+        },
+        {
+            "name": "Kitchen table and ticket reads retain service details and exclude prices",
+            "pass": true
+        },
+        {
+            "name": "Kitchen Unli reads include package eligibility without price or stored financial snapshot",
+            "pass": true
+        },
+        {
+            "name": "Kitchen can prepare tickets and Cashier can serve without changing preparation or money",
+            "pass": true
+        },
+        {
+            "name": "Cashier approval list never exposes other staff or security approval payloads",
+            "pass": true
+        },
+        {
+            "name": "Lead approval list is requester scoped and owner retains complete security history",
+            "pass": true
+        },
+        {
+            "name": "Cashier can request order corrections but cannot approve or close the business day",
+            "pass": true
+        },
+        {
+            "name": "A sole owner can approve and execute a fresh routine correction with an explicit audit flag",
+            "pass": true
+        },
+        {
+            "name": "Employee profiles are self scoped and staff contacts require owner access",
+            "pass": true
+        },
+        {
+            "name": "Dashboard and report choices separate sales, kitchen, and inventory scopes",
+            "pass": true
+        },
+        {
+            "name": "Inventory viewers read purchasing but cannot mutate stock or receive deliveries",
+            "pass": true
+        },
+        {
+            "name": "Role changes, suspension, and incomplete verification revoke previously valid readers",
+            "pass": true
+        },
+        {
+            "name": "Terminal allowlist admits operational tablet screens and excludes owner management",
+            "pass": true
+        }
+    ],
+    "scope": "Service entrypoints, response minimization, real synthetic sales and kitchen transitions; the separate HTTP suite covers sessions, CSRF and routing."
+}

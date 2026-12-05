@@ -1,0 +1,55 @@
+{
+    "generated_at": "2026-12-05T02:12:41+00:00",
+    "passed": 0,
+    "failed": 7,
+    "scope": "Real PHP services and disposable SQLite database, synthetic data only. No browser layout, live payment, email or supplier delivery assertion.",
+    "sha256": {
+        "app/Modules/OperationalReports.php": "018952f913f529f22c235b942c05daed342df7c1bd2d9b74a7b4e0686a34bc36",
+        "app/Modules/InventoryLots.php": "e7ab629e603c684dc4545e93b30f7eca89ce054849b67b1721174ae748d21656",
+        "tests/operations-v078.php": "5099221e9a49a03984e88c3035ccc98e45eefa547cd15417e4a8eff7ebf52380"
+    },
+    "checks": [
+        {
+            "name": "Actual purchase requests, review, order placement and delivery appear with each executor",
+            "pass": false,
+            "error": "Expected exactly one purchasing.draft_saved in the report, found 0",
+            "at": "operations-v078.php:15"
+        },
+        {
+            "name": "Current menu, flavor and inventory-category actions appear in staff activity",
+            "pass": false,
+            "error": "Expected exactly one category.saved in the report, found 0",
+            "at": "operations-v078.php:15"
+        },
+        {
+            "name": "Owner QR changes are reported without exposing the QR image or widening lead access",
+            "pass": false,
+            "error": "Expected exactly one payment_qr.updated in the report, found 0",
+            "at": "operations-v078.php:15"
+        },
+        {
+            "name": "Individual completion and timed expiry are present in the dining activity section",
+            "pass": false,
+            "error": "Expected exactly one diner.ended in the report, found 0",
+            "at": "operations-v078.php:15"
+        },
+        {
+            "name": "Seven-day expiry warning uses the Manila date at 2026-12-05 00:00:01",
+            "pass": false,
+            "error": "Expected today + day 7 = 3 pieces; got 1",
+            "at": "operations-v078.php:15"
+        },
+        {
+            "name": "Seven-day expiry warning uses the Manila date at 2026-12-05 07:59:59",
+            "pass": false,
+            "error": "Expected today + day 7 = 3 pieces; got 1",
+            "at": "operations-v078.php:15"
+        },
+        {
+            "name": "Seven-day expiry warning uses the Manila date at 2026-12-05 08:00:00",
+            "pass": false,
+            "error": "Next Manila date did not move both expiry boundaries correctly",
+            "at": "operations-v078.php:15"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+PASS Fresh key setup binds the worker to the same trusted origin without creating staff
+PASS Local owner selection changes only the allowlist setting and creates no account
+PASS Owner allowlist is repeat-safe and cannot silently change an existing selection
+PASS The fresh prepare-cafe CLI loads the supplied cafe before any owner is created
+PASS A fresh LAN profile retains keys, selected mailbox and historical RP configuration
+PASS New shared-address preparation supports a configured first owner without demo passwords
+PASS Existing owner accounts always close the local first-owner selection command
+PASS CLI mail worker sends an account link with only its restricted configuration
+PASS Fresh launcher definitions require owner selection and never seed demonstration accounts
+
+9 passed; 0 failed. Isolated local configuration and SQLite worker checks; no SMTP message or Docker service was started.

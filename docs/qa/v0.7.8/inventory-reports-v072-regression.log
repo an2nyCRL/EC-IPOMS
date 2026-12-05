@@ -1,0 +1,16 @@
+(node:11) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS Receive-stock item changes preserve each item draft and do not transfer quantities between units
+PASS Archived preferred supplier stays visible until deliberately replaced and stocking item cannot be archived
+PASS Rejected purchase editor keeps archived supplier and item instead of substituting another record
+PASS Zero-stock row offers receiving for that item; expired-only stock cannot default to preparation
+PASS Count history exposes saved notes and offers a fresh count when the observed stock version is stale
+PASS Expiry review filter includes no-expiry batches when the item now requires dates
+PASS Batch and stock warnings match current expiry policy and avoid listing unrelated unknown stock under Expired
+PASS Purchase approval confirmation shows its actual item quantities and cost, and lead self-approval is explained
+PASS Uncertain purchase edit checks stored contents and does not repeat a committed edit
+PASS Inventory next-page failure keeps old records labeled and retries that page instead of skipping it
+PASS Business-day retry requests the failed destination page instead of returning to the old page
+PASS Report shortcuts expose the selected range and staff-filter help explains inventory snapshots
+PASS Report enum labels are readable on screen while CSV preserves machine values and all sections
+{"passed":13,"failed":0}

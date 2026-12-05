@@ -1,0 +1,9 @@
+> Current v0.7.2: see [the feature guide](RELEASE_v0.7.2.md), [update instructions](../UPDATING_v0.7.2.md) and [verification](VERIFICATION_v0.7.2.md). The older material below is historical context, not the current account or installation workflow.
+
+# Implementation status — v0.5.2
+
+The current release extends the supplied project: named per-person Unli timers and refills, operator inventory metadata CRUD, explicitly marked defense samples, guided SC/PWD evidence with independent discrepancy review, downloadable digital receipts and host-LAN/tablet startup guidance. v0.5.2 adds the customer QR download page and optional independent tablet POS-service controls, with an additive007 migration, restricted runner, closed-business guards and actual app-health confirmation. Business Owner/Lead Operator profiles, personal employee PINs, stronger real-owner authentication, data history and the automatic Gmail-ready queue worker are retained. Attendance stays excluded.
+
+Current scope, executed verification and remaining deployment work are in [RELEASE_VERIFICATION.md](RELEASE_VERIFICATION.md). The exact evidence index is `docs/qa/v0.5.2-verification.json`. See README.md, DEFENSE_START.md, CATALOG_AND_INVENTORY.md TABLET_CONTROLS.md and BILLING_AND_DISCOUNTS.md for the implemented behavior. The earlier V040_IMPLEMENTATION_STATUS.md and v0.5.0 reports remain historical evidence.
+
+Government identity API integration, tax authority electronic submission, buyer-withholding settlement, offline sales, a POS webpage that powers on an off host, and physical receipt-printer integration are outside this release. The user selected digital receipt delivery. Fictional tax/menu/portion settings are for the permitted synthetic defense installation only; their visible DEMO labels do not imply owner or government confirmation.

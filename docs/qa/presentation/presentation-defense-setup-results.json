@@ -1,0 +1,83 @@
+{
+    "suite": "v0.5.1 defense catalog and sample inventory",
+    "executed_at": "2026-11-18T14:26:08+00:00",
+    "php": "8.4.27",
+    "total": 18,
+    "passed": 18,
+    "failed": 0,
+    "cases": [
+        {
+            "name": "Defense catalog refuses a non-development installation",
+            "status": "PASS"
+        },
+        {
+            "name": "Defense catalog refuses an unseeded populated installation",
+            "status": "PASS"
+        },
+        {
+            "name": "Lead Operator cannot load defense setup",
+            "status": "PASS"
+        },
+        {
+            "name": "Defense setup requires the reviewed original menu import",
+            "status": "PASS"
+        },
+        {
+            "name": "Preview makes no inventory, catalog or audit mutations",
+            "status": "PASS"
+        },
+        {
+            "name": "Unconfirmed fictional values require explicit acknowledgement",
+            "status": "PASS"
+        },
+        {
+            "name": "Catalog changes invalidate a stale defense preview",
+            "status": "PASS"
+        },
+        {
+            "name": "Reviewed samples add exactly three marked pitchers without replacing supplied items",
+            "status": "PASS"
+        },
+        {
+            "name": "Sample pitcher prices are 228,228,248 pesos and do not invent owner confirmation",
+            "status": "PASS"
+        },
+        {
+            "name": "Sample setup keeps preexisting wing stock unchanged and new stock at zero by default",
+            "status": "PASS"
+        },
+        {
+            "name": "Explicit sample receiving posts six traceable receipts and a balanced ledger",
+            "status": "PASS"
+        },
+        {
+            "name": "Retrying sample setup never duplicates receipts or replaces later edits",
+            "status": "PASS"
+        },
+        {
+            "name": "Sample sides carry visible measurement assumptions and precise unit quantities",
+            "status": "PASS"
+        },
+        {
+            "name": "Only the chosen fries flavor maps its own five-gram demo seasoning",
+            "status": "PASS"
+        },
+        {
+            "name": "Existing confirmed side recipe is not overwritten by defense assumptions",
+            "status": "PASS"
+        },
+        {
+            "name": "An ambiguous sample ingredient name blocks all writes rather than adopting existing stock",
+            "status": "PASS"
+        },
+        {
+            "name": "A confirmed temperature classification is retained",
+            "status": "PASS"
+        },
+        {
+            "name": "Audit chain remains valid after the complete marked sample import",
+            "status": "PASS"
+        }
+    ],
+    "scope": "Isolated SQLite service execution. Fictional fixtures only; no deployment, real stock or SMTP."
+}

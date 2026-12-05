@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2026-11-18T14:26:55.742482+00:00",
+  "composer_version": "2.11.2",
+  "installer_source": "https://getcomposer.org/installer",
+  "installer_sha384": "c8b085408188070d5f52bcfe4ecfbee5f727afa458b2573b8eaaf77b3419b0bf2768dc67c86944da1544f06fa544fd47",
+  "published_installer_signature_source": "https://composer.github.io/installer.sig",
+  "installer_sha384_matches_published_signature": true,
+  "composer_json_sha256": "d60e30cefa38d599509a5c6788bcc92afe708ae928ad43c98a4e7e1b59c1978a",
+  "composer_lock_sha256": "054f3a71cd762ec3656e35cc7ed1eb798292a321de6bdb08aae128c69c9e0f3f",
+  "locked_packages_installed": 52,
+  "updates": 0,
+  "removals": 0,
+  "install_options": [
+    "--no-dev",
+    "--no-interaction",
+    "--prefer-dist",
+    "--no-scripts",
+    "--no-plugins",
+    "--no-progress"
+  ],
+  "platform_requirements_ignored": false,
+  "actual_extensions": {
+    "php": "8.4.27",
+    "dom": true,
+    "simplexml": true,
+    "intl": true,
+    "mbstring": true,
+    "pdo_mysql": true,
+    "pdo_sqlite": true
+  },
+  "debian_package_sha256_checks": "receipt-php-packages.json metadata; all downloaded packages matched the official main/security Packages index",
+  "global_installation_performed": false,
+  "dependencies_shipped_in_source_zip": false,
+  "limits": "Actual Linux PHP and locked Dompdf rendering are verified; Docker image build, Windows/Mac execution, browser OS save behavior and tax registration are not established.",
+  "dependency_definition_files_unchanged": true,
+  "dependency_definition_files_checked": [
+    "composer.json",
+    "composer.lock"
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "suite": "Remote launcher orchestration",
+  "scope": "Run the shipped remote launchers against a disposable fake Docker executable.\n\nThis checks actual SH/PowerShell orchestration and refusal/failure behavior. The\nDocker, PHP helper, database, Tailscale authentication and Funnel operations are\ntest doubles. It does not establish a live deployment or public internet access.\nUse ECIPOMS_PWSH_BIN to add actual PowerShell execution (Linux runtime is enough\nfor script logic, but does not prove native Windows/Docker Desktop behavior).",
+  "runtimes": [
+    "POSIX sh",
+    "7.7.0"
+  ],
+  "powershell_execution": true,
+  "passed": 47,
+  "failed": 0,
+  "cases": [
+    {
+      "platform": "SH",
+      "name": "initial setup sequencing, one project, data preservation and safe repeat",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "no-controls installation remains without controls",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "refuses before mutation: missing-complete",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "refuses before mutation: bad-complete",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "refuses before mutation: no-db-volume",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "refuses before mutation: docker-down",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "refuses before mutation: linked-private",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "failure preserves installation: {'OPEN_DAY': '1'}",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "failure preserves installation: {'HELPER_FAIL': 'preflight'}",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "failure preserves installation: {'LOGIN_FAIL': '1'}",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "failure preserves installation: {'HELPER_FAIL': 'prepare'}",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "failure preserves installation: {'OTHER_ROUTE': '1'}",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "failure preserves installation: {'FAIL_CONTAINS': 'up -d --build'}",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "failure preserves installation: {'FAIL_CONTAINS': 'funnel --bg'}",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "successful enable command requires actual active-route status",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "daily startup retains saved hostname; status does not start or publish",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "daily startup refuses missing-tunnel-volume",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "daily startup refuses bad-profile",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "daily startup refuses changed-node",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "daily startup refuses unrelated-route",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "pause disables only the owned public route and retains data",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "pause requires confirmed inactive route status",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "invalid options refuse before Docker calls",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "initial setup sequencing, one project, data preservation and safe repeat",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "no-controls installation remains without controls",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "refuses before mutation: missing-complete",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "refuses before mutation: bad-complete",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "refuses before mutation: no-db-volume",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "refuses before mutation: docker-down",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "refuses before mutation: linked-private",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "failure preserves installation: {'OPEN_DAY': '1'}",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "failure preserves installation: {'HELPER_FAIL': 'preflight'}",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "failure preserves installation: {'LOGIN_FAIL': '1'}",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "failure preserves installation: {'HELPER_FAIL': 'prepare'}",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "failure preserves installation: {'OTHER_ROUTE': '1'}",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "failure preserves installation: {'FAIL_CONTAINS': 'up -d --build'}",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "failure preserves installation: {'FAIL_CONTAINS': 'funnel --bg'}",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "successful enable command requires actual active-route status",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "daily startup retains saved hostname; status does not start or publish",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "daily startup refuses missing-tunnel-volume",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "daily startup refuses bad-profile",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "daily startup refuses changed-node",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "daily startup refuses unrelated-route",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "pause disables only the owned public route and retains data",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "pause requires confirmed inactive route status",
+      "pass": true
+    },
+    {
+      "platform": "PowerShell",
+      "name": "invalid options refuse before Docker calls",
+      "pass": true
+    },
+    {
+      "platform": "SH",
+      "name": "LAN launcher cannot silently revert a prepared remote origin",
+      "pass": true
+    }
+  ]
+}

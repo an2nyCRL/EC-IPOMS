@@ -1,0 +1,62 @@
+{
+  "suite": "direct unpaid-order cancellation UI",
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "source_sha256": "f7e2f07e9328f38a29b241c6762b1d461752a28fa8f8878b5d75d0dac9a94bf3",
+  "scope": "Complete production app.js executed in jsdom with synthetic API replies. Actual DOM/forms/event dispatch/routes, stale and interrupted-response behavior; not real browser, server authorization, Docker, network or physical-device verification.",
+  "checks": [
+    {
+      "name": "Pending order shows a direct cancellation action; opening it records nothing",
+      "pass": true
+    },
+    {
+      "name": "Empty or whitespace reason and unchecked confirmation do not submit",
+      "pass": true
+    },
+    {
+      "name": "Owner, demo owner, Lead Operator and staff PIN scope submit the same direct version-bound contract",
+      "pass": true
+    },
+    {
+      "name": "Keep order closes without a cancellation or approval request",
+      "pass": true
+    },
+    {
+      "name": "Stale-version response is shown without automatic retry or false success",
+      "pass": true
+    },
+    {
+      "name": "Interrupted response stays uncertain; explicit retry reads saved state and avoids cancelling twice",
+      "pass": true
+    },
+    {
+      "name": "A second submit while the first is in flight sends only one cancellation",
+      "pass": true
+    },
+    {
+      "name": "Paid orders hide cancellation and a direct stale action opens the saved status without submitting",
+      "pass": true
+    },
+    {
+      "name": "Old cancellation proposal Review opens the new direct form without password or approval API",
+      "pass": true
+    },
+    {
+      "name": "Old cancellation proposal Execute also requires fresh direct confirmation and reason",
+      "pass": true
+    },
+    {
+      "name": "Historical cancellation requests for paid or cancelled orders open the saved order without an error or factor",
+      "pass": true
+    },
+    {
+      "name": "Historical cancellation rows offer one Open order action instead of duplicate Review and Execute",
+      "pass": true
+    },
+    {
+      "name": "Other owner approval actions still request their existing hardware proof",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "suite": "Fresh PowerShell orchestration and guards",
+  "runtime": "7.7.0",
+  "platform": "Linux",
+  "scope": "Execute native PowerShell scripts against disposable fake Docker fixtures.\n\nSet ECIPOMS_PWSH to a PowerShell executable. The executed runtime/platform is\nreported. This does not run Windows/NTFS when executed on Linux, build Docker\nimages, start MySQL, trust certificates, or send email.",
+  "passed": 38,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "complete setup ordering, UTF8 private SQL stdin, private marker and harmless repeat",
+      "pass": true
+    },
+    {
+      "name": "failed earlier fresh-demo project, subnet and 8444 port coexist without old-project mutation",
+      "pass": true
+    },
+    {
+      "name": "successful native Compose stderr does not abort setup or daily start",
+      "pass": true
+    },
+    {
+      "name": "no-controls option and custom port",
+      "pass": true
+    },
+    {
+      "name": "refuses Docker unavailable",
+      "pass": true
+    },
+    {
+      "name": "refuses Windows rather than Linux container engine",
+      "pass": true
+    },
+    {
+      "name": "refuses existing project",
+      "pass": true
+    },
+    {
+      "name": "refuses existing database volume",
+      "pass": true
+    },
+    {
+      "name": "refuses existing network",
+      "pass": true
+    },
+    {
+      "name": "refuses exact overlapping subnet",
+      "pass": true
+    },
+    {
+      "name": "refuses enclosing overlapping subnet",
+      "pass": true
+    },
+    {
+      "name": "refuses contained overlapping subnet",
+      "pass": true
+    },
+    {
+      "name": "refuses occupied published Docker port",
+      "pass": true
+    },
+    {
+      "name": "refuses real host TCP listener before mutation",
+      "pass": true
+    },
+    {
+      "name": "rejects invalid options []",
+      "pass": true
+    },
+    {
+      "name": "rejects invalid options ['-Address', '8.8.8.8']",
+      "pass": true
+    },
+    {
+      "name": "rejects invalid options ['-Address', '127.0.0.1']",
+      "pass": true
+    },
+    {
+      "name": "rejects invalid options ['-Address', 'https://192.168.1.50']",
+      "pass": true
+    },
+    {
+      "name": "rejects invalid options ['-Address', '192.168.01.2']",
+      "pass": true
+    },
+    {
+      "name": "rejects invalid options ['-Address', '192.168.1.500']",
+      "pass": true
+    },
+    {
+      "name": "rejects invalid options ['-Address', '192.168.1.5', '-Port', '08445']",
+      "pass": true
+    },
+    {
+      "name": "rejects invalid options ['-Address', '192.168.1.5', '-Port', '65536']",
+      "pass": true
+    },
+    {
+      "name": "rejects invalid options ['-Address', '192.168.1.5', '-Reset']",
+      "pass": true
+    },
+    {
+      "name": "preserves existing .env",
+      "pass": true
+    },
+    {
+      "name": "preserves existing storage/private/worker.env",
+      "pass": true
+    },
+    {
+      "name": "refuses linked private storage",
+      "pass": true
+    },
+    {
+      "name": "preserves interrupted setup after composer install",
+      "pass": true
+    },
+    {
+      "name": "preserves interrupted setup after bin/console.php migrate",
+      "pass": true
+    },
+    {
+      "name": "preserves interrupted setup after exec -T db",
+      "pass": true
+    },
+    {
+      "name": "preserves interrupted setup after bin/console.php doctor",
+      "pass": true
+    },
+    {
+      "name": "preserves interrupted setup after up -d --build",
+      "pass": true
+    },
+    {
+      "name": "bounded certificate retries preserve generated installation",
+      "pass": true
+    },
+    {
+      "name": "daily start uses saved host/port and status is read-only",
+      "pass": true
+    },
+    {
+      "name": "daily start refuses invalid volume",
+      "pass": true
+    },
+    {
+      "name": "daily start refuses invalid control",
+      "pass": true
+    },
+    {
+      "name": "daily start refuses invalid proxy",
+      "pass": true
+    },
+    {
+      "name": "daily start refuses invalid project",
+      "pass": true
+    },
+    {
+      "name": "daily start refuses invalid remote",
+      "pass": true
+    }
+  ],
+  "not_exercised": [
+    "Native Windows PowerShell5.1 runtime",
+    "Windows NTFS ACL branch",
+    "Docker daemon/images/containers",
+    "Actual MySQL SQL execution",
+    "Physical certificates/devices",
+    "SMTP"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "source_release": "0.7.6",
+  "purpose": "Read-only baseline of the same synthetic pending registration and expanded private contacts.",
+  "method": "Offline document rendering of actual static app DOM and embedded CSS. No browser, app connection, external fetch, live data or device test.",
+  "renderer": "WeasyPrint 70.0",
+  "source_sha256": {
+    "app.css": "078730d17550bebcbbee4275d4b0e5477c81f5b90edcba33225bee271bd843a0",
+    "auth-v064.css": "99671d144d51a3d355045e398c71c9b18cd36a54a23d8460f7789a291f400afa",
+    "inventory-v064.css": "0f36bd15b9ecd7f5d4cfe4b0de3d8c1f92c4f2a70fdd5f240873add4f2fca41a",
+    "reports-v064.css": "0fb03101fb17645b410c5db4a1ff6fbaae76c705ce6567e428033096d1c17d3d",
+    "payment-qr-v064.css": "e95154ab5b5a36588af9357020895b514bd44190d615f36e38d2a0b118cc4ce3",
+    "service-v064.css": "b8bee1ef725c33f40e80a8b11e62fae370189b8f0a3e60825ff2b1c2e9b94d48",
+    "app.js": "5efe14b02f09cbb987c14ba448bc7ace84201d0c71e1831e5beb3764d88fb7ed",
+    "auth-v064.js": "a5d11c912f1ec391d86ce52f2a36cb62af9f67f2f744129709827ee7f95bede8",
+    "inventory-v064.js": "41f8f808ad2bd8604563b577a12a4c2e3a35518d19d98780455bccf197eabfa2",
+    "reports-v064.js": "29640f93e10f4c1730977cb628beba93b1b7a4522446995c4506b60552ca43da",
+    "payment-qr-v064.js": "260752fc577d37d752390a0a65a807f4ab7b285dc3e583f9c24c7d7ebbb9f58a",
+    "service-v064.js": "3e6508c870557682291a68b7529a9466f39987fa84025b9b6210030d962d7f39",
+    "flavor-picker-v072.js": "d823924e98628ea0714dc1aca2c6345d4605a7561f8fd54595229051d38f481a"
+  },
+  "images": [
+    {
+      "file": "18-staff-private-contacts-1440.png",
+      "sha256": "dd275b4bb5330a616e69715fc0832e6b627cf09507ce36792f126831e8ad39a1"
+    },
+    {
+      "file": "18-staff-private-contacts-390.png",
+      "sha256": "dccde85965a6571ce895f6bef9b3747916013c5e798aa1a6c0ddca38bcb1488f"
+    }
+  ],
+  "limitations": [
+    "Screen width/height and pointer conditions are explicitly selected; print styles are excluded. Forced colors and reduced motion are not selected.",
+    "Viewport units resolve against 1440x900 or 390x844 inspection viewports. PDF sheets are taller to expose content for review.",
+    "Closed details bodies and closed dialogs are removed; the last actual open dialog is isolated from the app shell. Native top-layer placement and backdrop are not reproduced.",
+    "Nonvisual input[type=hidden] elements are removed to preserve browser HTML semantics; WeasyPrint can otherwise paint them as text inputs.",
+    "Sticky/fixed navigation, modal edges and mobile cart bar become normal document flow. This does not verify scrolling, focus, touch or fixed overlays.",
+    "Scrollable table containers are clipped in the PDF; horizontal scrolling is not available. A clipped wide mobile table alone is not evidence of a browser defect.",
+    "Native form appearance, font substitution, CSS Grid/Flexbox, CSS math functions, shadows and text wrapping may differ from browsers. Exact unsupported declaration warnings are retained per render.",
+    "Only the first PDF page is rasterized; the PDF retains all generated pages."
+  ]
+}

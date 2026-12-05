@@ -1,0 +1,94 @@
+# Shared internet demonstration. Reuses the existing fresh project and database.
+# No host ports are published. The authenticated Funnel is the remote entry point.
+name: ec-ipoms-fresh-063
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: local_root_development_only
+      MYSQL_DATABASE: ec_ipoms
+      MYSQL_USER: ec_ipoms_dev
+      MYSQL_PASSWORD: local_development_only
+    volumes:
+      - ec_ipoms_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+    networks: [backend]
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.lan
+    restart: unless-stopped
+    depends_on:
+      db: {condition: service_healthy}
+    volumes:
+      - ./storage/private/remote-app.env:/run/ecipoms/app.env:ro
+      - ec_ipoms_runtime:/app/storage
+    networks: [backend]
+    healthcheck:
+      test: ["CMD", "php", "/app/bin/container-health.php"]
+      interval: 5s
+      timeout: 4s
+      retries: 6
+      start_period: 15s
+  mail-worker:
+    environment:
+      ECIPOMS_MAIL_ORIGIN: "https://${ECIPOMS_REMOTE_HOST:?Run setup-remote first}"
+    build:
+      context: .
+      dockerfile: Dockerfile.lan
+    restart: unless-stopped
+    depends_on:
+      db: {condition: service_healthy}
+    volumes:
+      - ./storage/private/worker.env:/run/ecipoms/worker.env:ro
+      - ec_ipoms_mail_sink:/app/storage/mail
+    command: ["sh", "-c", "while true; do php bin/console.php mail-worker --worker=/run/ecipoms/worker.env --limit=20; sleep 60; done"]
+    networks: [backend]
+  remote-tunnel:
+    image: tailscale/tailscale:v1.104.7@sha256:72c1e19e0aedca96b8533bbb0b4368564410ff20b17e53b804eb6c1f04a31be4
+    restart: unless-stopped
+    entrypoint:
+      - /bin/sh
+      - -c
+      - mkdir -p /var/run/tailscale && exec /usr/local/bin/tailscaled --tun=userspace-networking --state=/var/lib/tailscale/tailscaled.state --socket=/var/run/tailscale/tailscaled.sock
+    volumes:
+      - ec_ipoms_remote_tailscale:/var/lib/tailscale
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD-SHELL", "test -S /var/run/tailscale/tailscaled.sock"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+    networks:
+      backend:
+        ipv4_address: 172.30.91.3
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    network_mode: service:remote-tunnel
+    depends_on:
+      remote-tunnel: {condition: service_healthy}
+      app: {condition: service_started}
+    environment:
+      ECIPOMS_REMOTE_HOST: ${ECIPOMS_REMOTE_HOST:?Run setup-remote first}
+    volumes:
+      - ./deploy/remote/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ec_ipoms_caddy_config:/config
+networks:
+  backend:
+    ipam:
+      config:
+        - subnet: 172.30.91.0/24
+          ip_range: 172.30.91.128/25
+volumes:
+  ec_ipoms_mysql:
+  ec_ipoms_runtime:
+  ec_ipoms_mail_sink:
+  ec_ipoms_caddy_config:
+  ec_ipoms_remote_tailscale:

@@ -1,0 +1,11 @@
+<?php
+declare(strict_types=1);
+/** v0.7: table visits group paid checks without rewriting orders or Unli timers. */
+return [
+    'table_visits'=>["id @ID@","table_id BIGINT NOT NULL REFERENCES dining_tables(id)","active_table_id BIGINT NULL UNIQUE REFERENCES dining_tables(id)","status VARCHAR(12) NOT NULL DEFAULT 'open' CHECK(status IN ('open','closed'))","guest_label VARCHAR(80) NOT NULL DEFAULT ''","opened_by BIGINT NOT NULL REFERENCES staff(id)","opened_at DATETIME NOT NULL","closed_by BIGINT NULL REFERENCES staff(id)","closed_at DATETIME NULL","record_version INTEGER NOT NULL DEFAULT 1"],
+    'table_visit_orders'=>["id @ID@","visit_id BIGINT NOT NULL REFERENCES table_visits(id)","order_id BIGINT NOT NULL UNIQUE REFERENCES customer_orders(id)","linked_by BIGINT NOT NULL REFERENCES staff(id)","linked_at DATETIME NOT NULL"],
+    'order_service_plans'=>["id @ID@","order_id BIGINT NOT NULL UNIQUE REFERENCES customer_orders(id)","first_flavors_json @TEXT@ NOT NULL","service_note VARCHAR(300) NOT NULL DEFAULT ''","updated_by BIGINT NOT NULL REFERENCES staff(id)","updated_at DATETIME NOT NULL"],
+    'kitchen_order_tickets'=>["id @ID@","order_id BIGINT NOT NULL UNIQUE REFERENCES customer_orders(id)","status VARCHAR(16) NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','preparing','ready','served','cancelled'))","created_by BIGINT NOT NULL REFERENCES staff(id)","updated_by BIGINT NOT NULL REFERENCES staff(id)","created_at DATETIME NOT NULL","updated_at DATETIME NOT NULL","served_at DATETIME NULL","reason VARCHAR(255) NOT NULL DEFAULT ''","record_version INTEGER NOT NULL DEFAULT 1"],
+    'menu_presentations'=>["id @ID@","menu_item_id BIGINT NOT NULL UNIQUE REFERENCES menu_items(id)","description VARCHAR(300) NOT NULL DEFAULT ''","size_label VARCHAR(40) NOT NULL DEFAULT ''","updated_by BIGINT NULL REFERENCES staff(id)","updated_at DATETIME NOT NULL"],
+    'payment_qr_settings'=>["id INTEGER PRIMARY KEY CHECK(id=1)","recipient_name VARCHAR(120) NOT NULL","image_mime VARCHAR(32) NOT NULL","image_base64 @TEXT@ NOT NULL","sha256 VARCHAR(64) NOT NULL","updated_by BIGINT NOT NULL REFERENCES staff(id)","updated_at DATETIME NOT NULL","record_version INTEGER NOT NULL DEFAULT 1"]
+];

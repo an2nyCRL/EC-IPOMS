@@ -1,0 +1,34 @@
+PASS Blank login fields use one uniform validation response
+PASS Whitespace-only new password fields use the same blank validation
+PASS Owner login is conventional password access and retains enrolled factors
+PASS Actual role IDs remain distinct and client-forged owner fields fail
+PASS Registration rejects effective role injection and public owner-role requests
+PASS Registration email is a single hashed link with exactly 300 seconds validity
+PASS Repeated link previews never consume the link
+PASS Short or overlong passwords are rejected without burning the email link
+PASS Cross-browser completion verifies email but waits for owner approval
+PASS Only an owner approves the role, with optimistic concurrency
+PASS Read-only inventory roles cannot gain stock-writing or financial report permissions
+PASS Private contact data is encrypted and readable only by self or owner
+PASS PIN setup confirms a password and never sends an email verification code
+PASS Password reauthentication replaces a stale session without a hardware key
+PASS Password reset requests give identical account-existence responses
+PASS Resend cooldown is enforced and a later resend invalidates the old link
+PASS Owner recovery uses the link, preserves authenticators and revokes sessions
+PASS Expiry is valid at 299 seconds and invalid at exactly 300 seconds
+PASS A disabled account cannot be revived by an outstanding reset link
+PASS Trusted link origins reject userinfo and insecure production URLs
+PASS First-owner setup advertises availability but never exposes installer email
+PASS An arbitrary website visitor cannot claim the first owner
+PASS Installer-allowlisted email claims one owner and permanently seals bootstrap
+PASS Expired/replaced link emails are discarded; worker sends a link, never a code
+PASS Email changes require the current password and reject an occupied mailbox
+PASS The current email stays active until the new mailbox is explicitly confirmed
+PASS A second email-change request invalidates a link sent to another mailbox
+PASS Email confirmation works across browsers, signs out sessions, and preserves factors
+PASS Legacy pending employee resumes its existing ID and still needs owner approval
+PASS Forgot password can finish unverified legacy staff without activating them
+PASS A legacy continuation cannot reactivate disabled staff or unapproved owners
+PASS New audit chains still verify after account operations
+
+32 passed; 0 failed. SQLite account behavior only; live SMTP and MySQL concurrency are separate checks.

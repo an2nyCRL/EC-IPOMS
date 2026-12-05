@@ -1,0 +1,49 @@
+{
+  "release": "0.7.7",
+  "passed": 10,
+  "failed": 0,
+  "verifier_sha256": "3c006b80f5104511928503cd7077bf1e6b45516acda7e164593d730587cf6c83",
+  "scope": "Source-integrity verifier exercised only in disposable copies. No live state, native browser or deployment test.",
+  "checks": [
+    {
+      "name": "Unmodified current runtime passes with the portable baseline manifest",
+      "pass": true
+    },
+    {
+      "name": "Rejects a backend bootstrap change",
+      "pass": true
+    },
+    {
+      "name": "Rejects a changed migration",
+      "pass": true
+    },
+    {
+      "name": "Rejects extra shell changes beyond fallback text",
+      "pass": true
+    },
+    {
+      "name": "Rejects app.js changes after independent review",
+      "pass": true
+    },
+    {
+      "name": "Rejects any change to the supplied QR",
+      "pass": true
+    },
+    {
+      "name": "Rejects any change to the corrected SDD",
+      "pass": true
+    },
+    {
+      "name": "Rejects added runtime files",
+      "pass": true
+    },
+    {
+      "name": "Rejects missing runtime files",
+      "pass": true
+    },
+    {
+      "name": "Rejects a baseline manifest that does not match the pinned fingerprint",
+      "pass": true
+    }
+  ]
+}

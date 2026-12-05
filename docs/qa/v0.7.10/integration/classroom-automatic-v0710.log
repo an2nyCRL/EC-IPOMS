@@ -1,0 +1,67 @@
+Accepted completed focused run with matching final source hashes.
+{
+  "release": "0.7.10",
+  "generated_at": "2026-12-05T05:37:52+00:00",
+  "passed": 12,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Automatic installation preparation needs no username and records explicit automatic provenance",
+      "pass": true
+    },
+    {
+      "name": "An unusable first owner is skipped; no usable owner defers without creating accounts or stock",
+      "pass": true
+    },
+    {
+      "name": "Production, non-demo configuration and a saved real-billing profile never receive automatic samples",
+      "pass": true
+    },
+    {
+      "name": "A fresh genuine owner registration stays independent; first successful sign-in prepares stock automatically",
+      "pass": true
+    },
+    {
+      "name": "Actual POST login dispatch uses the authenticated owner, while employee login and reads never seed",
+      "pass": true
+    },
+    {
+      "name": "Failed sign-in, non-owner, stale scope and revoked authority cannot trigger automatic inventory",
+      "pass": true
+    },
+    {
+      "name": "Sample failure after first-owner registration preserves the account and usable login; next sign-in retries",
+      "pass": true
+    },
+    {
+      "name": "A reserved-name collision preserves inventory and returns a nonblocking owner notice",
+      "pass": true
+    },
+    {
+      "name": "Already-loaded v0.7.9 samples and teacher edits survive automatic upgrade and later owner logins",
+      "pass": true
+    },
+    {
+      "name": "Inventory-authorized accounts see the same cafe-wide sample rows, independent of who signed in first",
+      "pass": true
+    },
+    {
+      "name": "The normal prepare-cafe CLI loads existing classrooms and leaves a fresh ownerless installation empty",
+      "pass": true
+    },
+    {
+      "name": "Two concurrent automatic preparations commit one fixture and return the same manifest",
+      "pass": true
+    }
+  ],
+  "source_sha256": {
+    "app/Tools/ClassroomInventory.php": "5c50e485025ffa77900092a0825f2f4d8a82d596a0553c10b444a308f69179f9",
+    "app/Application.php": "7a6655083de88bad4312fd8d34fba1a42a11cdab8a248c97c8481f2629de727f",
+    "app/Http/Kernel.php": "8e4e6bf4e2facce93bc99b730a5ff8da720b382656e31d91cd772e7d26e9acd8",
+    "bin/console.php": "37801609894b58cd0e1d4d11283adfec79b73ef913fbc0a2d9ee86cf1f959df3",
+    "database/classroom_inventory.json": "31817464d82d9e4e8914a74cd12c273a8b09dda505b9268c96d3f9703d7d5c9a",
+    "tests/classroom-automatic-v0710.php": "0a4e2c878bee499d22d3ab8b22a603931d513fd9e03b48fdcf426a99ed939ff6",
+    "composer.json": "046728f2e3d3faf2928ffe22b308dacf4c92005713081de5df4c080b6aca0ed4"
+  },
+  "scope": "Real application login, route dispatch, prepare-cafe CLI, inventory/purchasing and audit services with disposable SQLite, including concurrent PHP processes. No live host, browser rendering, Docker, MySQL concurrency, real email or GitHub operation."
+}

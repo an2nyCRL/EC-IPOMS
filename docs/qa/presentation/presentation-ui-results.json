@@ -1,0 +1,69 @@
+{
+  "suite": "Presentation source-render invariants",
+  "runtime": "v24.22.3",
+  "scope": "Actual shipped JavaScript receipt/display helpers in Node VM with synthetic records. Browser, database, API, credentials and hardware are not tested here.",
+  "passed": 15,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "unverified receipt has one compact tax notice and a neutral sales-receipt title",
+      "pass": true
+    },
+    {
+      "name": "unverified receipt omits fictional registration identifiers without altering its original serial",
+      "pass": true
+    },
+    {
+      "name": "rendering keeps saved snapshots and payment values unchanged",
+      "pass": true
+    },
+    {
+      "name": "verified invoice still shows registered identity and original tax title",
+      "pass": true
+    },
+    {
+      "name": "historical live invoice retains its registration-copy qualification",
+      "pass": true
+    },
+    {
+      "name": "non-VAT receipt retains input-tax notice",
+      "pass": true
+    },
+    {
+      "name": "penalty acknowledgment does not add food VAT or withholding calculations",
+      "pass": true
+    },
+    {
+      "name": "private customer copy continues to omit staff and beneficiary identity",
+      "pass": true
+    },
+    {
+      "name": "receipt text remains escaped",
+      "pass": true
+    },
+    {
+      "name": "only exact known starter stock captions are simplified in development",
+      "pass": true
+    },
+    {
+      "name": "production inventory labels remain byte-for-byte visible",
+      "pass": true
+    },
+    {
+      "name": "known synthetic staff captions are shortened without changing usernames or arbitrary names",
+      "pass": true
+    },
+    {
+      "name": "production staff captions are never changed by the starter alias",
+      "pass": true
+    },
+    {
+      "name": "owner security information remains honest and read-only",
+      "pass": true
+    },
+    {
+      "name": "legacy receipt branding aliases apply only to unverified exact starter values",
+      "pass": true
+    }
+  ]
+}

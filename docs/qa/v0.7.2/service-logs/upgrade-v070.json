@@ -1,0 +1,36 @@
+{
+  "suite": "Untouched v0.6.3 to v0.7.0 preservation rehearsal",
+  "passed": 7,
+  "total": 7,
+  "checks": [
+    {
+      "name": "New maintenance blocker reader works on the untouched old schema before migration",
+      "pass": true
+    },
+    {
+      "name": "Read-only preflight recognizes all nine original migrations and three additive upgrades",
+      "pass": true
+    },
+    {
+      "name": "Maintenance checks retain old blockers and add the adopted table visit after migration",
+      "pass": true
+    },
+    {
+      "name": "Every existing business, staff, security, inventory and financial row is preserved",
+      "pass": true
+    },
+    {
+      "name": "Inventory starts unclassified without fabricated lots, expiry dates or purchase orders",
+      "pass": true
+    },
+    {
+      "name": "New table visits adopt the open group without rewriting its paid entitlement or diner clocks",
+      "pass": true
+    },
+    {
+      "name": "A repeated upgrade changes no rows and the original audit chain still verifies",
+      "pass": true
+    }
+  ],
+  "scope": "Original source creates a populated SQLite database; new source migrates the same database. Target MySQL upgrade and backup restoration still require deployment rehearsal."
+}

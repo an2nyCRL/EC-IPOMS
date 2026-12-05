@@ -1,0 +1,7 @@
+{
+  "attempt": "Launch installed /usr/bin/chromium through bundled Python Playwright, headless with no sandbox and /dev/shm disabled",
+  "status": "blocked",
+  "observed_error": "FATAL: chrome/browser/process_singleton_posix.cc:297 Check failed: socket() failed: Operation not permitted (1)",
+  "native_browser_interactions_tested": false,
+  "fallback": "Actual shipped frontend executed against PHP service-generated fixtures in jsdom; actual DOM/CSS snapshots rendered with WeasyPrint at phone/tablet/desktop widths. Static rendering is not a native browser or physical-device test."
+}

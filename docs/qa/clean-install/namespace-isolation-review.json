@@ -1,0 +1,131 @@
+{
+  "checked_at_utc": "2026-11-18T13:42:49.165083+00:00",
+  "scope": "Actual Compose v5.8.0 resolved model assertions plus native PHP 8.4.27 configuration and PDO SQLite fixture checks. No Docker daemon or deployment used.",
+  "suites": {
+    "fresh-compose": {
+      "passed": 25,
+      "failed": 0,
+      "runtime": "Docker Compose version v5.8.0"
+    },
+    "remote-compose": {
+      "passed": 29,
+      "failed": 0,
+      "runtime": "Docker Compose version v5.8.0"
+    },
+    "fresh-config": {
+      "passed": 28,
+      "failed": 0,
+      "runtime": "8.4.27"
+    },
+    "remote-config": {
+      "passed": 56,
+      "failed": 0,
+      "runtime": "8.4.27"
+    }
+  },
+  "new_project": "ec-ipoms-clean-demo",
+  "previous_failed_project": "ec-ipoms-fresh-demo",
+  "fresh_and_remote_database_volume": "ec-ipoms-clean-demo_ec_ipoms_mysql",
+  "previous_failed_database_volume_not_selected": "ec-ipoms-fresh-demo_ec_ipoms_mysql",
+  "new_network": "172.30.87.0/24",
+  "new_lan_proxy": "172.30.87.2",
+  "new_remote_tunnel_proxy": "172.30.87.3",
+  "new_lan_port": 8445,
+  "previous_failed_network": "172.30.86.0/24",
+  "previous_failed_lan_port": 8444,
+  "migration_engine_and_database_source_preserved": true,
+  "migration_checks": [
+    {
+      "file": "app/Core/Migrator.php",
+      "unchanged": true,
+      "sha256": "f13772c50e926000f6f72c50ce7e01b89dde9ad960cc4e9aaf37d64e408ebbe2"
+    },
+    {
+      "file": "database/001_initial.mysql.sql",
+      "unchanged": true,
+      "sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b"
+    },
+    {
+      "file": "database/002_pos_access.mysql.sql",
+      "unchanged": true,
+      "sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864"
+    },
+    {
+      "file": "database/002_pos_access.php",
+      "unchanged": true,
+      "sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4"
+    },
+    {
+      "file": "database/003_small_cafe.mysql.sql",
+      "unchanged": true,
+      "sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4"
+    },
+    {
+      "file": "database/003_small_cafe.php",
+      "unchanged": true,
+      "sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa"
+    },
+    {
+      "file": "database/004_cafe_catalog.mysql.sql",
+      "unchanged": true,
+      "sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a"
+    },
+    {
+      "file": "database/004_cafe_catalog.php",
+      "unchanged": true,
+      "sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e"
+    },
+    {
+      "file": "database/005_billing_invoice.mysql.sql",
+      "unchanged": true,
+      "sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65"
+    },
+    {
+      "file": "database/005_billing_invoice.php",
+      "unchanged": true,
+      "sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce"
+    },
+    {
+      "file": "database/006_named_diners.mysql.sql",
+      "unchanged": true,
+      "sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102"
+    },
+    {
+      "file": "database/006_named_diners.php",
+      "unchanged": true,
+      "sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d"
+    },
+    {
+      "file": "database/007_service_control.mysql.sql",
+      "unchanged": true,
+      "sha256": "5c355b68634c8c4a6d1764a97c576c288d9d9c884cd82198a4113c159e5c2c0f"
+    },
+    {
+      "file": "database/007_service_control.php",
+      "unchanged": true,
+      "sha256": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275"
+    },
+    {
+      "file": "database/cafe_menu.json",
+      "unchanged": true,
+      "sha256": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e"
+    },
+    {
+      "file": "database/schema.php",
+      "unchanged": true,
+      "sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad"
+    }
+  ],
+  "test_extensions": [
+    "Fresh Compose: every named volume belongs to the new project, no external alias; subnet excludes old failed network",
+    "Remote Compose: only new project volumes; exact fresh/remote MySQL identity retained",
+    "Fresh PHP: old failed marker and Compose project refused without configuration writes",
+    "Remote PHP: old failed project and trusted proxy refused without writes",
+    "Shell fixture: filter-aware existing-project lookup and explicit coexistence with failed old project resources (results reported separately by launcher reviewer)"
+  ],
+  "limitations": [
+    "Actual Docker build/start and MySQL server were not run",
+    "Remote provider sign-in, public connection, TLS trust on devices and mail delivery remain deployment checks",
+    "SQLite native fixture tests do not replace MySQL compatibility or upgrade verification"
+  ]
+}

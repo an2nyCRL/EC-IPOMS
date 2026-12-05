@@ -1,0 +1,191 @@
+{
+    "generated_at": "2026-10-21T08:41:14+00:00",
+    "runtime": "8.4.24",
+    "database": "SQLite via test-only FFI driver; MySQL/InnoDB concurrency NOT executed",
+    "factor_provider": "Test double; real OTPHP/WebAuthn/physical hardware NOT executed",
+    "mail": "Encrypted outbox with private local sink; live SMTP NOT executed",
+    "passed": 45,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Money: exact decimal parsing, formatting and half-up rounding",
+            "status": "PASS"
+        },
+        {
+            "name": "Money: floats and excessive precision rejected",
+            "status": "PASS"
+        },
+        {
+            "name": "Billing: VAT-inclusive eligible share and 20% special discount",
+            "status": "PASS"
+        },
+        {
+            "name": "Billing: beneficiary-level rounding totals remain consistent",
+            "status": "PASS"
+        },
+        {
+            "name": "RBAC: client-forged administrator role is ignored",
+            "status": "PASS"
+        },
+        {
+            "name": "RBAC: stale access version is rejected",
+            "status": "PASS"
+        },
+        {
+            "name": "RBAC: fresh-factor requirement remains on management changes",
+            "status": "PASS"
+        },
+        {
+            "name": "Accounts: ordinary administrator cannot invite an owner",
+            "status": "PASS"
+        },
+        {
+            "name": "Governance: protected owner cannot be deactivated by ordinary account change",
+            "status": "PASS"
+        },
+        {
+            "name": "Accounts: quarantine cannot target an owner",
+            "status": "PASS"
+        },
+        {
+            "name": "Email: proof is context-bound, hashed and single-use",
+            "status": "PASS"
+        },
+        {
+            "name": "Email: five failed attempts persist and stop guessing",
+            "status": "PASS"
+        },
+        {
+            "name": "Email: expiry checked even when worker is delayed",
+            "status": "PASS"
+        },
+        {
+            "name": "SMTP worker: encrypted outbox to private development sink; not a live SMTP test",
+            "status": "PASS"
+        },
+        {
+            "name": "Registration: email and factor enrollment do not auto-activate",
+            "status": "PASS"
+        },
+        {
+            "name": "Login: password-only session cannot perform business operations",
+            "status": "PASS"
+        },
+        {
+            "name": "Sessions: passive polling does not extend the idle limit",
+            "status": "PASS"
+        },
+        {
+            "name": "Business day: one active day and non-sales opening float",
+            "status": "PASS"
+        },
+        {
+            "name": "Inventory: receiving posts once, with exact base-unit quantity",
+            "status": "PASS"
+        },
+        {
+            "name": "Catalog: ordinary administrator needs owner consent to create prices",
+            "status": "PASS"
+        },
+        {
+            "name": "Recipes: regular-sale and flavor mappings established with owner approval",
+            "status": "PASS"
+        },
+        {
+            "name": "Order: saved pending order and retry do not duplicate",
+            "status": "PASS"
+        },
+        {
+            "name": "Approval: wrong values cannot reuse a signed request",
+            "status": "PASS"
+        },
+        {
+            "name": "Payment: insufficient cash rolls back all local effects",
+            "status": "PASS"
+        },
+        {
+            "name": "Payment: cash revenue is net, not customer tender; idempotent retry",
+            "status": "PASS"
+        },
+        {
+            "name": "Invoice: failure does not undo a committed payment",
+            "status": "PASS"
+        },
+        {
+            "name": "Invoice: retry creates only one snapshot; QR cannot expose identity proof",
+            "status": "PASS"
+        },
+        {
+            "name": "Invoice: menu changes cannot alter an issued snapshot",
+            "status": "PASS"
+        },
+        {
+            "name": "QR: rotating access invalidates old grant without reissuing invoice",
+            "status": "PASS"
+        },
+        {
+            "name": "Unli: cover payment creates entitlement but does not consume initial wings",
+            "status": "PASS"
+        },
+        {
+            "name": "Unli: first preparation deducts once; handoff starts the two-hour timer",
+            "status": "PASS"
+        },
+        {
+            "name": "Refill: replayed request keeps one sequence and one kitchen record",
+            "status": "PASS"
+        },
+        {
+            "name": "Refill: expiry blocks new requests, not an already accepted request",
+            "status": "PASS"
+        },
+        {
+            "name": "Refill: completed food cannot reopen or deduct again",
+            "status": "PASS"
+        },
+        {
+            "name": "Penalty: kitchen staff cannot assess money; Lead records a separate assessment",
+            "status": "PASS"
+        },
+        {
+            "name": "Table: expiry alone never releases occupancy or unpaid penalties",
+            "status": "PASS"
+        },
+        {
+            "name": "Penalty collection: separate payment target, ledger class and invoice",
+            "status": "PASS"
+        },
+        {
+            "name": "Table: confirmed release preserves session history",
+            "status": "PASS"
+        },
+        {
+            "name": "Refund: cannot return original over-tendered cash or self-approve",
+            "status": "PASS"
+        },
+        {
+            "name": "Refund: reservation, uncertain outcome and independently reconciled settlement",
+            "status": "PASS"
+        },
+        {
+            "name": "Reports: all four report types execute over actual stored records",
+            "status": "PASS"
+        },
+        {
+            "name": "Inventory: stored stock equals the complete signed movement ledger",
+            "status": "PASS"
+        },
+        {
+            "name": "Daily close: precise ledger snapshot, cash count and independent approval",
+            "status": "PASS"
+        },
+        {
+            "name": "Audit: full chain and head verify after the workflow",
+            "status": "PASS"
+        },
+        {
+            "name": "Audit: alteration of an older payload is detected",
+            "status": "PASS"
+        }
+    ]
+}

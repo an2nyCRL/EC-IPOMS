@@ -1,0 +1,76 @@
+{
+  "suite": "email-only-v077",
+  "executed_at": "2026-12-04T16:25:42.171Z",
+  "command": "ECIPOMS_DOM_MODULES=<jsdom-directory> node --experimental-vm-modules tests/ui/email-only-v077.cjs",
+  "runtime": {
+    "node": "v24.22.3",
+    "jsdom": "31.0.1"
+  },
+  "historical_restoration_gate": "The v076-only byte-equality check against v074 is intentionally omitted: v077 redesigns both account assets. The 14 behavior tests below are unchanged.",
+  "source_sha256": {
+    "public/assets/auth-v064.js": "29a58fda448e351d7e62587b72d8ee673578ca34f761e23b2be1a81a7e6b4848",
+    "public/assets/auth-v064.css": "b2fa8301081aa36589e0b2af5bfc9fd247fb5b82d1d59d8c9c7ee116bba6f139",
+    "tests/ui/email-only-v077.cjs": "8b730ccaf0c0a9d6a10f0d087a18f4eaa88205397ecd2b3ed0aa049195ac1cf7"
+  },
+  "scope": "Actual account ESM in jsdom with deliberately stale SMS metadata and synthetic APIs; no live mail, SMS, provider, browser layout or backend operations.",
+  "passed": 14,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Sign-in remains email-era username/password access despite stale SMS-enabled options",
+      "pass": true
+    },
+    {
+      "name": "Employee self-registration sends the email-link request without a mobile number or SMS proof",
+      "pass": true
+    },
+    {
+      "name": "Stale unavailable SMS configuration cannot block email-only employee or first-owner registration",
+      "pass": true
+    },
+    {
+      "name": "First-owner setup stays a distinct installer-authorized flow with no employee role or phone requirement",
+      "pass": true
+    },
+    {
+      "name": "Retiring SMS does not expose public owner setup when the server disallows it",
+      "pass": true
+    },
+    {
+      "name": "Registration email resend retains its draft after five minutes without requiring a retired phone proof",
+      "pass": true
+    },
+    {
+      "name": "Forgot password offers only the email recovery link even when stale options advertise SMS",
+      "pass": true
+    },
+    {
+      "name": "Employee and first-owner email completion ignore stale SMS and browser-binding requirements",
+      "pass": true
+    },
+    {
+      "name": "Email password reset retains confirmation and reveal controls without any mobile verification stage",
+      "pass": true
+    },
+    {
+      "name": "A new invited owner creates an account directly from its email invitation with explicit full-access acknowledgment",
+      "pass": true
+    },
+    {
+      "name": "An existing employee still proves the current password to accept an owner invitation",
+      "pass": true
+    },
+    {
+      "name": "An expired owner invitation cannot fall through to public owner setup",
+      "pass": true
+    },
+    {
+      "name": "My Account removes SMS recovery enrollment while preserving optional contact and emergency details",
+      "pass": true
+    },
+    {
+      "name": "Account email changes continue to use the current password and a five-minute email link",
+      "pass": true
+    }
+  ]
+}

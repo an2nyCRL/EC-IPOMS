@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-12-02T04:20:07.787479+00:00",
+  "method": "Visual inspection using view_image of offline WeasyPrint document PNGs, plus targeted source review. No browser or device access.",
+  "inspected_pngs": [
+    "01-login-1440.png",
+    "01-login-390.png",
+    "02-login-errors-1440.png",
+    "02-login-errors-390.png",
+    "03-pos-cart-1440.png",
+    "03-pos-cart-390.png",
+    "05-first-serving-flavors-1440.png",
+    "05-first-serving-flavors-390.png",
+    "08-inventory-stock-1440.png",
+    "08-inventory-stock-390.png",
+    "09-sales-report-1440.png",
+    "09-sales-report-390.png"
+  ],
+  "render_count": 24,
+  "source_hashes_match_current": true,
+  "source_changes": [],
+  "external_resource_requests": [],
+  "findings": [
+    {
+      "area": "Sign in and login errors",
+      "result": "Within the document approximation, desktop and phone forms retain clear hierarchy, aligned field errors, readable actions and no content clipping."
+    },
+    {
+      "area": "POS text and cart heading",
+      "result": "The initial document pass showed descriptions crossing card edges. The parent applied explicit text-wrapping bounds and cart-heading flex sizing; the final desktop and phone images keep descriptions inside each card and the desktop cart title stays on one line."
+    },
+    {
+      "area": "Flavor controls",
+      "result": "Native hidden inputs were removed only in the offline renderer. WeasyPrint still collapses flex button rows despite the source min-height:64px and padding, so text overlaps. This output cannot validate actual flavor row spacing or touch targets. Dialog-title flex sizing also differs."
+    },
+    {
+      "area": "Inventory and reports",
+      "result": "Desktop labels, separators, stock states, metadata and report summaries were readable in the inspected pass. Phone stock/day records switch to labeled stacked rows. The narrow mobile inventory search was confirmed by source review: flex:1 retained a zero flex basis despite width:100%. The final scoped max-width:600px rule sets flex:1 1 100%, retaining width:100% and min-width:0. All snapshots and renders were regenerated with that fix. Remaining phone report-action geometry is limited by document-renderer intrinsic sizing; browser behavior remains unverified."
+    },
+    {
+      "area": "Renderer limits",
+      "result": "SVG stroke/fill styles, native placeholders, min-height/flex sizing, inline grids, CSS line clamping, sticky positioning, scroll containers and native dialog/backdrop behavior are incomplete or differ. Mobile wide-table clipping is intentional in the document renderer and cannot test horizontal scrolling."
+    }
+  ],
+  "conclusion": "Two concrete CSS improvements followed this inspection: bounded POS text wrapping/cart-heading flex sizing, and a full-row mobile inventory-search flex basis. Final snapshots and all 24 document renders bind to the current source hashes. Remaining renderer geometry limitations must not be represented as browser-tested success.",
+  "final_hash_rebind_at": "2026-12-02T04:23:31.386467+00:00",
+  "source_sha256": {
+    "app.css": "078730d17550bebcbbee4275d4b0e5477c81f5b90edcba33225bee271bd843a0",
+    "auth-v064.css": "99671d144d51a3d355045e398c71c9b18cd36a54a23d8460f7789a291f400afa",
+    "inventory-v064.css": "0f36bd15b9ecd7f5d4cfe4b0de3d8c1f92c4f2a70fdd5f240873add4f2fca41a",
+    "reports-v064.css": "0fb03101fb17645b410c5db4a1ff6fbaae76c705ce6567e428033096d1c17d3d",
+    "payment-qr-v064.css": "e95154ab5b5a36588af9357020895b514bd44190d615f36e38d2a0b118cc4ce3",
+    "service-v064.css": "b8bee1ef725c33f40e80a8b11e62fae370189b8f0a3e60825ff2b1c2e9b94d48",
+    "app.js": "fa8016f140476b36fac594892ef54b0e24ccdfe3566101ed19efb846bed8b951",
+    "auth-v064.js": "a5d11c912f1ec391d86ce52f2a36cb62af9f67f2f744129709827ee7f95bede8",
+    "inventory-v064.js": "41f8f808ad2bd8604563b577a12a4c2e3a35518d19d98780455bccf197eabfa2",
+    "reports-v064.js": "29640f93e10f4c1730977cb628beba93b1b7a4522446995c4506b60552ca43da",
+    "payment-qr-v064.js": "260752fc577d37d752390a0a65a807f4ab7b285dc3e583f9c24c7d7ebbb9f58a",
+    "service-v064.js": "3e6508c870557682291a68b7529a9466f39987fa84025b9b6210030d962d7f39",
+    "flavor-picker-v072.js": "d823924e98628ea0714dc1aca2c6345d4605a7561f8fd54595229051d38f481a"
+  },
+  "snapshot_manifest_sha256": "3f9199efb506c96a4a389232c429d2dd7931d825b1c9041436cd91e072c47ab4",
+  "inspection_scope_note": "The listed key PNGs were visually inspected before the final inventory-search fix. All 12 HTML snapshots and 24 document renders were regenerated after that final source fix; no additional optional visual inspection was performed in this packaging pass."
+}

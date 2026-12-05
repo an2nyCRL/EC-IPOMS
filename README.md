@@ -1,62 +1,92 @@
-# EC-IPOMS v0.7.6
+# EC-IPOMS v0.7.10
+
+**Eclissi Café POS and operations management.** EC-IPOMS connects ordering and payment, table visits, unlimited-wing service, kitchen work, inventory, purchasing and staff reports.
 
 Source repository: [an2nyCRL/EC-IPOMS](https://github.com/an2nyCRL/EC-IPOMS).
 
-Eclissi Café POS and operations management. This release uses **email links for registration and password recovery**. SMS has been removed from the active application, interface and deployment. No SMS provider account, API key, credits, mobile verification or recovery code is required.
+## Teacher: start here
 
-## Start here
+1. Open the project's [classroom website](https://ec-ipoms-fresh-host.tail647e8c.ts.net/). This address is supplied by the project owner; the hosting Mac, Docker and internet connection must be running. The repository itself does not start the website.
+2. Ask the existing Business Owner to invite your email through **Staff access → Owners → Invite owner** if you will evaluate administration. Open the newest email link within **five minutes**, choose your own account details and password, then sign in. [Full owner-account instructions](docs/OWNER_ACCOUNTS_v0.7.10.md).
+3. To evaluate an employee role, choose **Create employee account** on the sign-in page, verify your email and choose a password. The Business Owner then reviews the application and approves its final role in **Staff access**. Use an individual account for each role being compared.
+4. Open **Inventory → Stock**, click **Search items**, and type `Sample`. The classroom samples are shared café records and are prepared automatically in supported demo installations. An inventory-capable account can see them; they are not private to the owner who first loaded them.
+5. Follow the test table below. The [teacher walkthrough](docs/TEACHER_WALKTHROUGH_v0.7.10.md) includes the first-owner demonstration and sample values; the [user guide](docs/USER_GUIDE_v0.7.10.md) explains normal operation screen by screen.
 
-| Task | Guide |
-| --- | --- |
-| Update the existing café installation | [UPDATING_v0.7.6.md](UPDATING_v0.7.6.md) |
-| Install on an empty host | [SETUP_DOCKER_TAILSCALE.md](SETUP_DOCKER_TAILSCALE.md) |
-| Create/manage owner accounts | [Owner accounts](docs/OWNER_ACCOUNTS_v0.7.3.md) |
-| Prepare the teacher's access and test the system | [Teacher testing](docs/TEACHER_TESTING_v0.7.6.md) |
-| Check the four submission items | [Submission status](docs/SUBMISSION_STATUS_v0.7.6.md) |
-| Review executed checks and limitations | [Verification](docs/VERIFICATION_v0.7.6.md) |
+No passwords, invitation tokens or shared login credentials are published in this repository. An account already present in a particular classroom host is not a universal default account. New passwords must contain **6–15 characters**; common blocked passwords remain rejected. Account creation and password recovery use email links, with no SMS codes. The host needs working SMTP settings for real inbox delivery.
 
-The existing host folder can remain `~/Documents/EC-IPOMS-v0.6.3`. Keep Docker project `ec-ipoms-fresh-063` and its saved database, private profiles and remote identity when updating. The original folder name does not determine the version of its contents.
+### What to test and what should happen
+
+These are checks for the evaluator to perform, not claims that every live-device test has already passed. Use classroom transactions for the exercise; activity remains in that installation's history and reports.
+
+| Area | Account to use | Exercise and expected result |
+| --- | --- | --- |
+| Sign-in and recovery | Any personal account | Submit blank fields, check consistent inline errors and the password eye button. Request a reset and use the latest five-minute email link. |
+| Employee access | Business Owner plus a new employee | Register and verify an employee. Operational access starts only after owner approval; the requested role cannot grant ownership. |
+| Additional owner | Existing Business Owner plus invited recipient | Invite a real mailbox, accept the link and sign in as the new owner. Another usable owner must remain before removing owner access. |
+| First owner from the homepage | Fresh isolated owner demo | Follow [the separate demo guide](docs/OWNER_DEMO_v0.7.10.md). The selected email creates the first owner; public first-owner setup then closes. |
+| Orders and cash payment | Cashier or Lead Operator | Open the business day as an owner/lead first. Save a sample order, review its total, record a classroom cash payment, and inspect change and the saved customer copy. |
+| Table visits and add-on orders | Cashier or Lead Operator | Add another order to an occupied table. Both orders stay in the current visit; release becomes possible after the visit's work is settled. |
+| Unli first serving | Cashier, then Kitchen Staff | Choose two distinct flavors per diner. Selecting a flavor adds three pieces. Register diner names, prepare the batch and confirm actual first-serving handoff; each selected diner's two-hour timer begins then. |
+| Refills and kitchen scope | Kitchen Staff plus Cashier/Lead Operator | Request portions for eligible diners, then prepare and serve them. The request and kitchen actions have named staff; kitchen accounts do not receive financial values. |
+| Inventory search and shared stock | Owner, Lead, Inventory Staff or Viewer | Type a multi-letter search without clicking back into the field. Compare the same sample item under another inventory-capable account; its stock belongs to the café. |
+| Batches, purchasing and counts | Inventory Staff, with Owner/Lead review | Inspect expiry, use the earlier-expiring wings batch, approve the sample purchase request and complete the cups delivery. A physical count changes stock only after review. |
+| Read-only inventory | Inventory Viewer | Browse stock, batches, purchasing and inventory reports. Stock changes and purchase approval are unavailable. |
+| Reports and closing | Business Owner or Lead Operator | Generate the five report types for the test dates, compare record IDs and staff attribution, export a report, then review closing blockers and cash figures. |
+| My account | Each personal account | Save optional contact and emergency-contact details; test password confirmation and matching 6–15-character new passwords. |
 
 ## Accounts and permissions
 
-On an unclaimed installation, the locally selected owner's email can complete **Set up Business Owner account** from the homepage. That person follows the five-minute email link and chooses their own password. The first-owner route closes after successful setup.
-
-An existing owner adds another through **Staff access → Owners → Invite owner**. Each recipient accepts the email invitation and uses an individual account. Several owners can administer the same café. Public employee signup does not grant owner access.
-
-Employees self-register, follow their email link and set a password. An owner reviews the requested role before operational access is enabled. Password reset also uses an email link. Optional phone and emergency-contact details are ordinary profile information.
-
-| Role | Main responsibilities |
+| Role | Main workspace and responsibilities |
 | --- | --- |
-| Business Owner | All operations, staff access, settings, financial reports and sensitive approvals |
-| Lead Operator | Sales, table service, kitchen, inventory, purchasing review, operational reports and closing |
+| Business Owner | All café operations, staff/owner access, settings, reports and sensitive approvals |
+| Lead Operator | Sales, payments, tables, kitchen, inventory, purchasing review, catalog, reports and closing |
 | Cashier | Orders, payments, table visits, diner handoff, refill requests and customer copies |
-| Kitchen Staff | Preparation, initial wing batches, diner handoff and refills; financial values are withheld |
-| Inventory Staff | Suppliers, stock/batch records, purchase requests, receiving, usage, waste and count observations |
-| Inventory Viewer | Read inventory, batches, purchasing and stock reports |
+| Kitchen Staff | Food preparation, initial wing servings, diner handoff and refills; financial values are withheld |
+| Inventory Staff | Suppliers, stock/batch records, purchase requests, receiving, usage, waste, count observations and inventory reports |
+| Inventory Viewer | Read stock, batches, purchasing and inventory reports; no inventory changes |
 
-Owners can change another owner to an employee or deactivate the account while another usable active owner remains. Sessions are revoked and historical staff attribution is retained. No owner identity is physically deleted. All current owners are trusted administrators of one café; separate business/branch data isolation is not implemented.
+Employees self-register and verify their email, then await owner approval. An existing owner adds another owner by invitation. On a new unclaimed installation, the installer selects the first owner's email locally and that person completes the homepage registration. Several owners administer the **same café**; accounts do not create separate branch databases or separate stock balances.
 
-## Café workflows
+Owner deactivation or conversion to an employee retains that person's historical identity and requires another active, verified usable owner to remain. [Owner account rules](docs/OWNER_ACCOUNTS_v0.7.10.md) explain the full process.
 
-- Order and pay first. Regular orders and Unli orders share table visits; add-on orders do not restart an existing diner's two-hour timer.
-- First wing serving: select two distinct flavors per diner. Each flavor selection adds three pieces automatically. Refills use three-piece portions with at most two portions per selected eligible diner.
-- Kitchen staff receive preparation and refill work in their own workspace. Cashiers and kitchen staff use individual accounts for attribution.
-- The supplied receiving QR appears at checkout unless an owner-saved replacement or removal takes precedence. Staff verify receipt in the receiving account; displaying the QR does not automatically confirm payment.
-- Inventory supports raw materials, expiry batches, earliest-expiry usage, suppliers, purchase approval, partial receiving, counts, waste and reorder suggestions. Ingredient use is explicitly recorded; sales do not deduct invented recipes.
-- Reports cover sales, transactions, stock, dining/kitchen service and staff activity, with CSV and print/save-PDF output. Access is role-scoped.
-- The café is recorded as non-VAT based on the owner's information. Customer copies remain placeholders pending applicable business registration acceptance; no registration approval is invented.
-- Attendance is outside this system's scope.
+## A normal café workflow
 
-The v0.7.4 visual design is retained, including uniform inline errors, password reveal controls, responsive workspaces and the three-piece flavor picker. Password creation remains 15–64 characters for password-only sign-in.
+1. **Open the business day:** an owner or lead opens **Reports & closing** and records the opening cash float.
+2. **Take the order:** in **Point of sale**, select items and a table or takeaway service. Review quantities, choose first-serving Unli flavors where applicable, then use **Save order & review**.
+3. **Record payment:** review the saved order and use **Proceed to payment**. Check the amount tendered and change for cash. For an actual GCash payment, staff verify receipt in the receiving account and record the reference; displaying the QR alone does not confirm payment.
+4. **Serve the table:** the kitchen prepares paid work. For Unli customers, register one name or nickname per diner and confirm their first-serving handoff. Add orders to the current table and request permitted refills for eligible diners.
+5. **Complete operations:** record stock use/waste and received deliveries, settle remaining work, release dining groups/table visits, review reports and close the business day.
 
-## Deployment and submission
+The [user guide](docs/USER_GUIDE_v0.7.10.md) provides the buttons, prerequisites and expected outcomes for each step. Sales and refills do not automatically deduct invented ingredient recipes; stock usage is recorded explicitly.
 
-GitHub hosts the source code. The running POS requires its own PHP/PDO and MySQL deployment; the repository URL is not the application URL. The supplied Docker setup can expose the saved application through Tailscale Funnel. The actual address comes from the configured host; no example hostname in this repository is a working deployment claim. The host, Docker, tunnel and internet connection must remain available during evaluation.
+## Classroom inventory is automatic
 
-Use a separate evaluation installation for test sales, cancellations, waste and closing exercises. Let the teacher create a personal owner account or accept an owner invitation before submission. An expiring invitation link is not the deployed application URL. Keep passwords, API keys, database dumps, `.env` and `storage` out of GitHub and submission documents.
+The supported development/demo setup prepares seven clearly labeled **Sample —** items, two fictional suppliers, dated batches and two purchasing examples. The existing-installation update prepares them automatically when a usable owner exists. In a newly installed demo, finish first-owner registration and sign in as that owner; sample preparation runs after successful sign-in. There is no required load command or username argument.
 
-The latest recovered academic SDD and RTM are v0.6.2 documents. They need alignment with the v0.7.x features before final submission; this source release does not silently relabel them as current. The user's term “RDM” still needs its course-specific meaning confirmed. See the submission-status document.
+The samples are available to **all inventory-authorized accounts** in that installation. The username used by the older manual loader identified the action's recorder; it never restricted who could see the stock. Cashier and Kitchen Staff accounts retain their normal role scopes.
 
-Migration `014_sms_verification` remains immutable solely so databases that applied v0.7.5 can upgrade safely. Retained compatibility files and historical tests do not enable SMS. The updater stops an old SMS worker and prevents its automatic restart without deleting private files or historical records.
+Previously loaded v0.7.9 samples are recognized. Updating, restarting or signing in again does not duplicate them, replenish used stock, move their expiry dates or undo classroom edits. Dates age normally from the original load date. Production or non-demo billing configurations do not receive fabricated stock. See [sample values and exercises](docs/TEACHER_WALKTHROUGH_v0.7.10.md#3-check-the-sample-records).
 
-No live café database, default owner password, SMTP credential or verified deployment URL is included. The supplied payment QR remains unchanged. Earlier versioned QA documents are historical; use the current verification guide for fresh evidence.
+Automatic sample setup is identified in its setup/audit record; later stock actions record the actual staff member performing them. If preparation fails during owner sign-in, sign-in still succeeds and the owner sees a notice. Sign out and sign in as an owner again to retry. If the notice persists, ask the host maintainer to review the setup issue. Repeated successful sign-ins preserve existing samples.
+
+## Installation, updates and Terminal upload
+
+| Task | Guide |
+| --- | --- |
+| Update the existing Mac installation | [Data-preserving update to v0.7.10](UPDATING_v0.7.10.md) |
+| Install on an empty host | [Fresh Docker setup](SETUP_DOCKER_TAILSCALE.md) |
+| Demonstrate first-owner creation | [Separate first-owner demo](docs/OWNER_DEMO_v0.7.10.md) |
+| Operate the system | [User guide](docs/USER_GUIDE_v0.7.10.md) |
+| Evaluate accounts and workflows | [Teacher walkthrough](docs/TEACHER_WALKTHROUGH_v0.7.10.md) |
+| Upload the complete project using Git commands | [Terminal GitHub upload](docs/GITHUB_UPLOAD_v0.7.10.md) |
+| Review this release and executed checks | [Release notes](docs/RELEASE_v0.7.10.md) and [verification](docs/VERIFICATION_v0.7.10.md) |
+
+The existing host directory can remain `~/Documents/EC-IPOMS-v0.6.3`. Keep its saved Docker project, database, private profiles and remote identity when updating. Use a separate clean source clone for GitHub; private configuration and database backups stay with the host. The Git guide uses `git clone`, `git add`, `git commit` and `git push` from Terminal.
+
+GitHub holds the source. The PHP/MySQL application runs on its configured host; GitHub Pages cannot run it. An upload does not deploy an update to the classroom Mac. If the repository is private, provide the teacher access before submission.
+
+## Course documents and scope
+
+The [course SDD](docs/academic/EC-IPOMS_SDD_v0.7.6_Revised.docx) retains the supplied format and corrected clickable Table of Contents. [Current behavior changes](docs/SDD_CHANGE_NOTE_v0.7.10.md) are documented separately; the older document has not been relabeled as a fully rewritten SDD. The separate RTM remains the recovered course document. Confirm the course-specific meaning/template of “RDM” using [submission status](docs/SUBMISSION_STATUS_v0.7.6.md).
+
+The supplied payment QR, historical staff identities and migration history are retained. Receipt/customer-copy configuration is not a claim of tax registration approval. Attendance and isolated multi-branch tenancy are outside the current scope. Earlier versioned QA files remain historical; use the current verification guide for this release's checks and their limits.

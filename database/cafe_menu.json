@@ -1,0 +1,837 @@
+{
+  "source": "User instructions November 18 2026 and attached menu images 5242/5244",
+  "currency": "PHP",
+  "items": [
+    {
+      "name": "Eclissi Fried Chicken",
+      "price_pesos": 189,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Beef Pares",
+      "price_pesos": 169,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Pork BBQ",
+      "price_pesos": 179,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Pepper Pork Steak",
+      "price_pesos": 159,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Beef Salpicao",
+      "price_pesos": 169,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Beef Tapa",
+      "price_pesos": 159,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Fish Fillet",
+      "price_pesos": 149,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Garlic Longganisa",
+      "price_pesos": 149,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Daing na Bangus",
+      "price_pesos": 149,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Porkchop",
+      "price_pesos": 169,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Breakfast Overload",
+      "price_pesos": 119,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Burger Steak",
+      "price_pesos": 159,
+      "category": "Food",
+      "subcategory": "Rice Bowl Meals",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Extra Egg",
+      "price_pesos": 15,
+      "category": "Food",
+      "subcategory": "Extras",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Add-ons"
+    },
+    {
+      "name": "Extra Rice",
+      "price_pesos": 20,
+      "category": "Food",
+      "subcategory": "Extras",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Add-ons"
+    },
+    {
+      "name": "Nachos",
+      "price_pesos": 169,
+      "category": "Food",
+      "subcategory": "Snacks",
+      "serving": "unspecified",
+      "temperature": "unspecified",
+      "flavor_family": null
+    },
+    {
+      "name": "French Fries",
+      "price_pesos": 79,
+      "category": "Food",
+      "subcategory": "Snacks",
+      "serving": "unspecified",
+      "temperature": "unspecified",
+      "flavor_family": "fries"
+    },
+    {
+      "name": "Kamote Fries",
+      "price_pesos": 79,
+      "category": "Food",
+      "subcategory": "Snacks",
+      "serving": "unspecified",
+      "temperature": "unspecified",
+      "flavor_family": null
+    },
+    {
+      "name": "Potato Wedges",
+      "price_pesos": 179,
+      "category": "Food",
+      "subcategory": "Snacks",
+      "serving": "unspecified",
+      "temperature": "unspecified",
+      "flavor_family": null
+    },
+    {
+      "name": "Ham and Cheese",
+      "price_pesos": 85,
+      "category": "Food",
+      "subcategory": "Sandwiches",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Club Sandwich",
+      "price_pesos": 135,
+      "category": "Food",
+      "subcategory": "Sandwiches",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Tuna Sandwich",
+      "price_pesos": 75,
+      "category": "Food",
+      "subcategory": "Sandwiches",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "French Toast",
+      "price_pesos": 120,
+      "category": "Food",
+      "subcategory": "Waffle and Toast",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Pancake",
+      "price_pesos": 80,
+      "category": "Food",
+      "subcategory": "Waffle and Toast",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Classic Waffles",
+      "price_pesos": 110,
+      "category": "Food",
+      "subcategory": "Waffle and Toast",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Classic Pesto",
+      "price_pesos": 145,
+      "category": "Food",
+      "subcategory": "Pasta and Noodles",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Carbonara",
+      "price_pesos": 155,
+      "category": "Food",
+      "subcategory": "Pasta and Noodles",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Longganisa Pasta",
+      "price_pesos": 165,
+      "category": "Food",
+      "subcategory": "Pasta and Noodles",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Tuna Pasta",
+      "price_pesos": 155,
+      "category": "Food",
+      "subcategory": "Pasta and Noodles",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Ramyun",
+      "price_pesos": 120,
+      "category": "Food",
+      "subcategory": "Pasta and Noodles",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "menu_group": "Solo Meals"
+    },
+    {
+      "name": "Eclissi Duo",
+      "price_pesos": 379,
+      "category": "Food",
+      "subcategory": "Pizza",
+      "serving": "unspecified",
+      "temperature": "unspecified",
+      "menu_group": "Group Meals"
+    },
+    {
+      "name": "Pepperoni",
+      "price_pesos": 369,
+      "category": "Food",
+      "subcategory": "Pizza",
+      "serving": "unspecified",
+      "temperature": "unspecified",
+      "menu_group": "Group Meals"
+    },
+    {
+      "name": "Hawaiian",
+      "price_pesos": 359,
+      "category": "Food",
+      "subcategory": "Pizza",
+      "serving": "unspecified",
+      "temperature": "unspecified",
+      "menu_group": "Group Meals"
+    },
+    {
+      "name": "4 Cheese",
+      "price_pesos": 369,
+      "category": "Food",
+      "subcategory": "Pizza",
+      "serving": "unspecified",
+      "temperature": "unspecified",
+      "menu_group": "Group Meals"
+    },
+    {
+      "name": "Classic Milk Tea",
+      "price_pesos": 115,
+      "category": "Drinks",
+      "subcategory": "Milk Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Taro Milk Tea",
+      "price_pesos": 120,
+      "category": "Drinks",
+      "subcategory": "Milk Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Wintermelon Milk Tea",
+      "price_pesos": 120,
+      "category": "Drinks",
+      "subcategory": "Milk Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Red Velvet Milk Tea",
+      "price_pesos": 128,
+      "category": "Drinks",
+      "subcategory": "Milk Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Matcha Milk Tea",
+      "price_pesos": 138,
+      "category": "Drinks",
+      "subcategory": "Milk Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Cookies and Cream Milk Tea",
+      "price_pesos": 128,
+      "category": "Drinks",
+      "subcategory": "Milk Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Strawberry Milk Tea",
+      "price_pesos": 128,
+      "category": "Drinks",
+      "subcategory": "Milk Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Okinawa Milk Tea",
+      "price_pesos": 120,
+      "category": "Drinks",
+      "subcategory": "Milk Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Eclissi Fruit Tea",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Fruit Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Passion Fruit Tea",
+      "price_pesos": 138,
+      "category": "Drinks",
+      "subcategory": "Fruit Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Mango Fruit Tea",
+      "price_pesos": 128,
+      "category": "Drinks",
+      "subcategory": "Fruit Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Kasemon and Mint Fruit Tea",
+      "price_pesos": 128,
+      "category": "Drinks",
+      "subcategory": "Fruit Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Strawberry Fruit Tea",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Fruit Tea",
+      "serving": "solo",
+      "temperature": "unspecified"
+    },
+    {
+      "name": "Mocha Frappe",
+      "price_pesos": 158,
+      "category": "Drinks",
+      "subcategory": "Frappe",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Cookies and Cream Frappe",
+      "price_pesos": 158,
+      "category": "Drinks",
+      "subcategory": "Frappe",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Matcha Frappe",
+      "price_pesos": 168,
+      "category": "Drinks",
+      "subcategory": "Frappe",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "White Chocolate Frappe",
+      "price_pesos": 168,
+      "category": "Drinks",
+      "subcategory": "Frappe",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Strawberry Frappe",
+      "price_pesos": 158,
+      "category": "Drinks",
+      "subcategory": "Frappe",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Americano — Hot",
+      "price_pesos": 98,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Americano — Cold",
+      "price_pesos": 108,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Café Latte — Hot",
+      "price_pesos": 128,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Café Latte — Cold",
+      "price_pesos": 140,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Café Mocha — Hot",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Café Mocha — Cold",
+      "price_pesos": 158,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Cappuccino — Hot",
+      "price_pesos": 128,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Cappuccino — Cold",
+      "price_pesos": 140,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Caramel Macchiato — Hot",
+      "price_pesos": 138,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Caramel Macchiato — Cold",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Matcha Latte — Hot",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Matcha Latte — Cold",
+      "price_pesos": 158,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Chocolate — Hot",
+      "price_pesos": 138,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Chocolate — Cold",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Salted Caramel — Hot",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Salted Caramel — Cold",
+      "price_pesos": 158,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Spanish Latte — Hot",
+      "price_pesos": 138,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Spanish Latte — Cold",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "White Chocolate — Hot",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "White Chocolate — Cold",
+      "price_pesos": 158,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Vanilla — Hot",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Vanilla — Cold",
+      "price_pesos": 158,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Roasted Almond — Hot",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "hot"
+    },
+    {
+      "name": "Roasted Almond — Cold",
+      "price_pesos": 158,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Oreo Latte",
+      "price_pesos": 138,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "source_note": "Single price printed; no separate hot/cold variants asserted."
+    },
+    {
+      "name": "Affogato",
+      "price_pesos": 148,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "source_note": "Single price printed; no separate hot/cold variants asserted."
+    },
+    {
+      "name": "Thai Tea",
+      "price_pesos": 78,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "source_note": "Single price printed; no separate hot/cold variants asserted."
+    },
+    {
+      "name": "Steamed Milk",
+      "price_pesos": 120,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "source_note": "Single price printed; no separate hot/cold variants asserted."
+    },
+    {
+      "name": "Espresso",
+      "price_pesos": 78,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "source_note": "Single price printed; no separate hot/cold variants asserted."
+    },
+    {
+      "name": "Extra Espresso Shot",
+      "price_pesos": 50,
+      "category": "Drinks",
+      "subcategory": "Coffee",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "source_note": "Single price printed; no separate hot/cold variants asserted."
+    },
+    {
+      "name": "Lemon Grass Iced Tea",
+      "price_pesos": 78,
+      "category": "Drinks",
+      "subcategory": "Iced Tea",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Winter Iced Tea",
+      "price_pesos": 85,
+      "category": "Drinks",
+      "subcategory": "Iced Tea",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Kasemonade Iced Tea",
+      "price_pesos": 78,
+      "category": "Drinks",
+      "subcategory": "Iced Tea",
+      "serving": "solo",
+      "temperature": "cold"
+    },
+    {
+      "name": "Unli Wings + Rice + Drinks — Student",
+      "price_pesos": 399,
+      "category": "Food",
+      "subcategory": "Unli Wings",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "is_unli": true,
+      "menu_group": "Unli Packages",
+      "student_rate": true,
+      "includes_fries": false,
+      "initial_wings_per_participant": 6,
+      "service_minutes": 120
+    },
+    {
+      "name": "Unli Wings + Rice + Drinks — Regular",
+      "price_pesos": 449,
+      "category": "Food",
+      "subcategory": "Unli Wings",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "is_unli": true,
+      "menu_group": "Unli Packages",
+      "student_rate": false,
+      "includes_fries": false,
+      "initial_wings_per_participant": 6,
+      "service_minutes": 120
+    },
+    {
+      "name": "Unli Wings + Rice + Drinks + Fries — Student",
+      "price_pesos": 429,
+      "category": "Food",
+      "subcategory": "Unli Wings",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "is_unli": true,
+      "menu_group": "Unli Packages",
+      "student_rate": true,
+      "includes_fries": true,
+      "initial_wings_per_participant": 6,
+      "service_minutes": 120
+    },
+    {
+      "name": "Unli Wings + Rice + Drinks + Fries — Regular",
+      "price_pesos": 479,
+      "category": "Food",
+      "subcategory": "Unli Wings",
+      "serving": "solo",
+      "temperature": "unspecified",
+      "is_unli": true,
+      "menu_group": "Unli Packages",
+      "student_rate": false,
+      "includes_fries": true,
+      "initial_wings_per_participant": 6,
+      "service_minutes": 120
+    },
+    {
+      "name": "Basket of Wings — 5 pieces, 1 flavor",
+      "price_pesos": 248,
+      "category": "Food",
+      "subcategory": "Wings Baskets",
+      "serving": "group",
+      "temperature": "unspecified",
+      "menu_group": "Group Meals",
+      "wing_pieces": 5,
+      "flavor_family": "wings",
+      "max_flavors": 1
+    },
+    {
+      "name": "Fried Chicken Box — 6 pieces",
+      "price_pesos": 480,
+      "category": "Food",
+      "subcategory": "Fried Chicken Boxes",
+      "serving": "group",
+      "temperature": "unspecified",
+      "menu_group": "Group Meals",
+      "chicken_pieces": 6
+    },
+    {
+      "name": "Fried Chicken Box — 8 pieces",
+      "price_pesos": 780,
+      "category": "Food",
+      "subcategory": "Fried Chicken Boxes",
+      "serving": "group",
+      "temperature": "unspecified",
+      "menu_group": "Group Meals",
+      "chicken_pieces": 8
+    }
+  ],
+  "wing_flavors": [
+    "Original",
+    "Sriracha",
+    "Mango Habanero",
+    "Spicy Korean",
+    "Honey Butter",
+    "Garlic Parmesan",
+    "Salted Egg",
+    "Soy Garlic",
+    "Buffalo",
+    "Lemon Glaze",
+    "Yangnyeom",
+    "Hickory BBQ",
+    "Teriyaki"
+  ],
+  "extreme_heat_flavors": [
+    "Lvl2",
+    "Lvl3",
+    "Lvl4"
+  ],
+  "fries_flavors": [
+    "Cheese",
+    "Sour Cream",
+    "BBQ"
+  ],
+  "unconfirmed": [
+    "Pitcher beverages, quantities and prices were not supplied; configure category but do not invent sellable items.",
+    "Cup/ml and pizza serving sizes not supplied.",
+    "Single-price coffee temperatures not confirmed.",
+    "Recipe quantities, opening actual stock, serving sizes for rice/drinks/fries refills, student eligibility conditions await business confirmation.",
+    "Group/Solo labels are operator navigation, not invented head counts."
+  ]
+}

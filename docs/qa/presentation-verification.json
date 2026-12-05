@@ -1,0 +1,101 @@
+{
+  "revision": "0.5.2-p1",
+  "checked_at_utc": "2026-11-18T14:31:02.180452+00:00",
+  "scope": "Presentation cleanup of the existing corrected clean-install source. Synthetic fixtures; not a new deployment of the user host.",
+  "functional_checks": {
+    "passed": 169,
+    "failed": 0,
+    "suites": [
+      {
+        "report": "presentation/presentation-ui-results.json",
+        "passed": 15,
+        "failed": 0
+      },
+      {
+        "report": "presentation/presentation-dom-results.json",
+        "passed": 26,
+        "failed": 0
+      },
+      {
+        "report": "presentation/presentation-receipt-dom-results.json",
+        "passed": 18,
+        "failed": 0
+      },
+      {
+        "report": "presentation/presentation-context-results.json",
+        "passed": 8,
+        "failed": 0
+      },
+      {
+        "report": "presentation/presentation-defense-setup-results.json",
+        "passed": 18,
+        "failed": 0
+      },
+      {
+        "report": "presentation/presentation-demo-owner-results.json",
+        "passed": 9,
+        "failed": 0
+      },
+      {
+        "report": "presentation/presentation-defense-billing-results.json",
+        "passed": 20,
+        "failed": 0
+      },
+      {
+        "report": "presentation/presentation-billing-invoice-results.json",
+        "passed": 28,
+        "failed": 0
+      },
+      {
+        "report": "presentation/presentation-receipt-results.json",
+        "passed": 20,
+        "failed": 0
+      },
+      {
+        "report": "presentation/pdf-output-results.json",
+        "passed": 7,
+        "failed": 0
+      }
+    ]
+  },
+  "syntax_checks": {
+    "passed": 9,
+    "failed": 0,
+    "report": "presentation/presentation-syntax-results.json"
+  },
+  "counting_note": "The 20-case receipt suite supersedes the earlier 13-case HTML-only run. Seven Poppler output checks are separately identified. Historical release checks are not included in these totals.",
+  "runtime": {
+    "php": "8.4.27",
+    "dompdf": "3.1.6",
+    "composer_lock_unchanged": true,
+    "service_database": "isolated SQLite",
+    "frontend": "actual shipped JavaScript in jsdom"
+  },
+  "visual_review": {
+    "static_views_rendered": 20,
+    "static_renderer": "WeasyPrint 70 with explicit width and paged-layout adaptations",
+    "root_inspected": [
+      "desktop login",
+      "desktop owner dashboard",
+      "mobile customer receipt download",
+      "actual Dompdf public receipt"
+    ],
+    "actual_pdf_fixtures": 7,
+    "pdf_pages": "All seven fixtures fit one A4 page; private, public and registered-fixture renders visually inspected.",
+    "native_browser": "Chromium failed before page load: socket() failed: Operation not permitted.",
+    "limitation": "Static mobile form/grid clipping is recorded. A paged renderer does not establish real browser overflow, touch, scrolling or phone/tablet readiness.",
+    "details": [
+      "presentation/presentation-static-layout-results.json",
+      "presentation/pdf-visual-review.json"
+    ]
+  },
+  "preservation_report": "presentation/source-preservation.json",
+  "deployment_checks_remaining": [
+    "Docker build and service startup on the hosting laptop after source replacement.",
+    "Actual Windows/macOS startup and reload of the existing shared URL.",
+    "Native browser and physical phone/tablet layout, receipt QR scan and OS download behavior.",
+    "Real SMTP/Gmail delivery, public network access and current tunnel reachability.",
+    "Actual owner hardware authentication, government-ID verification, tax registration and business confirmation of assumed menu/recipes."
+  ],
+  "historical_evidence": "Other release/QA reports remain historical; the earlier 266 clean-install checks were not rerun or added to this total."
+}

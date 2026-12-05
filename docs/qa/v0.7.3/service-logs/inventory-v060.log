@@ -1,0 +1,107 @@
+{
+    "suite": "v0.6.0 simplified inventory receiving and private receipt photos",
+    "php": "8.4.27",
+    "database": "native PDO SQLite",
+    "passed": 24,
+    "failed": 0,
+    "total": 24,
+    "checks": [
+        {
+            "name": "An operator creates an uncategorized item at zero stock without changing older categories",
+            "pass": true
+        },
+        {
+            "name": "Hidden legacy category is retained during ordinary item edits",
+            "pass": true
+        },
+        {
+            "name": "Archived internal category is preserved when a new default is needed",
+            "pass": true
+        },
+        {
+            "name": "Typing an existing supplier reuses normalized name without overwriting contact details",
+            "pass": true
+        },
+        {
+            "name": "Receiving with a selected supplier requires no supplier receipt number",
+            "pass": true
+        },
+        {
+            "name": "Typing a new supplier and uploading a photo commits stock and documentation together",
+            "pass": true
+        },
+        {
+            "name": "Exact repeat creates no extra supplier, receiving row, image, stock movement or audit entry",
+            "pass": true
+        },
+        {
+            "name": "Changed data under the same submission key rejects without side effects",
+            "pass": true
+        },
+        {
+            "name": "Invalid receipt operation rolls back the newly typed supplier and reserved request",
+            "pass": true
+        },
+        {
+            "name": "A copied receipt photo cannot post the same stock line twice with a new key",
+            "pass": true
+        },
+        {
+            "name": "One supplier receipt photo can document separate inventory items",
+            "pass": true
+        },
+        {
+            "name": "Optional supplier number preserves duplicate-receipt protection",
+            "pass": true
+        },
+        {
+            "name": "Quantity, unknown cost and supplier selection retain validation",
+            "pass": true
+        },
+        {
+            "name": "Original pre-upgrade receiving records replay without backfilling or rewriting them",
+            "pass": true
+        },
+        {
+            "name": "All three permitted image formats pass actual MIME, signature and dimensions checks",
+            "pass": true
+        },
+        {
+            "name": "SVG, remote URLs, false MIME and malformed image contents are rejected",
+            "pass": true
+        },
+        {
+            "name": "Oversized and excessive-dimension uploads reject before any stock mutation",
+            "pass": true
+        },
+        {
+            "name": "Truncated image containers are rejected",
+            "pass": true
+        },
+        {
+            "name": "Stored names cannot become response paths or unsafe download filenames",
+            "pass": true
+        },
+        {
+            "name": "Photo read requires current authenticated operational access",
+            "pass": true
+        },
+        {
+            "name": "Receiving history pages omit image bytes and preserve supplier-at-receipt snapshot",
+            "pass": true
+        },
+        {
+            "name": "Tampered stored image is rejected by integrity check",
+            "pass": true
+        },
+        {
+            "name": "Inactive supplier is not duplicated by typed receiving",
+            "pass": true
+        },
+        {
+            "name": "Photo and its stock document survive closing and reopening a persisted database copy",
+            "pass": true
+        }
+    ],
+    "scope": "Actual inventory service, private raster validation/read, SQLite persistence and immutable historical receiving. Synthetic suppliers and images only. HTTP routing, browser upload/camera, MySQL parallel locking and encrypted mysqldump restore require separate integration checks."
+}

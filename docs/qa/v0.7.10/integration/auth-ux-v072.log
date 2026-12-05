@@ -1,0 +1,16 @@
+(node:67) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS staff_signup expired during submission returns directly to a populated verification-request form
+PASS owner_setup expired during submission returns directly to a populated verification-request form
+PASS Expired reset and email-change links offer their own recovery paths without dead-token retries
+PASS Ordinary password validation retains the current link and password draft
+PASS Conflicting account details are reviewed in place, preserving edits and untouched remote updates
+PASS Conflict review can retry a failed read and accept a saved value without losing another draft
+PASS A delayed security error reopens the collapsed setting and focuses its visible field
+PASS Editing a saved or sent account form clears obsolete success feedback; blank PIN errors stay specific
+PASS Scoped staff search explains an empty result and finds matching accounts with one recovery action
+PASS Staff primary controls precede real contact disclosures, which retain their open state
+PASS Approving an employee keeps focus on the next pending account
+PASS Reauthentication describes deactivation accurately and still requires an explicit second action
+PASS Existing uniform login validation, password toggles and busy protections remain available
+{"passed":13,"failed":0}

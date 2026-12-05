@@ -1,0 +1,131 @@
+{
+  "generated_at": "2026-11-19T00:08:11.949957+00:00",
+  "passed": 24,
+  "failed": 0,
+  "executed_shell_cases": 23,
+  "static_powershell_cases": 1,
+  "pwsh_available": false,
+  "scope": "Actual POSIX shell helper executed against a fake Docker executable and disposable synthetic profiles. No real Docker daemon, Compose parsing, build, volume, restart, private configuration, LAN, SSH, Wake-on-LAN or Android/browser/device tested. PowerShell guard checks are source inspection only.",
+  "tests": [
+    {
+      "name": "Unsupported option stops before Docker calls",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Extra options are rejected before Docker calls",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Missing Docker reports installation requirement",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Stopped daemon prevents volume and Compose actions",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Missing LAN app profile blocks startup",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Missing LAN Compose profile blocks startup",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Invalid uppercase project identity is rejected",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Duplicated project keys are rejected",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Project identity cannot start with a hyphen",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Project identity length is bounded to 63 characters",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Missing existing MySQL volume blocks replacement database startup",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Status validates the existing volume and inspects without starting containers",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Ordinary start uses existing images with explicit no-build",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Explicit build option is the only path enabling an image build",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Startup failure is propagated without a success URL or status claim",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Status failure is propagated without a success URL",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Existing project identity and private files are retained; no destructive/provisioning command runs",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Historical control marker does not enable services during normal startup",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Historical control marker does not enable services during rebuild",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Historical control marker does not enable services during status",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Retired control file is no longer a startup dependency: control-app.env",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Retired control file is no longer a startup dependency: control-worker.env",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "Retired control file is no longer a startup dependency: overlay",
+      "pass": true,
+      "scope": "executed shell with mock Docker"
+    },
+    {
+      "name": "PowerShell source contains matching daemon/config/volume/build/status/failure guards",
+      "pass": true,
+      "scope": "static source inspection; PowerShell runtime not executed"
+    }
+  ]
+}

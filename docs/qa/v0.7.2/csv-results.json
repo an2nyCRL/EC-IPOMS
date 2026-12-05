@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-11-25T09:14:54.951659+00:00",
+  "command": [
+    "node",
+    "tests/reports-v064-ui.mjs"
+  ],
+  "exit_code": 0,
+  "passed": 2,
+  "failed": 0,
+  "checks": [
+    "CSV exports every row and section, units and generator/filter metadata; neutralizes formula injection without corrupting numeric refunds",
+    "Stock CSV distinguishes historical movement/current snapshots and preserves quantities, expiry usability and reviewer/application data"
+  ],
+  "sources": {
+    "tests/reports-v064-ui.mjs": "5bc6d9689bdeda3298b1338c5f721c776d5652945e6180433ff394608871f03a",
+    "public/assets/reports-v064.js": "29640f93e10f4c1730977cb628beba93b1b7a4522446995c4506b60552ca43da"
+  },
+  "scope": "Results recorded from the successful current execution; no browser print or external spreadsheet application used."
+}

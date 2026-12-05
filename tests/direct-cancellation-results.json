@@ -1,0 +1,81 @@
+{
+    "suite": "direct operational cancellation of unpaid pending orders",
+    "generated_at": "2026-11-19T02:25:10+00:00",
+    "passed": 13,
+    "failed": 0,
+    "total": 13,
+    "runtime": {
+        "php": "8.4.27",
+        "database": "native PDO SQLite",
+        "normalization": "native intl",
+        "ffi_fallback": false
+    },
+    "source_sha256": {
+        "Pos.php": "c72fa27b0fc4ec1bc6e8caa8f0210422b231776edc72870b55d024e16a7fbf59",
+        "Factors.php": "0d18720250909edfc9829992e427d42fe5012f0d9db7205218dafe8bef71add5",
+        "Governance.php": "51cfbd1d04b73e6f997e836714711780af4093b522901bdf4a71124a719a4a2f"
+    },
+    "fixture": "Native services with isolated legacy-shaped closed-day snapshots. One actual Installer::demo/demoOwner account logs in with randomly generated private credentials; files are removed immediately. PIN flow uses the real enrollment/email-proof/unlock services, with fixture mail proof and synthetic owner-factor provider.",
+    "scope": "Direct Lead Operator and Owner cancellation, terminal access, strict confirmation/reason/version/state validation, integrity guards, byte-preserved financial and inventory history, audit atomicity, replay rejection, unchanged governed editing and day/payment constraints.",
+    "not_tested": [
+        "Target MySQL or concurrent transactions",
+        "Live Docker installation",
+        "Native browser or physical tablet",
+        "Real SMTP delivery",
+        "Physical owner hardware"
+    ],
+    "checks": [
+        {
+            "name": "Lead cancels a legacy closed-day unpaid order and preserves all financial, stock and approval history",
+            "pass": true
+        },
+        {
+            "name": "Owner can cancel directly without a new hardware ceremony while protected owner operations remain protected",
+            "pass": true
+        },
+        {
+            "name": "Actual Installer demo owner with no hardware factors can cancel directly after normal account login",
+            "pass": true
+        },
+        {
+            "name": "A real enrolled terminal PIN session can cancel and revoked terminal access is rejected",
+            "pass": true
+        },
+        {
+            "name": "Reason, explicit confirmation, record identifiers and request fields are validated without writes",
+            "pass": true
+        },
+        {
+            "name": "Paid orders and even pending-labelled orders with a payment cannot be cancelled",
+            "pass": true
+        },
+        {
+            "name": "A dining-session link blocks cancellation including after its table has been released",
+            "pass": true
+        },
+        {
+            "name": "Stale views and repeated cancellation cannot overwrite newer data or append a second cancellation event",
+            "pass": true
+        },
+        {
+            "name": "Incomplete scope, inactive account and revoked access version cannot cancel",
+            "pass": true
+        },
+        {
+            "name": "Audit storage failure rolls back cancellation completely and a later retry records one event",
+            "pass": true
+        },
+        {
+            "name": "Editing still needs independent approval and an open day; payment still requires an open day",
+            "pass": true
+        },
+        {
+            "name": "Normal open-day cancellation keeps the day open and preserves receipts, stock and payment totals",
+            "pass": true
+        },
+        {
+            "name": "An order paid after a cancellation view was opened remains paid and financially unchanged",
+            "pass": true
+        }
+    ]
+}

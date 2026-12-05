@@ -1,0 +1,371 @@
+{
+  "release": "0.5.2",
+  "verified_date": "2026-11-18",
+  "display_timezone": "Asia/Manila",
+  "generated_at": "2026-11-18T11:28:08.886993+00:00",
+  "source_zip": "EC-IPOMS_POS_v0.5.2_Defense_Revision.zip",
+  "sdd": "EC-IPOMS_SDD_v0.5.2_Defense_Revision.docx",
+  "rtm": "ENGGSF2_RTM_Checklist_EC-IPOMS_v0.5.2_Revised.docx",
+  "source_manifest": "source-manifest.json",
+  "runtime_source_sha256": "9f90c2fc3d7f7beb72cb1ee2e9aa98f9982c4cbefff195a49a1f3f26d5fab3fe",
+  "runtime": {
+    "php": "8.4.27",
+    "mysql": "8.4.13",
+    "dompdf": "3.1.6",
+    "jsdom": "31.0.1",
+    "static_layout_renderer": "WeasyPrint70.0",
+    "caddy": "2.11.9",
+    "compose_cli": "5.8.0"
+  },
+  "case_total": 678,
+  "failed": 0,
+  "suites": [
+    {
+      "suite": "Core domain",
+      "result": "tests/last-results.json",
+      "passed": 45,
+      "failed": 0,
+      "sha256": "409bbfde7597a4399a5f5103e20c4d228c06c4a838c042d5a95b7ba1b9c5b59d",
+      "scope": "SQLite via isolated test adapter; MySQL/InnoDB concurrency NOT executed"
+    },
+    {
+      "suite": "Corrective regression",
+      "result": "tests/corrective-results.json",
+      "passed": 21,
+      "failed": 0,
+      "sha256": "f8f1402d4cd6bda0671ed87fba89aa18723e2a5a082c12c89ae3965e0c6ff1ab",
+      "scope": "Actual PHP modules with isolated SQLite adapter and explicit test factor provider. No MySQL concurrency, physical keys or SMTP."
+    },
+    {
+      "suite": "Access/security/maintenance",
+      "result": "tests/security-results.json",
+      "passed": 14,
+      "failed": 0,
+      "sha256": "d8e20005e4413e981ada2e6f665b1c668d41fbc77994a557074b5c5dda6e3593",
+      "scope": "Actual identity/approval/SQL/crypto/maintenance code; SQLite and test factor provider. Backup encryption uses a synthetic dump subprocess, NOT a live MySQL restore."
+    },
+    {
+      "suite": "Personal PIN/terminal",
+      "result": "tests/terminal-results.json",
+      "passed": 31,
+      "failed": 0,
+      "sha256": "c474a028d55736a65000877a2ec5a2c80572232e8e8d4774b0908402f2c7acf8",
+      "scope": "Actual PHP services on isolated SQLite adapter; factors injected only in tests; not MySQL, real MFA or SMTP verification."
+    },
+    {
+      "suite": "Small-cafe profiles/onboarding",
+      "result": "tests/small-cafe-results.json",
+      "passed": 21,
+      "failed": 0,
+      "sha256": "ace058b0f1d24c539c9983ac9823a5162497a5a733df720f7d02f81b39f6cffa",
+      "scope": "Actual PHP services with isolated SQLite adapter and test-only WebAuthn factor provider. No real Gmail, MySQL concurrency, hardware key, or production installation is asserted."
+    },
+    {
+      "suite": "Catalog/cohorts/recipes",
+      "result": "tests/cafe-catalog-results.json",
+      "passed": 32,
+      "failed": 0,
+      "sha256": "355d096186934ba6f0075ca5b316360204ce68180694643b0546f46122b64f1d",
+      "scope": "No live menu deployment, measured cafe recipe, SMTP delivery or printer output is claimed."
+    },
+    {
+      "suite": "Billing/invoices",
+      "result": "tests/billing-invoice-results.json",
+      "passed": 28,
+      "failed": 0,
+      "sha256": "42fdb828d556808244b985c417d36b2993db40bb4358a17662f92abf356766cf",
+      "scope": "Real billing/settings/Pos/report services and pinned Dompdf PDF generation; manual identity and noncash merchant checks represented by synthetic fixture attestations; owner approval uses the explicit TestFactors provider. No genuine identity documents, real payment-provider settlement, BIR registration, tax return acceptance, EIS/PTI, real owner hardware, production records, SMTP or physical printer were tested. MySQL concurrency is a separate suite."
+    },
+    {
+      "suite": "Defense billing/ID review",
+      "result": "tests/defense-billing-results.json",
+      "passed": 20,
+      "failed": 0,
+      "sha256": "0df457be1e612aa57ec865c8cf26327d0f3cd43893c2547c80f1c6c5b9968c95",
+      "scope": "Actual BillingSettings, DiscountVerification, Pos, Governance, PIN access and pinned Dompdf on isolated SQLite. Government observations, buyer IDs and owner factor proofs are synthetic fixture assertions. No government API/real credential/SMTP/BIR registration/Android/device/physical printer tested."
+    },
+    {
+      "suite": "Named diners/operator inventory",
+      "result": "tests/diners-inventory-results.json",
+      "passed": 31,
+      "failed": 0,
+      "sha256": "8d3d0bf30840294103b11710bff2daa3caad565a71df09b5b22dc2a4cff6c0ef",
+      "scope": "Named timer and API behavior, additive SQLite schema preservation, operator permissions. Native concurrency, actual cafe device/network, SMTP, government ID authenticity and business recipes require separate evidence."
+    },
+    {
+      "suite": "Defense sample menu setup",
+      "result": "tests/defense-setup-results.json",
+      "passed": 18,
+      "failed": 0,
+      "sha256": "3303c870a0142b1ff846f61b2d96844f1de03b300582880bdde7e37a7695dab9",
+      "scope": "Isolated SQLite service execution. Fictional fixtures only; no deployment, real stock or SMTP."
+    },
+    {
+      "suite": "Safe upgrade preflight",
+      "result": "tests/upgrade-preflight-results.json",
+      "passed": 10,
+      "failed": 0,
+      "sha256": "974667c7fe84615181329aa2a3864e79cb921cc44e4d24aca251e177eaa0fb84",
+      "scope": "Actual read-only preflight and migration code plus CLI subprocesses, using isolated synthetic SQLite databases. Mutation-denying driver proves guards run before DDL. No real backup restoration, private deployment keys or target-host update was tested."
+    },
+    {
+      "suite": "Mail worker/private file transport",
+      "result": "tests/mail-results.json",
+      "passed": 17,
+      "failed": 0,
+      "sha256": "1839b8b19967d0e2fee170fa6d32149773f3db9416e2fbc3018758b738d0ea3f",
+      "scope": "Real mail worker, encrypted queue, SQLite driver and private local .eml sink. Gmail transport settings checked without SMTP. No Google credentials, SMTP authentication, real email delivery, Windows Task Scheduler, Linux systemd/cron installation or host reboot was tested."
+    },
+    {
+      "suite": "Teaching owner",
+      "result": "tests/demo-owner-results.json",
+      "passed": 9,
+      "failed": 0,
+      "sha256": "76b0c18fb97e53259ffbbb92f2dd22710ef57401c137db32dd968418647a1816",
+      "scope": "Actual synthetic demo-owner and personal terminal/PIN workflows in an isolated SQLite database. Random passwords are private temporary test credentials, removed after this run. No real owner hardware, SMTP, Docker daemon or physical tablet was used."
+    },
+    {
+      "suite": "LAN configuration guards",
+      "result": "tests/lan-results.json",
+      "passed": 14,
+      "failed": 0,
+      "sha256": "892620ccf5ff020e767cd176c8f3008bf5162f7012fb74f0ab11d908b10b3b31",
+      "scope": "Actual private LAN-profile generator and owner demo guards with disposable synthetic configuration. Does not start Docker, change the router or test a physical Android device."
+    },
+    {
+      "suite": "Pinned vendor integration",
+      "result": "tests/vendor-results.json",
+      "passed": 6,
+      "failed": 0,
+      "sha256": "a0798c9bdfa43393c74b301cd4b7dfaccebc49bbbe6ac3b48439243aa91c2697",
+      "scope": "Consult the report for synthetic fixture/factor boundaries."
+    },
+    {
+      "suite": "Actual HTTP routes",
+      "result": "tests/http-results.json",
+      "passed": 77,
+      "failed": 0,
+      "sha256": "e2139da5299a02b3a32f0dbef57988917a968d49ec854dd4d6d2afee74870c30",
+      "scope": "Actual PHP HTTP kernel, CSRF/cookies/routes and real PDF renderer; isolated SQLite PDO data and explicit test hardware-factor provider. No real SMTP, government verification or physical tablet."
+    },
+    {
+      "suite": "Actual local HTTPS boundary",
+      "result": "tests/https-results.json",
+      "passed": 9,
+      "failed": 0,
+      "sha256": "4667c385d4ae80865b52a43a4adc71d36b97db5e9e1a649dba46dcbf8ed849b5",
+      "scope": "Actual downloaded Caddy reverse proxy and PHP kernel with synthetic SQLite data, a temporary local CA and explicit client certificate trust. Same Caddy directives with loopback upstream and skipped OS trust installation. Not Docker image execution, router configuration or a physical Android test."
+    },
+    {
+      "suite": "Source DOM interactions",
+      "result": "tests/dom-results.json",
+      "passed": 26,
+      "failed": 0,
+      "sha256": "d0b3a4c15d3b2c67eb6b9796f9e3e9d0c3b90653d45c7db01082039a0640882a",
+      "scope": "Actual app.js executed in jsdom with synthetic actual-service responses. DOM/form/filter checks only; dialog and matchMedia test shims. Static layout rendering is separately inspected. No real browser/mobile rendering claim."
+    },
+    {
+      "suite": "Syntax/source structure",
+      "result": "tests/source-check-results.json",
+      "passed": 8,
+      "failed": 0,
+      "sha256": "7ad06a74dfcb2489d603e825513f00819f6bae55c56388588e21e6d3361c0d52",
+      "scope": "Syntax and structural source checks only. Not static type analysis, dependency resolution, MySQL, real-factor or SMTP verification."
+    },
+    {
+      "suite": "Compose model parsing",
+      "result": "tests/compose-results.json",
+      "passed": 9,
+      "failed": 0,
+      "sha256": "466dce056b86642e7ac29dfbebc6999deb49163cdd91363f7e7a33c6cf17d028",
+      "scope": "Official Compose CLI parses actual development, standalone LAN and optional control models with disposable synthetic profiles. No Docker daemon/socket, image build/start, actual credentials/volume, network or device was used."
+    },
+    {
+      "suite": "Start helper guards (23 executed shell +1 static PowerShell)",
+      "result": "tests/start-lan-results.json",
+      "passed": 24,
+      "failed": 0,
+      "sha256": "0ae4f146bcf999acd2e482c571c05f6b1b8ff3c1cab0e5c56e17d4662c219964",
+      "scope": "Actual POSIX shell helper executed against a fake Docker executable and disposable synthetic profiles. No real Docker daemon, Compose parsing, build, volume, restart, private configuration, LAN, SSH, Wake-on-LAN or Android/browser/device tested. PowerShell guard checks are source inspection only."
+    },
+    {
+      "suite": "Lifecycle services and admission",
+      "result": "tests/service-control-results.json",
+      "passed": 35,
+      "failed": 0,
+      "sha256": "65d604d2f4a605c92b364b6cde630853af8d96282367b2f19f3c2e4223fa5c67",
+      "scope": "Actual PHP modules with isolated SQLite and synthetic sessions; Docker adapter is a test double. No actual Docker daemon, Unix socket integration or host power tested."
+    },
+    {
+      "suite": "Fixed Docker HTTP protocol with test-only loopback transport",
+      "result": "tests/docker-control-protocol-results.json",
+      "passed": 28,
+      "failed": 0,
+      "sha256": "89b587c436fe9cb816ba8a8d1dd57f79d5288b175f06cb447123daa74927f24f",
+      "scope": "Actual fixed Docker HTTP request/parser/label validation against a synthetic loopback-only server via a test subclass. No Docker daemon or container lifecycle was executed."
+    },
+    {
+      "suite": "Native MySQL0.5.1 to0.5.2 preservation/setup/concurrency",
+      "result": "tests/mysql-v052-results.json",
+      "passed": 22,
+      "failed": 0,
+      "sha256": "196caf68d289c22248b3fdd502368d982c08aedcf478c3fc9040355bda97d012",
+      "scope": "Consult the report for synthetic fixture/factor boundaries."
+    },
+    {
+      "suite": "Restricted control HTTP surface",
+      "result": "tests/control-surface-http-results.json",
+      "passed": 40,
+      "failed": 0,
+      "sha256": "d57e8fe4452a9cf64ee0e06e775e22dd199668e312fae258cd8ee57ea9fca250",
+      "scope": "Actual PHP HTTP Kernel(app/control) and SQLite domain modules; real saved password/MFA-test-double and enrolled PIN sessions share one origin. Synthetic saved runner observations only; jobs are queued, no Docker worker/daemon, host power, reverse proxy, native browser or hardware factor tested."
+    },
+    {
+      "suite": "Receipt HTTP/PDF/QR boundary",
+      "result": "tests/receipt-http-results.json",
+      "passed": 18,
+      "failed": 0,
+      "sha256": "ea0df18c35c1fb4cf72dd05db275d2932273c7f1c08123d85afdb6d97c9a53b0",
+      "scope": "Real PHP HTTP kernel, synthetic isolated SQLite data, real PDF/QR libraries. Server token authorization, redaction, integrity, rotation, expiry and read-only behavior verified. No physical QR camera, native browser download, Android/iOS device, Docker routing or live customer data tested."
+    },
+    {
+      "suite": "Receipt source DOM interactions",
+      "result": "tests/receipt-dom-results.json",
+      "passed": 18,
+      "failed": 0,
+      "sha256": "191f887c95052d4c59f6200ba079162fb4863d9ff097138c5c70944acc567fe5",
+      "scope": "Actual shipped app.js executed in jsdom; synthetic JSON/PDF response fixtures and URL API spies. Tests verify DOM, request method/body, cancellation and resource lifetime. No native browser download, QR camera, Android/iOS hardware or live customer data tested."
+    },
+    {
+      "suite": "Control source DOM interactions",
+      "result": "tests/control-dom-results.json",
+      "passed": 26,
+      "failed": 0,
+      "sha256": "e43b3c094173e62826a6799fcb0602e360cea0dea9f636fd0c1707191e442b75",
+      "scope": "Actual control.js executed in jsdom with synthetic fetch/session/hardware-credential stubs, deterministic polling callbacks and BroadcastChannel spies. Checks DOM safety and client requests; no real security key, Docker worker, native browser, back-forward cache implementation or physical device claimed."
+    },
+    {
+      "suite": "Independent control/receipt HTTPS routing",
+      "result": "tests/control-https-results.json",
+      "passed": 14,
+      "failed": 0,
+      "sha256": "5882e900b332cea2f7b6eecc1769794f9a4ffbf10eb7547bd690e83de7169d1c",
+      "scope": "Actual Caddy HTTPS proxy, two PHP kernel surfaces and synthetic SQLite records; temporary CA explicitly trusted by requests. The sales PHP process is really stopped to prove independent route availability. No Docker socket/daemon/container action, browser camera/download, LAN router or physical Android device was exercised."
+    },
+    {
+      "suite": "Actual readiness HTTP endpoint",
+      "result": "tests/health-results.json",
+      "passed": 7,
+      "failed": 0,
+      "sha256": "c9633242be3a641052fc17cb2e38fc7693b67642084ae3d401926b0aaf935fb3",
+      "scope": "Actual public/health.php over PHP HTTP with synthetic PDO SQLite data and private disposable configuration. Does not execute Docker healthcheck scheduling or containers."
+    }
+  ],
+  "count_note": "Current count includes isolated service/HTTP/native SQL cases, protocol doubles, source DOM,8source checks,9Compose model checks and23mock-Docker shell cases plus1static PowerShell review. It is not a count of real deployment/device cases. Static views/document inspection are separate. Historical native v0.5.1 reports are excluded.",
+  "additional_checks": {
+    "composer_validate_strict": "PASS",
+    "composer_check_platform_reqs": "PASS",
+    "composer_lock_unchanged_from_v051": true,
+    "php_syntax_files": 100,
+    "javascript_syntax": "PASS: app.js and control.js",
+    "static_ui_views": 15,
+    "ui_layout_result": "docs/qa/v0.5.2-ui-layout.json",
+    "original_migration_files": [
+      {
+        "file": "database/001_initial.mysql.sql",
+        "sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b",
+        "unchanged": true
+      },
+      {
+        "file": "database/002_pos_access.mysql.sql",
+        "sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864",
+        "unchanged": true
+      },
+      {
+        "file": "database/002_pos_access.php",
+        "sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+        "unchanged": true
+      },
+      {
+        "file": "database/003_small_cafe.mysql.sql",
+        "sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4",
+        "unchanged": true
+      },
+      {
+        "file": "database/003_small_cafe.php",
+        "sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+        "unchanged": true
+      },
+      {
+        "file": "database/004_cafe_catalog.mysql.sql",
+        "sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a",
+        "unchanged": true
+      },
+      {
+        "file": "database/004_cafe_catalog.php",
+        "sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+        "unchanged": true
+      },
+      {
+        "file": "database/005_billing_invoice.mysql.sql",
+        "sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65",
+        "unchanged": true
+      },
+      {
+        "file": "database/005_billing_invoice.php",
+        "sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+        "unchanged": true
+      },
+      {
+        "file": "database/006_named_diners.mysql.sql",
+        "sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102",
+        "unchanged": true
+      },
+      {
+        "file": "database/006_named_diners.php",
+        "sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+        "unchanged": true
+      },
+      {
+        "file": "database/schema.php",
+        "sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+        "unchanged": true
+      }
+    ],
+    "native_upgrade_preserved_tables": 68,
+    "native_upgrade_preserved_migration_records": 6,
+    "schema": {
+      "application_tables": 71,
+      "declared_columns": 628,
+      "foreign_keys": 118
+    },
+    "composer_audit": "PASS \u2014 no known advisories or abandoned packages reported during this revision",
+    "composer_audit_evidence": "docs/qa/v0.5.2-dependency-audit.json"
+  },
+  "not_tested": [
+    "Actual Docker daemon/socket lifecycle, image build/start/orchestration on the target host",
+    "PowerShell runtime execution (static guards only)",
+    "Actual cafe LAN/router/firewall/certificate installation",
+    "Real browser camera/QR scan, PDF-save dialog and physical Android/tablet acceptance",
+    "Real owner hardware authentication",
+    "Gmail SMTP authentication or inbox delivery in this revision",
+    "Actual government ID lookup or real document authenticity",
+    "Cafe backup/restore drill and host reboot/power behavior",
+    "BIR registration/electronic submission and owner confirmation of marked assumptions"
+  ],
+  "excluded_scope": [
+    "Attendance",
+    "Receipt printer integration (digital-only delivery)",
+    "Government identity API integration",
+    "Offline sales",
+    "Powering on a switched-off host through the POS webpage"
+  ],
+  "historical_reports": [
+    "docs/qa/v0.5.1-verification.json",
+    "docs/qa/v0.5.0-verification.json",
+    "tests/mysql-v051-results.json",
+    "tests/mysql-v050-results.json",
+    "tests/mysql-results.json",
+    "tests/browser-results.json"
+  ]
+}

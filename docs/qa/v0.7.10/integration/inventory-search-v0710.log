@@ -1,0 +1,67 @@
+Accepted completed focused run with matching final source hashes.
+{
+  "generated_at": "2026-12-05T05:36:35.982Z",
+  "passed": 13,
+  "failed": 0,
+  "scope": "Actual frontend modules with jsdom and synthetic HTTP. Checks connected search control identity, selection, composition, async focus and login result handling. No native browser keyboard/device layout or real login assertion.",
+  "sources": {
+    "public/assets/inventory-v064.js": "250b932e3b6874e73cb7d2b63ad1a39bc58d1d1c7979b73a85f732af11ce9e7f",
+    "public/assets/auth-v064.js": "880480266cf2c53a67ddec778189244db49e0453170ea75ee69024ac8b6f27a3",
+    "public/assets/app.js": "8c2bce9dfee3302cdcec8ea8eb4ef666881ac878b9454c49adfeef4a95a0cbf7",
+    "tests/ui/inventory-search-v0710.cjs": "1773f87a3317bb82b35022dce6d9eb381d35d3c4eeb08ef6a4ba7edcf13d432c"
+  },
+  "checks": [
+    {
+      "name": "owner: continuous typing keeps the same connected search input and filters on every letter",
+      "pass": true
+    },
+    {
+      "name": "inventory: continuous typing keeps the same connected search input and filters on every letter",
+      "pass": true
+    },
+    {
+      "name": "inventory_viewer: continuous typing keeps the same connected search input and filters on every letter",
+      "pass": true
+    },
+    {
+      "name": "Editing, backward selection, pasting and deletion keep caret/selection and immediate results",
+      "pass": true
+    },
+    {
+      "name": "Search returns stock pagination to page one without replacing its toolbar",
+      "pass": true
+    },
+    {
+      "name": "Native search clear and explicit Clear search keep a usable focused input",
+      "pass": true
+    },
+    {
+      "name": "IME composition and final composition text retain the actual editable control",
+      "pass": true
+    },
+    {
+      "name": "Completing an inventory refresh preserves typing and does not restore focus to the old Refresh action",
+      "pass": true
+    },
+    {
+      "name": "Failed refresh preserves current search and focus chosen outside the inventory controls",
+      "pass": true
+    },
+    {
+      "name": "Foreign input events cannot change the inventory query after navigation, and remount has one active listener",
+      "pass": true
+    },
+    {
+      "name": "An owner automatic-sample warning is shown after successful login without blocking the workspace",
+      "pass": true
+    },
+    {
+      "name": "Successful automatic sample readiness does not add a login notification",
+      "pass": true
+    },
+    {
+      "name": "A non-owner login never displays the owner automatic-setup warning",
+      "pass": true
+    }
+  ]
+}

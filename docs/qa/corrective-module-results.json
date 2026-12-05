@@ -1,0 +1,92 @@
+{
+    "created_at": "2026-10-21T08:40:17+00:00",
+    "scope": "Actual PHP modules with SQLite FFI adapter and explicit test factor provider. No MySQL concurrency, physical keys or SMTP.",
+    "passed": 21,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "R01: older pending refill survives 200 newer completed requests",
+            "pass": true
+        },
+        {
+            "name": "R01: older occupied table survives 120 newer released sessions",
+            "pass": true
+        },
+        {
+            "name": "R01: completed refill history has explicit reachable pages",
+            "pass": true
+        },
+        {
+            "name": "R01: operational queue spanning three pages loses no pending records",
+            "pass": true
+        },
+        {
+            "name": "R10: order history reports total and distinct pages",
+            "pass": true
+        },
+        {
+            "name": "R10: date range, status, invalid page and size constraints",
+            "pass": true
+        },
+        {
+            "name": "R01: unpaid penalty survives 110 newer terminal assessments",
+            "pass": true
+        },
+        {
+            "name": "R12: penalty details expose payment summary without submission secrets",
+            "pass": true
+        },
+        {
+            "name": "R01: unresolved adjustment is not masked by failed history",
+            "pass": true
+        },
+        {
+            "name": "R01: pending approval is separated from terminal history",
+            "pass": true
+        },
+        {
+            "name": "Retry: payment reconciliation returns committed result only to owning cashier",
+            "pass": true
+        },
+        {
+            "name": "Retry: missing submission lookup cannot create a payment",
+            "pass": true
+        },
+        {
+            "name": "R17: metadata edit preserves valid zero threshold",
+            "pass": true
+        },
+        {
+            "name": "R17: changing a positive threshold to zero is rejected",
+            "pass": true
+        },
+        {
+            "name": "R12: category update saves name and advances version",
+            "pass": true
+        },
+        {
+            "name": "R11: owner-only business proposal still forbids self-approval in UI metadata",
+            "pass": true
+        },
+        {
+            "name": "R11: valid independent consent enables only original executor",
+            "pass": true
+        },
+        {
+            "name": "R14: five wrong logins survive window boundary and enforce 15-minute cooldown",
+            "pass": true
+        },
+        {
+            "name": "R14: current-password failures share a budget across change-email and change-password",
+            "pass": true
+        },
+        {
+            "name": "R14: code-send limiter cannot reset at wall-clock boundary",
+            "pass": true
+        },
+        {
+            "name": "R10: operational days and audit log expose paged metadata without financial close content",
+            "pass": true
+        }
+    ]
+}

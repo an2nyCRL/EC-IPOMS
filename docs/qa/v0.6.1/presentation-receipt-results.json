@@ -1,0 +1,128 @@
+{
+    "suite": "Presentation receipt rendering",
+    "runtime": "8.4.27",
+    "passed": 20,
+    "failed": 0,
+    "scope": "Actual InvoiceDocument::html on synthetic saved snapshots. Actual InvoiceDocument::pdf with the installed locked Dompdf dependency is required. No database, physical printer, tax-registration verification or email. Verified/live fixtures exercise display branches and do not claim real registration.",
+    "actual_pdf_required": true,
+    "dompdf_version": "v3.1.6",
+    "pdf_artifacts": [
+        {
+            "fixture": "sample-private",
+            "bytes": 26621,
+            "sha256": "089f6e5298fd172ff65f41b1bef73beeb660513edf2a827ffaca2bf02d4fd342"
+        },
+        {
+            "fixture": "sample-public",
+            "bytes": 28171,
+            "sha256": "a46aca8a005a7c69749e6d21a7e8e2f17eba4c595ccc7151b763b27a1a7619ed"
+        },
+        {
+            "fixture": "sample-non-vat",
+            "bytes": 26410,
+            "sha256": "2f95394140d9e7b661506920a241bbfe32d616b1f0aefb2e38572c1b2454412d"
+        },
+        {
+            "fixture": "sample-penalty",
+            "bytes": 25328,
+            "sha256": "534edeb92ea9619416de505268f01a11bdb20fd13e1257445e4ff5e4a46e02da"
+        },
+        {
+            "fixture": "verified-fixture",
+            "bytes": 27140,
+            "sha256": "65f57dde9f5d509ae7a8dfc05d6ff9721d1e19a56d581cfd22c0d1b708b04702"
+        },
+        {
+            "fixture": "verified-non-vat-fixture",
+            "bytes": 27173,
+            "sha256": "d7bef8aaf58d1e484f90fd1ba294d30f6bf30314fa793bf397b8455b02c5685e"
+        },
+        {
+            "fixture": "legacy-fixture",
+            "bytes": 27261,
+            "sha256": "512c8cec47362f300c4d037a66f255716d74c6ec1fd3ee362d4d3f09ffb598e4"
+        }
+    ],
+    "cases": [
+        {
+            "name": "Sample copy uses normal sales receipt heading and one compact tax disclosure",
+            "pass": true
+        },
+        {
+            "name": "Unverified registration identifiers are omitted without rewriting the saved serial",
+            "pass": true
+        },
+        {
+            "name": "Business identity, precise amounts, time, options and HTML escaping are preserved",
+            "pass": true
+        },
+        {
+            "name": "Rendering leaves the snapshot byte-equivalent",
+            "pass": true
+        },
+        {
+            "name": "Customer copies still redact buyer, staff and beneficiary details",
+            "pass": true
+        },
+        {
+            "name": "Private beneficiary records and signature collection remain available",
+            "pass": true
+        },
+        {
+            "name": "Non-VAT input-tax restriction and non-VAT calculation remain",
+            "pass": true
+        },
+        {
+            "name": "Penalty keeps its separate acknowledgment classification and no food-sales tax rows",
+            "pass": true
+        },
+        {
+            "name": "Verified rendering retains VAT heading, full registered fields and serial range",
+            "pass": true
+        },
+        {
+            "name": "Verified non-VAT heading and input-tax restriction are preserved",
+            "pass": true
+        },
+        {
+            "name": "Historical registered copies keep saved fields and their historical-review notice",
+            "pass": true
+        },
+        {
+            "name": "Only exact legacy seed display names are cleaned and snapshots remain unchanged",
+            "pass": true
+        },
+        {
+            "name": "Unrecognized billing modes remain explicitly unverified",
+            "pass": true
+        },
+        {
+            "name": "Actual Dompdf generates sample-private from the unchanged receipt snapshot",
+            "pass": true
+        },
+        {
+            "name": "Actual Dompdf generates sample-public from the unchanged receipt snapshot",
+            "pass": true
+        },
+        {
+            "name": "Actual Dompdf generates sample-non-vat from the unchanged receipt snapshot",
+            "pass": true
+        },
+        {
+            "name": "Actual Dompdf generates sample-penalty from the unchanged receipt snapshot",
+            "pass": true
+        },
+        {
+            "name": "Actual Dompdf generates verified-fixture from the unchanged receipt snapshot",
+            "pass": true
+        },
+        {
+            "name": "Actual Dompdf generates verified-non-vat-fixture from the unchanged receipt snapshot",
+            "pass": true
+        },
+        {
+            "name": "Actual Dompdf generates legacy-fixture from the unchanged receipt snapshot",
+            "pass": true
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+  "passed": 2,
+  "failed": 0,
+  "exit_code": 0,
+  "command": [
+    "node",
+    "tests/reports-v064-ui.mjs"
+  ],
+  "output": "PASS CSV exports all rows/sections, correct units, generator/filter metadata, and neutralizes formula injection without corrupting numeric refunds.\nPASS Stock CSV preserves historical/current labels, reorder quantities, batch usability and real review/application fields.\n",
+  "scope": "Actual report CSV encoder with synthetic reports; no browser renderer.",
+  "source_sha256": "29640f93e10f4c1730977cb628beba93b1b7a4522446995c4506b60552ca43da"
+}

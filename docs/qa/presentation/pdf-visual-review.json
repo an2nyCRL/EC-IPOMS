@@ -1,0 +1,17 @@
+{
+  "renderer": "Actual InvoiceDocument::pdf using locked dompdf/dompdf v3.1.6",
+  "viewed_pngs": [
+    "receipt-sample-private-dompdf.png",
+    "receipt-sample-public-dompdf.png",
+    "receipt-verified-fixture-dompdf.png"
+  ],
+  "findings": [
+    "Normal cafe header, one compact unverified tax status, no oversized repeated demonstration box.",
+    "Item and money columns align, totals are readable, and footer fits one A4 page.",
+    "Public copy hides buyer, cashier and beneficiary identity/signature details.",
+    "Corrected public fixture due 1009.43 and change 90.57 render clearly.",
+    "Registered synthetic fixture preserves seller TIN and registration fields without the unverified notice."
+  ],
+  "all_seven_fixture_pdfs_one_a4_page": true,
+  "scope_limits": "Synthetic fixture layout/runtime verification only. Does not establish actual seller registration, legal approval, production data behavior, Docker startup, QR scanning, or host-device downloads."
+}

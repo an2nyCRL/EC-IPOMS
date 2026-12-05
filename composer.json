@@ -1,0 +1,84 @@
+{
+  "name": "eclissi/ec-ipoms",
+  "description": "Eclissi Cafe POS and operations management - plain PHP modular application",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.4 <9.0",
+    "ext-intl": "*",
+    "ext-mbstring": "*",
+    "ext-openssl": "*",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*",
+    "ext-simplexml": "*",
+    "ext-sodium": "*",
+    "aws/aws-sdk-php": "^3.0",
+    "dompdf/dompdf": "^3.1",
+    "endroid/qr-code": "^6.0",
+    "phpmailer/phpmailer": "^7.0",
+    "spomky-labs/otphp": "^11.4.3",
+    "web-auth/webauthn-lib": "^5.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "Eclissi\\": "app/"
+    }
+  },
+  "scripts": {
+    "test": [
+      "@php tests/staff-access-v064.php",
+      "@php tests/installer-access-v064.php",
+      "@php tests/inventory-v064.php",
+      "@php tests/reports-v064.php",
+      "@php tests/table-service-v070.php",
+      "@php tests/roles-v070.php",
+      "@php tests/inventory-v060.php",
+      "@php tests/remote-config.php",
+      "@php tests/payment-qr-v071.php",
+      "@php tests/unli-portions-v072.php",
+      "@php tests/discount-review-access-v072.php",
+      "@php tests/closing-preview-v072.php",
+      "@php tests/ui/inventory-review-filter-v072.php",
+      "@php tests/owner-access-v073.php",
+      "@php tests/owner-report-v073.php",
+      "@php tests/owner-demo-profile-v073.php",
+      "@php tests/SmsRetirementTest.php",
+      "@php tests/password-policy-v078.php",
+      "@php tests/operations-v078.php",
+      "@php tests/account-fields-v078.php",
+      "@php tests/classroom-inventory-v079.php",
+      "@php tests/classroom-automatic-v0710.php"
+    ],
+    "lint": "php bin/console.php lint",
+    "doctor": "php bin/console.php doctor",
+    "test:vendors": "@php tests/vendor-smoke.php",
+    "check:source": "python tools/check_source.py",
+    "test:legacy": [
+      "@php -d ffi.enable=true tests/run.php --json",
+      "@php -d ffi.enable=true tests/security-and-tools.php",
+      "@php -d ffi.enable=true tests/corrective.php",
+      "@php -d ffi.enable=true tests/terminal-access.php",
+      "@php -d ffi.enable=true tests/small-cafe.php",
+      "@php -d ffi.enable=true tests/upgrade-preflight.php",
+      "@php -d ffi.enable=true tests/mail-worker.php",
+      "@php -d ffi.enable=true tests/cafe-catalog.php",
+      "@php -d ffi.enable=true tests/billing-invoice.php",
+      "@php -d ffi.enable=true tests/lan-security.php",
+      "@php -d ffi.enable=true tests/diners-inventory.php",
+      "@php -d ffi.enable=true tests/defense-billing.php",
+      "@php -d ffi.enable=true tests/defense-setup.php",
+      "@php -d ffi.enable=true tests/control-retirement.php"
+    ],
+    "test:reports-export": "node tests/reports-v064-ui.mjs",
+    "test:owner-http": "python3 tests/owner-http-v073.py",
+    "test:owner-demo-launchers": "python3 tests/owner-demo-launchers-v073.py",
+    "test:retirement": "@php tests/SmsRetirementTest.php",
+    "test:classroom-inventory": "@php tests/classroom-inventory-v079.php",
+    "test:classroom-automatic": "@php tests/classroom-automatic-v0710.php"
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {},
+    "optimize-autoloader": true
+  }
+}

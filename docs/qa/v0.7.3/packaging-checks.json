@@ -1,0 +1,59 @@
+{
+  "release": "0.7.3",
+  "generated_at_utc": "2026-11-25T12:59:53.964688+00:00",
+  "runtime_source_sha256": "2c5855f3861d1b22cb3fc0a10f44615c4b5aae50a1881db970411de4a6d08eb0",
+  "matching_tested_sources": [
+    {
+      "evidence": "service-results",
+      "matching_hashes": 167
+    },
+    {
+      "evidence": "frontend-results",
+      "matching_hashes": 16
+    },
+    {
+      "evidence": "owner-http",
+      "matching_hashes": 8
+    },
+    {
+      "evidence": "owner-access",
+      "matching_hashes": 17
+    }
+  ],
+  "required_deliverables_present": [
+    "UPDATING_v0.7.3.md",
+    "docs/RELEASE_v0.7.3.md",
+    "docs/VERIFICATION_v0.7.3.md",
+    "docs/OWNER_ACCOUNTS_v0.7.3.md",
+    "docs/OWNER_DEMO_v0.7.3.md",
+    "app/Security/OwnerAccess.php",
+    "app/Security/AccountPassword.php",
+    "database/013_owner_access.php",
+    "database/013_owner_access.mysql.sql",
+    "compose.owner-demo.yaml",
+    "setup-owner-demo.sh",
+    "start-owner-demo.sh",
+    "stop-owner-demo.sh",
+    "deploy/owner-demo/Dockerfile",
+    "deploy/owner-demo/Dockerfile.dockerignore",
+    "deploy/owner-demo/Profile.php",
+    "deploy/owner-demo/profile.php",
+    "deploy/owner-demo/common.sh",
+    "deploy/owner-demo/smtp.example.env",
+    "tests/ui/auth-ux-v073.cjs",
+    "tests/owner-access-v073.php",
+    "tests/owner-report-v073.php",
+    "tests/owner-http-v073.py",
+    "tests/owner-http-fixture-v073.php",
+    "tests/owner-demo-profile-v073.php",
+    "tests/owner-demo-launchers-v073.py",
+    "public/assets/flavor-picker-v072.js",
+    "config/payment-qr/eclissi-receive-money.webp"
+  ],
+  "current_guide_relative_links_valid": true,
+  "private_runtime_directories_excluded": true,
+  "actual_environment_files_excluded": true,
+  "runtime_file_count": 192,
+  "checks_pass": true,
+  "scope": "Compared source hashes to final service/frontend/HTTP/owner execution, shell and export evidence; checked required modules/guides and package exclusions. ZIP integrity and MANIFEST are verified after archive creation and recorded in the external receipt."
+}

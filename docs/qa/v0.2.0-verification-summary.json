@@ -1,0 +1,51 @@
+{
+  "project": "EC-IPOMS",
+  "version": "0.2.0",
+  "status": "Corrective implementation candidate; independent review regressions addressed; real deployment integration not verified",
+  "packaged_utc": "2026-10-21T03:29:46.614439+00:00",
+  "original_source_sha256": "705e2c5f3432d5c3c4cc0e05eb255304ea0024e00def2bd5a1257dc23ce082e5",
+  "design_source": {
+    "filename": "EC-IPOMS_SDD_Security_Revised.docx",
+    "sha256": "dfae77fcd0488296d68e147483e12761cb93d27588b84feca33dbccdaa7c8b3f"
+  },
+  "php_runtime": "8.4.24",
+  "passed": {
+    "domain_assertions": 45,
+    "security_and_tools": 14,
+    "corrective_module": 21,
+    "http": 45,
+    "offline_views": 28,
+    "offline_dialogs": 12,
+    "corrective_client_scenarios": 42,
+    "source_structure_checks": 8,
+    "php_syntax_files": 49,
+    "python_syntax_files": 7
+  },
+  "scope": {
+    "database": "SQLite FFI adapter; no MySQL/InnoDB verification",
+    "factor": "Explicit fixture-only test provider; no physical authenticator verification",
+    "browser": "Actual frontend code; controlled captured/synthetic responses, delayed responses and error injection",
+    "http": "Actual PHP kernel/module routes exercised by Python requests on isolated fixture database",
+    "mail": "Development sink/encrypted outbox only; no actual SMTP/inbox test",
+    "backup": "Synthetic dump framing/tamper rejection; not real MySQL restore"
+  },
+  "blocked": [
+    {
+      "test": "Direct browser -> local HTTP",
+      "status": "blocked before first navigation completed",
+      "executed_workflows": 0,
+      "evidence": "browser-http-attempt.json"
+    }
+  ],
+  "not_verified": [
+    "Composer dependency installation/audit and genuine lockfile",
+    "Real MySQL migration, grants, locking/deadlocks and concurrent connections",
+    "Docker startup and actual deployment TLS/network configuration",
+    "Actual SMTP/inbox, sender DNS and quotas",
+    "Real OTPHP/WebAuthn libraries and primary/spare hardware keys",
+    "Independent S3 retention, archive permissions and complete restore/revocation drill",
+    "Fiscal/merchant configuration, printing, hardware load and cafe-user acceptance",
+    "Importer for a different legacy database"
+  ],
+  "schema_change_from_v0_1_0": false
+}

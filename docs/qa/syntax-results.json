@@ -1,0 +1,7 @@
+{
+  "php_files": 52,
+  "php_syntax": "pass",
+  "javascript_syntax": "pass",
+  "shell_syntax": "sh -n start-development.sh passed",
+  "scope": "Syntax only; Docker or PowerShell startup not executed."
+}

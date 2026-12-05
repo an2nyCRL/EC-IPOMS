@@ -1,0 +1,36 @@
+{
+    "suite": "v0.7.2 current closing-preview state and immutable history",
+    "passed": 6,
+    "failed": 0,
+    "scope": "Actual services and sequential two-operator scenarios with PHP/PDO SQLite fixtures. This is not a concurrent MySQL or deployed-host test.",
+    "source_sha256": {
+        "app/Modules/Reports.php": "961d0ed3c321c22e9f189ba008ca44ceb71616d85f7d25a5ba2ad2b1910d53d7",
+        "tests/closing-preview-v072.php": "7fd62933d465e641a7a219da356106d4c8a3c810e77747b8cdb3cbf553202204"
+    },
+    "checks": [
+        {
+            "name": "Open preview exposes current workflow metadata without mutating the business day or audit",
+            "pass": true
+        },
+        {
+            "name": "A second operator sees closed state even when their cached list and historical day say open",
+            "pass": true
+        },
+        {
+            "name": "Refreshing a closed preview never changes its stored snapshot, report log or integrity hashes",
+            "pass": true
+        },
+        {
+            "name": "A ledger change still rejects a stale close and requires refreshed figures",
+            "pass": true
+        },
+        {
+            "name": "A stale operator cannot close the same day twice or rewrite its snapshot",
+            "pass": true
+        },
+        {
+            "name": "Current metadata does not bypass stored snapshot integrity or report authorization",
+            "pass": true
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+  "previous_release_migrations": [
+    {
+      "path": "database/002_pos_access.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/003_small_cafe.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/004_cafe_catalog.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/005_billing_invoice.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/006_named_diners.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/007_service_control.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/008_simple_operations.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/009_manual_inventory.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/010_staff_access.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/011_inventory_operations.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/012_table_service.php",
+      "unchanged": true
+    },
+    {
+      "path": "database/schema.php",
+      "unchanged": true
+    }
+  ],
+  "all_migrations_unchanged": true,
+  "shell_syntax": [
+    {
+      "path": "deploy/lan/entrypoint.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "path": "deploy/remote/launch-common.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "path": "deploy/upgrade/dump-database.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "path": "setup-fresh.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "path": "setup-remote.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "path": "start-development.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "path": "start-fresh.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "path": "start-lan.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "path": "start-remote.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "path": "stop-remote.sh",
+      "pass": true,
+      "error": ""
+    },
+    {
+      "path": "upgrade-system.sh",
+      "pass": true,
+      "error": ""
+    }
+  ],
+  "all_shell_syntax_pass": true,
+  "qr_byte_identical_to_attachment": true,
+  "qr_sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f"
+}

@@ -1,0 +1,109 @@
+{
+    "suite": "manual-inventory-v062",
+    "driver": "native PDO SQLite",
+    "passed": 24,
+    "total": 24,
+    "deployment_checks": [
+        "Target MySQL concurrent locking, grants and upgrade rehearsal",
+        "Actual supplier receipts and owner-reviewed stock definitions",
+        "Physical stock counts and real receiving/usage procedure"
+    ],
+    "checks": [
+        {
+            "name": "009 migration adds only its new tables and preserves every installed row",
+            "pass": true
+        },
+        {
+            "name": "Fresh installer, owner account and prepare-cafe have no invented stock or recipes",
+            "pass": true
+        },
+        {
+            "name": "Menu setup preserves all supplied prices, 19 flavors and independent serving labels",
+            "pass": true
+        },
+        {
+            "name": "Zero-stock proposals cover purchased materials and flag definitions for review without alerts",
+            "pass": true
+        },
+        {
+            "name": "Repeat setup retains edits, exact units, nonzero balances and receiving records",
+            "pass": true
+        },
+        {
+            "name": "A conflicting same-name unit is preserved and reported instead of duplicated or converted",
+            "pass": true
+        },
+        {
+            "name": "Known legacy wing stock keeps its name, piece unit and history instead of becoming grams",
+            "pass": true
+        },
+        {
+            "name": "Old cooked rice and bottled examples remain intact, marked historical; unused zero examples archive safely",
+            "pass": true
+        },
+        {
+            "name": "Lead records actual fractional ingredient use without a fresh owner factor",
+            "pass": true
+        },
+        {
+            "name": "Usage retries retain the exact original result without a second ledger movement",
+            "pass": true
+        },
+        {
+            "name": "Changed amount, kind, reason, actor or inventory cannot reuse a stock-use key",
+            "pass": true
+        },
+        {
+            "name": "Stale use is rejected and reservation rolls back with no stock change",
+            "pass": true
+        },
+        {
+            "name": "Waste cannot overdraw stock and a failed key remains retryable",
+            "pass": true
+        },
+        {
+            "name": "Usage validates positive decimal quantities, whole counted units, required reason and active status",
+            "pass": true
+        },
+        {
+            "name": "Usage paging, operator identity and balances reconcile with the ledger",
+            "pass": true
+        },
+        {
+            "name": "Physical counts remain observations and Lead cannot perform owner balance corrections",
+            "pass": true
+        },
+        {
+            "name": "Saving a proposed definition records human review without creating stock",
+            "pass": true
+        },
+        {
+            "name": "Historical recipes no longer stop zero-stock item archiving and remain unchanged",
+            "pass": true
+        },
+        {
+            "name": "Manual menu availability stores an explanation, rejects stale edits and clears it on reavailability",
+            "pass": true
+        },
+        {
+            "name": "Ordinary sales work without recipe stock, preserve old mappings, and respect manual unavailability",
+            "pass": true
+        },
+        {
+            "name": "Initial service and every refill kind work at zero stock without ingredient dependencies",
+            "pass": true
+        },
+        {
+            "name": "Serving-label edits preserve recipes; an accepted request keeps its label and new unavailable requests stop",
+            "pass": true
+        },
+        {
+            "name": "Retired recipe-writing paths reject changes instead of deleting historical recipes",
+            "pass": true
+        },
+        {
+            "name": "Real enrolled personal PIN session can receive, count and record waste, but cannot correct balances",
+            "pass": true
+        }
+    ]
+}

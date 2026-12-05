@@ -1,0 +1,29 @@
+PASS Owner dashboard mounts with labeled controls and a single main heading
+PASS Owner pos mounts with labeled controls and a single main heading
+PASS Owner orders mounts with labeled controls and a single main heading
+PASS Owner tables mounts with labeled controls and a single main heading
+PASS Owner sessions mounts with labeled controls and a single main heading
+PASS Owner kitchen mounts with labeled controls and a single main heading
+PASS Owner inventory mounts with labeled controls and a single main heading
+PASS Owner catalog mounts with labeled controls and a single main heading
+PASS Owner penalties mounts with labeled controls and a single main heading
+PASS Owner approvals mounts with labeled controls and a single main heading
+PASS Owner reports mounts with labeled controls and a single main heading
+PASS Owner adjustments mounts with labeled controls and a single main heading
+PASS Owner users mounts with labeled controls and a single main heading
+PASS Owner billing mounts with labeled controls and a single main heading
+PASS Owner paymentSettings mounts with labeled controls and a single main heading
+PASS Owner account mounts with labeled controls and a single main heading
+PASS Navigation exposes current page, skip link and focus after a view change
+PASS Exact supplied QR can be enlarged without losing the payment draft
+PASS QR settings identify the included image and retain explicit saved precedence
+PASS Flavor buttons add complete portions and expose completion and clear actions
+PASS Shared dialogs retain drafts, focus server field errors and freeze pending edits
+PASS Completed password change returns to sign-in with the completion message
+PASS inventory navigation uses Inventory reports without closing controls
+PASS inventory_viewer navigation uses Inventory reports without closing controls
+PASS Public receipt entry explains the customer flow without exposing staff controls
+PASS Malformed receipt links clear the URL and show a focused recovery message
+{"passed":26,"failed":0}
+(node:59) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

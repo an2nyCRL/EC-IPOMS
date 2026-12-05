@@ -1,0 +1,9 @@
+# Release traceability — v0.5.2
+
+Matching documents: `EC-IPOMS_SDD_v0.5.2_Defense_Revision.docx` and `ENGGSF2_RTM_Checklist_EC-IPOMS_v0.5.2_Revised.docx`. They retain the original course templates, map UC00–UC25 and the supplied SRS v0.1 dated 27 March 2026, and distinguish engineering evidence from academic/deployment acceptance. The SDD retains the 15 Midterm correction items, proposed SRS changes, actual interface contracts, subsystem ERDs, sequence diagrams and normalization assessment. The current dictionary covers 71 application tables, 628 declared columns and 118 foreign keys, plus migration history.
+
+The retained v0.5.1 additions map named diner timing/refills, operational inventory metadata, marked defense billing/menu assumptions, official-source guidance and independent ID review, digital-only receipts and host-LAN/tablet access. C24–C27 are proposed scope changes with academic approval pending, not invented adviser sign-offs. Existing approved role changes remain mapped through the established use cases.
+
+C28 records the user-authorized v0.5.2 refinement: customer QR/download landing and independent tablet control of the existing POS app service. Engineering implementation does not fabricate academic approval. Control contracts CT01–CT03 and migration 007 are mapped with current test scopes.
+
+The source/result index is `docs/qa/v0.5.2-verification.json`; `source-manifest.json` lists delivered source hashes and a runtime fingerprint shared with the matching SDD. Read RELEASE_VERIFICATION.md for exact environments and limitations. Earlier traceability/report files remain historical provenance. Missing First Grading feedback, actual course approval of scope changes/team composition and physical deployment tests cannot be inferred from an automated pass. The RTM leaves unsupported tested/reviewed cells pending.

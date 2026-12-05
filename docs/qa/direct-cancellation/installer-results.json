@@ -1,0 +1,104 @@
+{
+  "suite": "cumulative pending-order code and proxy bridge installer",
+  "passed": 24,
+  "failed": 0,
+  "scope": "Native PHP fixture edits and shell with mock Docker. No actual Docker, Apache reload, Caddy deployment, MySQL/user database or physical-device test.",
+  "checks": [
+    {
+      "name": "native v061 runtime patch preserves unrelated code, backups, permissions and replay",
+      "passed": true
+    },
+    {
+      "name": "native v062 host cumulative patch and idempotent replay",
+      "passed": true
+    },
+    {
+      "name": "previous installed bridge is accepted cumulatively",
+      "passed": true
+    },
+    {
+      "name": "older host POS requires complete v062 source merge",
+      "passed": true
+    },
+    {
+      "name": "all host source targets validate before any mutation",
+      "passed": true
+    },
+    {
+      "name": "linked source refuses patch without modifying target",
+      "passed": true
+    },
+    {
+      "name": "conflicting backup refuses replacement and releases owned lock",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: check",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: apply",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: lan",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: bootstrap-folders",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: unknown-live",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: runtime-origin",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: routing-file",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: wrong-folder",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: different-image",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: caddy-validate",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: missing-wget",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: private-profile",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: apply-live",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: reload",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: proxy-recreate",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: old-proxy-asset",
+      "passed": true
+    },
+    {
+      "name": "mock Docker orchestration: changed-db",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+    "generated_at": "2026-11-19T00:05:28+00:00",
+    "scope": "Actual PHP services with isolated SQLite adapter and test-only WebAuthn factor provider. No real Gmail, MySQL concurrency, hardware key, or production installation is asserted.",
+    "passed": 21,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Profiles: original roles and employee IDs remain, is_owner determines authority",
+            "pass": true
+        },
+        {
+            "name": "Login: ordinary employee password goes directly to operational normal scope; owner remains preauth",
+            "pass": true
+        },
+        {
+            "name": "Invitations: only a fresh owner may approve the single employee profile",
+            "pass": true
+        },
+        {
+            "name": "Onboarding: approved email + own password/PIN activates without TOTP or second review",
+            "pass": true
+        },
+        {
+            "name": "Onboarding: weak PIN and wrong context do not consume a valid enrollment",
+            "pass": true
+        },
+        {
+            "name": "Onboarding: an inactive invitation approver cannot grant new staff access",
+            "pass": true
+        },
+        {
+            "name": "PIN: owners cannot provision a PIN; legacy non-owner administrator has only employee access",
+            "pass": true
+        },
+        {
+            "name": "Operational PIN: receives stock, records an immutable count, and rejects stale or changed repeats",
+            "pass": true
+        },
+        {
+            "name": "Operational PIN: Lead creates order, pays, issues invoice, reports and closes balanced day",
+            "pass": true
+        },
+        {
+            "name": "Closing: confirmation and current ledger required; cash variance needs owner consent",
+            "pass": true
+        },
+        {
+            "name": "Kitchen: any employee may mark availability but cannot rewrite flavor definitions",
+            "pass": true
+        },
+        {
+            "name": "Protected overrides: neither Lead password nor forged role obtains owner control",
+            "pass": true
+        },
+        {
+            "name": "Owner invitations: two distinct owners are required and profile is bound to the invitation",
+            "pass": true
+        },
+        {
+            "name": "Owner enrollment: hardware and independent final review remain required after invitation",
+            "pass": true
+        },
+        {
+            "name": "Upgrade continuity: an interrupted legacy employee enrollment completes in place with email and PIN",
+            "pass": true
+        },
+        {
+            "name": "Optional owner hardware preparation: email proof permits only restricted enrollment and preserves Lead authority",
+            "pass": true
+        },
+        {
+            "name": "Owner hardware replacement still requires existing hardware; employee preparation cannot consume another account proof",
+            "pass": true
+        },
+        {
+            "name": "Recovery: staff email reset revokes old PIN while owner email alone cannot reset",
+            "pass": true
+        },
+        {
+            "name": "Password change: a valid employee email proof after five minutes never requires a staff factor",
+            "pass": true
+        },
+        {
+            "name": "Migration: original checksums/data preserved, old sessions/proposals ended once, rerun is safe",
+            "pass": true
+        },
+        {
+            "name": "POS allowlist includes routine stock/counts/reports/closing and excludes protected changes",
+            "pass": true
+        }
+    ]
+}

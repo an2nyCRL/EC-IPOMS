@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-05T05:40:13.128Z",
+  "passed": 16,
+  "failed": 0,
+  "scope": "Actual authentication ES module in jsdom with synthetic API responses. Covers form errors, focus, busy state, drafts, password controls, role approval and reauthentication. No rendered-browser, mail delivery or production authentication claim.",
+  "sources": {
+    "auth-v064.js": "880480266cf2c53a67ddec778189244db49e0453170ea75ee69024ac8b6f27a3",
+    "auth-v064.css": "b2fa8301081aa36589e0b2af5bfc9fd247fb5b82d1d59d8c9c7ee116bba6f139"
+  },
+  "checks": [
+    {
+      "name": "Login blank-field errors are uniform, editable, and focus the first invalid field",
+      "pass": true
+    },
+    {
+      "name": "Sign-in request locks navigation, ignores duplicate submits, masks passwords, and preserves failed input",
+      "pass": true
+    },
+    {
+      "name": "Registration keeps non-secret drafts, explains role scope, and uses a separate owner flow",
+      "pass": true
+    },
+    {
+      "name": "Slow email resend remains disabled across timer ticks and retains edit details",
+      "pass": true
+    },
+    {
+      "name": "Link completion keeps server role labels, validates blank confirmation, and clears password on leaving",
+      "pass": true
+    },
+    {
+      "name": "A superseded auth load cannot replace the current sign-in view",
+      "pass": true
+    },
+    {
+      "name": "My Account groups optional emergency contacts and validates phone fields consistently",
+      "pass": true
+    },
+    {
+      "name": "Profile save retains other account drafts and reports a saved state if navigation refresh fails",
+      "pass": true
+    },
+    {
+      "name": "Confirmed password-change logout still calls the sign-in callback after the account view detaches",
+      "pass": true
+    },
+    {
+      "name": "Pending employees are prominent, roles are explained, and legacy unassigned staff require a choice",
+      "pass": true
+    },
+    {
+      "name": "Saving one employee preserves another unsaved role through filters and search",
+      "pass": true
+    },
+    {
+      "name": "Staff password confirmation preserves the chosen role and never replays an access change",
+      "pass": true
+    },
+    {
+      "name": "Staff conflict keeps drafts for refresh, and deactivation carries no unintended role change",
+      "pass": true
+    },
+    {
+      "name": "Repeated staff mounts do not leave duplicate status-filter handlers",
+      "pass": true
+    },
+    {
+      "name": "Password confirmation is one labeled dialog and restores prior focus on cancellation",
+      "pass": true
+    },
+    {
+      "name": "Busy password confirmation blocks cancel and reports a failed password beside the form",
+      "pass": true
+    }
+  ]
+}

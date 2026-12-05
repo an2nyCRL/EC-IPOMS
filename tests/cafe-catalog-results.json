@@ -1,0 +1,143 @@
+{
+    "suite": "v0.6.2 cafe catalog, cohorts, serving labels and manual inventory",
+    "passed": 32,
+    "failed": 0,
+    "total": 32,
+    "environment": {
+        "php": "8.4.27",
+        "database": "native PDO SQLite",
+        "data": "isolated synthetic records",
+        "factors": "test provider; no physical owner hardware"
+    },
+    "scope": "No live menu deployment, measured cafe recipe, SMTP delivery or printer output is claimed.",
+    "results": [
+        {
+            "name": "004 is additive, preserves all original table rows and is repeat-safe",
+            "status": "PASS"
+        },
+        {
+            "name": "Ordinary Lead cannot preview/apply owner catalog or configure categories",
+            "status": "PASS"
+        },
+        {
+            "name": "Menu preview is read-only and lists exact source prices, variants and unknowns",
+            "status": "PASS"
+        },
+        {
+            "name": "Stale import and unconfirmed apply make no catalog changes",
+            "status": "PASS"
+        },
+        {
+            "name": "Reviewed import adds 91 prices and 19 choices without overwriting legacy data",
+            "status": "PASS"
+        },
+        {
+            "name": "Same-name price conflicts require explicit preservation and optional archive",
+            "status": "PASS"
+        },
+        {
+            "name": "Exact existing source item is linked without replacing its ID or values",
+            "status": "PASS"
+        },
+        {
+            "name": "Import preserves a historical wing recipe without adding a second mapping or recipe gate",
+            "status": "PASS"
+        },
+        {
+            "name": "Food groups and temperature/serving options stay distinct without invented pitcher SKUs",
+            "status": "PASS"
+        },
+        {
+            "name": "Category cycles and deactivation hiding active menu items are rejected",
+            "status": "PASS"
+        },
+        {
+            "name": "Flavor family and student evidence are validated before order creation",
+            "status": "PASS"
+        },
+        {
+            "name": "Setup uses synthetic receipts; imported wings have no fabricated opening stock",
+            "status": "PASS"
+        },
+        {
+            "name": "One order supports two flavors of one basket SKU with independent inventory",
+            "status": "PASS"
+        },
+        {
+            "name": "Multiple paid Unli orders share a table and retain mixed per-line entitlements",
+            "status": "PASS"
+        },
+        {
+            "name": "Initial wing allocation is exactly six per cohort participant and excludes fries flavors",
+            "status": "PASS"
+        },
+        {
+            "name": "Each first handoff starts only its own two-hour clock; preparation leaves stock unchanged",
+            "status": "PASS"
+        },
+        {
+            "name": "Refill replay returns one request; a second outstanding wing round is rejected",
+            "status": "PASS"
+        },
+        {
+            "name": "Fries cannot borrow another table cohort entitlement or exceed eligible participants",
+            "status": "PASS"
+        },
+        {
+            "name": "Side requests queue with a serving label and manual inventory policy",
+            "status": "PASS"
+        },
+        {
+            "name": "Serving-label edits never add a stock dependency or change an already accepted label",
+            "status": "PASS"
+        },
+        {
+            "name": "Fries preparation preserves historical flavor mappings and is repeat-safe without stock deduction",
+            "status": "PASS"
+        },
+        {
+            "name": "A changed serving label does not block accepted work or rewrite its label",
+            "status": "PASS"
+        },
+        {
+            "name": "Rice and drinks use serving labels and remain distinct from wing-piece queues",
+            "status": "PASS"
+        },
+        {
+            "name": "Expiry, ending and releasing one cohort cannot free another active cohort table",
+            "status": "PASS"
+        },
+        {
+            "name": "Stock counts are immutable observations with exact replay and stale-stock protection",
+            "status": "PASS"
+        },
+        {
+            "name": "Counted stock rejects fractional pieces and exact receipt replay distinguishes unknown cost",
+            "status": "PASS"
+        },
+        {
+            "name": "Zero reorder threshold follows the same nonnegative rule on create and update",
+            "status": "PASS"
+        },
+        {
+            "name": "Stock count and movement pages are independently navigated",
+            "status": "PASS"
+        },
+        {
+            "name": "UC20 archiving needs zero stock, preserves history, and ignores historical recipe dependencies",
+            "status": "PASS"
+        },
+        {
+            "name": "Retired side recipe requests reject without consuming historical approval",
+            "status": "PASS"
+        },
+        {
+            "name": "Inventory API explains manual tracking without displaying recipe-coverage dependencies",
+            "status": "PASS"
+        },
+        {
+            "name": "All tested stock balances reconcile and the complete audit chain verifies",
+            "status": "PASS"
+        }
+    ]
+}

@@ -1,0 +1,58 @@
+{
+  "suite": "v0.7.2 cashier discount-review authorization",
+  "passed": 11,
+  "failed": 0,
+  "scope": "Actual service methods with native PHP/PDO SQLite synthetic identity evidence. Includes real password/PIN session issuance in fixtures. No external mail, government verification or deployed database is used.",
+  "source_sha256": {
+    "app/Modules/Pos.php": "04789c3168e2ea7fd8cd8af958a8809161f71684adcded71dabaf1d24a18ce71",
+    "app/Security/Governance.php": "ee7b4b67b85ff25fda921aa5dfaaa533be9fdee741fbd3cc37810af8c9fadfa4",
+    "app/Security/Gate.php": "e7d2a2cb901d5c0fa3c4d0f495f3dccc0367d0cc614ddeb8e766792058ec8198",
+    "tests/discount-review-access-v072.php": "7103768b97b5425f092e8380da9f1c4b006e8f3293c2dee8b7d09c4cb6cb547f"
+  },
+  "checks": [
+    {
+      "name": "Cashier can inspect their own encrypted review without changing pending totals",
+      "pass": true
+    },
+    {
+      "name": "Only the originating cashier sees their case; unrelated cashiers and leads cannot inspect it",
+      "pass": true
+    },
+    {
+      "name": "Cashier remains unable to inspect a lead requester’s protected evidence",
+      "pass": true
+    },
+    {
+      "name": "Owner evidence viewing and independent approval retain recent-password requirements",
+      "pass": true
+    },
+    {
+      "name": "Cashier execution requires an independent owner decision and matches the displayed availability",
+      "pass": true
+    },
+    {
+      "name": "Approval does not let another cashier, lead or reviewing owner execute the requester’s case",
+      "pass": true
+    },
+    {
+      "name": "Changed evidence and stale order versions cannot consume a cashier’s approval",
+      "pass": true
+    },
+    {
+      "name": "Expired, rejected and revoked-owner decisions remain unusable by the cashier",
+      "pass": true
+    },
+    {
+      "name": "Disabled or changed requester access is rechecked before protected reads and writes",
+      "pass": true
+    },
+    {
+      "name": "Owner requesters still need another owner and consumed approvals cannot be reused",
+      "pass": true
+    },
+    {
+      "name": "An enrolled cashier PIN can read and execute its own approved review without signing it",
+      "pass": true
+    }
+  ]
+}

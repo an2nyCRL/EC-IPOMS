@@ -1,0 +1,132 @@
+{
+  "source_key": "classroom-inventory-v079-v1",
+  "notice": "Fictional classroom inventory only. Names, quantities, costs, suppliers, batches, expiry dates and purchase orders are made up for testing. They do not describe the cafe's actual stock or supplier commitments. Dates are examples, not food storage guidance.",
+  "category": {
+    "name": "Sample classroom stock",
+    "description": "Fictional items for teacher testing. Kept separate from existing cafe stock definitions."
+  },
+  "suppliers": {
+    "cold_storage": {
+      "name": "Sample Cold Storage Supply",
+      "notes": "Fictional classroom supplier for sample wings and milk. No supplier has been contacted or paid."
+    },
+    "cafe_supply": {
+      "name": "Sample Cafe Supply",
+      "notes": "Fictional classroom supplier for sample drink ingredients and cups. No supplier has been contacted or paid."
+    }
+  },
+  "items": {
+    "wings": {
+      "name": "Sample — Raw chicken wings",
+      "unit": "gram",
+      "expiry_mode": "required",
+      "reorder_level": "2000",
+      "target_stock": "10000",
+      "supplier": "cold_storage",
+      "lead_time_days": 2,
+      "receipts": [
+        {"code": "wings-near", "quantity": "2000", "unit_cost": "0.25", "expires_after_days": 3},
+        {"code": "wings-later", "quantity": "4000", "unit_cost": "0.25", "expires_after_days": 14}
+      ]
+    },
+    "milk": {
+      "name": "Sample — Fresh milk",
+      "unit": "millilitre",
+      "expiry_mode": "required",
+      "reorder_level": "2000",
+      "target_stock": "6000",
+      "supplier": "cold_storage",
+      "lead_time_days": 1,
+      "receipts": [
+        {"code": "milk-near", "quantity": "1000", "unit_cost": "0.10", "expires_after_days": 2},
+        {"code": "milk-seven-days", "quantity": "2000", "unit_cost": "0.10", "expires_after_days": 7}
+      ]
+    },
+    "tea_powder": {
+      "name": "Sample — Classic milk tea powder",
+      "unit": "gram",
+      "expiry_mode": "required",
+      "reorder_level": "500",
+      "target_stock": "3000",
+      "supplier": "cafe_supply",
+      "lead_time_days": 3,
+      "receipts": [
+        {"code": "tea-powder", "quantity": "1200", "unit_cost": "0.30", "expires_after_days": 90}
+      ]
+    },
+    "boba": {
+      "name": "Sample — Frozen boba",
+      "unit": "gram",
+      "expiry_mode": "required",
+      "reorder_level": "1000",
+      "target_stock": "4000",
+      "supplier": "cafe_supply",
+      "lead_time_days": 3,
+      "receipts": [
+        {"code": "boba", "quantity": "800", "unit_cost": "0.20", "expires_after_days": 45}
+      ]
+    },
+    "coffee": {
+      "name": "Sample — Coffee beans",
+      "unit": "gram",
+      "expiry_mode": "required",
+      "reorder_level": "1000",
+      "target_stock": "3000",
+      "supplier": "cafe_supply",
+      "lead_time_days": 3,
+      "receipts": [
+        {"code": "coffee", "quantity": "500", "unit_cost": "0.60", "expires_after_days": 30}
+      ]
+    },
+    "cups": {
+      "name": "Sample — Plastic cold-drink cups, 16 oz",
+      "unit": "piece",
+      "expiry_mode": "none",
+      "reorder_level": "150",
+      "target_stock": "500",
+      "supplier": "cafe_supply",
+      "lead_time_days": 3,
+      "receipts": []
+    },
+    "expired_milk": {
+      "name": "Sample — Expired milk",
+      "unit": "millilitre",
+      "expiry_mode": "required",
+      "reorder_level": "0",
+      "target_stock": "0",
+      "supplier": "cold_storage",
+      "lead_time_days": 1,
+      "receipts": []
+    }
+  },
+  "expired_opening_count": {
+    "item": "expired_milk",
+    "quantity": "1000",
+    "expires_after_days": -1,
+    "reason": "Fictional classroom opening count for expired-stock testing. No receipt or known unit cost is claimed."
+  },
+  "purchase_orders": {
+    "awaiting_approval": {
+      "title": "Sample restocking request",
+      "supplier": "cafe_supply",
+      "expected_after_days": 3,
+      "notes": "Sample restocking request. Fictional classroom request awaiting approval; no supplier commitment or payment exists.",
+      "lines": [
+        {"item": "coffee", "quantity": "2000", "unit_cost": "0.60"},
+        {"item": "tea_powder", "quantity": "2000", "unit_cost": "0.30"}
+      ],
+      "actions": ["submit"]
+    },
+    "partly_received": {
+      "title": "Sample cups delivery",
+      "supplier": "cafe_supply",
+      "expected_after_days": 3,
+      "notes": "Sample cups delivery. Fictional classroom order with 100 of 400 cups received; no real purchase or supplier contact occurred.",
+      "lines": [
+        {"item": "cups", "quantity": "400", "unit_cost": "2.50"}
+      ],
+      "actions": ["submit", "approve", "order"],
+      "receipt": {"item": "cups", "quantity": "100", "no_expiry": true}
+    }
+  }
+}

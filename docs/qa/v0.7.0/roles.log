@@ -1,0 +1,16 @@
+PASS Stored roles and owner flag override forged client role information
+PASS Cashier and Lead can read sales while kitchen and inventory roles cannot
+PASS Cashier can read discount guidance without receiving receipt settings or adjustments
+PASS Kitchen table and ticket reads retain service details and exclude prices
+PASS Kitchen Unli reads include package eligibility without price or stored financial snapshot
+PASS Kitchen can prepare tickets and Cashier can serve without changing preparation or money
+PASS Cashier approval list never exposes other staff or security approval payloads
+PASS Lead approval list is requester scoped and owner retains complete security history
+PASS Cashier can request order corrections but cannot approve or close the business day
+PASS A sole owner can approve and execute a fresh routine correction with an explicit audit flag
+PASS Employee profiles are self scoped and staff contacts require owner access
+PASS Dashboard and report choices separate sales, kitchen, and inventory scopes
+PASS Inventory viewers read purchasing but cannot mutate stock or receive deliveries
+PASS Role changes, suspension, and incomplete verification revoke previously valid readers
+PASS Terminal allowlist admits operational tablet screens and excludes owner management
+15/15 passed

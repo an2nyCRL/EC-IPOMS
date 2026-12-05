@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-11-18T11:23:05.762281+00:00",
+  "passed": 14,
+  "failed": 0,
+  "scope": "Actual Caddy HTTPS proxy, two PHP kernel surfaces and synthetic SQLite records; temporary CA explicitly trusted by requests. The sales PHP process is really stopped to prove independent route availability. No Docker socket/daemon/container action, browser camera/download, LAN router or physical Android device was exercised.",
+  "tests": [
+    {
+      "name": "Optional control Caddyfile adapts to valid proxy JSON",
+      "pass": true
+    },
+    {
+      "name": "HTTPS control and POS shells route to their distinct surfaces",
+      "pass": true
+    },
+    {
+      "name": "Control-side sign-in authorizes a business API through the same saved session",
+      "pass": true
+    },
+    {
+      "name": "Paid receipt snapshot is available through the public control route",
+      "pass": true
+    },
+    {
+      "name": "Real customer PDF downloads through the independent HTTPS control route",
+      "pass": true
+    },
+    {
+      "name": "Stopped sales PHP process leaves the control page and its assets available",
+      "pass": true
+    },
+    {
+      "name": "Saved login and control status remain readable after sales process stops",
+      "pass": true
+    },
+    {
+      "name": "Receipt page and PDF still work after sales process stops",
+      "pass": true
+    },
+    {
+      "name": "Unavailable sales API returns controlled JSON503 without replay or mutation",
+      "pass": true
+    },
+    {
+      "name": "Root page falls back once to the available controller without redirect loops",
+      "pass": true
+    },
+    {
+      "name": "Individual account sign-in and logout work with the sales process stopped",
+      "pass": true
+    },
+    {
+      "name": "Read-only downloads and unavailable sales requests preserve all billing and stock rows",
+      "pass": true
+    },
+    {
+      "name": "Unavailable controller returns503 without recursively redirecting to itself",
+      "pass": true
+    },
+    {
+      "name": "Neither capability nor PDF content is leaked into backend access logs",
+      "pass": true
+    }
+  ]
+}

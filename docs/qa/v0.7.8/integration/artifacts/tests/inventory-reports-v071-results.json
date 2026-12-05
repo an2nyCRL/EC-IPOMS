@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-05T02:26:20.058Z",
+  "passed": 13,
+  "failed": 0,
+  "scope": "Actual app/module DOM runtime with synthetic HTTP fixtures. Does not verify rendered browser layouts or live network services.",
+  "checks": [
+    {
+      "name": "Inventory tabs support arrow keys and live search preserves focus and caret",
+      "pass": true
+    },
+    {
+      "name": "Whole-unit receiving rejects fractions inline and keeps the entered receipt",
+      "pass": true
+    },
+    {
+      "name": "Unknown expiry requires a date or an explicit no-expiry choice while preserving the date",
+      "pass": true
+    },
+    {
+      "name": "Partial purchase receipt hides unused batch inputs and submits only arrived quantities",
+      "pass": true
+    },
+    {
+      "name": "Fill outstanding quantities activates batch validation and prevents over-receiving",
+      "pass": true
+    },
+    {
+      "name": "Purchase drafts show totals, flag duplicate items and restore focus after removing a line",
+      "pass": true
+    },
+    {
+      "name": "Successful receipt followed by refresh failure closes the form and clearly reports saved state",
+      "pass": true
+    },
+    {
+      "name": "Interrupted stock-count submission freezes the draft and retries the exact same key and values",
+      "pass": true
+    },
+    {
+      "name": "Read-only inventory role has useful context and no mutation controls",
+      "pass": true
+    },
+    {
+      "name": "Report options failure offers a working retry without an unhandled rejection",
+      "pass": true
+    },
+    {
+      "name": "Business-day failure leaves report generation available and can be retried independently",
+      "pass": true
+    },
+    {
+      "name": "Report generation locks filters, preserves displayed results on failure and marks changed filters",
+      "pass": true
+    },
+    {
+      "name": "Long report sections expand and collapse with focus retained, while CSV includes every row",
+      "pass": true
+    }
+  ]
+}

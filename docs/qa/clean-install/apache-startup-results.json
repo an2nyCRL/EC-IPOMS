@@ -1,0 +1,114 @@
+{
+  "checked_at_utc": "2026-11-18T13:38:49.664117+00:00",
+  "runtime": "Server version: Apache/2.4.68 (Debian)\nServer built:   2026-06-11T18:28:43",
+  "mode": "Official Debian packages extracted into a disposable local directory; no system package installation",
+  "official_packages": {
+    "apache2": {
+      "Package": "apache2",
+      "Version": "2.4.68-1~deb13u1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/a/apache2/apache2_2.4.68-1~deb13u1_amd64.deb",
+      "SHA256": "99947e7bcdc150d1cc4c078051e17a7af53b716a9453d02d43c6e38f40306e16",
+      "Depends": "apache2-bin (= 2.4.68-1~deb13u1), apache2-data (= 2.4.68-1~deb13u1), apache2-utils (= 2.4.68-1~deb13u1), media-types, procps, perl:any"
+    },
+    "apache2-bin": {
+      "Package": "apache2-bin",
+      "Version": "2.4.68-1~deb13u1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/a/apache2/apache2-bin_2.4.68-1~deb13u1_amd64.deb",
+      "SHA256": "9018cac8b54a5fedc1bf3643bde7147dad4859677e9e0a8f6c7cfe1daa2ac01b",
+      "Depends": "perl:any, libapr1t64 (>= 1.7.0), libaprutil1-dbd-sqlite3 | libaprutil1-dbd-mysql | libaprutil1-dbd-odbc | libaprutil1-dbd-pgsql | libaprutil1-dbd-freetds, libaprutil1-ldap, libaprutil1t64 (>= 1.6.0), libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.28.0), libjansson4 (>= 2.14), libldap2 (>= 2.6.2), liblua5.4-0 (>= 5.4.6), libnghttp2-14 (>= 1.50.0), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)"
+    },
+    "apache2-data": {
+      "Package": "apache2-data",
+      "Version": "2.4.68-1~deb13u1",
+      "Architecture": "all",
+      "Filename": "pool/main/a/apache2/apache2-data_2.4.68-1~deb13u1_all.deb",
+      "SHA256": "ad70d0bd76799b7e2fa9b18f82fa01be941b66363eee5d1f43506289d881b458",
+      "Depends": null
+    },
+    "libapr1t64": {
+      "Package": "libapr1t64",
+      "Version": "1.7.5-1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/a/apr/libapr1t64_1.7.5-1_amd64.deb",
+      "SHA256": "8e35d423cf67eaf426eedfff85767edcfb93aa9bcc805f5e4711175b0880367e",
+      "Depends": "libc6 (>= 2.38), libuuid1 (>= 2.16)"
+    },
+    "libaprutil1t64": {
+      "Package": "libaprutil1t64",
+      "Version": "1.6.3-3+deb13u1",
+      "Architecture": "amd64",
+      "Filename": "pool/main/a/apr-util/libaprutil1t64_1.6.3-3+deb13u1_amd64.deb",
+      "SHA256": "3942c90183043c2bfd461f7ced5a535537cb4428cb7f134c279e95df45403572",
+      "Depends": "libapr1t64 (>= 1.6.2), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libdb5.3t64, libexpat1 (>= 2.0.1), libgdbm6t64 (>= 1.16), libssl3t64 (>= 3.0.0)"
+    }
+  },
+  "all_downloaded_package_sha256_matched_official_packages_index": true,
+  "main_apache2_conf_byte_identical_to_official_package": true,
+  "project_site_conf_byte_identical": true,
+  "project_site_sha256": "2d7cfe2828c19c05e6dad719539476460a1cc5e233a2543eceea0bc94a82c5e6",
+  "configuration_adaptations": [
+    "Module binary paths relocated to extracted package directory",
+    "Runtime/log/lock directories relocated to disposable test directory",
+    "Run user/group set to current unprivileged account",
+    "Prefork MPM selected as in official PHP Apache image",
+    "Site DocumentRoot /app/public deliberately unchanged; it does not exist in this native test"
+  ],
+  "results": [
+    {
+      "test": "Original Dockerfile effect: missing ports.conf",
+      "command": [
+        "apache2ctl",
+        "-t"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "apache2: Syntax error on line 150 of /workspace/scratch/8f574b96a42d/startup-repair/runtime/apache-test-config/apache2.conf: Could not open configuration file /workspace/scratch/8f574b96a42d/startup-repair/runtime/apache-test-config/ports.conf: No such file or directory\n"
+    },
+    {
+      "test": "Repair: empty ports.conf, original site Listen 8080 unchanged",
+      "command": [
+        "apache2ctl",
+        "-t"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "AH00112: Warning: DocumentRoot [/app/public] does not exist\nSyntax OK\n"
+    },
+    {
+      "test": "Repair: dump virtual hosts",
+      "command": [
+        "apache2ctl",
+        "-t",
+        "-D",
+        "DUMP_VHOSTS"
+      ],
+      "exit_code": 0,
+      "stdout": "VirtualHost configuration:\n*:8080                 ec-ipoms (/workspace/scratch/8f574b96a42d/startup-repair/runtime/apache-test-config/sites-enabled/ecipoms.conf:5)\n",
+      "stderr": "AH00112: Warning: DocumentRoot [/app/public] does not exist\n"
+    },
+    {
+      "test": "Negative control: duplicate Listen 8080",
+      "command": [
+        "apache2ctl",
+        "-t"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "AH00526: Syntax error on line 1 of /workspace/scratch/8f574b96a42d/startup-repair/runtime/apache-test-config/sites-enabled/ecipoms.conf:\nCannot define multiple Listeners on the same IP:port\n"
+    }
+  ],
+  "assertions": {
+    "original_fails_for_missing_ports_conf": true,
+    "repair_passes_apache2ctl_t": true,
+    "repair_retains_8080_vhost": true,
+    "duplicate_listener_rejected": true
+  },
+  "limitations": [
+    "Docker engine unavailable: no complete PHP Apache container build/run performed in this check",
+    "PHP Apache module is not loaded in the extracted native test",
+    "No database or application HTTP readiness test performed by this Apache configuration reproduction",
+    "No access to user Mac Docker host or its logs; native reproduction does not prove the user machine has no additional issues"
+  ]
+}

@@ -1,0 +1,9 @@
+PASS PHP syntax: 178 files; no syntax failures
+PASS JavaScript syntax: All public JavaScript modules
+PASS PSR-4 namespace mapping
+PASS Application classes match autoload paths
+PASS Retired control compatibility files contain only the expected placeholder
+PASS Real factory requires production dependency lock
+PASS Runtime does not select the injected test-factor provider
+PASS Public directory does not expose tests/configuration
+PASS Authored browser source is readable

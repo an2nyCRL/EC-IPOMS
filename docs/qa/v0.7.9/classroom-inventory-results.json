@@ -1,0 +1,98 @@
+{
+    "suite": "v0.7.9 opt-in classroom inventory",
+    "generated_at": "2026-12-05T03:23:58+00:00",
+    "php": "8.4.28",
+    "database": "native PDO SQLite",
+    "passed": 20,
+    "failed": 0,
+    "scope": "Actual inventory, batch, count, purchasing and audit services on disposable SQLite. Synthetic data only. Includes full-row rollback and replay comparisons. No live data, MySQL concurrency, Docker launch, browser rendering, supplier contact or email delivery assertion.",
+    "sha256": {
+        "app/Tools/ClassroomInventory.php": "5199a176e3a959229a995307e979270b159fb76d8a614c4aecbc4e0fd2d1d150",
+        "database/classroom_inventory.json": "31817464d82d9e4e8914a74cd12c273a8b09dda505b9268c96d3f9703d7d5c9a",
+        "bin/console.php": "823b488d7594f89d50615fd096cb195528fd34ff2a7b1c375a0232cd2a544565",
+        "tests/classroom-inventory-v079.php": "e26952240e91fc8951b8be37f9e02e7445885f00f7fc119484010fc3ade58062",
+        "composer.json": "3f152b5888f59099d6b534a450cdebaf79fae8cedebfb3d4c25fd15661e918e2"
+    },
+    "checks": [
+        {
+            "name": "One explicit load creates seven labeled items, two fictional suppliers and two purchase orders without creating accounts or mail",
+            "pass": true
+        },
+        {
+            "name": "Opening quantities, unit costs and the uncosted expired balance match the teacher examples",
+            "pass": true
+        },
+        {
+            "name": "Dated, expired and nonperishable samples use the Manila date and the seven-day warning window",
+            "pass": true
+        },
+        {
+            "name": "Submitted and partial purchase examples distinguish on-hand, incoming and reorder quantities",
+            "pass": true
+        },
+        {
+            "name": "Teacher stock use consumes the earlier wings batch first and preserves the later batch",
+            "pass": true
+        },
+        {
+            "name": "Expired sample cannot be used or received as new stock but can be recorded as waste",
+            "pass": true
+        },
+        {
+            "name": "Approving the sample request adds incoming stock without changing physical stock",
+            "pass": true
+        },
+        {
+            "name": "Teacher can complete the remaining cups delivery, with over-receipt blocked atomically",
+            "pass": true
+        },
+        {
+            "name": "Teacher count remains an observation until reviewed, then records the exact variance",
+            "pass": true
+        },
+        {
+            "name": "Rerun after edits, usage and completed delivery preserves every row and the original manifest",
+            "pass": true
+        },
+        {
+            "name": "Existing unallocated Sugar balance, supplier details, history and accounts remain unchanged",
+            "pass": true
+        },
+        {
+            "name": "Every sample stock, count, purchase and audit action names the selected existing owner",
+            "pass": true
+        },
+        {
+            "name": "The inventory report exposes sample balances, batch expiry, incoming stock and the named count reviewer",
+            "pass": true
+        },
+        {
+            "name": "Development environment, explicit demo billing and explicit acknowledgment are all required without side effects",
+            "pass": true
+        },
+        {
+            "name": "A saved non-demo billing profile blocks sample loading even if the environment says demo",
+            "pass": true
+        },
+        {
+            "name": "Missing, non-owner, inactive, unverified, unfinished and quarantined identities cannot load stock",
+            "pass": true
+        },
+        {
+            "name": "Rerun still requires a currently usable owner and cannot use a saved manifest to bypass access checks",
+            "pass": true
+        },
+        {
+            "name": "Reserved supplier and item name collisions refuse the whole load without adopting or editing records",
+            "pass": true
+        },
+        {
+            "name": "A failure after stock creation rolls back suppliers, batches, counts, reservations, audit and the load marker",
+            "pass": true
+        },
+        {
+            "name": "Inventory Viewer can inspect samples but cannot change stock or approve purchasing",
+            "pass": true
+        }
+    ]
+}

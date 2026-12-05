@@ -1,0 +1,48 @@
+{
+  "scope": "Syntax and structural source checks only. Not static type analysis, dependency resolution, MySQL, real-factor or SMTP verification.",
+  "php_files": 117,
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "PHP syntax",
+      "pass": true,
+      "detail": "117 files; no syntax failures"
+    },
+    {
+      "name": "JavaScript syntax",
+      "pass": true,
+      "detail": "app.js and control.js"
+    },
+    {
+      "name": "PSR-4 namespace mapping",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Application classes match autoload paths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Real factory requires production dependency lock",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Runtime does not select the injected test-factor provider",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Public directory does not expose tests/configuration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Authored browser source is readable",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

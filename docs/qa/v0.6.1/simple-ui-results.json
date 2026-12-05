@@ -1,0 +1,135 @@
+{
+  "scope": "Actual shipped frontend executed in jsdom against actual native PHP/SQLite service-generated synthetic response fixtures. Writes are intercepted to verify request contracts and retries; no native browser, network, Docker, SMTP, physical device or end-to-end authenticated HTTP claim.",
+  "passed": 32,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Sign-in retains invitations and email recovery, without manual receipt-code entry",
+      "pass": true
+    },
+    {
+      "name": "Owner header is clean; account security and POS-terminal sidebar shortcuts are removed",
+      "pass": true
+    },
+    {
+      "name": "Supplied menu appears without an import and All shows no irrelevant dropdowns",
+      "pass": true
+    },
+    {
+      "name": "Food contains food categories and meal sizes, without drink temperature or pitcher controls",
+      "pass": true
+    },
+    {
+      "name": "A narrowed single food group suppresses the redundant size selector",
+      "pass": true
+    },
+    {
+      "name": "Coffee offers Hot/Cold only; food group and irrelevant pitcher filters are absent",
+      "pass": true
+    },
+    {
+      "name": "Changing drink category resets stale temperature and hides inapplicable controls",
+      "pass": true
+    },
+    {
+      "name": "Menu setup presents direct item actions and no import/default/proposal/employee-promo screen",
+      "pass": true
+    },
+    {
+      "name": "Direct owner menu edit has a clear category and only section-relevant fields",
+      "pass": true
+    },
+    {
+      "name": "Owner price edit submits the direct API with preserved item/version and no approval proposal",
+      "pass": true
+    },
+    {
+      "name": "Recipe editor adds/removes individual ingredient rows",
+      "pass": true
+    },
+    {
+      "name": "All requested flavor families are present with direct availability controls",
+      "pass": true
+    },
+    {
+      "name": "Inventory stock view omits category UI and separates the four operational lists",
+      "pass": true
+    },
+    {
+      "name": "Creating inventory asks name/unit/reorder threshold without a category restriction",
+      "pass": true
+    },
+    {
+      "name": "Receiving supports choosing or typing supplier, optional photo and optional printed reference",
+      "pass": true
+    },
+    {
+      "name": "An uncertain receive locks the same payload and preserves its submission key for safe retry",
+      "pass": true
+    },
+    {
+      "name": "Receiving history includes persistent photo links and generated references",
+      "pass": true
+    },
+    {
+      "name": "Supplier image points to the authenticated purchase endpoint, not an upload/public file URL",
+      "pass": true
+    },
+    {
+      "name": "Client rejects oversized/unsupported photos and reads an allowed image without filesystem path disclosure",
+      "pass": true
+    },
+    {
+      "name": "Unpaid summary order has no mandatory invoice buyer/TIN/address prompt",
+      "pass": true
+    },
+    {
+      "name": "Paid order exposes its saved summary directly and no new refund request",
+      "pass": true
+    },
+    {
+      "name": "Payment summary shows automatic transaction data with a single compact purpose note and no VAT/buyer tax fields",
+      "pass": true
+    },
+    {
+      "name": "Summary settings are prefilled and contain only business identity and footer",
+      "pass": true
+    },
+    {
+      "name": "Summary settings identify owner-confirmed non-VAT without claiming government verification",
+      "pass": true
+    },
+    {
+      "name": "A preserved unconfirmed summary does not display the new owner confirmation",
+      "pass": true
+    },
+    {
+      "name": "Owner protections remain in My account; optional device PIN setup is reachable there",
+      "pass": true
+    },
+    {
+      "name": "Device screen explains optional browser authorization and its expiry",
+      "pass": true
+    },
+    {
+      "name": "Regenerating reports replaces the previous output and keeps one export/print action set",
+      "pass": true
+    },
+    {
+      "name": "Adjustment screen no longer invites new refunds",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN menu exposes availability while hiding owner editing and ingredient configuration",
+      "pass": true
+    },
+    {
+      "name": "Responsive navigation retains accessible open/close state",
+      "pass": true
+    },
+    {
+      "name": "Changed flows produce no uncaught DOM errors",
+      "pass": true
+    }
+  ]
+}

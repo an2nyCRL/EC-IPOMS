@@ -1,0 +1,36 @@
+# Retired control route compatibility: all requests use the normal application.
+{
+	admin off
+	auto_https off
+}
+
+# Only the Funnel daemon in this same network namespace can reach this listener.
+# Funnel terminates public HTTPS and replaces X-Forwarded-For with one source IP.
+http://:9080 {
+	bind 127.0.0.1
+	encode zstd gzip
+	route {
+		@wrongHost not host {$ECIPOMS_REMOTE_HOST}
+		respond @wrongHost "Incorrect application host." 403
+		@notHttps not header X-Forwarded-Proto https
+		respond @notHttps "Use the configured HTTPS address." 403
+
+		# PHP normalizes '-' to '_': remove every spelling before setting our header.
+		request_header -X-ECIPOMS-Client-IP
+		request_header -X_ECIPOMS-Client-IP
+		request_header -X-ECIPOMS_Client-IP
+		request_header -X-ECIPOMS-Client_IP
+		request_header -X_ECIPOMS_Client-IP
+		request_header -X_ECIPOMS-Client_IP
+		request_header -X-ECIPOMS_Client_IP
+		request_header -X_ECIPOMS_Client_IP
+		request_header -X_Forwarded-Proto
+		request_header -X-Forwarded_Proto
+		request_header -X_Forwarded_Proto
+
+		reverse_proxy app:8080 {
+			header_up X-Forwarded-Proto https
+			header_up X-ECIPOMS-Client-IP {http.request.header.X-Forwarded-For}
+		}
+	}
+}

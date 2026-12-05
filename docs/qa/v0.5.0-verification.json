@@ -1,0 +1,169 @@
+{
+  "release": "0.5.0",
+  "verified_date": "2026-11-18",
+  "display_timezone": "Asia/Manila",
+  "generated_at": "2026-11-18T01:56:01.580537+00:00",
+  "source_zip": "EC-IPOMS_POS_v0.5.0_Cafe_Revision.zip",
+  "sdd": "EC-IPOMS_SDD_v0.5.0_Cafe_Revision.docx",
+  "rtm": "ENGGSF2_RTM_Checklist_EC-IPOMS_v0.5.0_Revised.docx",
+  "source_manifest": "source-manifest.json",
+  "runtime": {
+    "php": "8.4.27",
+    "mysql": "8.4.13",
+    "dompdf": "3.1.6",
+    "jsdom": "31.0.1",
+    "static_layout_renderer": "WeasyPrint70.0"
+  },
+  "case_total": 353,
+  "failed": 0,
+  "suites": [
+    {
+      "suite": "Core domain",
+      "result": "tests/last-results.json",
+      "passed": 45,
+      "failed": 0,
+      "sha256": "d047fe3671363eb219752c74c644247aff3dd76c9d3b8312ff3d05801c42d06b"
+    },
+    {
+      "suite": "Corrective regression",
+      "result": "tests/corrective-results.json",
+      "passed": 21,
+      "failed": 0,
+      "sha256": "eeb5e892cd8df6c409a254392cccf35b79d40885e42328fedaddffeb5006aeb0"
+    },
+    {
+      "suite": "Access/security/maintenance",
+      "result": "tests/security-results.json",
+      "passed": 14,
+      "failed": 0,
+      "sha256": "da7e236548b7baf7c6cd5b87ffa3a454e33a273d69f521e758ec36211210a81d"
+    },
+    {
+      "suite": "Personal PIN/terminal",
+      "result": "tests/terminal-results.json",
+      "passed": 31,
+      "failed": 0,
+      "sha256": "c474a028d55736a65000877a2ec5a2c80572232e8e8d4774b0908402f2c7acf8"
+    },
+    {
+      "suite": "Small-cafe profiles/onboarding",
+      "result": "tests/small-cafe-results.json",
+      "passed": 21,
+      "failed": 0,
+      "sha256": "41b2922c631cd2e3f6fb89b515d59ed8eda97b5ac9267b1581dca9604f4bf2f5"
+    },
+    {
+      "suite": "Menu/cohorts/inventory",
+      "result": "tests/cafe-catalog-results.json",
+      "passed": 32,
+      "failed": 0,
+      "sha256": "355d096186934ba6f0075ca5b316360204ce68180694643b0546f46122b64f1d"
+    },
+    {
+      "suite": "Billing/invoice/report",
+      "result": "tests/billing-invoice-results.json",
+      "passed": 28,
+      "failed": 0,
+      "sha256": "775a6d4b01626d3073d391cf2abcb6a63319d918a7f5819ac67b03e9f877f9cb"
+    },
+    {
+      "suite": "Upgrade preflight",
+      "result": "tests/upgrade-preflight-results.json",
+      "passed": 10,
+      "failed": 0,
+      "sha256": "1ed1bfe537562d5545e5d67c0f8e2e3d343023315773f30639f09e15f9dba1c0"
+    },
+    {
+      "suite": "LAN configuration/guards",
+      "result": "tests/lan-results.json",
+      "passed": 14,
+      "failed": 0,
+      "sha256": "4933ec0dc5dcfde85de723477e61cd892d639174ad3fc8e236cf2a8e6eec0991"
+    },
+    {
+      "suite": "Email outbox/worker",
+      "result": "tests/mail-results.json",
+      "passed": 17,
+      "failed": 0,
+      "sha256": "1a553a7da11969bca8ca9d122ee0a5da641b8234f301176474784c8c594e4703"
+    },
+    {
+      "suite": "Installed library smoke",
+      "result": "tests/vendor-results.json",
+      "passed": 6,
+      "failed": 0,
+      "sha256": "a2bbbaa05a6236dbaa6256d9e4a27480a697b0f0173eca700480a62ef91b04e4"
+    },
+    {
+      "suite": "Synthetic demo owner",
+      "result": "tests/demo-owner-results.json",
+      "passed": 9,
+      "failed": 0,
+      "sha256": "7c80fb40718152c2a776b84037b3b0f67496daf04967a6b21f1db652254ef2b2"
+    },
+    {
+      "suite": "Native MySQL upgrade/concurrency",
+      "result": "tests/mysql-v050-results.json",
+      "passed": 23,
+      "failed": 0,
+      "sha256": "405f8f2a54efcb90b7d212db8c75e96cd6f061096bf7e75627431dc8bec87c6b"
+    },
+    {
+      "suite": "Actual HTTP kernel",
+      "result": "tests/http-results.json",
+      "passed": 54,
+      "failed": 0,
+      "sha256": "e56eb219541a175ae6a5db5117c49416b0a0d03e1b4d4fba609303f460ac8e64"
+    },
+    {
+      "suite": "Actual HTTPS proxy/kernel",
+      "result": "tests/https-results.json",
+      "passed": 9,
+      "failed": 0,
+      "sha256": "303cbaac69855a12bd35f8e23b9d4a3f9677097994b3c7a2746b6396a3c1629e"
+    },
+    {
+      "suite": "Source DOM",
+      "result": "tests/dom-results.json",
+      "passed": 19,
+      "failed": 0,
+      "sha256": "3b69ee3866c77081cbc6d9479f8e0a0f0f27897428060cadcd22cdd19a108b50"
+    }
+  ],
+  "source_structure": {
+    "passed": 8,
+    "failed": 0,
+    "php_files": 76,
+    "result": "tests/source-check-results.json",
+    "sha256": "1ce3aecbdbd57eafb231d2420a9102e9638a3cab411466c67212c25ae1203f3e"
+  },
+  "additional_checks": [
+    "Composer strict validation/platform requirements passed; zero reported audit advisories/abandoned packages",
+    "Base and standalone LAN Compose configurations validated; containers not started",
+    "Caddy configuration validated; actual proxy behavior covered by HTTPS suite",
+    "Full/private-redacted/penalty PDFs rendered and visually inspected",
+    "Source DOM views inspected with a static renderer, not a browser"
+  ],
+  "pending": [
+    "Current real-browser and physical Android UI acceptance; local preview blocked by browser security policy",
+    "Docker image build/run and actual cafe host/router/firewall/local CA trust",
+    "Real owner hardware and custody witnesses",
+    "Live SMTP and inbox delivery for the target worker; no Gmail credentials accessed here",
+    "Actual seller registration, invoice permit/series/MIN and applicable electronic-invoice requirements",
+    "Genuine identity evidence/manual registry review; no government API integration",
+    "Actual portions, recipes, starting stock and unspecified menu prices/sizes",
+    "Physical printer output, backup restoration, power/restart and peak-load/capacity",
+    "Academic SRS/team approval and unavailable First Grading comments"
+  ],
+  "historical_evidence": "Other docs/qa results, tests/browser-results.json and tests/mysql-results.json are historical; not counted here.",
+  "runtime_source_sha256": "b0ce74727ec6587ed0d9587c049fc1e0ac5496b07ef4cdd83a833de6fd58078f",
+  "runtime_source_fingerprint_format": "SHA256 of sorted UTF-8 relative path + NUL + lowercase SHA256 + LF; excludes tests/docs and release metadata. Inputs listed in source-manifest.json.",
+  "legacy_schema_files_byte_identical": [
+    "schema.php",
+    "001_initial.mysql.sql",
+    "002_pos_access.php",
+    "002_pos_access.mysql.sql",
+    "003_small_cafe.php",
+    "003_small_cafe.mysql.sql"
+  ]
+}

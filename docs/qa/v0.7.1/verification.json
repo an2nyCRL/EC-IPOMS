@@ -1,0 +1,93 @@
+{
+  "release": "0.7.1",
+  "date_manila": "2026-11-25",
+  "generated_at_utc": "2026-11-25T01:54:17.534654+00:00",
+  "services": {
+    "passed": 198,
+    "failed": 0,
+    "runtime": "PHP8.4.27 / native PDO SQLite"
+  },
+  "frontend_dom": {
+    "passed": 74,
+    "failed": 0,
+    "suites": [
+      {
+        "suite": "frontend-contracts-v070",
+        "passed": 19,
+        "failed": 0,
+        "result": "tests/frontend-contracts-v070-results.json"
+      },
+      {
+        "suite": "auth-ux-v071",
+        "passed": 16,
+        "failed": 0,
+        "result": "tests/auth-ux-v071-results.json"
+      },
+      {
+        "suite": "inventory-reports-v071",
+        "passed": 13,
+        "failed": 0,
+        "result": "tests/inventory-reports-v071-results.json"
+      },
+      {
+        "suite": "workspace-ux-v071",
+        "passed": 26,
+        "failed": 0,
+        "result": "tests/workspace-ux-v071-results.json"
+      }
+    ],
+    "http": "mocked using fresh PHP-generated domain responses"
+  },
+  "upgrade_orchestration": {
+    "passed": 32,
+    "failed": 0,
+    "modes": [
+      "sh"
+    ],
+    "docker": "mock adapter",
+    "mysqldump": "mocked",
+    "powershell": "not available"
+  },
+  "csv_export": {
+    "passed": 2,
+    "failed": 0
+  },
+  "source": {
+    "passed": 9,
+    "failed": 0,
+    "php_files": 147
+  },
+  "historical_migrations_unchanged": 12,
+  "shell_syntax_files": 11,
+  "frontend_import_release_versions": "matched",
+  "supplied_qr": {
+    "included": true,
+    "unchanged": true,
+    "decoded": true,
+    "crc_valid": true,
+    "fixed_amount": false,
+    "live_account_or_camera_check": false
+  },
+  "browser_rendering": {
+    "status": "not verified",
+    "cli": "Chromium executable absent at the installed launcher target",
+    "cloud": "Local preview connection refused; subsequent error-page observation policy-blocked. Stopped that route."
+  },
+  "not_executed": [
+    "Real Docker/MySQL startup and concurrent MySQL behavior",
+    "Target-host upgrade and SQL backup restoration",
+    "Native macOS or Windows PowerShell/NTFS execution",
+    "Rendered desktop/tablet/mobile browser layout and camera scan",
+    "Live SMTP inbox delivery",
+    "Live GCash/receiving-account acceptance or payment confirmation"
+  ],
+  "legacy_suites": "Not counted as current gates; previous v0.7.0 inventory-v062 evidence remains 16/24, with reasons in docs/TESTING.md",
+  "evidence": {
+    "services": "docs/qa/v0.7.1/service-results.json",
+    "execution": "docs/qa/v0.7.1/final-checks.json",
+    "updater": "docs/qa/v0.7.1/upgrade-orchestration.json",
+    "qr": "docs/qa/v0.7.1/supplied-qr.json",
+    "packaging": "docs/qa/v0.7.1/packaging-checks.json"
+  },
+  "runtime_source_sha256": "48cc39fabd5d1ed544a5903deb81a77b02de8910f4d5a1ef9bcdc581c90b43d2"
+}

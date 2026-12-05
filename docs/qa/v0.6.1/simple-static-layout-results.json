@@ -1,0 +1,137 @@
+{
+  "scope": "Static WeasyPrint70 rendering of actualjsdom snapshots. Chromium launchblockedbyruntimesocketpolicy. Pagedmedia responsivequeryandclosedsidebar/detailssubstitutions recorded. No nativebrowser,focus,scroll,touch,physicaldevice orDompdf claim.",
+  "views": [
+    {
+      "name": "device-access-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "flavors-1200",
+      "width": 1200,
+      "pages": 2,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "inventory-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "inventory-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "login-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "menu-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "menu-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "menu-edit-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "new-stock-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "order-review-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "overview-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "payment-summary-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "payment-summary-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "pos-coffee-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "pos-food-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "pos-food-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "receiving-form-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "receiving-history-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "receiving-history-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "report-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "summary-purpose-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    },
+    {
+      "name": "summary-settings-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; mediawidthselected, collapsedcontenthidden, mobileclosedsidebarhidden, openmodalisolated"
+    }
+  ]
+}

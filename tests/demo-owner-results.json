@@ -1,0 +1,45 @@
+{
+    "generated_at": "2026-11-19T02:25:40+00:00",
+    "checks": 9,
+    "passed": 9,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Demo owner showcase requires explicit local development flag and origin",
+            "pass": true
+        },
+        {
+            "name": "Owner seeding is refused without an original local staff demo seed",
+            "pass": true
+        },
+        {
+            "name": "Original v0.4.0 demo creates only two individual operational employees",
+            "pass": true
+        },
+        {
+            "name": "Local owner is created with a random private password without resetting the old records",
+            "pass": true
+        },
+        {
+            "name": "Synthetic owner login reaches actual Business Owner scope without claiming hardware proof",
+            "pass": true
+        },
+        {
+            "name": "Owner can create custom inventory and queue an employee invite; real passwords and PINs stay private",
+            "pass": true
+        },
+        {
+            "name": "Simulated owner can enroll a POS browser and staff can then use their own PIN",
+            "pass": true
+        },
+        {
+            "name": "Operators manage inventory but cannot masquerade as owners, invite employees or change billing",
+            "pass": true
+        },
+        {
+            "name": "Production or disabled showcase denies the synthetic owner, including old sessions",
+            "pass": true
+        }
+    ],
+    "scope": "Actual synthetic demo-owner and personal terminal/PIN workflows in an isolated SQLite database. Random passwords are private temporary test credentials, removed after this run. No real owner hardware, SMTP, Docker daemon or physical tablet was used."
+}

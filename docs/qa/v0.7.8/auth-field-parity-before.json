@@ -1,0 +1,73 @@
+{
+    "scope": "Disposable actual PHP account services. Synthetic strings only; no credentials, tokens or contact values are printed.",
+    "observations": [
+        {
+            "name": "Employee registration with 51 accented characters",
+            "accepted": false,
+            "code": "VALIDATION",
+            "status": 422,
+            "fields": {
+                "full_name": "Use a name of 100 characters or fewer."
+            },
+            "characters": 51,
+            "utf8_bytes": 102,
+            "html_maxlength": 100
+        },
+        {
+            "name": "Profile full_name",
+            "accepted": false,
+            "code": "VALIDATION",
+            "status": 422,
+            "fields": {
+                "full_name": "Enter your full name (maximum 100 characters)."
+            },
+            "characters": 51,
+            "utf8_bytes": 102
+        },
+        {
+            "name": "Profile emergency_name",
+            "accepted": false,
+            "code": "VALIDATION",
+            "status": 422,
+            "fields": {
+                "emergency_name": "Use a shorter valid value."
+            },
+            "characters": 51,
+            "utf8_bytes": 102
+        },
+        {
+            "name": "Profile emergency_relationship",
+            "accepted": false,
+            "code": "VALIDATION",
+            "status": 422,
+            "fields": {
+                "emergency_relationship": "Use a shorter valid value."
+            },
+            "characters": 21,
+            "utf8_bytes": 63
+        },
+        {
+            "name": "Profile phone",
+            "accepted": false,
+            "code": "VALIDATION",
+            "status": 422,
+            "fields": {
+                "phone": "Use a phone number with 7\u201315 digits, with an optional + prefix."
+            },
+            "characters": 12,
+            "utf8_bytes": 13
+        },
+        {
+            "name": "Invited owner with 51 accented characters",
+            "accepted": false,
+            "code": "VALIDATION",
+            "status": 422,
+            "fields": {
+                "full_name": "Enter your full name (maximum 100 characters)."
+            },
+            "characters": 51,
+            "utf8_bytes": 102,
+            "html_maxlength": 100
+        }
+    ]
+}

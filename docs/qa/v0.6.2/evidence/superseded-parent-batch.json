@@ -1,0 +1,97 @@
+[
+  {
+    "file": "security-and-tools.php",
+    "exit": 0,
+    "seconds": 7.1,
+    "failures": []
+  },
+  {
+    "file": "corrective.php",
+    "exit": 0,
+    "seconds": 3.9,
+    "failures": []
+  },
+  {
+    "file": "terminal-access.php",
+    "exit": 0,
+    "seconds": 7.2,
+    "failures": []
+  },
+  {
+    "file": "small-cafe.php",
+    "exit": 1,
+    "seconds": 15.8,
+    "failures": [
+      "FAIL Migration: original checksums/data preserved, old sessions/proposals ended once, rerun is safe: Migration history is out of order. Restore or investigate the preserved installation before retrying."
+    ]
+  },
+  {
+    "file": "upgrade-preflight.php",
+    "exit": 1,
+    "seconds": 3.3,
+    "failures": [
+      "FAIL Read-only preflight verifies preserved epoch, audit and ciphertext without changing any table: Migration history is out of order. Restore or investigate the preserved installation before retrying.",
+      "FAIL Wrong epoch or missing/invalid private keys are rejected before any DDL or row mutation: Expected UPGRADE_EPOCH; got MIGRATION_STATE",
+      "FAIL Wrong audit key and an altered audit head fail before the upgrade can change data: Expected UPGRADE_INTEGRITY; got MIGRATION_STATE",
+      "FAIL A well-formed replacement encryption key cannot silently upgrade protected legacy records: Expected UPGRADE_INTEGRITY; got MIGRATION_STATE",
+      "FAIL Interrupted 003 DDL resumes once; a later rerun leaves new sessions and records untouched: Migration history is out of order. Restore or investigate the preserved installation before retrying.",
+      "FAIL CLI uses original app secrets with separate DB connection and refuses empty upgrade targets: Assertion failed"
+    ]
+  },
+  {
+    "file": "mail-worker.php",
+    "exit": 0,
+    "seconds": 4.5,
+    "failures": []
+  },
+  {
+    "file": "billing-invoice.php",
+    "exit": 1,
+    "seconds": 9.3,
+    "failures": [
+      "FAIL A stock failure rolls back both payment and invoice-number reservation: Expected rejection. at billing-invoice.php:19"
+    ]
+  },
+  {
+    "file": "lan-security.php",
+    "exit": 0,
+    "seconds": 0.1,
+    "failures": []
+  },
+  {
+    "file": "defense-billing.php",
+    "exit": 0,
+    "seconds": 7.6,
+    "failures": []
+  },
+  {
+    "file": "demo-owner.php",
+    "exit": 0,
+    "seconds": 2.8,
+    "failures": []
+  },
+  {
+    "file": "inventory-v060.php",
+    "exit": 0,
+    "seconds": 5.2,
+    "failures": []
+  },
+  {
+    "file": "nonvat-confirmation.php",
+    "exit": 0,
+    "seconds": 9.9,
+    "failures": []
+  },
+  {
+    "file": "customer-summaries.php",
+    "exit": 0,
+    "seconds": 4.6,
+    "failures": []
+  },
+  {
+    "file": "vendor-smoke.php",
+    "exit": 0,
+    "seconds": 1.0,
+    "failures": []
+  }
+]

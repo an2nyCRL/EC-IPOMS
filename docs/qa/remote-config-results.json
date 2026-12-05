@@ -1,0 +1,225 @@
+{
+    "suite": "Remote configuration, provider status and data preservation",
+    "runtime": "8.4.27",
+    "scope": "Actual PHP helper/services and native PDO SQLite read-only queries with disposable synthetic owner records, real sodium keys and synthetic provider JSON. No Docker, MySQL server, provider authentication, public URL, SMTP or device test.",
+    "passed": 54,
+    "failed": 0,
+    "cases": [
+        {
+            "name": "native PDO preflight is read-only for saved records and private files",
+            "pass": true
+        },
+        {
+            "name": "prepared remote profiles preserve every existing file and database byte",
+            "pass": true
+        },
+        {
+            "name": "only reviewed origin/proxy/help settings change in derived application profile",
+            "pass": true
+        },
+        {
+            "name": "enabled controls preserve project/worker and share the derived authentication profile",
+            "pass": true
+        },
+        {
+            "name": "no-controls installation does not fabricate controls",
+            "pass": true
+        },
+        {
+            "name": "new remote files are private0600",
+            "pass": true
+        },
+        {
+            "name": "repeat preparation retains credentials, profiles and recorded preparation time",
+            "pass": true
+        },
+        {
+            "name": "validation is read-only and does not assert live connectivity",
+            "pass": true
+        },
+        {
+            "name": "later SMTP edits remain possible without copying or rotating outbox keys",
+            "pass": true
+        },
+        {
+            "name": "refuses production source without further writes",
+            "pass": true
+        },
+        {
+            "name": "refuses live billing source without further writes",
+            "pass": true
+        },
+        {
+            "name": "refuses another project without further writes",
+            "pass": true
+        },
+        {
+            "name": "refuses changed source proxy without further writes",
+            "pass": true
+        },
+        {
+            "name": "refuses mismatched worker epoch without further writes",
+            "pass": true
+        },
+        {
+            "name": "refuses mismatched worker keypair without further writes",
+            "pass": true
+        },
+        {
+            "name": "refuses mismatched LAN encryption key without further writes",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: wrong database epoch",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: missing required migration",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: real owner enrollment",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: disabled teaching owner",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: open business day",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: active day slot",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: pending order",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: unreleased dining group",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: unfinished initial serving",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: unfinished refill",
+            "pass": true
+        },
+        {
+            "name": "read-only database guard: pending service command",
+            "pass": true
+        },
+        {
+            "name": "refuses provider status: not signed in",
+            "pass": true
+        },
+        {
+            "name": "refuses provider status: missing node identity",
+            "pass": true
+        },
+        {
+            "name": "refuses provider status: non-provider hostname",
+            "pass": true
+        },
+        {
+            "name": "refuses provider status: URL instead of hostname",
+            "pass": true
+        },
+        {
+            "name": "refuses provider status: multiline hostname",
+            "pass": true
+        },
+        {
+            "name": "refuses provider status: offline node",
+            "pass": true
+        },
+        {
+            "name": "partial unmarked remote file is preserved",
+            "pass": true
+        },
+        {
+            "name": "derived profile tampering is refused",
+            "pass": true
+        },
+        {
+            "name": "changed preserved source is refused",
+            "pass": true
+        },
+        {
+            "name": "linked source refused: .env",
+            "pass": true
+        },
+        {
+            "name": "linked source refused: storage/private/worker.env",
+            "pass": true
+        },
+        {
+            "name": "linked source refused: storage/private/lan-app.env",
+            "pass": true
+        },
+        {
+            "name": "linked source refused: storage/private/control.enabled",
+            "pass": true
+        },
+        {
+            "name": "changed node identity does not rewrite the saved public address",
+            "pass": true
+        },
+        {
+            "name": "changed hostname does not silently invalidate enrollment and old receipt links",
+            "pass": true
+        },
+        {
+            "name": "empty route is preparable but cannot be marked public",
+            "pass": true
+        },
+        {
+            "name": "matching private route is recognized without claiming public access",
+            "pass": true
+        },
+        {
+            "name": "confirmed public route records configuration but no connectivity assertion",
+            "pass": true
+        },
+        {
+            "name": "still-public route cannot be marked paused",
+            "pass": true
+        },
+        {
+            "name": "confirmed disabled route pauses sharing without changing database or profiles",
+            "pass": true
+        },
+        {
+            "name": "unrelated route refused without status mutation: different port",
+            "pass": true
+        },
+        {
+            "name": "unrelated route refused without status mutation: raw TCP proxy",
+            "pass": true
+        },
+        {
+            "name": "unrelated route refused without status mutation: wrong target",
+            "pass": true
+        },
+        {
+            "name": "unrelated route refused without status mutation: extra file handler",
+            "pass": true
+        },
+        {
+            "name": "unrelated route refused without status mutation: another public website",
+            "pass": true
+        },
+        {
+            "name": "unrelated route refused without status mutation: unrelated service",
+            "pass": true
+        },
+        {
+            "name": "unrelated route refused without status mutation: wrong HTTPS type",
+            "pass": true
+        }
+    ]
+}

@@ -1,0 +1,151 @@
+{
+    "suite": "Semaphore transport offline namespace mocks",
+    "runtime": "PHP 8.4.28 (cli)",
+    "executed_at_utc": "2026-12-04T02:01:03+00:00",
+    "passed": 34,
+    "failed": 0,
+    "scope": "Real provider class with in-process memory streams. No provider connection, real TLS handshake, SMS delivery, account or database.",
+    "source_sha256": {
+        "app/Security/SmsProvider.php": "4847590b535eb1d9eb85ad870736654ea6a602c2d965f3331146f420f4eecb36",
+        "app/Security/SemaphoreSmsProvider.php": "e63965fae7cfa2e51f2b51381079c26e1eda562dd0d8bea93574ce0583ae278e",
+        "tests/SemaphoreSmsProviderTest.php": "44d4310e5f77f828765cb08f95f2d9a8adb0a753f33c46a72689e2c3fcb48ae0"
+    },
+    "cases": [
+        {
+            "name": "Configured check does not contact provider",
+            "pass": true
+        },
+        {
+            "name": "Reject disabled provider",
+            "pass": true
+        },
+        {
+            "name": "Reject missing API key",
+            "pass": true
+        },
+        {
+            "name": "Reject key line break",
+            "pass": true
+        },
+        {
+            "name": "Reject oversized key",
+            "pass": true
+        },
+        {
+            "name": "Reject empty sender",
+            "pass": true
+        },
+        {
+            "name": "Reject sender punctuation",
+            "pass": true
+        },
+        {
+            "name": "Reject oversized sender",
+            "pass": true
+        },
+        {
+            "name": "Fixed TLS POST with bounded options and app-owned code",
+            "pass": true
+        },
+        {
+            "name": "Accept provider Pending response",
+            "pass": true
+        },
+        {
+            "name": "Accept provider Sent response",
+            "pass": true
+        },
+        {
+            "name": "Accept provider queued response",
+            "pass": true
+        },
+        {
+            "name": "Reject wrong phone before request",
+            "pass": true
+        },
+        {
+            "name": "Reject un-normalized phone before request",
+            "pass": true
+        },
+        {
+            "name": "Reject non-numeric code before request",
+            "pass": true
+        },
+        {
+            "name": "Reject short code before request",
+            "pass": true
+        },
+        {
+            "name": "Reject HTTP 302 without replay",
+            "pass": true
+        },
+        {
+            "name": "Reject HTTP 400 without replay",
+            "pass": true
+        },
+        {
+            "name": "Reject HTTP 401 without replay",
+            "pass": true
+        },
+        {
+            "name": "Reject HTTP 429 without replay",
+            "pass": true
+        },
+        {
+            "name": "Reject HTTP 500 without replay",
+            "pass": true
+        },
+        {
+            "name": "Reject provider failed status",
+            "pass": true
+        },
+        {
+            "name": "Reject provider refunded status",
+            "pass": true
+        },
+        {
+            "name": "Reject missing message ID",
+            "pass": true
+        },
+        {
+            "name": "Reject zero message ID",
+            "pass": true
+        },
+        {
+            "name": "Reject wrong recipient",
+            "pass": true
+        },
+        {
+            "name": "Reject missing recipient",
+            "pass": true
+        },
+        {
+            "name": "Reject object instead of message list",
+            "pass": true
+        },
+        {
+            "name": "Reject multiple recipients",
+            "pass": true
+        },
+        {
+            "name": "Reject malformed JSON",
+            "pass": true
+        },
+        {
+            "name": "Reject oversized response",
+            "pass": true
+        },
+        {
+            "name": "Reject a timed-out read",
+            "pass": true
+        },
+        {
+            "name": "Redact transport exceptions",
+            "pass": true
+        },
+        {
+            "name": "Reject connection failure without replay",
+            "pass": true
+        }
+    ]
+}

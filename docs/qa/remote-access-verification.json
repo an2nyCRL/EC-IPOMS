@@ -1,0 +1,191 @@
+{
+  "bundle": "EC-IPOMS v0.5.2 remote-access revision1",
+  "verified_date": "2026-11-18",
+  "display_timezone": "Asia/Manila",
+  "generated_at_utc": "2026-11-18T13:17:29.928209+00:00",
+  "source_zip": "EC-IPOMS_v0.5.2_Remote_Access.zip",
+  "new_checks_passed": 197,
+  "failed": 0,
+  "suites": [
+    {
+      "suite": "Remote configuration, provider status and data preservation",
+      "report": "docs/qa/remote-config-results.json",
+      "passed": 54,
+      "failed": 0,
+      "scope": "Actual PHP helper/services and native PDO SQLite read-only queries with disposable synthetic owner records, real sodium keys and synthetic provider JSON. No Docker, MySQL server, provider authentication, public URL, SMTP or device test.",
+      "sha256": "72903084597a1229aa3e76daadbbecd600969c0bcfa87bf862a750e3b4245ad2"
+    },
+    {
+      "suite": "Remote Compose models",
+      "report": "docs/qa/remote-compose-results.json",
+      "passed": 27,
+      "failed": 0,
+      "scope": "Actual Compose parser checks; no daemon, account, image or internet deployment.",
+      "sha256": "4002d14d800fb4da4676ce1b9c412650dcec9f2fe6e8285ada0fe91bb0a3bc55"
+    },
+    {
+      "suite": "Remote Caddy routing and headers",
+      "report": "docs/qa/remote-proxy-results.json",
+      "passed": 20,
+      "failed": 0,
+      "scope": "Execute actual Caddy routes against two local HTTP fixtures.\n\nOnly upstream addresses and the listener port are substituted. The supplied\nFunnel headers are synthetic. No provider, Docker, public TLS, PHP or device is\nexercised; application authentication is tested separately.",
+      "sha256": "e897e67432a7dfbd736594c0b03094d280631d06a1094f86d1c9f99abbab95a3"
+    },
+    {
+      "suite": "Remote connection help PHP",
+      "report": "docs/qa/remote-access-ui-results.json",
+      "passed": 6,
+      "failed": 0,
+      "scope": "Actual private connection-help method and existing owner gate with read-only synthetic records. No live database, HTTP, QR renderer, hardware or browser.",
+      "sha256": "fc0545615c22c4859043d56ebcc94b9d909e40c4635e1b574e8568b2d0359697"
+    },
+    {
+      "suite": "Remote connection dialog action",
+      "report": "docs/qa/remote-access-dialog-results.json",
+      "passed": 6,
+      "failed": 0,
+      "scope": "Actual shipped action and escape helper in Node VM with synthetic API and captured dialog adapters. No browser layout, live endpoint, QR camera or device.",
+      "sha256": "8a261bdea23f4270eb5ba3de87e9bfd50e74c6b17a18e5041f2bee2b63cd3864"
+    },
+    {
+      "suite": "Fresh PowerShell orchestration and guards",
+      "report": "docs/qa/fresh-powershell-results.json",
+      "passed": 37,
+      "failed": 0,
+      "scope": "Execute native PowerShell scripts against disposable fake Docker fixtures.\n\nSet ECIPOMS_PWSH to a PowerShell executable. The executed runtime/platform is\nreported. This does not run Windows/NTFS when executed on Linux, build Docker\nimages, start MySQL, trust certificates, or send email.",
+      "sha256": "49b41b3c99a452d38122af1fd4c7493c993bbc4d275d48a42354b2534a59be75"
+    },
+    {
+      "suite": "Remote launcher orchestration",
+      "report": "docs/qa/remote-launchers-results.json",
+      "passed": 47,
+      "failed": 0,
+      "scope": "Run the shipped remote launchers against a disposable fake Docker executable.\n\nThis checks actual SH/PowerShell orchestration and refusal/failure behavior. The\nDocker, PHP helper, database, Tailscale authentication and Funnel operations are\ntest doubles. It does not establish a live deployment or public internet access.\nUse ECIPOMS_PWSH_BIN to add actual PowerShell execution (Linux runtime is enough\nfor script logic, but does not prove native Windows/Docker Desktop behavior).",
+      "sha256": "e783a541bcf2be5b899295592e2e3af1baa9a8f17d65d1c01802094102fb34bf"
+    }
+  ],
+  "base": {
+    "original_source_zip_sha256": "505e50073c2799aada8c7be0fac1eebc39a6457af10cc9d5fd235bba1032caac",
+    "fresh_source_zip_sha256": "685d3f7ce781896707c692183622cc69a980d2b066e8ec517719578cff656ca8",
+    "original_file_count": 263,
+    "unchanged_original_files": 258,
+    "changed_original_files": [
+      "README.md",
+      "START_HERE.md",
+      "app/Http/Kernel.php",
+      "public/assets/app.css",
+      "public/assets/app.js"
+    ],
+    "missing_original_files": 0,
+    "existing_database_migrations_unchanged": [
+      {
+        "file": "database/001_initial.mysql.sql",
+        "sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b",
+        "unchanged": true
+      },
+      {
+        "file": "database/002_pos_access.mysql.sql",
+        "sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864",
+        "unchanged": true
+      },
+      {
+        "file": "database/002_pos_access.php",
+        "sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+        "unchanged": true
+      },
+      {
+        "file": "database/003_small_cafe.mysql.sql",
+        "sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4",
+        "unchanged": true
+      },
+      {
+        "file": "database/003_small_cafe.php",
+        "sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+        "unchanged": true
+      },
+      {
+        "file": "database/004_cafe_catalog.mysql.sql",
+        "sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a",
+        "unchanged": true
+      },
+      {
+        "file": "database/004_cafe_catalog.php",
+        "sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+        "unchanged": true
+      },
+      {
+        "file": "database/005_billing_invoice.mysql.sql",
+        "sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65",
+        "unchanged": true
+      },
+      {
+        "file": "database/005_billing_invoice.php",
+        "sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+        "unchanged": true
+      },
+      {
+        "file": "database/006_named_diners.mysql.sql",
+        "sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102",
+        "unchanged": true
+      },
+      {
+        "file": "database/006_named_diners.php",
+        "sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+        "unchanged": true
+      },
+      {
+        "file": "database/007_service_control.mysql.sql",
+        "sha256": "5c355b68634c8c4a6d1764a97c576c288d9d9c884cd82198a4113c159e5c2c0f",
+        "unchanged": true
+      },
+      {
+        "file": "database/007_service_control.php",
+        "sha256": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275",
+        "unchanged": true
+      },
+      {
+        "file": "database/cafe_menu.json",
+        "sha256": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e",
+        "unchanged": true
+      },
+      {
+        "file": "database/schema.php",
+        "sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+        "unchanged": true
+      }
+    ]
+  },
+  "changes": "Additive CLI remote profiles, dedicated Docker Funnel, native Windows launchers and documentation. Existing Kernel connection-help, dialog and CSS changed only for accurate remote instructions. Original authentication, operational services, receipt generation and database migrations retained.",
+  "syntax": "Changed/new PHP, shell, PowerShell and JavaScript syntax checked with their available actual runtimes.",
+  "runtime": {
+    "php": "8.4.27",
+    "pdo_database_for_preservation_tests": "SQLite",
+    "powershell": "7.7.0 on Linux",
+    "compose": "5.8.0 parser without Docker daemon",
+    "caddy": "2.11.9 actual local HTTP proxy tests",
+    "tailscale_image": "v1.104.7 multiarch index sha256:72c1e19e0aedca96b8533bbb0b4368564410ff20b17e53b804eb6c1f04a31be4"
+  },
+  "provider_evidence": [
+    "docs/qa/remote-image-verification.json",
+    "docs/qa/remote-namespace-review.json"
+  ],
+  "historical_reports": [
+    "docs/qa/v0.5.2-verification.json",
+    "docs/qa/fresh-start-verification.json"
+  ],
+  "historical_note": "Previous678applicationchecks and87fresh-onlychecks are retained historical reports, not rerun totals for this remote revision. New197checks are not197live-deploymentcases.",
+  "prepared_not_activated": true,
+  "provider_account_authenticated": false,
+  "public_endpoint_created": false,
+  "real_gmail_delivery_tested": false,
+  "not_tested": [
+    "Actual Docker image build/run and network namespace recreation on the host",
+    "Native Windows PowerShell5.1/NTFS ACL and Docker Desktop execution",
+    "Tailscale account sign-in, Funnel permission, public DNS/TLS or external browser reachability",
+    "Physical Windows/Mac/Android browser rendering, QR camera and native PDF saving",
+    "Actual SMTP connection/authentication/inbox delivery",
+    "Genuine owner hardware authentication or live business/tax use",
+    "Host reboot, sleep recovery, backup restore or physical power"
+  ],
+  "activation": "Run the reviewed scripts on one authorized host, sign into its real Tailscale account, permit Funnel and verify the printed address from a separate internet connection. See REMOTE_ACCESS.md."
+}

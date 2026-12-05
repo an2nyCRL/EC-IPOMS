@@ -1,0 +1,197 @@
+{
+  "release": "0.7.4",
+  "generated_at": "2026-12-02T04:22:36.833Z",
+  "scope": "Actual application DOM generated in jsdom with synthetic mocked HTTP and fresh disposable PHP fixtures. All six current stylesheets are embedded in shell order. No browser layout, native UI, live accounts, SMTP or payment claim.",
+  "styles_in_order": [
+    "app.css",
+    "auth-v064.css",
+    "inventory-v064.css",
+    "reports-v064.css",
+    "payment-qr-v064.css",
+    "service-v064.css"
+  ],
+  "source_sha256": {
+    "app.css": "078730d17550bebcbbee4275d4b0e5477c81f5b90edcba33225bee271bd843a0",
+    "auth-v064.css": "99671d144d51a3d355045e398c71c9b18cd36a54a23d8460f7789a291f400afa",
+    "inventory-v064.css": "0f36bd15b9ecd7f5d4cfe4b0de3d8c1f92c4f2a70fdd5f240873add4f2fca41a",
+    "reports-v064.css": "0fb03101fb17645b410c5db4a1ff6fbaae76c705ce6567e428033096d1c17d3d",
+    "payment-qr-v064.css": "e95154ab5b5a36588af9357020895b514bd44190d615f36e38d2a0b118cc4ce3",
+    "service-v064.css": "b8bee1ef725c33f40e80a8b11e62fae370189b8f0a3e60825ff2b1c2e9b94d48",
+    "app.js": "fa8016f140476b36fac594892ef54b0e24ccdfe3566101ed19efb846bed8b951",
+    "auth-v064.js": "a5d11c912f1ec391d86ce52f2a36cb62af9f67f2f744129709827ee7f95bede8",
+    "inventory-v064.js": "41f8f808ad2bd8604563b577a12a4c2e3a35518d19d98780455bccf197eabfa2",
+    "reports-v064.js": "29640f93e10f4c1730977cb628beba93b1b7a4522446995c4506b60552ca43da",
+    "payment-qr-v064.js": "260752fc577d37d752390a0a65a807f4ab7b285dc3e583f9c24c7d7ebbb9f58a",
+    "service-v064.js": "3e6508c870557682291a68b7529a9466f39987fa84025b9b6210030d962d7f39",
+    "flavor-picker-v072.js": "d823924e98628ea0714dc1aca2c6345d4605a7561f8fd54595229051d38f481a"
+  },
+  "source_changed_during_capture": [],
+  "snapshot_count": 12,
+  "snapshots": [
+    {
+      "file": "01-login.html",
+      "title": "Sign in",
+      "bytes": 109742,
+      "sha256": "e9b02b1f809dd5dd3f032331320b82cbf3911cf18e397ca063d7183234ef61cd",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "02-login-errors.html",
+      "title": "Sign in — both fields empty",
+      "bytes": 109876,
+      "sha256": "22a4ec3c630c65963b18d898f1d764cd8b1aa749e8097d3224432abac178c226",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "03-pos-cart.html",
+      "title": "Point of sale — a populated cart",
+      "bytes": 117429,
+      "sha256": "4b92f7ea3031f39e74d832eba4d2cdd53538ea1b6c468ba4c01cbd505becd35c",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": [
+        "Additional synthetic menu rows populate the real menu grid. First flavors are saved only in the local cart draft."
+      ]
+    },
+    {
+      "file": "04-tables.html",
+      "title": "Tables and dining",
+      "bytes": 113305,
+      "sha256": "fb9970205ca2d029333736e36ec83ae87d70215698cb80c72ab2e3b2d680d44e",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "05-first-serving-flavors.html",
+      "title": "First serving — two selected flavors",
+      "bytes": 124358,
+      "sha256": "5b5aa3335c3a96f176533b179cb71063f52a7cbafe335076bfabff374de5ed90",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [
+        "Choose first-serving flavors"
+      ],
+      "notes": [
+        "Actual cart flavor dialog; synthetic menu adds six extra available flavors. No order or payment is submitted."
+      ]
+    },
+    {
+      "file": "06-refill-flavors.html",
+      "title": "Refill — one three-piece portion",
+      "bytes": 119523,
+      "sha256": "0f44d836df7c118a6b215940dc11ad1dba85de12c0dc214290442261c9aaf2fc",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [
+        "Refill flavors"
+      ],
+      "notes": [
+        "Active diner/session state is synthetic because the base fixture starts before first serving. Actual refill chooser and flavor module are used; no refill request is submitted."
+      ]
+    },
+    {
+      "file": "07-kitchen.html",
+      "title": "Kitchen queue",
+      "bytes": 112102,
+      "sha256": "1f72728d595766f5e12f5130bab7bfd7046ce19f2edc92a6709cf57f33a9b2e9",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "08-inventory-stock.html",
+      "title": "Inventory — stock levels",
+      "bytes": 117998,
+      "sha256": "3229c242dc164cabb62482e8253c0c16fa02f49952490fd967ce2bb4e409ec6e",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": [
+        "Three additional synthetic stock rows show low stock, different units, and an empty item. No inventory mutations are submitted."
+      ]
+    },
+    {
+      "file": "09-sales-report.html",
+      "title": "Reports — generated sales summary",
+      "bytes": 120306,
+      "sha256": "7297436480a292d207ef52a8dab7b7ffe5ce524a1785ebc0c00bab118ea42128",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "10-my-account.html",
+      "title": "My account — personal details and password settings",
+      "bytes": 120350,
+      "sha256": "e106a6e79ce0203551e698f91ee7454a72d88d0af92839a2e8e2ef5108ad32a9",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "11-staff-access.html",
+      "title": "Staff access — all employees",
+      "bytes": 122980,
+      "sha256": "ea3e7f2c5fb549ef24c4540904a7d34d6a738d41e14503b9d79d21a7c3dc3059",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "12-owners.html",
+      "title": "Business Owners — list and invitation form",
+      "bytes": 127681,
+      "sha256": "faed3ca587f96aea62eb3a0cce57d6e2ace551d3c846f314ba2789fe8c390515",
+      "suggested_widths": [
+        1440,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": [
+        "The existing PHP fixture supplies two synthetic owners; invitation statuses and owner permission flags are synthetic additions through mocked /api/owners. No invite, access change, or email is sent."
+      ]
+    }
+  ],
+  "limitations": [
+    "Static HTML contains no application scripts; controls are captured visual states, not interactive demos.",
+    "jsdom does not measure layout, mobile overflow, native dialog top-layer placement, or backdrop rendering. Offline document rendering may differ from browsers.",
+    "Suggested widths are inspection targets only. No width-specific rendering is performed by this helper.",
+    "Sparse synthetic fixture data does not represent production scale; per-view additions are listed with each snapshot.",
+    "QR checkout is intentionally omitted; the fixture fallback may contain the supplied real payment QR, and this capture uses synthetic data only."
+  ]
+}

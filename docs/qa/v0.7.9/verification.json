@@ -1,0 +1,40 @@
+{
+  "release": "0.7.9",
+  "generated_at_utc": "2026-12-05T03:24:51.051362+00:00",
+  "runtime_source_sha256": "9e06690511e0dde09f5f9f381d500ec3061790f337d80547c29396689891363d",
+  "focused_acceptance_checks_pass": true,
+  "automated_totals": {
+    "cli": {
+      "suites": 1,
+      "passed": 2,
+      "failed": 0
+    },
+    "launcher": {
+      "suites": 1,
+      "passed": 20,
+      "failed": 0
+    },
+    "php": {
+      "suites": 6,
+      "passed": 111,
+      "failed": 0
+    },
+    "source": {
+      "suites": 1,
+      "passed": 9,
+      "failed": 0
+    }
+  },
+  "evidence": "integration/summary.json",
+  "baseline_ui_evidence": "../v0.7.8/verification.json",
+  "runtime_delta": "runtime-delta.json",
+  "live_data_modified": false,
+  "deployed_by_this_work": false,
+  "limitations": [
+    "PHP service checks use disposable SQLite, not a running MySQL server.",
+    "Launcher checks simulate Docker dispatch; the hosting Mac and real containers were not operated.",
+    "SMTP inbox delivery and real first-owner creation remain host acceptance steps.",
+    "Frontend is byte-identical to v0.7.8; no new native-browser review is claimed.",
+    "Loading the samples changes reports in the chosen classroom database; original stock items are preserved."
+  ]
+}

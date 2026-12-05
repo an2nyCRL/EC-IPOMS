@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-11-18T11:24:51.705033+00:00",
+  "version": "Docker Compose version v5.8.0",
+  "passed": 9,
+  "failed": 0,
+  "scope": "Official Compose CLI parses actual development, standalone LAN and optional control models with disposable synthetic profiles. No Docker daemon/socket, image build/start, actual credentials/volume, network or device was used.",
+  "tests": [
+    {
+      "name": "Development app binds loopback and database has no published port",
+      "pass": true
+    },
+    {
+      "name": "LAN and optional controls expose only the HTTPS proxy",
+      "pass": true
+    },
+    {
+      "name": "Both models retain the configured existing MySQL volume identity",
+      "pass": true
+    },
+    {
+      "name": "Optional overlay adds only independent control web and runner services",
+      "pass": true
+    },
+    {
+      "name": "Only the constrained runner mounts the privileged socket with bounded logs",
+      "pass": true
+    },
+    {
+      "name": "App/control share sessions and profile while mail/runner keep separate private profiles",
+      "pass": true
+    },
+    {
+      "name": "App target carries opt-in label and readiness healthcheck",
+      "pass": true
+    },
+    {
+      "name": "Proxy waits for control health and uses the separate routing file",
+      "pass": true
+    },
+    {
+      "name": "Missing required LAN host rejects model before daemon operations",
+      "pass": true
+    }
+  ]
+}

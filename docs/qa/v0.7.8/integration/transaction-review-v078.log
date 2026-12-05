@@ -1,0 +1,48 @@
+(node:281) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS Saved payment remains visibly saved when its subsequent customer-copy fetch fails
+PASS A delayed customer copy cannot overwrite a newer workspace view
+PASS An access failure after payment clears the workspace without restoring saved details
+PASS Diner registration read failure retains a saved-payment recovery action
+PASS Editing first-serving flavors cannot discard an uncertain order submission key
+PASS Cart quantity and item-add controls enforce the same 1,000 limit as the server
+PASS Saved order remains visible when its detail read fails after the cart is cleared
+{
+  "suite": "transaction-review-v078",
+  "generated_at": "2026-12-05T02:26:41.950Z",
+  "passed": 7,
+  "failed": 0,
+  "total": 7,
+  "scope": "Actual staged app DOM, synthetic HTTP fault injection and disposable PHP fixtures. No real orders, payments or accounts are changed.",
+  "app_sha256": "e0ee7bc3300fad923cf3f8896a442039d0187988fa942ae9ed71ce7462ec9d6c",
+  "checks": [
+    {
+      "name": "Saved payment remains visibly saved when its subsequent customer-copy fetch fails",
+      "pass": true
+    },
+    {
+      "name": "A delayed customer copy cannot overwrite a newer workspace view",
+      "pass": true
+    },
+    {
+      "name": "An access failure after payment clears the workspace without restoring saved details",
+      "pass": true
+    },
+    {
+      "name": "Diner registration read failure retains a saved-payment recovery action",
+      "pass": true
+    },
+    {
+      "name": "Editing first-serving flavors cannot discard an uncertain order submission key",
+      "pass": true
+    },
+    {
+      "name": "Cart quantity and item-add controls enforce the same 1,000 limit as the server",
+      "pass": true
+    },
+    {
+      "name": "Saved order remains visible when its detail read fails after the cart is cleared",
+      "pass": true
+    }
+  ]
+}

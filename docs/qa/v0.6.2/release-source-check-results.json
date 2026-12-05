@@ -1,0 +1,1164 @@
+{
+  "release": "0.6.2",
+  "generated_at": "2026-11-19T00:15:42.982297+00:00",
+  "scope": "Native PHP and JavaScript syntax; protected source byte comparison and generated SQL text parity only. No database server, type analysis, Docker lifecycle, browser or deployment claim. Separate from the37 domain/orchestration/DOM suite index.",
+  "php_runtime": "8.4.27",
+  "php_files": 126,
+  "php_passed": 126,
+  "php_failed": 0,
+  "php_checks": [
+    {
+      "path": "app/Application.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Audit.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Clock.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Config.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Crypto.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Database.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Decimal.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Driver.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Input.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Migrator.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Page.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/PdoDriver.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Core/Problem.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Http/Kernel.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/Billing.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/BillingSettings.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/Catalog.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/CatalogImport.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/DefenseSetup.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/DiningGroups.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/DiscountVerification.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/Finance.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/Inventory.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/InvoiceDocument.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/MenuOptions.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/Penalties.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/Pos.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/Reports.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/ServiceControl.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/Sessions.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Modules/StockReceiptImages.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/BootstrapOwners.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/DemoOwner.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/FactorProvider.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/Factors.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/Gate.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/Governance.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/Identity.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/LibraryFactors.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/MailProofs.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/MailWorker.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/RateLimiter.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/Recovery.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Security/TerminalAccess.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/AppContainerControl.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/CafeCatalogUpgrade.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/ControlSetup.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/DockerAppControl.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/Installer.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/LanSetup.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/Maintenance.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/ManualInventorySetup.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/OperationalState.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/RemoteSetup.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/ServiceControlLock.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "app/Tools/ServiceControlWorker.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "bin/console.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "bin/container-health.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "bin/control-runner.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "bootstrap.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "database/002_pos_access.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "database/003_small_cafe.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "database/004_cafe_catalog.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "database/005_billing_invoice.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "database/006_named_diners.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "database/007_service_control.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "database/008_simple_operations.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "database/009_manual_inventory.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "database/schema.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "deploy/fresh/configure.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "deploy/remote/configure.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "deploy/upgrade/host-files.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "public/health.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "public/index.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "public/router.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/Fixtures.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/ServiceControlFixtures.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/SqliteFfiDriver.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/SqlitePdoDriver.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/billing-invoice.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/cafe-catalog.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/closing-v062.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/control-retirement.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/corrective.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/customer-summaries.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/defense-billing.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/defense-setup.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/demo-owner.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/diners-inventory.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/docker-control-client.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/health-cli.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/http/control.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/http/init.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/http/router.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/inventory-v060.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/inventory-v062.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/lan-security.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/mail-worker.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/mysql-baseline-seed.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/mysql-upgrade.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/mysql-v040-seed.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/mysql-v050-seed.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/mysql-v050.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/mysql-v051-seed.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/mysql-v051.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/mysql-v052.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/nonvat-confirmation.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/penalties-v062.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/presentation-receipts.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/remote-access-ui.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/remote-config.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/run.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/security-and-tools.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/service-control.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/simple-catalog.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/simple-routes.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/small-cafe.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/terminal-access.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/ui/export-fixture.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/ui/simple-ui-fixture.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/upgrade-fixture.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/upgrade-nonvat.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/upgrade-preflight.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "tests/vendor-smoke.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "views/control.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    },
+    {
+      "path": "views/shell.php",
+      "exit": 0,
+      "ok": true,
+      "output": "syntax valid",
+      "error": ""
+    }
+  ],
+  "javascript_runtime": "v24.22.3",
+  "javascript_checks": [
+    {
+      "path": "public/assets/app.js",
+      "exit": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "path": "public/assets/control.js",
+      "exit": 0,
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "protected_source_baseline": "EC-IPOMS_v0.6.1_Complete.zip",
+  "protected_files": [
+    {
+      "path": "database/schema.php",
+      "sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+      "baseline_sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+      "unchanged": true
+    },
+    {
+      "path": "database/001_initial.mysql.sql",
+      "sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b",
+      "baseline_sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b",
+      "unchanged": true
+    },
+    {
+      "path": "database/002_pos_access.mysql.sql",
+      "sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864",
+      "baseline_sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864",
+      "unchanged": true
+    },
+    {
+      "path": "database/002_pos_access.php",
+      "sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+      "baseline_sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+      "unchanged": true
+    },
+    {
+      "path": "database/003_small_cafe.mysql.sql",
+      "sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4",
+      "baseline_sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4",
+      "unchanged": true
+    },
+    {
+      "path": "database/003_small_cafe.php",
+      "sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+      "baseline_sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+      "unchanged": true
+    },
+    {
+      "path": "database/004_cafe_catalog.mysql.sql",
+      "sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a",
+      "baseline_sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a",
+      "unchanged": true
+    },
+    {
+      "path": "database/004_cafe_catalog.php",
+      "sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+      "baseline_sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+      "unchanged": true
+    },
+    {
+      "path": "database/005_billing_invoice.mysql.sql",
+      "sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65",
+      "baseline_sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65",
+      "unchanged": true
+    },
+    {
+      "path": "database/005_billing_invoice.php",
+      "sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+      "baseline_sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+      "unchanged": true
+    },
+    {
+      "path": "database/006_named_diners.mysql.sql",
+      "sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102",
+      "baseline_sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102",
+      "unchanged": true
+    },
+    {
+      "path": "database/006_named_diners.php",
+      "sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+      "baseline_sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+      "unchanged": true
+    },
+    {
+      "path": "database/007_service_control.mysql.sql",
+      "sha256": "5c355b68634c8c4a6d1764a97c576c288d9d9c884cd82198a4113c159e5c2c0f",
+      "baseline_sha256": "5c355b68634c8c4a6d1764a97c576c288d9d9c884cd82198a4113c159e5c2c0f",
+      "unchanged": true
+    },
+    {
+      "path": "database/007_service_control.php",
+      "sha256": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275",
+      "baseline_sha256": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275",
+      "unchanged": true
+    },
+    {
+      "path": "database/008_simple_operations.mysql.sql",
+      "sha256": "a1dba9b1633d6858d3fc213cf8188a328f32b50762a03dd8048f26b714bf700d",
+      "baseline_sha256": "a1dba9b1633d6858d3fc213cf8188a328f32b50762a03dd8048f26b714bf700d",
+      "unchanged": true
+    },
+    {
+      "path": "database/008_simple_operations.php",
+      "sha256": "7546319af12b96d99f61f06ceff78bfd1545cec7bc4c39f7beecb3cde3f5bec4",
+      "baseline_sha256": "7546319af12b96d99f61f06ceff78bfd1545cec7bc4c39f7beecb3cde3f5bec4",
+      "unchanged": true
+    },
+    {
+      "path": "database/cafe_menu.json",
+      "sha256": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e",
+      "baseline_sha256": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e",
+      "unchanged": true
+    },
+    {
+      "path": "composer.lock",
+      "sha256": "054f3a71cd762ec3656e35cc7ed1eb798292a321de6bdb08aae128c69c9e0f3f",
+      "baseline_sha256": "054f3a71cd762ec3656e35cc7ed1eb798292a321de6bdb08aae128c69c9e0f3f",
+      "unchanged": true
+    },
+    {
+      "path": "Dockerfile.lan",
+      "sha256": "fb9b6640f950db433b54965e550b5657ffa36340188dd3549c73683347984369",
+      "baseline_sha256": "fb9b6640f950db433b54965e550b5657ffa36340188dd3549c73683347984369",
+      "unchanged": true
+    }
+  ],
+  "protected_files_unchanged": 19,
+  "migration009_mysql_sql_parity": {
+    "matches_generated_table_sql": true,
+    "tables": 3,
+    "live_mysql_executed": false,
+    "php_sha256": "931230ddb2d661ab0e39d11dc817cca6c735c699328f8e1a6ebc21bceaf616d3",
+    "sql_sha256": "54fecc9bed0f3f039312f3a6abeefb7fe7d174f3be606e2379f1eb404993e7c5"
+  },
+  "source_stable_during_gate": true,
+  "gate_source_sha256": {
+    "bootstrap.php": "1a82b50260a8b93ed8dab0034b5609584b973bf6b748680304fdc432f9f15043",
+    "tests/diners-inventory.php": "39c53ae8b3f41639f138d39c8677da9c7dc739e8578e644da62248e3cd657fb8",
+    "tests/mysql-v040-seed.php": "477258b8d5ed1da2e45031bdaee1a9e4a460cb1ecf618a50e456784b78cd05c8",
+    "tests/upgrade-preflight.php": "cd3f745197d22f7e4b1f6ed2c2e947d2185d7f74e5fafe5ee71c87dcde4aaa91",
+    "tests/upgrade-fixture.php": "ec1f98b8acc4dcf4fb8dc546cb7b33122958772e7a31a1efbad1f3d2282fb3b3",
+    "tests/health-cli.php": "28ce0eb2427fdc1a47bd7c64d4ffb4f90ebdd24de0544dd612f406557c634de3",
+    "tests/corrective.php": "e6b9ce7856b4929b9e73f8b805083035468db537c9473be2b8e3bc359339c532",
+    "tests/vendor-smoke.php": "90e6bd6d0251a5ef6149a92305f55aa54e9c56744d1ea5eaa07ee71b42ad1378",
+    "tests/mysql-v051-seed.php": "5d374422fe091dcfd6d486973d6438eaae16c7b39f1cb6c82ff95a502cf179b9",
+    "tests/closing-v062.php": "fc97026c0591907517829bf8241a05c3a2f224a4e782e87e66e2907b99a9ed1a",
+    "tests/Fixtures.php": "2af703d189acbd7d0ebfa9a948258f2dfdbfaa13a0743907901fc5567410c8b9",
+    "tests/terminal-access.php": "ddc86aaa67525538816037e82d7a0c49e1e25ae166c2b6f54c31b0f0b26f3ec7",
+    "tests/security-and-tools.php": "e9ca047f20a45958cead0ec8baf480288d6ccb84a65181d6e0917f355ee3c147",
+    "tests/mysql-v050-seed.php": "d58e04667461f6461d295f345c7161f67b4a67ba14f483a24a6e360c89d15d76",
+    "tests/presentation-receipts.php": "bd35a93712d8ff4bcc4fe3a99c1cbedd7d63125bfdb588290553e4becda56f3e",
+    "tests/inventory-v060.php": "8d63de2c3731b7f59ca05a96da5e030148c166541ba02e1a2adddc0e7ccd7209",
+    "tests/SqliteFfiDriver.php": "849c0baf2510fdb5f9879ca4d02fbf677c1b671e1eac027c79ec267eb1165e8a",
+    "tests/defense-setup.php": "93292fdb0a88a7a5309066ed299e52b115b42afb928dc4ab0c0b909d952c35e9",
+    "tests/docker-control-client.php": "715ddbad4a08f216f02be8e28fc6b9871d8a51f57cfbe227e69dd69ad65836ea",
+    "tests/simple-routes.php": "2272dc80439a32ce8fe7e192581658d7dfa6134b3d470c72ede051f45442213c",
+    "tests/run.php": "4e976103c3c11f75927a3f4c23db5118b9429c87faacbe59478c89f277ad63da",
+    "tests/customer-summaries.php": "ec3c8d8457f36bd12f112a7038375db92fc61dc6117c9c5f4face1326739355f",
+    "tests/remote-config.php": "608a0f29ad5dbcc2c9e2f99be7326ca26a7c8475bc46461b534d9d1782feee89",
+    "tests/control-retirement.php": "18d39e939a0c213775e9617a080a1339e844678bbe947f3edf3ae6bd52dfea76",
+    "tests/penalties-v062.php": "3583250633b89625d13ba7f5b7a3c16db7854a95147a614cedfbe059c58fcb73",
+    "tests/mail-worker.php": "450daf49915f62ec7c5e4b5806161c46c5abe2ef805d73f4ea9617f9d1776a23",
+    "tests/mysql-upgrade.php": "9781e41bf665eb54ba029fb8066b2757206d3551c650f2c53cd91f1c39088472",
+    "tests/mysql-v050.php": "913f278b9f2029fdb0e9d725fc65e3a45e5ba3151c52aca19f7b9c3fdcf39270",
+    "tests/mysql-v051.php": "a8ae74e24dc1868781d32b444ec14e48a748b8ecc9bf0030aae57134ab7d7cff",
+    "tests/lan-security.php": "dfb88df60ff9e8d127d7c022bcc5886da82b613da6bf0a1970ffb4a5cb228440",
+    "tests/inventory-v062.php": "c38d4f1de0ec0582132d3df5d97c2ab06f4e0fcb005eba8ca7120b2a17396354",
+    "tests/service-control.php": "58c9fb44c167eaee9af052d9b7adcf22a22f1fb82b815a8cb6cbec2e22c4b327",
+    "tests/SqlitePdoDriver.php": "aee2e130b7150b0a5f7bc165cf38ba91b339a0f525684d22372a21bd685b498c",
+    "tests/mysql-v052.php": "a41f265a54cb272f5dee46dc310e4da8c1ae979f0c4ae398893f72177855870b",
+    "tests/mysql-baseline-seed.php": "6334d11978cf218f9d59b90f747adb6505770ecb758866ad2dff67d919b4c2b7",
+    "tests/cafe-catalog.php": "76a0f9d7ee7a92aed8268729aeb0bc38d76ed7f6f43d020910957391ba0cf704",
+    "tests/upgrade-nonvat.php": "162b383391148e8f500b678b2675b4a10f27da8da4795bfb021b2a22c22224fd",
+    "tests/billing-invoice.php": "6ca9a7757b2c68b1c24407f7f2d7a753f8adcbe9d32ded7f594249737735f289",
+    "tests/defense-billing.php": "ebd923111fcc157f200afe52a711f7ee807beb2ee31bec08974af97166aa2c73",
+    "tests/simple-catalog.php": "655ac978bc905dc3685f25adfd6b688d0b5bc8a832829faec2d4a71d22086d4b",
+    "tests/ServiceControlFixtures.php": "c57e2ad03d2e309a059246eaa2bcf38d9f17fb343b3ca3b216abbcfdfa685a4d",
+    "tests/small-cafe.php": "fb806f558bf1cbcfd3588ed0f089ddab767e8cc3a5619d2312d8ae348bbad8d6",
+    "tests/demo-owner.php": "eb308d845b5d8288dd0023b846d1bcae25095ff5d3b11fa3507be13fcedf5233",
+    "tests/nonvat-confirmation.php": "8714a6af6ea9f79248632ab07637e205421436833fddb8990454370da0a4aa10",
+    "tests/remote-access-ui.php": "7b853a94c8c5f09e1f50fac0d4e00e3204b06baad5570b25a30e300bd51a98ab",
+    "app/Application.php": "279a1bded281b6d8f97dd0254ad9c1328f73075fb1238398c7ee807d03f5d3f6",
+    "views/shell.php": "33e75fd0dcfa15974074c6563f63155a27adc1986a1da6ee2f6eb8634b2699fd",
+    "views/control.php": "04e286935ab16a2b08f3d83089e6f77ae98cd0d15bc7632110af88e6a328e7fb",
+    "database/006_named_diners.php": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+    "database/004_cafe_catalog.php": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+    "database/008_simple_operations.php": "7546319af12b96d99f61f06ceff78bfd1545cec7bc4c39f7beecb3cde3f5bec4",
+    "database/schema.php": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+    "database/002_pos_access.php": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+    "database/003_small_cafe.php": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+    "database/009_manual_inventory.php": "931230ddb2d661ab0e39d11dc817cca6c735c699328f8e1a6ebc21bceaf616d3",
+    "database/005_billing_invoice.php": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+    "database/007_service_control.php": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275",
+    "public/index.php": "c716789906ae1cd114d2a25d883d4b47f9a59035f5fe66800d263b2aec977fac",
+    "public/health.php": "f8ab7a8c28b2fef3d7072adad950538ed618809733b25789a1250bdbb00cc25b",
+    "public/router.php": "10059d083a3a53f00a7cd95d24377d2f1f5b2e2c44d3c8b50eef274d55fd303f",
+    "bin/container-health.php": "131aa12de433b02705c6e51059809af2bb51760f8e3850a42f5c84ae18ce37fb",
+    "bin/console.php": "e565ffd4c8c04051e0c83bd989786f1b63ba719324dae8dadfb0619ef58653c5",
+    "bin/control-runner.php": "77d35cd5e05c6dcc11b782e5ff94c19759f8f5f44ae347b886da29d17d4e6921",
+    "tests/ui/simple-ui-fixture.php": "8c46600f97b8149564f8d76c8dd35f624d434c0a961b727933ff4a6013267da1",
+    "tests/ui/export-fixture.php": "90592048a552478a34f22e5286d1986036f8dffb7b7fd2908fecbe3cab413e1c",
+    "tests/http/init.php": "95763ed214ba814dac3d1ec5dc9317897e932496104d836f6c6e24e2b5cc37ed",
+    "tests/http/router.php": "11d12f1ae4800bdf0710c9da64c4b4bebf4fbd5224505255b08681776505c363",
+    "tests/http/control.php": "17abcdb2164b56ef8f2367156de1bee90bab76be9d8ceb075f89413ad2317389",
+    "app/Security/Factors.php": "0d18720250909edfc9829992e427d42fe5012f0d9db7205218dafe8bef71add5",
+    "app/Security/Governance.php": "51cfbd1d04b73e6f997e836714711780af4093b522901bdf4a71124a719a4a2f",
+    "app/Security/MailWorker.php": "92358e3c528932551b8968d3f0b991ca40d37127164c831ede9b8289c7cf57d8",
+    "app/Security/LibraryFactors.php": "1c59b64176d1684e1d08a7a8a99c096d25c3ebfccfb63df5aa87cd2be3a43e91",
+    "app/Security/RateLimiter.php": "c953afc410e0f2639498cc87786d27f3108d2ba9a78159eff7d62710f0279770",
+    "app/Security/Gate.php": "3abac2ed0191dfe4e77b78ec6dea02b2fdaf93727c8920f03f13e71d007400b2",
+    "app/Security/BootstrapOwners.php": "514bf5582084ee3bca9dba466de2ebd6609e543b2bfd6f4a57d9ea2289c91fd0",
+    "app/Security/DemoOwner.php": "a973952238a85a7a89b1e4a935ca6f4ef345994e65478b02a9ee9eef5c3dc561",
+    "app/Security/Recovery.php": "8ec91f17300ef96d22f2e7831600339b773b21217503b795b0334b9b7a030071",
+    "app/Security/TerminalAccess.php": "bf9281278aa84c100230ae0f8f5ba5f6602af9fb63d872d7139c4156b003a6de",
+    "app/Security/MailProofs.php": "3b5df8373262843894657ede09c2dd18f39982db49f367b6ea46a3826728a432",
+    "app/Security/Identity.php": "964bcc1574943e37baa2507dc59669501f8fad6e5af06f73c9883cdd456d812a",
+    "app/Security/FactorProvider.php": "47f01d41264255f4df2b3aa8af1d1d1907810241c9e0042ed761f61faea5ea36",
+    "app/Tools/OperationalState.php": "ee99fe8953cf3b68a82dda7aa7afb19bd42ae8d036fd243bac81c404f231feae",
+    "app/Tools/DockerAppControl.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Tools/ServiceControlWorker.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Tools/ManualInventorySetup.php": "cec5a1673da5c8201300ddb78963d18a3bfc753a44f8079d70c28aa76cd08bb2",
+    "app/Tools/Maintenance.php": "7a9caf1aeae0045cdc55975cc327eaada2f631a16649f170e654f41cd4f4a7c3",
+    "app/Tools/LanSetup.php": "d901664f7ba45f3f1b59c81c2294c39134fddef54350f4e6f64aa73a9e8ba007",
+    "app/Tools/ServiceControlLock.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Tools/CafeCatalogUpgrade.php": "9a92dd645659d069e4fa1dd136b1d2405ad99078539d20a1ea9681d732c81cdc",
+    "app/Tools/ControlSetup.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Tools/RemoteSetup.php": "e6dad9decd33994aac58e705366b05e9d585cedbdc1aef66a9b9a011ed70b5c3",
+    "app/Tools/AppContainerControl.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Tools/Installer.php": "789d3d6bb3c04a80391fde2f4265d9464640c02b51ae1606f70b500519fee742",
+    "app/Modules/DefenseSetup.php": "b6bc424df8319c197136b3a4392199060afd64b2eadf90ca8e39b364ebc9728e",
+    "app/Modules/BillingSettings.php": "ec9831d13b3001dc74393a0cd1daff0570867a99346a79a67438b68863c5ea9f",
+    "app/Modules/Pos.php": "8db172c9fd65b91c53fede0b32a890ace54e6af9f6c47395947f09f378188655",
+    "app/Modules/DiscountVerification.php": "d2f7e01a24fcf7bff76c5da65b9b38496297aef714fbdaf4d415d618c1c942f5",
+    "app/Modules/Finance.php": "6e4828b9944cac5528488f392ee79a94e9c7057dd503c7005040ee2ffa9ad0df",
+    "app/Modules/ServiceControl.php": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+    "app/Modules/Sessions.php": "9f70b5387b94820385bcd80661b3874067b2ff1a5f552577d34f387025221d46",
+    "app/Modules/InvoiceDocument.php": "1df9c0f7af0f7f02ac9ffd46d6671b30f142e4751677988fe334692e4a25f78f",
+    "app/Modules/CatalogImport.php": "504f00b7e9b5db8189cd94f89ab4780f88e9d122457db737611937f969f1b558",
+    "app/Modules/Billing.php": "a209666104353ad54ab17fa5595d61273672e54e4d1ed9c3170fdd3ae7532b5f",
+    "app/Modules/Inventory.php": "bfdec32f1e05f1acb582a8948e0cbbc8d49658d25c212e157ccc5c0868ccfe31",
+    "app/Modules/Catalog.php": "170a460c46118f27011e1b3df37e9bcf94e9dc77afb271719b3c96ab81e45f30",
+    "app/Modules/Reports.php": "c6fb429be2d923ae30f0bd3afd5a617d818ba84bcbcf0c3cb0df09952bb04167",
+    "app/Modules/StockReceiptImages.php": "028ef71982238b0b9f685e6b24761e88c4f0df06295ed23d2948c9a247b60653",
+    "app/Modules/MenuOptions.php": "af2204ee419e64e74f9c8d7377a6fef0d0bc1aaeb872a86505e1cfe165f28107",
+    "app/Modules/Penalties.php": "8c8b9ccfeeebdb52f8659e46f6fe12b6d8c7d11fe402d7f375283761e2c245bb",
+    "app/Modules/DiningGroups.php": "97660928d1dc122a96dbac19f85cfa091a98c493cbb670cb8ae1a61a07279c03",
+    "app/Http/Kernel.php": "47ddb0fac23b48de3938c6816f7e82113323433ee19646108a939417bddcfe7f",
+    "app/Core/Database.php": "0a3cd699dd03fde9015b6a729afac2b671eaf461cee8f39b9b6c96b66319aa99",
+    "app/Core/Migrator.php": "55827faa1d605119f4f23baf76e86eeb0d8deac4540f5e23690f7cefab7a44d8",
+    "app/Core/Problem.php": "9b760213dfaf4cf444a82337c14051ab3c7f64cab43dd741be4588d7afac9ecb",
+    "app/Core/Clock.php": "2d1654aab950d261dd3822259376d296d57afec3d7ef08ee1b09eebbb0116a14",
+    "app/Core/Config.php": "7707c35172a013a47eefc04471bb3056e68b00107dd71ca08435d14658c9100c",
+    "app/Core/Input.php": "f2ff224ca945783a7354b52486740fc02b13612b63cdd18262619808409a6b80",
+    "app/Core/Crypto.php": "5bbe639d19f02d526d7cc32b5ac32ec5899df0576c7c28ff63eb3e27bb317a4e",
+    "app/Core/Audit.php": "90946580784c05ddbcd802a64a99fc0768ca17d95638146f3031ee8e5ff2502f",
+    "app/Core/PdoDriver.php": "3a99340ea140240c015c0abea9210d428fd71f4b807337b47b6e95382a242519",
+    "app/Core/Decimal.php": "5d4883fa66d7570420f17788d657fef94cd8171c5448461e1eab2c74d8fb055d",
+    "app/Core/Page.php": "46b32545d471c636eae884fba0a792c99ea2e797a220c57f1b1d5f0e00cd7176",
+    "app/Core/Driver.php": "b6fac6f9b111ba6fdad8f60a2b4171bb0349c2468a799f959ca6d4760a73c42a",
+    "deploy/fresh/configure.php": "96f31b00578ae161604c3f7c7290e337b4734954a0f638a3efc1fb54401b4436",
+    "deploy/upgrade/host-files.php": "f38a8b7f2f28682349976ee832a1bb9edb8d8fd50e13198d79d2a824fa507941",
+    "deploy/remote/configure.php": "13505d263d17b0a52761eb41472b08bb0cca1aab5f51142c006b4bdb14020d6f",
+    "public/assets/app.js": "83d4332a3a3214e498967daef6e66ba26340545162aae0dcbf10bd9ebbf5b9ec",
+    "public/assets/control.js": "5cb6838741bc096fc13f662a2068cff4058a0c7eee0f4eca80904d85ffea8b1b"
+  }
+}

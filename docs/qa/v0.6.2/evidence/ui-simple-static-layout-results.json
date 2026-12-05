@@ -1,0 +1,89 @@
+{
+  "scope": "Static WeasyPrint rendering of actual jsdom snapshots. Native Chromium launch was blocked by runtime socket policy. Paged-media responsive query and closed sidebar/details substitutions are recorded. No native browser, focus, scroll, touch, physical-device or Dompdf claim.",
+  "views": [
+    {
+      "name": "closing-blockers-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "expired-assessment-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "expired-groups-1200",
+      "width": 1200,
+      "pages": 2,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "expired-groups-390",
+      "width": 390,
+      "pages": 2,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "expired-groups-768",
+      "width": 768,
+      "pages": 2,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "inventory-legacy-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "inventory-milk-1200",
+      "width": 1200,
+      "pages": 2,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "inventory-milk-390",
+      "width": 390,
+      "pages": 2,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "inventory-milk-768",
+      "width": 768,
+      "pages": 2,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "portion-label-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "refill-history-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "stock-use-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "supplier-photo-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    },
+    {
+      "name": "usage-history-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static source DOM/CSS; responsive media queries selected, collapsed details hidden, closed mobile sidebar hidden, open modal isolated"
+    }
+  ]
+}

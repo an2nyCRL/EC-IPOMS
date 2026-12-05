@@ -1,0 +1,1333 @@
+/* Account access — forms, records and security settings. */
+
+/* The base stylesheet owns the split shell and global controls. */
+.aa-auth .auth-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(28px, 4vw, 56px);
+}
+
+.aa-auth .auth-box {
+  width: 100%;
+  max-width: 460px;
+  min-width: 0;
+}
+
+.aa-auth .auth-box > .emblem {
+  margin-bottom: 20px;
+}
+
+.aa-auth .auth-box h1 {
+  margin: 0 0 10px;
+  font-family: var(--font-sans);
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -.3px;
+}
+
+.aa-auth .auth-aside h2 {
+  max-width: 18ch;
+  margin: 0 0 14px;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.aa-auth .auth-aside p {
+  max-width: 34ch;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.aa-auth .aa-subtitle {
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.aa-auth .auth-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 20px;
+  margin: 18px 0 0;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+
+.aa-auth .auth-links button,
+.aa-auth .aa-owner-setup {
+  min-height: 44px;
+  padding: 10px 0;
+  color: var(--brand);
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: left;
+  white-space: normal;
+}
+
+.aa-auth .aa-owner-setup {
+  margin-top: 8px;
+}
+
+.aa-loading {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Field errors keep the same reserved line beneath every input. */
+.aa-form {
+  min-width: 0;
+}
+
+.aa-field {
+  min-width: 0;
+  margin: 0 0 10px;
+}
+
+.aa-field label {
+  display: block;
+  margin: 0 0 7px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.aa-field input,
+.aa-field select,
+.aa-field textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  font-size: 15px;
+}
+
+.aa-field textarea {
+  min-height: 104px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.aa-hint {
+  display: block;
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.aa-error {
+  display: block;
+  min-height: 20px;
+  padding-top: 4px;
+  color: var(--danger);
+  font-size: 12px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.aa-field [aria-invalid=true] {
+  border-color: var(--danger);
+  box-shadow: none;
+}
+
+.aa-auth .auth-box .aa-form-error,
+.aa-form .aa-form-error {
+  margin: 8px 0 14px;
+  padding: 10px 12px;
+  border-left: 2px solid var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-size: 13px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.aa-form .aa-form-status {
+  margin: 4px 0 10px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.aa-form-error:empty,
+.aa-form-status:empty,
+.aa-feedback:empty {
+  display: none;
+}
+
+.aa-form[aria-busy=true],
+.aa-form[aria-busy=true] button,
+.aa-form[aria-busy=true] select,
+.aa-form[aria-busy=true] textarea {
+  cursor: progress;
+}
+
+.aa-form[aria-busy=true] input[readonly] {
+  background: var(--surface-soft);
+  color: var(--ink);
+}
+
+.aa-password {
+  position: relative;
+}
+
+.aa-password input {
+  padding-right: 56px;
+}
+
+.aa-reveal {
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 10px;
+  place-items: center;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--muted);
+  box-shadow: none;
+}
+
+.aa-reveal svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.aa-reveal:hover:not(:disabled):not([aria-pressed=true]) {
+  background: var(--surface-soft);
+  color: var(--ink);
+}
+
+.aa-reveal[aria-pressed=true],
+.aa-reveal[aria-pressed=true]:hover:not(:disabled) {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.aa-acknowledge > label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.aa-acknowledge input[type=checkbox] {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  min-height: 18px;
+  margin: 2px 0 0;
+  accent-color: var(--brand);
+}
+
+.aa-acknowledge > label > span {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.aa-submit {
+  min-height: 44px;
+  margin-top: 8px;
+  white-space: normal;
+}
+
+.aa-auth .aa-submit {
+  width: 100%;
+}
+
+.aa-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-top: 18px;
+}
+
+.aa-actions button {
+  min-height: 44px;
+}
+
+.aa-feedback {
+  margin: 16px 0 0;
+  color: var(--success);
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.aa-feedback-error {
+  color: var(--danger);
+}
+
+/* Keyboard focus and programmatic error/review focus remain visible. */
+.aa-form input:focus-visible,
+.aa-form select:focus-visible,
+.aa-form textarea:focus-visible,
+.aa-form button:focus-visible,
+.aa-actions button:focus-visible,
+.aa-auth .auth-links button:focus-visible,
+.aa-security-section > summary:focus-visible,
+.aa-contact-details > summary:focus-visible,
+.aa-owner-history > summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.aa-password .aa-reveal:focus-visible {
+  outline-offset: -4px;
+}
+
+.aa-form-error:focus,
+.aa-profile-review p:focus,
+.aa-link-recovery:focus,
+.aa-feedback:focus {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
+}
+
+/* Draft review stays beside the field; it is not a second nested card. */
+.aa-profile-review {
+  margin-top: 16px;
+  padding: 14px 0 14px 14px;
+  border: 0;
+  border-left: 2px solid var(--warning);
+  border-radius: 0;
+  background: transparent;
+}
+
+.aa-profile-review p {
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.aa-profile-review button,
+.aa-remote-value button,
+.aa-staff-empty button {
+  min-height: 44px;
+  white-space: normal;
+  text-align: left;
+}
+
+.aa-remote-value {
+  margin: 4px 0 14px;
+  padding: 10px 12px;
+  border-left: 2px solid var(--line-strong);
+  background: var(--surface-soft);
+}
+
+.aa-remote-value p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.aa-remote-value button {
+  margin-top: 4px;
+  padding: 8px 0;
+  font-size: 13px;
+}
+
+/* Personal information and security controls remain separate, readable groups. */
+.aa-account-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.aa-account-grid > .card,
+.aa-account-stack {
+  min-width: 0;
+}
+
+.aa-account-grid > .aa-section {
+  padding: 24px;
+}
+
+.aa-account-stack {
+  display: grid;
+  gap: 12px;
+}
+
+.aa-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 18px;
+}
+
+.aa-form-grid > * {
+  min-width: 0;
+}
+
+.aa-emergency {
+  min-width: 0;
+  margin: 20px 0 0;
+  padding: 20px 0 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+.aa-emergency legend {
+  padding: 0 10px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.aa-emergency legend span {
+  margin-left: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.aa-emergency > .aa-hint {
+  margin: 0 0 20px;
+}
+
+.aa-security-heading {
+  padding: 2px 0 6px;
+}
+
+.aa-security-heading h2 {
+  margin: 0 0 7px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.aa-security-heading p {
+  margin: 0;
+}
+
+.aa-security-section {
+  padding: 0;
+  box-shadow: none;
+}
+
+.aa-security-section > summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 44px;
+  padding: 18px 20px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.aa-security-section > summary::-webkit-details-marker {
+  display: none;
+}
+
+.aa-security-section > summary:hover {
+  background: var(--surface-soft);
+}
+
+.aa-security-section[open] > summary {
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.aa-security-section > summary > span {
+  display: block;
+  flex: 1;
+  min-width: 0;
+}
+
+.aa-security-section > summary strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.aa-security-section > summary small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.aa-security-section > summary::after {
+  content: '';
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin-right: 3px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: rotate(45deg);
+}
+
+.aa-security-section[open] > summary::after {
+  transform: rotate(225deg);
+}
+
+.aa-security-body {
+  padding: 0 20px 20px;
+}
+
+.aa-security-body > .aa-hint {
+  margin-bottom: 18px;
+}
+
+.aa-account-stack .aa-security-section {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.aa-account-stack .aa-security-section > summary {
+  padding: 18px 20px;
+}
+
+.aa-account-stack .aa-security-body {
+  padding: 0 20px 20px;
+}
+
+.aa-section h2 {
+  margin: 0 0 16px;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.aa-section h3 {
+  margin: 22px 0 8px;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.aa-section > p {
+  line-height: 1.6;
+}
+
+.aa-identity {
+  margin: 16px 0 24px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.aa-identity > div {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.aa-identity dt {
+  color: var(--muted);
+}
+
+.aa-identity dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Staff status counts are secondary to the selected view. */
+.aa-access-sections,
+.aa-staff-tabs {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  margin: 0 0 18px;
+  padding: 0;
+  border-bottom: 1px solid var(--line);
+  scrollbar-width: thin;
+}
+
+.aa-access-sections button,
+.aa-staff-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin: 0;
+  padding: 10px 2px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+  white-space: nowrap;
+  box-shadow: none;
+}
+
+.aa-access-sections button:hover:not(:disabled):not([aria-pressed=true]),
+.aa-staff-tabs button:hover:not(:disabled):not([aria-pressed=true]) {
+  background: var(--surface-soft);
+  color: var(--ink);
+}
+
+.aa-access-sections button[aria-pressed=true],
+.aa-staff-tabs button[aria-pressed=true] {
+  border-bottom-color: var(--brand);
+  background: transparent;
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.aa-access-sections button:focus-visible,
+.aa-staff-tabs button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -3px;
+}
+
+.aa-staff-tabs button span {
+  min-width: 22px;
+  padding: 2px 5px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.aa-staff-tabs button[aria-pressed=true] span {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.aa-staff-toolbar {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0 18px;
+}
+
+.aa-staff-toolbar label {
+  flex: 1;
+  min-width: 200px;
+  max-width: 480px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.aa-staff-toolbar input {
+  min-height: 46px;
+  margin-top: 7px;
+}
+
+.aa-staff-toolbar > button {
+  min-height: 44px;
+}
+
+/* Each record groups identity, access decisions and private contact details. */
+.aa-staff-list,
+.aa-owner-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 18px;
+  margin: 18px 0 28px;
+}
+
+.aa-staff-list > .card,
+.aa-owner-list > .card {
+  --aa-record-padding: 20px;
+  min-width: 0;
+  margin: 0;
+  padding: var(--aa-record-padding);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: none;
+}
+
+.aa-staff-list > .empty {
+  grid-column: 1 / -1;
+  padding: 32px 20px;
+  border-style: dashed;
+}
+
+.aa-staff-list > .aa-staff-pending {
+  border-top: 3px solid var(--brand);
+}
+
+.aa-staff-list .aa-submit {
+  width: auto;
+  max-width: 100%;
+  min-width: 144px;
+}
+
+.aa-staff-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.aa-staff-head > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.aa-staff-head .badge {
+  flex: none;
+  max-width: 100%;
+  min-height: 25px;
+  padding: 4px 7px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+.aa-staff-head .badge.active,
+.aa-invitation-head .badge.active {
+  border-color: #c4d9ca;
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.aa-staff-head .badge.pending,
+.aa-invitation-head .badge.pending {
+  border-color: #e5d5af;
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.aa-staff-head .badge.rejected {
+  border-color: #e6cac4;
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.aa-staff-head h2,
+.aa-staff-head h3 {
+  margin: 1px 0 0;
+  font-size: 18px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.aa-record-identity {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: 14px 20px;
+  margin: 18px 0;
+}
+
+.aa-record-identity > div {
+  min-width: 0;
+}
+
+.aa-record-identity dt,
+.aa-current-role > span,
+.aa-invitation-meta dt {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.aa-record-identity dd {
+  margin: 4px 0 0;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.aa-current-role {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.aa-current-role strong {
+  min-width: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.aa-access-note {
+  margin-top: 8px;
+}
+
+.aa-staff-decision {
+  margin: 18px calc(-1 * var(--aa-record-padding)) 0;
+  padding: 18px var(--aa-record-padding);
+  border-top: 1px solid var(--line);
+  background: var(--surface-soft);
+}
+
+.aa-staff-decision .aa-field {
+  margin-bottom: 2px;
+}
+
+.aa-staff-decision .aa-role-help {
+  margin-top: 8px;
+}
+
+.aa-staff-decision > .aa-hint {
+  margin: 0;
+}
+
+.aa-form-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-top: 6px;
+}
+
+.aa-form-actions .aa-submit,
+.aa-form-actions .aa-secondary-action {
+  margin-top: 0;
+}
+
+.aa-secondary-action,
+.aa-danger-action {
+  min-height: 44px;
+  color: var(--danger);
+}
+
+.aa-secondary-action {
+  max-width: 100%;
+  font-size: 13px;
+  white-space: normal;
+}
+
+.aa-secondary-action:hover:not(:disabled),
+.aa-danger-action:hover:not(:disabled) {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.aa-staff-list .aa-contact-details,
+.aa-staff-list .aa-no-contacts {
+  margin: 0 calc(-1 * var(--aa-record-padding)) calc(-1 * var(--aa-record-padding));
+  border-top: 1px solid var(--line);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  background: var(--surface);
+}
+
+.aa-staff-list summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.aa-contact-details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  padding: 13px var(--aa-record-padding);
+  color: var(--muted);
+  list-style: none;
+}
+
+.aa-contact-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.aa-contact-details > summary::after {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-right: 2px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.aa-contact-details[open] > summary::after {
+  transform: rotate(225deg);
+}
+
+.aa-contact-details > summary:hover {
+  background: var(--surface-soft);
+  color: var(--ink);
+}
+
+.aa-contact-details .aa-identity {
+  margin: 0;
+  padding: 0 var(--aa-record-padding) 12px;
+  font-size: 13px;
+}
+
+.aa-contact-details .aa-identity > div {
+  grid-template-columns: minmax(100px, .8fr) minmax(0, 1.2fr);
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.aa-contact-details .aa-identity > div:last-child {
+  border-bottom: 0;
+}
+
+.aa-value-empty {
+  color: var(--muted);
+}
+
+.aa-owner-history > summary {
+  min-height: 44px;
+  padding: 12px 0;
+  list-style: disclosure-closed;
+}
+
+.aa-owner-history[open] > summary {
+  list-style: disclosure-open;
+}
+
+.aa-staff-list .aa-no-contacts {
+  padding: 13px var(--aa-record-padding);
+  font-size: 12px;
+}
+
+.aa-staff-empty p {
+  margin: 0 0 12px;
+}
+
+/* Owner management keeps its consequences and history beside each record. */
+.aa-owner-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 24px 0 18px;
+}
+
+.aa-owner-heading h2 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+.aa-owner-warning {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.aa-owner-protected {
+  margin: 16px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.aa-owner-list .aa-actions button,
+.aa-invitation-list .aa-actions button {
+  min-height: 44px;
+  white-space: normal;
+  text-align: left;
+}
+
+.aa-owner-actions {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.aa-owner-invite {
+  max-width: 800px;
+  margin: 22px 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.aa-owner-invite .aa-security-body > .aa-hint {
+  margin-bottom: 20px;
+}
+
+.aa-invitation-identity {
+  margin: 0 0 22px;
+}
+
+.aa-invitation-identity > div {
+  grid-template-columns: 100px minmax(0, 1fr);
+}
+
+.aa-owner-editor {
+  margin: 20px 0 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brand);
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  box-shadow: none;
+}
+
+.aa-owner-editor > h3 {
+  margin: 0 0 12px;
+  font-size: 17px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.aa-owner-editor > .aa-hint {
+  margin-bottom: 20px;
+}
+
+.aa-owner-editor .aa-submit {
+  width: 100%;
+  min-height: 44px;
+  white-space: normal;
+}
+
+.aa-owner-editor > [data-aa-owner-cancel] {
+  min-height: 44px;
+  margin-top: 10px;
+}
+
+.aa-owner-editor :focus-visible {
+  scroll-margin-block: 24px;
+}
+
+.aa-you {
+  margin-left: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.aa-owner-history {
+  margin: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.aa-owner-history > summary {
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.aa-owner-invitations > h3 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.aa-invitation-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.aa-invitation-list > li {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 18px 24px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.aa-invitation-list > li > div:first-child {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.aa-invitation-head {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.aa-invitation-head strong {
+  display: block;
+  min-width: 0;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.aa-invitation-head .badge {
+  max-width: 100%;
+  padding: 4px 7px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+.aa-invitation-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin: 14px 0 0;
+}
+
+.aa-invitation-meta > div {
+  min-width: 0;
+}
+
+.aa-invitation-meta dd {
+  margin: 3px 0 0;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.aa-invitation-list .aa-actions {
+  margin: 0;
+  max-width: 100%;
+}
+
+.aa-invitation-list .aa-owner-editor {
+  flex-basis: 100%;
+  min-width: 0;
+  margin-top: 0;
+}
+
+/* Password confirmation remains a focused modal, separate from page records. */
+.aa-reauth {
+  width: min(460px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  max-height: calc(100svh - 32px);
+  overflow-y: auto;
+  padding: 24px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.aa-reauth h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.aa-reauth p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.aa-reauth::backdrop {
+  background: rgb(37 37 34 / .42);
+  backdrop-filter: none;
+}
+
+/* Scoped hidden guards must win over layout rules during draft/busy updates. */
+.aa-auth [hidden],
+.aa-account-grid [hidden],
+[data-aa-access-panel][hidden],
+[data-aa-access-panel] [hidden],
+.aa-reauth [hidden] {
+  display: none !important;
+}
+
+@media (max-width: 900px), (pointer: coarse) {
+  .aa-field input,
+  .aa-field select,
+  .aa-field textarea,
+  .aa-staff-toolbar input {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 900px) {
+  .aa-account-grid,
+  .aa-staff-list,
+  .aa-owner-list {
+    grid-template-columns: 1fr;
+  }
+
+  .aa-account-grid {
+    gap: 24px;
+  }
+
+  .aa-auth .auth-links {
+    justify-content: flex-start;
+  }
+
+  .aa-identity > div {
+    grid-template-columns: 110px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .aa-auth .auth-main {
+    align-items: flex-start;
+    padding: 30px 20px;
+  }
+
+  .aa-auth .auth-box h1 {
+    font-size: 24px;
+  }
+
+  .aa-auth .auth-links {
+    gap: 0 16px;
+  }
+
+  .aa-form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .aa-account-grid > .aa-section {
+    padding: 20px;
+  }
+
+  .aa-security-section > summary {
+    padding: 16px;
+  }
+
+  .aa-account-stack .aa-security-section > summary {
+    padding: 16px;
+  }
+
+  .aa-security-body,
+  .aa-account-stack .aa-security-body,
+  .aa-owner-invite .aa-security-body {
+    padding: 0 16px 18px;
+  }
+
+  .aa-staff-toolbar {
+    align-items: stretch;
+  }
+
+  .aa-staff-toolbar label {
+    flex-basis: 100%;
+    min-width: 0;
+    max-width: none;
+  }
+
+  .aa-staff-toolbar > button {
+    align-self: flex-start;
+  }
+
+  .aa-staff-head {
+    flex-wrap: wrap;
+  }
+
+  .aa-staff-list > .card,
+  .aa-owner-list > .card {
+    --aa-record-padding: 16px;
+  }
+
+  .aa-staff-list > .empty {
+    padding: 28px 16px;
+  }
+
+  .aa-staff-list .aa-submit {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .aa-form-actions {
+    align-items: stretch;
+  }
+
+  .aa-form-actions > button {
+    width: 100%;
+  }
+
+  .aa-staff-head > div {
+    flex-basis: 180px;
+  }
+
+  .aa-record-identity {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .aa-owner-heading {
+    align-items: flex-start;
+  }
+
+  .aa-owner-heading h2 {
+    font-size: 22px;
+  }
+
+  .aa-owner-editor {
+    padding: 16px;
+  }
+
+  .aa-invitation-list > li {
+    display: block;
+  }
+
+  .aa-invitation-list .aa-actions {
+    margin-top: 14px;
+  }
+
+  .aa-invitation-list .aa-owner-editor {
+    margin-top: 18px;
+  }
+
+  .aa-acknowledge > label {
+    gap: 12px;
+  }
+
+  .aa-identity > div {
+    grid-template-columns: 100px minmax(0, 1fr);
+  }
+
+  .aa-reauth {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .aa-identity > div,
+  .aa-contact-details .aa-identity > div {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .aa-access-sections,
+  .aa-staff-tabs {
+    gap: 16px;
+  }
+}

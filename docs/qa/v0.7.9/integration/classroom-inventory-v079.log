@@ -1,0 +1,21 @@
+PASS One explicit load creates seven labeled items, two fictional suppliers and two purchase orders without creating accounts or mail
+PASS Opening quantities, unit costs and the uncosted expired balance match the teacher examples
+PASS Dated, expired and nonperishable samples use the Manila date and the seven-day warning window
+PASS Submitted and partial purchase examples distinguish on-hand, incoming and reorder quantities
+PASS Teacher stock use consumes the earlier wings batch first and preserves the later batch
+PASS Expired sample cannot be used or received as new stock but can be recorded as waste
+PASS Approving the sample request adds incoming stock without changing physical stock
+PASS Teacher can complete the remaining cups delivery, with over-receipt blocked atomically
+PASS Teacher count remains an observation until reviewed, then records the exact variance
+PASS Rerun after edits, usage and completed delivery preserves every row and the original manifest
+PASS Existing unallocated Sugar balance, supplier details, history and accounts remain unchanged
+PASS Every sample stock, count, purchase and audit action names the selected existing owner
+PASS The inventory report exposes sample balances, batch expiry, incoming stock and the named count reviewer
+PASS Development environment, explicit demo billing and explicit acknowledgment are all required without side effects
+PASS A saved non-demo billing profile blocks sample loading even if the environment says demo
+PASS Missing, non-owner, inactive, unverified, unfinished and quarantined identities cannot load stock
+PASS Rerun still requires a currently usable owner and cannot use a saved manifest to bypass access checks
+PASS Reserved supplier and item name collisions refuse the whole load without adopting or editing records
+PASS A failure after stock creation rolls back suppliers, batches, counts, reservations, audit and the load marker
+PASS Inventory Viewer can inspect samples but cannot change stock or approve purchasing
+{"passed":20,"failed":0,"output":"\/workspace\/scratch\/000208be0394\/ec-ipoms-v079\/EC-IPOMS-v0.7.9\/docs\/qa\/v0.7.9\/classroom-inventory-results.json"}

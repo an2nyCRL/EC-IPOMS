@@ -1,0 +1,77 @@
+# Standalone teaching stack for the fresh-start bundle. Never merge with compose.yaml.
+name: ec-ipoms-fresh-063
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: local_root_development_only
+      MYSQL_DATABASE: ec_ipoms
+      MYSQL_USER: ec_ipoms_dev
+      MYSQL_PASSWORD: local_development_only
+    volumes:
+      - ec_ipoms_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+    networks: [backend]
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.lan
+    restart: unless-stopped
+    depends_on:
+      db: {condition: service_healthy}
+    volumes:
+      - ./storage/private/lan-app.env:/run/ecipoms/app.env:ro
+      - ec_ipoms_runtime:/app/storage
+    networks: [backend]
+    healthcheck:
+      test: ["CMD", "php", "/app/bin/container-health.php"]
+      interval: 5s
+      timeout: 4s
+      retries: 6
+      start_period: 15s
+  mail-worker:
+    environment:
+      ECIPOMS_MAIL_ORIGIN: "https://${ECIPOMS_LAN_HOST:?Run setup-fresh first}:${ECIPOMS_HTTPS_PORT:-8447}"
+    build:
+      context: .
+      dockerfile: Dockerfile.lan
+    restart: unless-stopped
+    depends_on:
+      db: {condition: service_healthy}
+    volumes:
+      - ./storage/private/worker.env:/run/ecipoms/worker.env:ro
+      - ec_ipoms_mail_sink:/app/storage/mail
+    command: ["sh", "-c", "while true; do php bin/console.php mail-worker --worker=/run/ecipoms/worker.env --limit=20; sleep 60; done"]
+    networks: [backend]
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on: [app]
+    environment:
+      ECIPOMS_LAN_HOST: ${ECIPOMS_LAN_HOST:?Run setup-fresh.sh first}
+    ports:
+      - "${ECIPOMS_HTTPS_PORT:-8447}:8443"
+    volumes:
+      - ./deploy/lan/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ec_ipoms_caddy:/data
+      - ec_ipoms_caddy_config:/config
+    networks:
+      backend:
+        ipv4_address: 172.30.91.2
+networks:
+  backend:
+    ipam:
+      config:
+        - subnet: 172.30.91.0/24
+          ip_range: 172.30.91.128/25
+volumes:
+  ec_ipoms_mysql:
+  ec_ipoms_runtime:
+  ec_ipoms_mail_sink:
+  ec_ipoms_caddy:
+  ec_ipoms_caddy_config:

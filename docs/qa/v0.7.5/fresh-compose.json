@@ -1,0 +1,109 @@
+{
+  "suite": "Fresh Compose model validation",
+  "runtime": "Docker Compose version 2.26.1-4",
+  "scope": "Actual Compose parser and merged model assertions; no Docker daemon, image build, live container or network traffic.",
+  "passed": 25,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "all resolved models retain the separate fresh project",
+      "pass": true
+    },
+    {
+      "name": "bootstrap exposes no host ports",
+      "pass": true
+    },
+    {
+      "name": "bootstrap setup build resolves existing source root",
+      "pass": true
+    },
+    {
+      "name": "bootstrap setup mounts this source root",
+      "pass": true
+    },
+    {
+      "name": "all models retain the same named MySQL volume",
+      "pass": true
+    },
+    {
+      "name": "all resolved named volumes are isolated from the previous failed project",
+      "pass": true
+    },
+    {
+      "name": "bootstrap and runtime retain identical database service definitions",
+      "pass": true
+    },
+    {
+      "name": "bootstrap and runtime retain identical backend network definitions",
+      "pass": true
+    },
+    {
+      "name": "fresh proxy belongs to the separate subnet",
+      "pass": true
+    },
+    {
+      "name": "bootstrap dynamic allocations cannot consume the future proxy address",
+      "pass": true
+    },
+    {
+      "name": "fresh network does not overlap original LAN subnet",
+      "pass": true
+    },
+    {
+      "name": "clean network does not overlap the previous failed fresh subnet",
+      "pass": true
+    },
+    {
+      "name": "v0.6.3 network does not overlap the retained v0.6.2 subnet",
+      "pass": true
+    },
+    {
+      "name": "basic: only HTTPS proxy publishes the chosen host port",
+      "pass": true
+    },
+    {
+      "name": "basic: worker profile is read-only",
+      "pass": true
+    },
+    {
+      "name": "retired overlay: only HTTPS proxy publishes the chosen host port",
+      "pass": true
+    },
+    {
+      "name": "retired overlay: worker profile is read-only",
+      "pass": true
+    },
+    {
+      "name": "basic stack has no control services or Docker socket",
+      "pass": true
+    },
+    {
+      "name": "retired overlays have no effect on the base stack",
+      "pass": true
+    },
+    {
+      "name": "retired overlays never add a controller or Docker socket",
+      "pass": true
+    },
+    {
+      "name": "app retains the original LAN profile with one read-only target",
+      "pass": true
+    },
+    {
+      "name": "receipt and application requests use the normal proxy configuration",
+      "pass": true
+    },
+    {
+      "name": "no service is labeled as a lifecycle control target",
+      "pass": true
+    },
+    {
+      "name": "app health check remains configured after control retirement",
+      "pass": true
+    },
+    {
+      "name": "base and compatibility app use the existing LAN image definition",
+      "pass": true
+    }
+  ]
+}

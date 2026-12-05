@@ -1,0 +1,36 @@
+{
+  "suite": "v0.7.8 account and new-password audit",
+  "php_passed": 99,
+  "php_failed": 0,
+  "dom_passed": 77,
+  "dom_failed": 0,
+  "php_suites": {
+    "staff-access-v064": 32,
+    "owner-access-v073": 34,
+    "SmsRetirementTest": 13,
+    "owner-demo-profile-v073": 8,
+    "password-policy-v078": 12
+  },
+  "dom_suites": {
+    "auth-ux-v071": 16,
+    "auth-ux-v072": 13,
+    "auth-ux-v073": 24,
+    "email-only-v077": 14,
+    "password-policy-v078": 10
+  },
+  "source_sha256": {
+    "app/Core/Crypto.php": "db368ba0fc661c2e5f78acc0d1e04a5473c2006e8c4bd387b7031277ec8a37cf",
+    "app/Security/AccountPassword.php": "ae88920fd44ec0587203adde7e0f495b1042753a49dd7f03fec60f96446e59d6",
+    "app/Security/Onboarding.php": "9c1175d41f05e1cf14f5ef6bdf780e3d6c060d4251b1084a36e86a4962e4853f",
+    "app/Security/OwnerAccess.php": "e4f3aae7175968e78137aae83d4b11691e8306f764ffc9cc0b6dae6b9f910410",
+    "app/Tools/Installer.php": "b1576cb9fd2cdbb6f2fad71acdb35b7aa2630717d1f549afb4f47eb31b221a00",
+    "config/password-blocklist.txt": "1817bab2481687f0f7ed39fc81ba5961554c3a34b379f678522ef375dd55051c",
+    "public/assets/auth-v064.js": "14e6b4be8e924d8d47da8dd7d5d1d845a93de319e50224645896a172520af913",
+    "public/assets/auth-v064.css": "b2fa8301081aa36589e0b2af5bfc9fd247fb5b82d1d59d8c9c7ee116bba6f139",
+    "tests/password-policy-v078.php": "bb935f3d3ffe859c11aeddd6f3455e2c75f8c755929b5b08433ac2e6f5feb4db",
+    "tests/ui/password-policy-v078.cjs": "ee145eed8676da5d8c5dc9d505eced8c0767eb900d9c65ef2171deb616ad4d5b",
+    "tests/Fixtures.php": "f136a62ca24d7fbbe2b2eb7d92a3930314fa0302bd9ca0220f87225028677cce",
+    "tests/ui/frontend-contract-fixture-v070.php": "a9fd3f16f7797fa848c216117863929665de6facc979f8e5468982c4045d9c58"
+  },
+  "scope": "PHP with disposable native PDO SQLite, Argon2id and intl; actual account ES module in jsdom with synthetic API responses. No rendered browser, live account, external mail, MySQL server, deployment or GitHub action by this account-audit workstream."
+}

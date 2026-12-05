@@ -1,0 +1,40 @@
+{
+  "method": "Static WeasyPrint rendering of actual jsdom DOM/CSS snapshots from isolated native PHP/PDO SQLite response fixtures",
+  "viewports": [
+    390,
+    768,
+    1200
+  ],
+  "reviewed_views": [
+    "closing-blockers-390",
+    "expired-assessment-390",
+    "expired-groups-390",
+    "expired-groups-768",
+    "expired-groups-1200",
+    "inventory-legacy-390",
+    "inventory-milk-390",
+    "inventory-milk-768",
+    "inventory-milk-1200",
+    "portion-label-390",
+    "refill-history-390",
+    "stock-use-390",
+    "supplier-photo-390",
+    "usage-history-1200"
+  ],
+  "observed": [
+    "Read-only supplier photo, refill history and blocked-closing views show one Close action; real forms retain Cancel and meaningful record/save action.",
+    "Expired shared-table groups show names, ended state and Record leftovers before Release group.",
+    "Manual stock view shows setup review notes and zero alert thresholds as Off; usage/waste history remains distinct.",
+    "Host controls link is absent; individual lock/sign-out remains."
+  ],
+  "limits": [
+    "Native Chromium launch blocked by socket Operation not permitted; no native focus, scrolling, touch or physical phone/tablet test.",
+    "Static renderer isolates open dialogs, evaluates responsive queries and uses paged media; it cannot prove actual browser overflow handling.",
+    "Authenticated supplier-photo src is retained; offline static rendering displays alternate text rather than fetching its private image. Actual image access belongs to PHP inventory tests.",
+    "UI writes are intercepted for payload/retry checks; the snapshots do not prove authenticated end-to-end HTTP business operations."
+  ],
+  "frontend_sha256": {
+    "public/assets/app.js": "83d4332a3a3214e498967daef6e66ba26340545162aae0dcbf10bd9ebbf5b9ec",
+    "public/assets/app.css": "f765d0b741ea69d3e29fed16f6b5e7b7f1557c6a989ce680b5a4cb11b0217efe"
+  }
+}

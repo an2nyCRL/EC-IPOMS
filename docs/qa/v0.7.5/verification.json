@@ -1,0 +1,126 @@
+{
+  "release": "0.7.5",
+  "generated_at_utc": "2026-12-04T02:04:27.100861+00:00",
+  "runtime_source_sha256": "a3d8151dc89cad7829e9be6f5b0cda84afadef0c45862b6b9d4438c90d8ccb95",
+  "current_acceptance_suites_pass": true,
+  "source_evidence_hashes_match": true,
+  "service": {
+    "suites": 19,
+    "passed": 356,
+    "failed": 0,
+    "evidence": "docs/qa/v0.7.5/service-results.json"
+  },
+  "frontend": {
+    "dom_passed": 150,
+    "failed": 0,
+    "duplicate_php_check_not_counted": 1,
+    "evidence": "docs/qa/v0.7.5/frontend-results.json"
+  },
+  "focused_suites": {
+    "sms_service": {
+      "passed": 32,
+      "failed": 0,
+      "evidence": "tests/sms-verification-v075-results.json",
+      "evidence_sha256": "289626dfeba748b62e9129979ee03e06ff810c432048bd910588d13c94ff00ef",
+      "scope": "Native PHP, Argon2id, sodium and disposable SQLite with constructor-injected fake SMS provider. No real SMS, provider network, handset, browser or MySQL server validation."
+    },
+    "sms_provider": {
+      "passed": 34,
+      "failed": 0,
+      "evidence": "tests/semaphore-sms-provider-v075-results.json",
+      "evidence_sha256": "e8f1b6e827fe6c08c03033bbaa611e94dee3a13d03a2c077713431f21d8e2381",
+      "scope": "Real provider class with in-process memory streams. No provider connection, real TLS handshake, SMS delivery, account or database."
+    },
+    "sms_settings": {
+      "passed": 12,
+      "failed": 0,
+      "evidence": "tests/sms-settings-v075-results.json",
+      "evidence_sha256": "edc6be1441ebafee2644d19feb826fb0153057438cba18e963b1c98ede639d38",
+      "scope": "Synthetic temporary configuration files only; no existing private profile, database, provider connection, SMS or email."
+    },
+    "sms_ui": {
+      "passed": 38,
+      "failed": 0,
+      "evidence": "tests/ui/sms-verification-v075-results.json",
+      "evidence_sha256": "8d0d30ffcfcf21d127c51895d708f23fcdee4bcd8c8c71fdc0831195fc8cbe6e",
+      "scope": [
+        "Actual account UI module in jsdom with synthetic API data; no live SMS, email, backend, browser layout, autofill integration or carrier delivery tested."
+      ]
+    },
+    "sms_http": {
+      "passed": 8,
+      "failed": 0,
+      "evidence": "tests/sms-http-v075-results.json",
+      "evidence_sha256": "f505c35900507646e4a0beb2031c69940f1e7c93ccdfb822cdd080d8af6f1ef3",
+      "scope": "Native PHP8.4, loopback HTTP, disposable SQLite, injected fake SMS; no external SMS, browser, SMTP or target database."
+    },
+    "owner_http": {
+      "passed": 10,
+      "failed": 0,
+      "evidence": "tests/owner-http-v073-results.json",
+      "evidence_sha256": "093280504783505a18a6109a8ebdc049cbc520b7fb0cf3029bad524658d8231e",
+      "scope": "Actual PHP Kernel and services over a loopback HTTP server, disposable PDO SQLite database, synthetic accounts and isolated PHP session storage. No browser, live SMTP, target MySQL or installed cafe data."
+    },
+    "sms_deployment": {
+      "passed": 17,
+      "failed": 0,
+      "evidence": "tests/sms-deployment-v075-results.json",
+      "evidence_sha256": "5198b5292b6120cc7ab01f074ffe2afd7a46bd5dccd485f670cb8b1f0e401468",
+      "scope": "Temporary shell fixtures; mocked Docker status calls; daemonless Compose parsing or explicitly labeled static YAML fallback. No Docker daemon, real deployment, provider connection, SMS/email, existing private profile or native Windows execution."
+    },
+    "css": {
+      "passed": 15,
+      "failed": 0,
+      "evidence": "tests/ui/css-redesign-v074-results.json",
+      "evidence_sha256": "ce4aee34f282b7bb9824605dd7eb357b5cb1f4d902c5ed39d47adf0ed381c3f5",
+      "scope": "Tinycss2 parses original declarations; jsdom CSS.supports validates values and selectors. Static component/state fixtures compute all six stylesheets in source order after explicit media selection; hover is emulated by an equally specific attribute. Native PHP verifies actual asset links. No rendered browser, geometric layout, device, camera scan or physical print verification."
+    },
+    "assets": {
+      "passed": 3,
+      "failed": 0,
+      "evidence": "tests/ui/asset-versions-results.json",
+      "evidence_sha256": "821632aa1c0cf59e9a40db980f1f9f8e9e4d46de4e7682dbd50e7b378bcd762b",
+      "scope": "Native PHP renders the actual shell and isolated copies with changed asset bytes. Does not claim a real browser cache or deployed proxy test."
+    },
+    "syntax": {
+      "passed": 9,
+      "failed": 0,
+      "evidence": "docs/qa/v0.7.5/source-results.json",
+      "evidence_sha256": "4c962373ff1202be22c280bf944794dfd01b5f91ce95663d38416fb0c3f29fde",
+      "scope": "Syntax and structural source checks only. Not static type analysis, dependency resolution, MySQL, real-factor or SMTP verification."
+    },
+    "upgrader": {
+      "passed": 32,
+      "failed": 0,
+      "evidence": "docs/qa/v0.7.5/upgrade-system-results.json",
+      "evidence_sha256": "d81bef7c55b8a58597eb5aca3388807e05fdb15ff6692ac13d9344482812f2a3",
+      "scope": "Executed shell with a fake Docker adapter, actual native PHP private-profile/snapshot/verification helper, byte-preserving copy fixtures and failure injection. Actual mysqldump invocation is mocked; no Docker engine, real MySQL backup/restore, Windows PowerShell 5.1/NTFS, SMTP delivery or physical device was exercised."
+    },
+    "fresh_compose": {
+      "passed": 25,
+      "failed": 0,
+      "evidence": "docs/qa/v0.7.5/fresh-compose.json",
+      "evidence_sha256": "7ec430d5163151b1abfbcb138dc64e1e01a755943a601eb0fd3c998c484bdeba",
+      "scope": "Actual Compose parser and merged model assertions; no Docker daemon, image build, live container or network traffic."
+    },
+    "remote_compose": {
+      "passed": 30,
+      "failed": 0,
+      "evidence": "docs/qa/v0.7.5/remote-compose.json",
+      "evidence_sha256": "b74c50d7657bbc0b445a197c1bc2bcb61c65a6131720485841f6950bdf74d828",
+      "scope": "Actual Compose parser checks; no daemon, account, image or internet deployment."
+    }
+  },
+  "runtime_delta": "docs/qa/v0.7.5/runtime-delta.json",
+  "supplied_qr_sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f",
+  "migration": "014_sms_verification",
+  "counting_note": "SMS service/provider/settings checks are included in the 356 service checks. The frontend runner repeats one PHP filter check; that duplicate is excluded from 150 DOM checks. No cross-suite grand total is claimed.",
+  "limitations": [
+    "No native browser, physical device or carrier delivery verification.",
+    "No real SMS or email sent; provider account, sender approval, credits and delivery remain deployment checks.",
+    "No running Docker engine, image build, live MySQL backup/restore or target MySQL concurrency executed.",
+    "Native macOS and Windows execution were not available; shell fixtures and source checks are identified separately.",
+    "No live payment, physical printing or production café account changes.",
+    "Prior versioned QA and v0.7.4 document renders remain historical and are not current browser evidence."
+  ]
+}

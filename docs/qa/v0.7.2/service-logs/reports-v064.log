@@ -1,0 +1,83 @@
+PASS Multiple order lines do not duplicate sales or discounts
+PASS Staff sales filter selects receiving cashier and keeps creator distinct
+PASS Report generation never records additional payments or stock
+PASS Refund amounts reduce net sales and resolve the actual settlement executor
+PASS Activity preserves reason and actor but excludes sensitive arbitrary payload fields
+PASS Inventory report reconciles stock and staff filter only narrows detail
+PASS Kitchen and cashier cannot read financial reports or day figures
+PASS Inventory Viewer receives only inventory reports
+PASS Manila day includes 16:00 UTC boundary and excludes following midnight boundary
+PASS Invalid filters fail without generating a report
+PASS Dashboard uses usable batch stock for the same low-stock count as Inventory
+PASS Owner dashboard counts verified employee registrations awaiting access approval
+PASS Stock report current batch and reorder snapshots match Inventory independently of historical filters
+PASS Physical count report identifies reviewer and actual correction executor without inventing zero-variance application
+PASS Closing snapshots remain immutable and day list names responsible staff
+{
+    "suite": "v0.6.4 reports and staff attribution",
+    "passed": 15,
+    "failed": 0,
+    "scope": "Native PHP with PDO SQLite; synthetic records. Does not substitute for MySQL concurrency or live merchant verification.",
+    "checks": [
+        {
+            "name": "Multiple order lines do not duplicate sales or discounts",
+            "pass": true
+        },
+        {
+            "name": "Staff sales filter selects receiving cashier and keeps creator distinct",
+            "pass": true
+        },
+        {
+            "name": "Report generation never records additional payments or stock",
+            "pass": true
+        },
+        {
+            "name": "Refund amounts reduce net sales and resolve the actual settlement executor",
+            "pass": true
+        },
+        {
+            "name": "Activity preserves reason and actor but excludes sensitive arbitrary payload fields",
+            "pass": true
+        },
+        {
+            "name": "Inventory report reconciles stock and staff filter only narrows detail",
+            "pass": true
+        },
+        {
+            "name": "Kitchen and cashier cannot read financial reports or day figures",
+            "pass": true
+        },
+        {
+            "name": "Inventory Viewer receives only inventory reports",
+            "pass": true
+        },
+        {
+            "name": "Manila day includes 16:00 UTC boundary and excludes following midnight boundary",
+            "pass": true
+        },
+        {
+            "name": "Invalid filters fail without generating a report",
+            "pass": true
+        },
+        {
+            "name": "Dashboard uses usable batch stock for the same low-stock count as Inventory",
+            "pass": true
+        },
+        {
+            "name": "Owner dashboard counts verified employee registrations awaiting access approval",
+            "pass": true
+        },
+        {
+            "name": "Stock report current batch and reorder snapshots match Inventory independently of historical filters",
+            "pass": true
+        },
+        {
+            "name": "Physical count report identifies reviewer and actual correction executor without inventing zero-variance application",
+            "pass": true
+        },
+        {
+            "name": "Closing snapshots remain immutable and day list names responsible staff",
+            "pass": true
+        }
+    ]
+}

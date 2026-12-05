@@ -1,0 +1,64 @@
+{
+    "generated_at": "2026-11-19T00:02:56+00:00",
+    "scope": "Actual private LAN-profile generator and owner demo guards with disposable synthetic configuration. Does not start Docker, change the router or test a physical Android device.",
+    "passed": 14,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "LAN preparation preserves original config, worker, database settings and all custody keys",
+            "pass": true
+        },
+        {
+            "name": "Generated LAN profiles have private filesystem modes",
+            "pass": true
+        },
+        {
+            "name": "Existing LAN configuration is not silently overwritten",
+            "pass": true
+        },
+        {
+            "name": "Explicit replacement backs up only LAN profiles and retains original database secrets",
+            "pass": true
+        },
+        {
+            "name": "Public or loopback IPs cannot be exposed through LAN demo setup",
+            "pass": true
+        },
+        {
+            "name": "IP mode requires an explicit teaching demonstration selection",
+            "pass": true
+        },
+        {
+            "name": "Invalid host, port and project names are rejected",
+            "pass": true
+        },
+        {
+            "name": "Production cannot enable LAN demonstration authentication",
+            "pass": true
+        },
+        {
+            "name": "Non-demo RP changes are rejected before writing or replacing a profile",
+            "pass": true
+        },
+        {
+            "name": "Stable hostname profile keeps real-owner authentication mode",
+            "pass": true
+        },
+        {
+            "name": "Synthetic owner works only under the exact explicit HTTPS demo guards",
+            "pass": true
+        },
+        {
+            "name": "Real owners cannot receive the synthetic owner shortcut",
+            "pass": true
+        },
+        {
+            "name": "Client IP header is accepted only from the exact trusted proxy",
+            "pass": true
+        },
+        {
+            "name": "Forwarded chains and malformed addresses cannot bypass per-device rate limits",
+            "pass": true
+        }
+    ]
+}

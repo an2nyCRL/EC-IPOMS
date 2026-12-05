@@ -1,0 +1,103 @@
+{
+  "suite": "Combined stylesheet source and CSSOM contracts v0.7.4",
+  "generated_at": "2026-12-05T02:22:37.715Z",
+  "passed": 15,
+  "failed": 0,
+  "stylesheet_hashes": {
+    "app.css": "05843243631b0880283ccc0c6926f5445bc9859c9f0d37a122509d1176e4cbc7",
+    "auth-v064.css": "b2fa8301081aa36589e0b2af5bfc9fd247fb5b82d1d59d8c9c7ee116bba6f139",
+    "inventory-v064.css": "a8d72360d98c1132f22ef82e979e3a428a31fb96a0bea081369547908398fde9",
+    "reports-v064.css": "64b94fd7359eecb9d28256ad25d8e000614bd18700cba5a416344b4a33d065c0",
+    "payment-qr-v064.css": "2025ec8708da791f8f810e327ee25fb853c231a3e77839efb3f3e18fd0a5d74d",
+    "service-v064.css": "d5e6a146fc3a11ea9eba8952633d390353580d4d9daaf8e221d507ec79b0c193"
+  },
+  "source_declarations": 3857,
+  "source_rules": 1228,
+  "baseline_review": null,
+  "compatibility_exceptions": [
+    {
+      "file": "app.css",
+      "line": 546,
+      "property": "-webkit-print-color-adjust",
+      "note": "WebKit compatibility prefix; paired standard declaration validated."
+    },
+    {
+      "file": "auth-v064.css",
+      "line": 442,
+      "selector": ".aa-security-section > summary::-webkit-details-marker",
+      "note": "Isolated WebKit details marker compatibility rule."
+    },
+    {
+      "file": "auth-v064.css",
+      "line": 869,
+      "selector": ".aa-contact-details > summary::-webkit-details-marker",
+      "note": "Isolated WebKit details marker compatibility rule."
+    }
+  ],
+  "notes": [
+    "Baseline class comparison was not run; set ECIPOMS_CSS_BASELINE to the previous public/assets directory."
+  ],
+  "scope": "Tinycss2 parses original declarations; jsdom CSS.supports validates values and selectors. Static component/state fixtures compute all six stylesheets in source order after explicit media selection; hover is emulated by an equally specific attribute. Native PHP verifies actual asset links. No rendered browser, geometric layout, device, camera scan or physical print verification.",
+  "checks": [
+    {
+      "name": "All six stylesheets and their raw declarations parse without recovery errors",
+      "pass": true
+    },
+    {
+      "name": "The value validator rejects invalid dimensions and unknown display keywords",
+      "pass": true
+    },
+    {
+      "name": "Every declaration has a valid value after resolving custom properties",
+      "pass": true
+    },
+    {
+      "name": "All referenced palette, spacing and typography variables are defined",
+      "pass": true
+    },
+    {
+      "name": "All selectors are supported or isolated vendor compatibility selectors",
+      "pass": true
+    },
+    {
+      "name": "Components use flat fills and compact radii, with shadows limited to overlays",
+      "pass": true
+    },
+    {
+      "name": "The PHP shell loads exactly these six stylesheets in order with matching SHA-256 URLs",
+      "pass": true
+    },
+    {
+      "name": "Combined hidden/error rules keep private editors and unused batch/QR/flavor fields hidden",
+      "pass": true
+    },
+    {
+      "name": "Invalid controls retain a visible border and keyboard focus remains identifiable",
+      "pass": true
+    },
+    {
+      "name": "Selected navigation, filters, flavor and reveal controls keep their cues on hover",
+      "pass": true
+    },
+    {
+      "name": "Desktop and mobile navigation/cart states retain their intended visibility and positioning",
+      "pass": true
+    },
+    {
+      "name": "Phone/tablet/coarse controls retain readable text, touch targets and full-row mobile inventory search",
+      "pass": true
+    },
+    {
+      "name": "Financial tables retain numeric alignment, scroll boundaries and sticky headings",
+      "pass": true
+    },
+    {
+      "name": "QR images preserve their proportions, white background and uncropped source",
+      "pass": true
+    },
+    {
+      "name": "Print isolates the report and removes table scrolling without suppressing data rows",
+      "pass": true
+    }
+  ]
+}

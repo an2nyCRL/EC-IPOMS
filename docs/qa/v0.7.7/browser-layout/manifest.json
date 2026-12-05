@@ -1,0 +1,27 @@
+{
+  "status": "NOT_RUN",
+  "generated_at": "2026-12-04T16:29:01.358Z",
+  "scope": "Native Chromium CSS layout of synthetic static DOM; not live application interaction, mail, authentication or payment verification.",
+  "source_sha256": {
+    "app.css": "7a928c32761c0f69882e31633f8572b85d87fb8598b7ccb0606922867f4379b7",
+    "auth-v064.css": "b2fa8301081aa36589e0b2af5bfc9fd247fb5b82d1d59d8c9c7ee116bba6f139",
+    "inventory-v064.css": "a8d72360d98c1132f22ef82e979e3a428a31fb96a0bea081369547908398fde9",
+    "reports-v064.css": "64b94fd7359eecb9d28256ad25d8e000614bd18700cba5a416344b4a33d065c0",
+    "payment-qr-v064.css": "2025ec8708da791f8f810e327ee25fb853c231a3e77839efb3f3e18fd0a5d74d",
+    "service-v064.css": "d5e6a146fc3a11ea9eba8952633d390353580d4d9daaf8e221d507ec79b0c193",
+    "app.js": "a6447361b1aba070fbedc9dc73ebe1c9843bdb09d5e4ff344e7bf7a0cc1f2aab",
+    "auth-v064.js": "29a58fda448e351d7e62587b72d8ee673578ca34f761e23b2be1a81a7e6b4848",
+    "inventory-v064.js": "8979f6160015bc1153e2d7fd5bd2728a41a21b00f47ddd196566c09d4bdbb291",
+    "reports-v064.js": "c840dbc998e6bcb466146c53e7c681d2dbe7c6c146e987227383a9a09f5433f3",
+    "payment-qr-v064.js": "42d4566e1590f5c447f8f7c2b6bdf0f7a52fa5c82f483b93854f2a493c1efcf2",
+    "service-v064.js": "4b860f794839a1fe84330600874121825340efbbbb593d2847137b0f524b4a3a",
+    "flavor-picker-v072.js": "d823924e98628ea0714dc1aca2c6345d4605a7561f8fd54595229051d38f481a"
+  },
+  "checks": [],
+  "limitations": [
+    "Snapshot controls do not contain application event handlers.",
+    "An open dialog attribute does not reproduce showModal top-layer or backdrop behavior.",
+    "Keyboard/focus restoration, scrolling while dialogs are modal, live validation, and authorized server actions need a live local application test."
+  ],
+  "error": "browserType.launch: Executable doesn't exist at /home/agent/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+}

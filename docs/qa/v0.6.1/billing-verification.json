@@ -1,0 +1,51 @@
+{
+  "suite": "v0.6.1 focused billing and retained integration aggregate",
+  "generated_at": "2026-11-18T22:50:29.028213+00:00",
+  "passed": 146,
+  "failed": 0,
+  "suites": [
+    {
+      "path": "nonvat/nonvat-confirmation-results.json",
+      "passed": 16,
+      "failed": 0,
+      "sha256": "32b412ba2048739d26458d765776aec18cbfc1242c1a8a3f5534a8e83dd49224"
+    },
+    {
+      "path": "customer-summary/customer-summary-results.json",
+      "passed": 17,
+      "failed": 0,
+      "sha256": "86ffe74221279efbb6e8fbc425d18fb52e0b686e9daa3b34bc58d7c437315257"
+    },
+    {
+      "path": "integration-results.json",
+      "passed": 45,
+      "failed": 0,
+      "sha256": "156b2aadf54cf206d8d710edb2d816d43f31cf52524b5cb7c988c2c2a1c19bb1"
+    },
+    {
+      "path": "billing-invoice-results.json",
+      "passed": 28,
+      "failed": 0,
+      "sha256": "450998efa4d83acff9ce3d538d4571accf9ba6f6e0f05012e801b7f0f815b694"
+    },
+    {
+      "path": "defense-billing-results.json",
+      "passed": 20,
+      "failed": 0,
+      "sha256": "d40d947f81a415b33af8dd0fd0cf42f2e7662c26b5f76bd9e5db907b7df22425"
+    },
+    {
+      "path": "presentation-receipts/presentation-receipt-results.json",
+      "passed": 20,
+      "failed": 0,
+      "sha256": "d1b07a45ea2671dc21c4f8ba650345c909b8de750e682438385eaa687b9cb489"
+    }
+  ],
+  "scope": "146 distinct final cases across six suites. Actual PHP 8.4.27/PDO SQLite services and locked Dompdf 3.1.6; synthetic owner-factor and private customer fixtures. Runtime excludes Windows/Docker/MySQL concurrency/actual device networking, Gmail delivery and government verification. Prior v0.6.0 aggregate is not added.",
+  "pdf_visual_review": {
+    "path": "nonvat/nonvat-pwd-customer-summary.pdf",
+    "rendered_png": "nonvat/nonvat-pwd-customer-summary.png",
+    "pages": 1,
+    "result": "Full rendered page inspected: readable text and all columns, no clipping or overlap, correct PHP 449.00 eligible amount / PHP 89.80 PWD discount / PHP 359.20 paid, one compact tax-invoice disclaimer, no beneficiary private identity."
+  }
+}

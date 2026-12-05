@@ -1,0 +1,16 @@
+{
+  "revision": 3,
+  "files": {
+    "fix-upgrade-pending-order.sh": "6acf04f3ad2fa491d4deeb80f175c0a0a18a146617a585fc6a9482b7a5e50ac5",
+    "deploy/hotfix/pending-order.php": "3718c237bb7d9a433314f608d98cd1d11f2b70d1a491466cd34843072524dd3e",
+    "app/Modules/Pos.php": "c72fa27b0fc4ec1bc6e8caa8f0210422b231776edc72870b55d024e16a7fbf59",
+    "public/assets/app.js": "9fe66ab9ee71466615d5fee25a6ff7a3450cea8812fb4346e89a23b95039436b",
+    "deploy/upgrade/host-files.php": "48664ca3d206c072c7e68022a2028fe9dc559d80f890fc9c456555204c3d87a7",
+    "app/Security/Factors.php": "0d18720250909edfc9829992e427d42fe5012f0d9db7205218dafe8bef71add5",
+    "app/Security/Governance.php": "51cfbd1d04b73e6f997e836714711780af4093b522901bdf4a71124a719a4a2f"
+  },
+  "compatible_v061_outputs": {
+    "app/Modules/Pos.php": "63864a875381facfdf61fbed93b964ef0d1de9b7aa597ec53f51956051266658",
+    "public/assets/app.js": "15685a2b8c3690a51e7bbd7a42825a085253b3de936cd6eb8affbeccd05011da"
+  }
+}

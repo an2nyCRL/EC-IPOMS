@@ -1,0 +1,11 @@
+(node:193) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS employee: identity limits count normalized Unicode and reject overlong names before a request
+PASS first_owner: identity limits count normalized Unicode and reject overlong names before a request
+PASS invited_owner: identity limits count normalized Unicode and reject overlong names before a request
+PASS Profile optional details submit trimmed phones, Unicode names and normalized relationships
+PASS Each overlong profile field reports an inline error without submitting or truncating the draft
+PASS Blank optional Unicode contacts stay optional; a blank name and invalid control text remain rejected
+PASS Owner-action reasons accept 255 Unicode characters and block 256 without losing acknowledgment
+PASS An expired registration link retains escaped identity details and clears password fields before requesting another link
+{"passed":8,"failed":0}

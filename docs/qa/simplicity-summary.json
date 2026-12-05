@@ -1,0 +1,45 @@
+{
+  "project": "EC-IPOMS",
+  "version": "0.3.0",
+  "status": "Simplicity implementation candidate; not production certified",
+  "packaged_utc": "2026-10-21T08:42:38.703471+00:00",
+  "original_source_sha256": "8dd2e7c793d1def63c2014190c4fd8534087a56400c9fd345908f1eb45bf3e9c",
+  "design_source": {
+    "filename": "EC-IPOMS_SDD_v0.3.0_Simplified.docx",
+    "sha256": "83fe14587729ae3da7664383b6c289aab3e7a01a93157bff207fac0359c16b55"
+  },
+  "passed": {
+    "domain_assertions": 45,
+    "security_and_tools": 14,
+    "corrective_module": 21,
+    "terminal_service": 31,
+    "http": 76,
+    "offline_views": 28,
+    "offline_dialogs": 12,
+    "corrective_client_scenarios": 42,
+    "terminal_client_scenarios": 18,
+    "source_structure_checks": 8,
+    "php_syntax_files": 52
+  },
+  "scope": {
+    "database": "Actual PHP services with isolated SQLite FFI adapter; not MySQL/InnoDB or multi-connection concurrency.",
+    "factor": "Explicit fixture-only test provider; not production factor-library or physical-device validation.",
+    "browser": "Actual JS/CSS in Chromium with controlled/captured responses; separate from HTTP tests, not browser-to-MySQL end-to-end.",
+    "http": "Actual PHP kernel/module routes using Python requests and isolated fixture database.",
+    "mail": "Development sink and encrypted outbox; real SMTP and inbox delivery not executed.",
+    "backup": "Synthetic framing/tamper checks; not actual MySQL restore."
+  },
+  "not_verified": [
+    "Composer dependency installation/audit and genuine lockfile",
+    "Real MySQL migration, grants, locking/deadlocks and concurrent connections",
+    "Docker startup and actual deployment TLS/network configuration",
+    "Actual SMTP/inbox, sender DNS and quotas",
+    "Real OTPHP/WebAuthn libraries and primary/spare hardware keys",
+    "Independent S3 retention, archive permissions and complete restore/revocation drill",
+    "Fiscal/merchant configuration, printing, hardware load and cafe-user acceptance",
+    "Importer for a different legacy database"
+  ],
+  "schema_change_from_v0_2_0": true,
+  "migration": "002_pos_access; three additive tables, 16 fields; original 001 checksum preserved",
+  "history": "v0.2.0-verification-summary.json and browser-http-attempt.json are prior-release evidence, not new passing claims."
+}

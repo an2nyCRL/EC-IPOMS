@@ -1,0 +1,101 @@
+{
+  "suite": "Fresh Compose model validation",
+  "runtime": "Docker Compose version v5.8.0",
+  "scope": "Actual Compose parser and merged model assertions; no Docker daemon, image build, live container or network traffic.",
+  "passed": 23,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "all resolved models retain the separate fresh project",
+      "pass": true
+    },
+    {
+      "name": "bootstrap exposes no host ports",
+      "pass": true
+    },
+    {
+      "name": "bootstrap setup build resolves existing source root",
+      "pass": true
+    },
+    {
+      "name": "bootstrap setup mounts this source root",
+      "pass": true
+    },
+    {
+      "name": "all models retain the same named MySQL volume",
+      "pass": true
+    },
+    {
+      "name": "bootstrap and runtime retain identical database service definitions",
+      "pass": true
+    },
+    {
+      "name": "bootstrap and runtime retain identical backend network definitions",
+      "pass": true
+    },
+    {
+      "name": "fresh proxy belongs to the separate subnet",
+      "pass": true
+    },
+    {
+      "name": "bootstrap dynamic allocations cannot consume the future proxy address",
+      "pass": true
+    },
+    {
+      "name": "fresh network does not overlap original LAN subnet",
+      "pass": true
+    },
+    {
+      "name": "basic: only HTTPS proxy publishes the chosen host port",
+      "pass": true
+    },
+    {
+      "name": "basic: worker profile is read-only",
+      "pass": true
+    },
+    {
+      "name": "controls: only HTTPS proxy publishes the chosen host port",
+      "pass": true
+    },
+    {
+      "name": "controls: worker profile is read-only",
+      "pass": true
+    },
+    {
+      "name": "basic stack has no control services or Docker socket",
+      "pass": true
+    },
+    {
+      "name": "controls replace app profile rather than mounting conflicting duplicate targets",
+      "pass": true
+    },
+    {
+      "name": "control proxy receives its matching routing configuration",
+      "pass": true
+    },
+    {
+      "name": "control runner waits for healthy app and database",
+      "pass": true
+    },
+    {
+      "name": "control app and web surfaces have real health checks",
+      "pass": true
+    },
+    {
+      "name": "only runner receives privileged Docker socket",
+      "pass": true
+    },
+    {
+      "name": "runner preserves read-only root and dropped capabilities",
+      "pass": true
+    },
+    {
+      "name": "only app carries the permitted control target label",
+      "pass": true
+    },
+    {
+      "name": "base and enabled app use the original LAN image definition",
+      "pass": true
+    }
+  ]
+}

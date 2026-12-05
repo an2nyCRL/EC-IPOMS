@@ -1,0 +1,79 @@
+{
+    "suite": "v0.6.1 customer summaries and deferred refunds",
+    "php": "8.4.27",
+    "database": "native PDO SQLite synthetic fixtures",
+    "dompdf": "v3.1.6",
+    "passed": 17,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Fresh presentation profile retains the reported non-VAT caf\u00e9 identity without invoice registration",
+            "pass": true
+        },
+        {
+            "name": "CLI initialization and replay retain original invoice sequence counters",
+            "pass": true
+        },
+        {
+            "name": "Initializer preserves registered settings and rejects production summary saves",
+            "pass": true
+        },
+        {
+            "name": "Only the current canonical owner may change simple settings and stale saves fail",
+            "pass": true
+        },
+        {
+            "name": "Earlier fictional tax profile actions cannot replace an enabled summary",
+            "pass": true
+        },
+        {
+            "name": "Senior and PWD summaries apply twenty percent only to the selected eligible portion",
+            "pass": true
+        },
+        {
+            "name": "Checkout requires no fabricated buyer identity and generates a frozen summary",
+            "pass": true
+        },
+        {
+            "name": "Summary HTML has one compact notice, exact transaction amounts and no tax or buyer form fields",
+            "pass": true
+        },
+        {
+            "name": "Private customer name is optional, escaped, and never exposed by a customer QR",
+            "pass": true
+        },
+        {
+            "name": "Authenticated history copies need no code while anonymous sequential-number access fails",
+            "pass": true
+        },
+        {
+            "name": "Existing VAT invoice remains byte-equivalent and renders its original tax breakdown after upgrade",
+            "pass": true
+        },
+        {
+            "name": "Explicit unpaid refresh preserves saved item prices, quantities and option rows",
+            "pass": true
+        },
+        {
+            "name": "Refresh never clears beneficiary evidence or changes a paid order",
+            "pass": true
+        },
+        {
+            "name": "New refund reservations are blocked without changing payment or approval history",
+            "pass": true
+        },
+        {
+            "name": "Legacy unstarted refund can be released but cannot begin settlement",
+            "pass": true
+        },
+        {
+            "name": "Already uncertain legacy refund keeps owner reconciliation and immutable original document",
+            "pass": true
+        },
+        {
+            "name": "Actual locked Dompdf creates cash and PWD customer summary PDFs with retained privacy",
+            "pass": true
+        }
+    ],
+    "scope": "Actual billing, settings, Pos, Finance and locked PDF rendering with synthetic data. Owner-factor assertions use TestFactors; legacy refunds are explicitly seeded pre-upgrade fixtures. No actual tax registration, government ID, owner hardware, external refund, Gmail, Docker host or phone is asserted."
+}

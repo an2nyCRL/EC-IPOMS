@@ -1,0 +1,17 @@
+# Account and permission security — v0.7.8
+
+See [owner accounts](OWNER_ACCOUNTS_v0.7.8.md) for account setup and role behavior, and [verification](VERIFICATION_v0.7.8.md) for executed checks and deployment limits. Earlier versioned documents record the rules of their own release.
+
+The first owner is claimed from the homepage only by the mailbox explicitly selected through local installation configuration. The claim is single-use and atomic. Existing owners and their credentials remain intact on upgrade. Employees can self-register but receive no operational access until their mailbox is verified and an owner approves their work role. Staff cannot choose owner authority through a registration field.
+
+All new passwords use **6–15 characters**, implementing the teacher's classroom requirement. The same rule applies to first-owner setup, employee activation, a new invited owner, password recovery, account password changes and installer-created credentials. Length is measured after NFC normalization using Unicode code points. The common-password blocklist, whitespace-only rejection and Argon2id hashing remain active. This requested range is a project requirement, not a claim of general production best practice.
+
+Existing password hashes are not rewritten during an update. Sign-in, sensitive-action confirmation and promotion of an existing employee to owner continue to accept that person's valid existing password, including a password longer than 15 characters. Choosing a replacement password applies the new range. Rate limits, exact origin and CSRF checks, server-side sessions, Secure/HttpOnly/SameSite cookie configuration and authenticated role rechecks remain in place. A recent password confirmation is required for sensitive owner actions. Terminal PINs are revocable credentials limited to authorized business terminals and operational routes; they cannot open staff administration or owner security settings.
+
+Registration, password reset and email-change use 300-second single-use URL tokens stored as hashes. Link previews do not consume a link; completion is a protected POST. Resending invalidates the previous token. Password recovery and verified email changes revoke sessions and PIN access. Recovery is personal mailbox recovery, not an administrator-set password. Old typed-email-code routes return a workflow-updated response.
+
+Each protected operation identifies the authenticated staff member. Kitchen staff receive service information without financial amounts. Inventory viewers cannot write. Owner-only staff records contain encrypted optional emergency details; reports exclude those values, password material and recovery tokens. Uploaded QR/receipt images are checked by content and size and limited to raster formats.
+
+Existing owner hardware records and protected ownership transfer history are preserved. This release does not silently promote pending legacy owner custody or provide a lost-owner-mailbox bypass. A legitimate ownership recovery that cannot use the registered mailbox needs a separate local custody review.
+
+Use the original private configuration when upgrading. Keep mail-worker, application, backup and migration credentials separate on a managed production host. The additive SQL grant example is in `deployment/privileges.example.sql`. The bundled fresh Docker model is still the project's isolated teaching profile; its database configuration and target-host exposure need deliberate production configuration before commercial use.

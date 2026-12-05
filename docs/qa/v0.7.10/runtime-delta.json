@@ -1,0 +1,29 @@
+{
+  "release": "0.7.10",
+  "baseline_release": "0.7.9",
+  "generated_at_utc": "2026-12-05T05:41:03.741166+00:00",
+  "runtime_source_sha256": "73bd40ebf2fea7da22bd73622f713dca9616469df7217dee5260cb5e1d92204a",
+  "runtime_file_count": 205,
+  "changed": [
+    "VERSION",
+    "app/Application.php",
+    "app/Http/Kernel.php",
+    "app/Tools/ClassroomInventory.php",
+    "bin/console.php",
+    "composer.json",
+    "public/assets/app.js",
+    "public/assets/auth-v064.js",
+    "public/assets/inventory-v064.js",
+    "upgrade-system.ps1",
+    "upgrade-system.sh"
+  ],
+  "added": [],
+  "removed": [],
+  "unchanged_file_count": 194,
+  "schema_migrations_unchanged": true,
+  "sample_dataset_unchanged": true,
+  "stylesheets_unchanged": true,
+  "supplied_qr_unchanged": true,
+  "corrected_sdd_unchanged": true,
+  "updater_change": "Message-only references to the current release update guide; no updater sequencing or command change."
+}

@@ -1,0 +1,73 @@
+{
+  "release": "0.5.2 fresh-start add-on 1",
+  "verified_date": "2026-11-18",
+  "display_timezone": "Asia/Manila",
+  "generated_at_utc": "2026-11-18T12:52:32.878115+00:00",
+  "source_zip": "EC-IPOMS_v0.5.2_Fresh_Start.zip",
+  "base_archive_sha256": "505e50073c2799aada8c7be0fac1eebc39a6457af10cc9d5fd235bba1032caac",
+  "original_application_files": {
+    "compared": 263,
+    "byte_identical": 263,
+    "changed": 0,
+    "missing": 0
+  },
+  "fresh_addon_case_total": 87,
+  "failed": 0,
+  "suites": [
+    {
+      "suite": "Fresh shell orchestration and guards",
+      "report": "docs/qa/fresh-shell-results.json",
+      "passed": 38,
+      "failed": 0,
+      "scope": "Execute the real fresh shell scripts against a disposable fake Docker CLI.\n\nNo Docker daemon, image build, PHP service, database, SMTP, device or certificate\ntrust is exercised. Native PHP helper and Compose model checks are separate.",
+      "sha256": "8c7fde19f2aec03f04174f8f0da76d024cb078229a33c050b2478e7f49f8d880"
+    },
+    {
+      "suite": "Native PHP fresh configuration contracts",
+      "report": "docs/qa/fresh-config-results.json",
+      "passed": 26,
+      "failed": 0,
+      "scope": "Run the fresh configuration helper with real PHP in disposable source copies.\n\nUses real Installer::keys and LanSetup::prepare, with no database connection.\nGenerated keys remain inside temporary directories and are never included in\nthe report. This does not test Docker, SMTP, browser access or certificate trust.\nRequires PHP 8.4+ with sodium; use --php or ECIPOMS_TEST_PHP for its executable.",
+      "sha256": "1fe43cb724dc7eb823147d0e45a10e20234c4822b0592b2a756652e95e4cfa49"
+    },
+    {
+      "suite": "Fresh Compose model validation",
+      "report": "docs/qa/fresh-compose-results.json",
+      "passed": 23,
+      "failed": 0,
+      "scope": "Actual Compose parser and merged model assertions; no Docker daemon, image build, live container or network traffic.",
+      "sha256": "58f6265e195f5dde050f3d04570a07942868dbeeb2ced445b9f8fcce69fc93b5"
+    }
+  ],
+  "additional_checks": {
+    "new_php_helper_syntax": "PASS, PHP 8.4.27",
+    "new_shell_scripts_syntax": "PASS, sh -n",
+    "actual_compose_parser": "Docker Compose v5.8.0, official release checksum matched",
+    "compose_binary_sha256": "b8840f5008c447f41fce0a57ae3adeab42c89b1eb6e6012524bcabbfb4ffbaf6",
+    "independent_review": "Startup/address allocation issues corrected; guide checked against actual owner/menu/invoice UI code."
+  },
+  "historical_engine_verification": {
+    "report": "docs/qa/v0.5.2-verification.json",
+    "case_total": 678,
+    "failed": 0,
+    "rerun_for_fresh_bundle": false,
+    "note": "Retained evidence for unchanged source; not a claim of a new full application or Docker run."
+  },
+  "test_count_note": "38 shell cases use fake Docker, 26 helper cases execute real PHP and fresh private configuration, 23 model checks execute the real Compose parser without a daemon. Counts do not represent live deployments.",
+  "not_tested": [
+    "Actual Docker image build, daemon/container launch or lifecycle actions on this or the target host",
+    "Physical Mac/Android/tablet access, router/firewall reachability or installed certificate trust",
+    "Native camera QR scanning and browser PDF saving",
+    "Gmail SMTP authentication, connection or inbox delivery",
+    "Genuine owner hardware authentication",
+    "Production business/tax registration or authenticity of a real customer ID",
+    "A target-host backup/restore, reboot or physical power operation"
+  ],
+  "data_policy": "New isolated synthetic database only. Existing .env/private state or matching project resources stop setup; no automatic reset, volume deletion or reseed.",
+  "post_setup_owner_actions": [
+    "Import supplied cafe menu and explicitly archive original eight demonstration entries",
+    "Review and apply defense sample assumptions/optional fictional receiving",
+    "Load visibly marked defense invoice sample details"
+  ],
+  "credentials": "Generated locally at first setup. No real mail credentials, generated private keys or runtime database are shipped."
+}

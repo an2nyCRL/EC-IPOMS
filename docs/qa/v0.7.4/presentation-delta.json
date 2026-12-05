@@ -1,0 +1,1763 @@
+{
+  "suite": "v0.7.4 presentation-only runtime delta",
+  "release": "0.7.4",
+  "baseline_release": "0.7.3",
+  "generated_at_utc": "2026-12-02T04:22:54.354945+00:00",
+  "baseline_archive": "/workspace/scratch/000208be0394/outputs/EC-IPOMS_v0.7.3_Complete.zip",
+  "current_root": "/workspace/scratch/000208be0394/ec-ipoms/EC-IPOMS-v0.6.3",
+  "verifier_sha256": "2e6243e3b2df5ce6ff0656eb01ed43ef9e2fddfe0e5a0bf288c97a7efedf87ce",
+  "scope": "Exact byte comparison of all packaged runtime files. Only the enumerated presentation changes are allowed. No browser, PDF rendering, database execution, physical printing or deployment is claimed.",
+  "runtime_definition": {
+    "directories": [
+      "app",
+      "bin",
+      "config",
+      "database",
+      "deploy",
+      "deployment",
+      "public",
+      "views"
+    ],
+    "root_files": [
+      ".dockerignore",
+      ".env.example",
+      "Dockerfile",
+      "Dockerfile.lan",
+      "VERSION",
+      "bootstrap.php",
+      "composer.json",
+      "composer.lock"
+    ],
+    "root_patterns": [
+      "compose.*\\.yaml",
+      "(setup|start|stop|upgrade).*\\.(sh|ps1)"
+    ],
+    "excluded_directories": [
+      ".git",
+      ".pytest_cache",
+      "__pycache__",
+      "node_modules",
+      "storage",
+      "vendor"
+    ],
+    "excluded_files": [
+      ".env",
+      ".DS_Store",
+      "*.pyc",
+      "*.env except *.example.env"
+    ],
+    "basis": "v0.7.3 packager runtime() and allowed() definitions"
+  },
+  "allowed_changes": {
+    "public/assets/app.css": "active_stylesheet",
+    "public/assets/auth-v064.css": "active_stylesheet",
+    "public/assets/inventory-v064.css": "active_stylesheet",
+    "public/assets/payment-qr-v064.css": "active_stylesheet",
+    "public/assets/reports-v064.css": "active_stylesheet",
+    "public/assets/service-v064.css": "active_stylesheet",
+    "app/Modules/InvoiceDocument.php": "two_static_styles_only",
+    "public/assets/app.js": "one_static_style_and_five_import_cache_versions",
+    "public/assets/service-v064.js": "one_export_cache_version",
+    "VERSION": "release_version_only",
+    "views/shell.php": "fallback_version_and_theme_color_only",
+    "public/manifest.webmanifest": "theme_and_background_colors_only",
+    "public/assets/pos-icon.svg": "fill_and_stroke_palette_only"
+  },
+  "checks_pass": true,
+  "baseline_archive_sha256": "02c4fa004ae68d85849a0373fd60b59b4255e7812be482f5ab4737b6f73be7f4",
+  "baseline_archive_hash_and_crc_verified": true,
+  "baseline_runtime_manifest_verified": true,
+  "baseline_runtime_file_count": 192,
+  "runtime_file_count": 192,
+  "unchanged_file_count": 179,
+  "changed_file_count": 13,
+  "expected_changed_file_count": 13,
+  "new_runtime_files": [],
+  "missing_runtime_files": [],
+  "expected_changes_missing": [],
+  "unexpected_runtime_changes": [],
+  "baseline_runtime_source_sha256": "2c5855f3861d1b22cb3fc0a10f44615c4b5aae50a1881db970411de4a6d08eb0",
+  "runtime_source_sha256": "2e8b1031f36a51879930f4ede6227491e3b3a36419af039f5c0d8bec94bf3fd7",
+  "supplied_qr": {
+    "path": "config/payment-qr/eclissi-receive-money.webp",
+    "unchanged": true,
+    "sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f"
+  },
+  "invariants": {
+    "business_logic_schema_config_and_deployment_unchanged": true,
+    "same_runtime_file_set": true,
+    "all_non_allowlisted_runtime_bytes_identical": true,
+    "exact_presentation_exceptions_pass": true
+  },
+  "errors": [],
+  "differences": [
+    {
+      "path": "VERSION",
+      "rule": "release_version_only",
+      "accepted": true,
+      "details": {
+        "baseline_version": "0.7.3",
+        "current_version": "0.7.4"
+      }
+    },
+    {
+      "path": "app/Modules/InvoiceDocument.php",
+      "rule": "two_static_styles_only",
+      "accepted": true,
+      "details": {
+        "non_style_source_sha256": "595dab8869e7b4c6e3cb0e8b8ee1c405af55903b1bb94882557de6dbe732b9e2",
+        "non_style_source_identical": true,
+        "print_geometry_and_font_metrics_identical": true,
+        "styles": [
+          {
+            "block": 1,
+            "baseline_sha256": "5f84b72e80590770f5c1ef9958f73633d49f4badb266e79cf308e6b52ebb55a2",
+            "current_sha256": "0ed32927653a4bbf76bca5de01ce4088db9d8124f18711b85a5d7fde0d0498b7"
+          },
+          {
+            "block": 2,
+            "baseline_sha256": "55151f5a1cff436294e566e58485999ebb79b5beabe7292abf1f9848b9d1fb7f",
+            "current_sha256": "b08ac507c92f39a94ec43c25f9ec1e30c839cc36b1e07ea22baf818e3d054823"
+          }
+        ]
+      }
+    },
+    {
+      "path": "public/assets/app.css",
+      "rule": "active_stylesheet",
+      "accepted": true,
+      "details": {
+        "scope": "All content in this active CSS stylesheet is presentation scope"
+      }
+    },
+    {
+      "path": "public/assets/app.js",
+      "rule": "one_static_style_and_five_import_cache_versions",
+      "accepted": true,
+      "details": {
+        "normalized_source_sha256": "862edc73fd75390ced45bf854baf5a016d33822b77f3ba955d9050448450c17f",
+        "non_presentation_source_identical": true,
+        "cache_queries": 5,
+        "styles": [
+          {
+            "block": 1,
+            "baseline_sha256": "659f3da129e2082cd18800c1841427e1d80161677b66c4b864879fc0be7c8c96",
+            "current_sha256": "5c07f6671317c31a2ffd5e44a6854a00cb061bc55b2cd07c69c3227e3fe5a879"
+          }
+        ]
+      }
+    },
+    {
+      "path": "public/assets/auth-v064.css",
+      "rule": "active_stylesheet",
+      "accepted": true,
+      "details": {
+        "scope": "All content in this active CSS stylesheet is presentation scope"
+      }
+    },
+    {
+      "path": "public/assets/inventory-v064.css",
+      "rule": "active_stylesheet",
+      "accepted": true,
+      "details": {
+        "scope": "All content in this active CSS stylesheet is presentation scope"
+      }
+    },
+    {
+      "path": "public/assets/payment-qr-v064.css",
+      "rule": "active_stylesheet",
+      "accepted": true,
+      "details": {
+        "scope": "All content in this active CSS stylesheet is presentation scope"
+      }
+    },
+    {
+      "path": "public/assets/pos-icon.svg",
+      "rule": "fill_and_stroke_palette_only",
+      "accepted": true,
+      "details": {
+        "exact_literal_replacements": 3,
+        "geometry_identical": true
+      }
+    },
+    {
+      "path": "public/assets/reports-v064.css",
+      "rule": "active_stylesheet",
+      "accepted": true,
+      "details": {
+        "scope": "All content in this active CSS stylesheet is presentation scope"
+      }
+    },
+    {
+      "path": "public/assets/service-v064.css",
+      "rule": "active_stylesheet",
+      "accepted": true,
+      "details": {
+        "scope": "All content in this active CSS stylesheet is presentation scope"
+      }
+    },
+    {
+      "path": "public/assets/service-v064.js",
+      "rule": "one_export_cache_version",
+      "accepted": true,
+      "details": {
+        "normalized_source_sha256": "2a77eb38e56cc56f870c091cd97647048939c51dd3809a1ab3c830e644215ab7",
+        "cache_queries": 1
+      }
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "rule": "theme_and_background_colors_only",
+      "accepted": true,
+      "details": {
+        "exact_literal_replacements": 2
+      }
+    },
+    {
+      "path": "views/shell.php",
+      "rule": "fallback_version_and_theme_color_only",
+      "accepted": true,
+      "details": {
+        "exact_literal_replacements": 2
+      }
+    }
+  ],
+  "runtime_files": [
+    {
+      "path": ".dockerignore",
+      "status": "unchanged",
+      "baseline_sha256": "c65eaa738c83326da92c6c53613a4136d81e67afbfe251fba4155ec017954cb7",
+      "current_sha256": "c65eaa738c83326da92c6c53613a4136d81e67afbfe251fba4155ec017954cb7",
+      "baseline_size_bytes": 40,
+      "current_size_bytes": 40
+    },
+    {
+      "path": ".env.example",
+      "status": "unchanged",
+      "baseline_sha256": "c00e0242baa6342c1f95976f262929a2f9a65798031ad5e53fb061a69ad1230c",
+      "current_sha256": "c00e0242baa6342c1f95976f262929a2f9a65798031ad5e53fb061a69ad1230c",
+      "baseline_size_bytes": 1501,
+      "current_size_bytes": 1501
+    },
+    {
+      "path": "Dockerfile",
+      "status": "unchanged",
+      "baseline_sha256": "7bb1cb9cc82bead5b6c0ba366cf41103a06e23cc7a11e07e521dad6882c06535",
+      "current_sha256": "7bb1cb9cc82bead5b6c0ba366cf41103a06e23cc7a11e07e521dad6882c06535",
+      "baseline_size_bytes": 595,
+      "current_size_bytes": 595
+    },
+    {
+      "path": "Dockerfile.lan",
+      "status": "unchanged",
+      "baseline_sha256": "fb9b6640f950db433b54965e550b5657ffa36340188dd3549c73683347984369",
+      "current_sha256": "fb9b6640f950db433b54965e550b5657ffa36340188dd3549c73683347984369",
+      "baseline_size_bytes": 1088,
+      "current_size_bytes": 1088
+    },
+    {
+      "path": "VERSION",
+      "status": "changed",
+      "baseline_sha256": "9c788a838dc1f6bfd80fa39757a95f94260071c35011c9a05301da1c73507657",
+      "current_sha256": "786aebf3f673c87c5f643e65953ffd9b336284b41b28d54c7aeee806fcdd8ea4",
+      "baseline_size_bytes": 6,
+      "current_size_bytes": 6
+    },
+    {
+      "path": "app/Application.php",
+      "status": "unchanged",
+      "baseline_sha256": "3cb455cbdf934c77c75ed762969cd1f3dd019418709b5ee6e8411a2f1af69be7",
+      "current_sha256": "3cb455cbdf934c77c75ed762969cd1f3dd019418709b5ee6e8411a2f1af69be7",
+      "baseline_size_bytes": 4442,
+      "current_size_bytes": 4442
+    },
+    {
+      "path": "app/Core/Audit.php",
+      "status": "unchanged",
+      "baseline_sha256": "90946580784c05ddbcd802a64a99fc0768ca17d95638146f3031ee8e5ff2502f",
+      "current_sha256": "90946580784c05ddbcd802a64a99fc0768ca17d95638146f3031ee8e5ff2502f",
+      "baseline_size_bytes": 2083,
+      "current_size_bytes": 2083
+    },
+    {
+      "path": "app/Core/Clock.php",
+      "status": "unchanged",
+      "baseline_sha256": "2d1654aab950d261dd3822259376d296d57afec3d7ef08ee1b09eebbb0116a14",
+      "current_sha256": "2d1654aab950d261dd3822259376d296d57afec3d7ef08ee1b09eebbb0116a14",
+      "baseline_size_bytes": 665,
+      "current_size_bytes": 665
+    },
+    {
+      "path": "app/Core/Config.php",
+      "status": "unchanged",
+      "baseline_sha256": "7707c35172a013a47eefc04471bb3056e68b00107dd71ca08435d14658c9100c",
+      "current_sha256": "7707c35172a013a47eefc04471bb3056e68b00107dd71ca08435d14658c9100c",
+      "baseline_size_bytes": 1291,
+      "current_size_bytes": 1291
+    },
+    {
+      "path": "app/Core/Crypto.php",
+      "status": "unchanged",
+      "baseline_sha256": "ffce22eac97d43163a5f36b9c9cbee965ccf3a997a7cfa7d336cae038b76b0b7",
+      "current_sha256": "ffce22eac97d43163a5f36b9c9cbee965ccf3a997a7cfa7d336cae038b76b0b7",
+      "baseline_size_bytes": 3033,
+      "current_size_bytes": 3033
+    },
+    {
+      "path": "app/Core/Database.php",
+      "status": "unchanged",
+      "baseline_sha256": "0a3cd699dd03fde9015b6a729afac2b671eaf461cee8f39b9b6c96b66319aa99",
+      "current_sha256": "0a3cd699dd03fde9015b6a729afac2b671eaf461cee8f39b9b6c96b66319aa99",
+      "baseline_size_bytes": 2969,
+      "current_size_bytes": 2969
+    },
+    {
+      "path": "app/Core/Decimal.php",
+      "status": "unchanged",
+      "baseline_sha256": "5d4883fa66d7570420f17788d657fef94cd8171c5448461e1eab2c74d8fb055d",
+      "current_sha256": "5d4883fa66d7570420f17788d657fef94cd8171c5448461e1eab2c74d8fb055d",
+      "baseline_size_bytes": 1361,
+      "current_size_bytes": 1361
+    },
+    {
+      "path": "app/Core/Driver.php",
+      "status": "unchanged",
+      "baseline_sha256": "b6fac6f9b111ba6fdad8f60a2b4171bb0349c2468a799f959ca6d4760a73c42a",
+      "current_sha256": "b6fac6f9b111ba6fdad8f60a2b4171bb0349c2468a799f959ca6d4760a73c42a",
+      "baseline_size_bytes": 324,
+      "current_size_bytes": 324
+    },
+    {
+      "path": "app/Core/Input.php",
+      "status": "unchanged",
+      "baseline_sha256": "f2ff224ca945783a7354b52486740fc02b13612b63cdd18262619808409a6b80",
+      "current_sha256": "f2ff224ca945783a7354b52486740fc02b13612b63cdd18262619808409a6b80",
+      "baseline_size_bytes": 2951,
+      "current_size_bytes": 2951
+    },
+    {
+      "path": "app/Core/Migrator.php",
+      "status": "unchanged",
+      "baseline_sha256": "caeae8eeeeec2d0f38fd9018d1c4fddd62b5421a7b0e12db33f49008e781ddbb",
+      "current_sha256": "caeae8eeeeec2d0f38fd9018d1c4fddd62b5421a7b0e12db33f49008e781ddbb",
+      "baseline_size_bytes": 16549,
+      "current_size_bytes": 16549
+    },
+    {
+      "path": "app/Core/Page.php",
+      "status": "unchanged",
+      "baseline_sha256": "46b32545d471c636eae884fba0a792c99ea2e797a220c57f1b1d5f0e00cd7176",
+      "current_sha256": "46b32545d471c636eae884fba0a792c99ea2e797a220c57f1b1d5f0e00cd7176",
+      "baseline_size_bytes": 894,
+      "current_size_bytes": 894
+    },
+    {
+      "path": "app/Core/PdoDriver.php",
+      "status": "unchanged",
+      "baseline_sha256": "3a99340ea140240c015c0abea9210d428fd71f4b807337b47b6e95382a242519",
+      "current_sha256": "3a99340ea140240c015c0abea9210d428fd71f4b807337b47b6e95382a242519",
+      "baseline_size_bytes": 1799,
+      "current_size_bytes": 1799
+    },
+    {
+      "path": "app/Core/Problem.php",
+      "status": "unchanged",
+      "baseline_sha256": "9b760213dfaf4cf444a82337c14051ab3c7f64cab43dd741be4588d7afac9ecb",
+      "current_sha256": "9b760213dfaf4cf444a82337c14051ab3c7f64cab43dd741be4588d7afac9ecb",
+      "baseline_size_bytes": 458,
+      "current_size_bytes": 458
+    },
+    {
+      "path": "app/Http/Kernel.php",
+      "status": "unchanged",
+      "baseline_sha256": "cb71761ea17f17bf852dfb2c9ba093c5010624aac28c3eb4992669914e794d4b",
+      "current_sha256": "cb71761ea17f17bf852dfb2c9ba093c5010624aac28c3eb4992669914e794d4b",
+      "baseline_size_bytes": 32932,
+      "current_size_bytes": 32932
+    },
+    {
+      "path": "app/Modules/Billing.php",
+      "status": "unchanged",
+      "baseline_sha256": "a209666104353ad54ab17fa5595d61273672e54e4d1ed9c3170fdd3ae7532b5f",
+      "current_sha256": "a209666104353ad54ab17fa5595d61273672e54e4d1ed9c3170fdd3ae7532b5f",
+      "baseline_size_bytes": 16719,
+      "current_size_bytes": 16719
+    },
+    {
+      "path": "app/Modules/BillingSettings.php",
+      "status": "unchanged",
+      "baseline_sha256": "0025560d466bbd06de8c28280512f1197161417990000b5d7901eb23b5394aad",
+      "current_sha256": "0025560d466bbd06de8c28280512f1197161417990000b5d7901eb23b5394aad",
+      "baseline_size_bytes": 19084,
+      "current_size_bytes": 19084
+    },
+    {
+      "path": "app/Modules/Catalog.php",
+      "status": "unchanged",
+      "baseline_sha256": "334501098be3d65753401b43f86b0b6281872687dca6d83e2f27fb1b5b4650bb",
+      "current_sha256": "334501098be3d65753401b43f86b0b6281872687dca6d83e2f27fb1b5b4650bb",
+      "baseline_size_bytes": 32474,
+      "current_size_bytes": 32474
+    },
+    {
+      "path": "app/Modules/CatalogImport.php",
+      "status": "unchanged",
+      "baseline_sha256": "504f00b7e9b5db8189cd94f89ab4780f88e9d122457db737611937f969f1b558",
+      "current_sha256": "504f00b7e9b5db8189cd94f89ab4780f88e9d122457db737611937f969f1b558",
+      "baseline_size_bytes": 23652,
+      "current_size_bytes": 23652
+    },
+    {
+      "path": "app/Modules/DefenseSetup.php",
+      "status": "unchanged",
+      "baseline_sha256": "b6bc424df8319c197136b3a4392199060afd64b2eadf90ca8e39b364ebc9728e",
+      "current_sha256": "b6bc424df8319c197136b3a4392199060afd64b2eadf90ca8e39b364ebc9728e",
+      "baseline_size_bytes": 8826,
+      "current_size_bytes": 8826
+    },
+    {
+      "path": "app/Modules/DiningGroups.php",
+      "status": "unchanged",
+      "baseline_sha256": "97660928d1dc122a96dbac19f85cfa091a98c493cbb670cb8ae1a61a07279c03",
+      "current_sha256": "97660928d1dc122a96dbac19f85cfa091a98c493cbb670cb8ae1a61a07279c03",
+      "baseline_size_bytes": 6498,
+      "current_size_bytes": 6498
+    },
+    {
+      "path": "app/Modules/DiscountVerification.php",
+      "status": "unchanged",
+      "baseline_sha256": "d2f7e01a24fcf7bff76c5da65b9b38496297aef714fbdaf4d415d618c1c942f5",
+      "current_sha256": "d2f7e01a24fcf7bff76c5da65b9b38496297aef714fbdaf4d415d618c1c942f5",
+      "baseline_size_bytes": 10103,
+      "current_size_bytes": 10103
+    },
+    {
+      "path": "app/Modules/Finance.php",
+      "status": "unchanged",
+      "baseline_sha256": "6e4828b9944cac5528488f392ee79a94e9c7057dd503c7005040ee2ffa9ad0df",
+      "current_sha256": "6e4828b9944cac5528488f392ee79a94e9c7057dd503c7005040ee2ffa9ad0df",
+      "baseline_size_bytes": 8772,
+      "current_size_bytes": 8772
+    },
+    {
+      "path": "app/Modules/Inventory.php",
+      "status": "unchanged",
+      "baseline_sha256": "731739cbde6acd68404442b539a1b362f716532572b6c1f00590b993ef4694b3",
+      "current_sha256": "731739cbde6acd68404442b539a1b362f716532572b6c1f00590b993ef4694b3",
+      "baseline_size_bytes": 49236,
+      "current_size_bytes": 49236
+    },
+    {
+      "path": "app/Modules/InventoryLots.php",
+      "status": "unchanged",
+      "baseline_sha256": "e7ab629e603c684dc4545e93b30f7eca89ce054849b67b1721174ae748d21656",
+      "current_sha256": "e7ab629e603c684dc4545e93b30f7eca89ce054849b67b1721174ae748d21656",
+      "baseline_size_bytes": 11925,
+      "current_size_bytes": 11925
+    },
+    {
+      "path": "app/Modules/InventoryPurchasing.php",
+      "status": "unchanged",
+      "baseline_sha256": "7834628938e176c64d30c6eeb267995a35db9bfce0389a24773521b25890e067",
+      "current_sha256": "7834628938e176c64d30c6eeb267995a35db9bfce0389a24773521b25890e067",
+      "baseline_size_bytes": 18934,
+      "current_size_bytes": 18934
+    },
+    {
+      "path": "app/Modules/InvoiceDocument.php",
+      "status": "changed",
+      "baseline_sha256": "1df9c0f7af0f7f02ac9ffd46d6671b30f142e4751677988fe334692e4a25f78f",
+      "current_sha256": "56e052b5dfb8176fedc62f29fa1c863d4fe01c0aeabdf7ec5e0390454867efd5",
+      "baseline_size_bytes": 17809,
+      "current_size_bytes": 17837
+    },
+    {
+      "path": "app/Modules/MenuOptions.php",
+      "status": "unchanged",
+      "baseline_sha256": "af2204ee419e64e74f9c8d7377a6fef0d0bc1aaeb872a86505e1cfe165f28107",
+      "current_sha256": "af2204ee419e64e74f9c8d7377a6fef0d0bc1aaeb872a86505e1cfe165f28107",
+      "baseline_size_bytes": 7965,
+      "current_size_bytes": 7965
+    },
+    {
+      "path": "app/Modules/MenuPresentation.php",
+      "status": "unchanged",
+      "baseline_sha256": "fba3be607372ad1ff3c70023e8570df64317efee97059b984e875a7f42108cac",
+      "current_sha256": "fba3be607372ad1ff3c70023e8570df64317efee97059b984e875a7f42108cac",
+      "baseline_size_bytes": 6518,
+      "current_size_bytes": 6518
+    },
+    {
+      "path": "app/Modules/OperationalReports.php",
+      "status": "unchanged",
+      "baseline_sha256": "018952f913f529f22c235b942c05daed342df7c1bd2d9b74a7b4e0686a34bc36",
+      "current_sha256": "018952f913f529f22c235b942c05daed342df7c1bd2d9b74a7b4e0686a34bc36",
+      "baseline_size_bytes": 37620,
+      "current_size_bytes": 37620
+    },
+    {
+      "path": "app/Modules/PaymentQr.php",
+      "status": "unchanged",
+      "baseline_sha256": "e5ebd48bc7101f4ea0679ac6c382a8d51fcc77cd998470f436b1ec74d353a2c9",
+      "current_sha256": "e5ebd48bc7101f4ea0679ac6c382a8d51fcc77cd998470f436b1ec74d353a2c9",
+      "baseline_size_bytes": 4583,
+      "current_size_bytes": 4583
+    },
+    {
+      "path": "app/Modules/Penalties.php",
+      "status": "unchanged",
+      "baseline_sha256": "8c8b9ccfeeebdb52f8659e46f6fe12b6d8c7d11fe402d7f375283761e2c245bb",
+      "current_sha256": "8c8b9ccfeeebdb52f8659e46f6fe12b6d8c7d11fe402d7f375283761e2c245bb",
+      "baseline_size_bytes": 9312,
+      "current_size_bytes": 9312
+    },
+    {
+      "path": "app/Modules/Pos.php",
+      "status": "unchanged",
+      "baseline_sha256": "04789c3168e2ea7fd8cd8af958a8809161f71684adcded71dabaf1d24a18ce71",
+      "current_sha256": "04789c3168e2ea7fd8cd8af958a8809161f71684adcded71dabaf1d24a18ce71",
+      "baseline_size_bytes": 54350,
+      "current_size_bytes": 54350
+    },
+    {
+      "path": "app/Modules/Reports.php",
+      "status": "unchanged",
+      "baseline_sha256": "961d0ed3c321c22e9f189ba008ca44ceb71616d85f7d25a5ba2ad2b1910d53d7",
+      "current_sha256": "961d0ed3c321c22e9f189ba008ca44ceb71616d85f7d25a5ba2ad2b1910d53d7",
+      "baseline_size_bytes": 12019,
+      "current_size_bytes": 12019
+    },
+    {
+      "path": "app/Modules/ServiceControl.php",
+      "status": "unchanged",
+      "baseline_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "current_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "baseline_size_bytes": 123,
+      "current_size_bytes": 123
+    },
+    {
+      "path": "app/Modules/Sessions.php",
+      "status": "unchanged",
+      "baseline_sha256": "c96dc437a8007d8c1f7bfb03e0d55c25cf684e3d403089dcb9257f25bf825f48",
+      "current_sha256": "c96dc437a8007d8c1f7bfb03e0d55c25cf684e3d403089dcb9257f25bf825f48",
+      "baseline_size_bytes": 41081,
+      "current_size_bytes": 41081
+    },
+    {
+      "path": "app/Modules/StockReceiptImages.php",
+      "status": "unchanged",
+      "baseline_sha256": "028ef71982238b0b9f685e6b24761e88c4f0df06295ed23d2948c9a247b60653",
+      "current_sha256": "028ef71982238b0b9f685e6b24761e88c4f0df06295ed23d2948c9a247b60653",
+      "baseline_size_bytes": 3058,
+      "current_size_bytes": 3058
+    },
+    {
+      "path": "app/Modules/TableService.php",
+      "status": "unchanged",
+      "baseline_sha256": "04fe51297f317786784b21214a62518309e7005b96ce7ae6bf29ebf83dd6f1f1",
+      "current_sha256": "04fe51297f317786784b21214a62518309e7005b96ce7ae6bf29ebf83dd6f1f1",
+      "baseline_size_bytes": 18446,
+      "current_size_bytes": 18446
+    },
+    {
+      "path": "app/Modules/UnliPortions.php",
+      "status": "unchanged",
+      "baseline_sha256": "0173caf25e9e6696a9b61cc407940ea1c71b91961e054feaa9c6e8f14f0733b7",
+      "current_sha256": "0173caf25e9e6696a9b61cc407940ea1c71b91961e054feaa9c6e8f14f0733b7",
+      "baseline_size_bytes": 1815,
+      "current_size_bytes": 1815
+    },
+    {
+      "path": "app/Security/AccountPassword.php",
+      "status": "unchanged",
+      "baseline_sha256": "0c48f306faecc7268bf576a0f0b5bb50037e640beee1af05ac3126b4b0aa6692",
+      "current_sha256": "0c48f306faecc7268bf576a0f0b5bb50037e640beee1af05ac3126b4b0aa6692",
+      "baseline_size_bytes": 1359,
+      "current_size_bytes": 1359
+    },
+    {
+      "path": "app/Security/BootstrapOwners.php",
+      "status": "unchanged",
+      "baseline_sha256": "514bf5582084ee3bca9dba466de2ebd6609e543b2bfd6f4a57d9ea2289c91fd0",
+      "current_sha256": "514bf5582084ee3bca9dba466de2ebd6609e543b2bfd6f4a57d9ea2289c91fd0",
+      "baseline_size_bytes": 5124,
+      "current_size_bytes": 5124
+    },
+    {
+      "path": "app/Security/DemoOwner.php",
+      "status": "unchanged",
+      "baseline_sha256": "a973952238a85a7a89b1e4a935ca6f4ef345994e65478b02a9ee9eef5c3dc561",
+      "current_sha256": "a973952238a85a7a89b1e4a935ca6f4ef345994e65478b02a9ee9eef5c3dc561",
+      "baseline_size_bytes": 1582,
+      "current_size_bytes": 1582
+    },
+    {
+      "path": "app/Security/FactorProvider.php",
+      "status": "unchanged",
+      "baseline_sha256": "47f01d41264255f4df2b3aa8af1d1d1907810241c9e0042ed761f61faea5ea36",
+      "current_sha256": "47f01d41264255f4df2b3aa8af1d1d1907810241c9e0042ed761f61faea5ea36",
+      "baseline_size_bytes": 723,
+      "current_size_bytes": 723
+    },
+    {
+      "path": "app/Security/Factors.php",
+      "status": "unchanged",
+      "baseline_sha256": "0d18720250909edfc9829992e427d42fe5012f0d9db7205218dafe8bef71add5",
+      "current_sha256": "0d18720250909edfc9829992e427d42fe5012f0d9db7205218dafe8bef71add5",
+      "baseline_size_bytes": 9081,
+      "current_size_bytes": 9081
+    },
+    {
+      "path": "app/Security/Gate.php",
+      "status": "unchanged",
+      "baseline_sha256": "e7d2a2cb901d5c0fa3c4d0f495f3dccc0367d0cc614ddeb8e766792058ec8198",
+      "current_sha256": "e7d2a2cb901d5c0fa3c4d0f495f3dccc0367d0cc614ddeb8e766792058ec8198",
+      "baseline_size_bytes": 5286,
+      "current_size_bytes": 5286
+    },
+    {
+      "path": "app/Security/Governance.php",
+      "status": "unchanged",
+      "baseline_sha256": "ee7b4b67b85ff25fda921aa5dfaaa533be9fdee741fbd3cc37810af8c9fadfa4",
+      "current_sha256": "ee7b4b67b85ff25fda921aa5dfaaa533be9fdee741fbd3cc37810af8c9fadfa4",
+      "baseline_size_bytes": 25202,
+      "current_size_bytes": 25202
+    },
+    {
+      "path": "app/Security/Identity.php",
+      "status": "unchanged",
+      "baseline_sha256": "03e48ed74bab505157bd1b9462cb90146067e58a4ba17c3c64d0b72c88e0b7e8",
+      "current_sha256": "03e48ed74bab505157bd1b9462cb90146067e58a4ba17c3c64d0b72c88e0b7e8",
+      "baseline_size_bytes": 36402,
+      "current_size_bytes": 36402
+    },
+    {
+      "path": "app/Security/LibraryFactors.php",
+      "status": "unchanged",
+      "baseline_sha256": "1c59b64176d1684e1d08a7a8a99c096d25c3ebfccfb63df5aa87cd2be3a43e91",
+      "current_sha256": "1c59b64176d1684e1d08a7a8a99c096d25c3ebfccfb63df5aa87cd2be3a43e91",
+      "baseline_size_bytes": 7487,
+      "current_size_bytes": 7487
+    },
+    {
+      "path": "app/Security/MailProofs.php",
+      "status": "unchanged",
+      "baseline_sha256": "17abb0da884e43e7a8e4b11eab233d20681964db63bc75f9f02dd476739113ee",
+      "current_sha256": "17abb0da884e43e7a8e4b11eab233d20681964db63bc75f9f02dd476739113ee",
+      "baseline_size_bytes": 11921,
+      "current_size_bytes": 11921
+    },
+    {
+      "path": "app/Security/MailWorker.php",
+      "status": "unchanged",
+      "baseline_sha256": "a31f658cd83e2207c4b4aebae9bcebd43fb6b3a58b3ec276db7afa01da3ab0cc",
+      "current_sha256": "a31f658cd83e2207c4b4aebae9bcebd43fb6b3a58b3ec276db7afa01da3ab0cc",
+      "baseline_size_bytes": 17660,
+      "current_size_bytes": 17660
+    },
+    {
+      "path": "app/Security/Onboarding.php",
+      "status": "unchanged",
+      "baseline_sha256": "b7fb86598ee5b71d0d79d15fe0ae1aa39c1121c871da80ed393cba93937e87e2",
+      "current_sha256": "b7fb86598ee5b71d0d79d15fe0ae1aa39c1121c871da80ed393cba93937e87e2",
+      "baseline_size_bytes": 28737,
+      "current_size_bytes": 28737
+    },
+    {
+      "path": "app/Security/OwnerAccess.php",
+      "status": "unchanged",
+      "baseline_sha256": "42d951b3a8be88fa73a8ddcc47bb283b4bc8932fff255ffa9f062a407bc5e8b2",
+      "current_sha256": "42d951b3a8be88fa73a8ddcc47bb283b4bc8932fff255ffa9f062a407bc5e8b2",
+      "baseline_size_bytes": 21790,
+      "current_size_bytes": 21790
+    },
+    {
+      "path": "app/Security/RateLimiter.php",
+      "status": "unchanged",
+      "baseline_sha256": "c953afc410e0f2639498cc87786d27f3108d2ba9a78159eff7d62710f0279770",
+      "current_sha256": "c953afc410e0f2639498cc87786d27f3108d2ba9a78159eff7d62710f0279770",
+      "baseline_size_bytes": 2517,
+      "current_size_bytes": 2517
+    },
+    {
+      "path": "app/Security/Recovery.php",
+      "status": "unchanged",
+      "baseline_sha256": "8ec91f17300ef96d22f2e7831600339b773b21217503b795b0334b9b7a030071",
+      "current_sha256": "8ec91f17300ef96d22f2e7831600339b773b21217503b795b0334b9b7a030071",
+      "baseline_size_bytes": 12868,
+      "current_size_bytes": 12868
+    },
+    {
+      "path": "app/Security/TerminalAccess.php",
+      "status": "unchanged",
+      "baseline_sha256": "d03af377be7d46fcde32cead9b5c64cb6527837c3ec3296fbff39538a1e80978",
+      "current_sha256": "d03af377be7d46fcde32cead9b5c64cb6527837c3ec3296fbff39538a1e80978",
+      "baseline_size_bytes": 17324,
+      "current_size_bytes": 17324
+    },
+    {
+      "path": "app/Tools/AppContainerControl.php",
+      "status": "unchanged",
+      "baseline_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "current_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "baseline_size_bytes": 123,
+      "current_size_bytes": 123
+    },
+    {
+      "path": "app/Tools/CafeCatalogUpgrade.php",
+      "status": "unchanged",
+      "baseline_sha256": "9a92dd645659d069e4fa1dd136b1d2405ad99078539d20a1ea9681d732c81cdc",
+      "current_sha256": "9a92dd645659d069e4fa1dd136b1d2405ad99078539d20a1ea9681d732c81cdc",
+      "baseline_size_bytes": 3119,
+      "current_size_bytes": 3119
+    },
+    {
+      "path": "app/Tools/ControlSetup.php",
+      "status": "unchanged",
+      "baseline_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "current_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "baseline_size_bytes": 123,
+      "current_size_bytes": 123
+    },
+    {
+      "path": "app/Tools/DockerAppControl.php",
+      "status": "unchanged",
+      "baseline_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "current_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "baseline_size_bytes": 123,
+      "current_size_bytes": 123
+    },
+    {
+      "path": "app/Tools/Installer.php",
+      "status": "unchanged",
+      "baseline_sha256": "2fdaef90726d8676256be9c25fbf9a0d8f02d1cc61dbc8088fcdf7cb339d8d4d",
+      "current_sha256": "2fdaef90726d8676256be9c25fbf9a0d8f02d1cc61dbc8088fcdf7cb339d8d4d",
+      "baseline_size_bytes": 25318,
+      "current_size_bytes": 25318
+    },
+    {
+      "path": "app/Tools/LanSetup.php",
+      "status": "unchanged",
+      "baseline_sha256": "f7276de361d38c30ec07d7fe0526a38ac076cb92c68f1aa6e33100a3019cc027",
+      "current_sha256": "f7276de361d38c30ec07d7fe0526a38ac076cb92c68f1aa6e33100a3019cc027",
+      "baseline_size_bytes": 5703,
+      "current_size_bytes": 5703
+    },
+    {
+      "path": "app/Tools/Maintenance.php",
+      "status": "unchanged",
+      "baseline_sha256": "7a9caf1aeae0045cdc55975cc327eaada2f631a16649f170e654f41cd4f4a7c3",
+      "current_sha256": "7a9caf1aeae0045cdc55975cc327eaada2f631a16649f170e654f41cd4f4a7c3",
+      "baseline_size_bytes": 10942,
+      "current_size_bytes": 10942
+    },
+    {
+      "path": "app/Tools/ManualInventorySetup.php",
+      "status": "unchanged",
+      "baseline_sha256": "cec5a1673da5c8201300ddb78963d18a3bfc753a44f8079d70c28aa76cd08bb2",
+      "current_sha256": "cec5a1673da5c8201300ddb78963d18a3bfc753a44f8079d70c28aa76cd08bb2",
+      "baseline_size_bytes": 9001,
+      "current_size_bytes": 9001
+    },
+    {
+      "path": "app/Tools/OperationalState.php",
+      "status": "unchanged",
+      "baseline_sha256": "3f8b3c4623c62c69fa394752d987dfce8870357b393cc8655522fbba58792122",
+      "current_sha256": "3f8b3c4623c62c69fa394752d987dfce8870357b393cc8655522fbba58792122",
+      "baseline_size_bytes": 1863,
+      "current_size_bytes": 1863
+    },
+    {
+      "path": "app/Tools/RemoteSetup.php",
+      "status": "unchanged",
+      "baseline_sha256": "ccac656f08b67947f8ea1139c3be7e1af446ee7d0aeee260da4811644e0e205c",
+      "current_sha256": "ccac656f08b67947f8ea1139c3be7e1af446ee7d0aeee260da4811644e0e205c",
+      "baseline_size_bytes": 17800,
+      "current_size_bytes": 17800
+    },
+    {
+      "path": "app/Tools/ServiceControlLock.php",
+      "status": "unchanged",
+      "baseline_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "current_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "baseline_size_bytes": 123,
+      "current_size_bytes": 123
+    },
+    {
+      "path": "app/Tools/ServiceControlWorker.php",
+      "status": "unchanged",
+      "baseline_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "current_sha256": "2aa0d368af7b6b9dc36459a1065f6167eb674a11308922a4dbee33fe75102aa4",
+      "baseline_size_bytes": 123,
+      "current_size_bytes": 123
+    },
+    {
+      "path": "bin/console.php",
+      "status": "unchanged",
+      "baseline_sha256": "88b70487a7e075178e075e8dedea85eacbfbd4685917833db1e49c78a120da77",
+      "current_sha256": "88b70487a7e075178e075e8dedea85eacbfbd4685917833db1e49c78a120da77",
+      "baseline_size_bytes": 8175,
+      "current_size_bytes": 8175
+    },
+    {
+      "path": "bin/container-health.php",
+      "status": "unchanged",
+      "baseline_sha256": "131aa12de433b02705c6e51059809af2bb51760f8e3850a42f5c84ae18ce37fb",
+      "current_sha256": "131aa12de433b02705c6e51059809af2bb51760f8e3850a42f5c84ae18ce37fb",
+      "baseline_size_bytes": 293,
+      "current_size_bytes": 293
+    },
+    {
+      "path": "bin/control-runner.php",
+      "status": "unchanged",
+      "baseline_sha256": "77d35cd5e05c6dcc11b782e5ff94c19759f8f5f44ae347b886da29d17d4e6921",
+      "current_sha256": "77d35cd5e05c6dcc11b782e5ff94c19759f8f5f44ae347b886da29d17d4e6921",
+      "baseline_size_bytes": 323,
+      "current_size_bytes": 323
+    },
+    {
+      "path": "bootstrap.php",
+      "status": "unchanged",
+      "baseline_sha256": "1a82b50260a8b93ed8dab0034b5609584b973bf6b748680304fdc432f9f15043",
+      "current_sha256": "1a82b50260a8b93ed8dab0034b5609584b973bf6b748680304fdc432f9f15043",
+      "baseline_size_bytes": 342,
+      "current_size_bytes": 342
+    },
+    {
+      "path": "compose.controls.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "c2f23a5153b80a8b82e60f7fa5eaa9308864ccc125d4e8d9178aa055421737ff",
+      "current_sha256": "c2f23a5153b80a8b82e60f7fa5eaa9308864ccc125d4e8d9178aa055421737ff",
+      "baseline_size_bytes": 260,
+      "current_size_bytes": 260
+    },
+    {
+      "path": "compose.fresh.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "1f1c7c88b92bb591892a438d90e9905f31b882bf350ccb010158befd695c5f7a",
+      "current_sha256": "1f1c7c88b92bb591892a438d90e9905f31b882bf350ccb010158befd695c5f7a",
+      "baseline_size_bytes": 2255,
+      "current_size_bytes": 2255
+    },
+    {
+      "path": "compose.lan.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "60c7d74a9831252ade5fc70982b330457406e084ab1ac8d0d8753a427b9971fd",
+      "current_sha256": "60c7d74a9831252ade5fc70982b330457406e084ab1ac8d0d8753a427b9971fd",
+      "baseline_size_bytes": 2283,
+      "current_size_bytes": 2283
+    },
+    {
+      "path": "compose.override.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "c152209f17fc6d4802ee38718d2efd4554c55f286bfd1be028596251b8e7149c",
+      "current_sha256": "c152209f17fc6d4802ee38718d2efd4554c55f286bfd1be028596251b8e7149c",
+      "baseline_size_bytes": 384,
+      "current_size_bytes": 384
+    },
+    {
+      "path": "compose.owner-demo.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "4e0e190e2285ac9ef6a126d918c62846691256d3b0f3fef28392e02ba7be97de",
+      "current_sha256": "4e0e190e2285ac9ef6a126d918c62846691256d3b0f3fef28392e02ba7be97de",
+      "baseline_size_bytes": 3020,
+      "current_size_bytes": 3020
+    },
+    {
+      "path": "compose.remote.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "605a7269e4ade39c9fb9047cd69eff3631a7d86ea82577b085c4f06d74025023",
+      "current_sha256": "605a7269e4ade39c9fb9047cd69eff3631a7d86ea82577b085c4f06d74025023",
+      "baseline_size_bytes": 3030,
+      "current_size_bytes": 3030
+    },
+    {
+      "path": "compose.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "63598f6ea36087d436254434e2470d7b82be23903e28f5ae3e5cdc45d9e6c4ce",
+      "current_sha256": "63598f6ea36087d436254434e2470d7b82be23903e28f5ae3e5cdc45d9e6c4ce",
+      "baseline_size_bytes": 730,
+      "current_size_bytes": 730
+    },
+    {
+      "path": "composer.json",
+      "status": "unchanged",
+      "baseline_sha256": "2b6352017c4bafede3873a9f695a8d34736b1f71d5876da45218ef96b6547717",
+      "current_sha256": "2b6352017c4bafede3873a9f695a8d34736b1f71d5876da45218ef96b6547717",
+      "baseline_size_bytes": 2703,
+      "current_size_bytes": 2703
+    },
+    {
+      "path": "composer.lock",
+      "status": "unchanged",
+      "baseline_sha256": "054f3a71cd762ec3656e35cc7ed1eb798292a321de6bdb08aae128c69c9e0f3f",
+      "current_sha256": "054f3a71cd762ec3656e35cc7ed1eb798292a321de6bdb08aae128c69c9e0f3f",
+      "baseline_size_bytes": 138993,
+      "current_size_bytes": 138993
+    },
+    {
+      "path": "config/archive.example.env",
+      "status": "unchanged",
+      "baseline_sha256": "dd2f3c0ac3a3ff49f311ab8fc0223b424e26effae176906323673426d3731503",
+      "current_sha256": "dd2f3c0ac3a3ff49f311ab8fc0223b424e26effae176906323673426d3731503",
+      "baseline_size_bytes": 359,
+      "current_size_bytes": 359
+    },
+    {
+      "path": "config/backup.example.env",
+      "status": "unchanged",
+      "baseline_sha256": "6af5d70ac95b38b614a3acc4faec3c00c74a826d86eb0c5e10580989d69e6abf",
+      "current_sha256": "6af5d70ac95b38b614a3acc4faec3c00c74a826d86eb0c5e10580989d69e6abf",
+      "baseline_size_bytes": 182,
+      "current_size_bytes": 182
+    },
+    {
+      "path": "config/migration.example.env",
+      "status": "unchanged",
+      "baseline_sha256": "c89e1f70d702a02985322b2105309f1eadc65e350d4491a8445ef03d41a01fb1",
+      "current_sha256": "c89e1f70d702a02985322b2105309f1eadc65e350d4491a8445ef03d41a01fb1",
+      "baseline_size_bytes": 213,
+      "current_size_bytes": 213
+    },
+    {
+      "path": "config/password-blocklist.txt",
+      "status": "unchanged",
+      "baseline_sha256": "7357b1f552c2c0ab5159b83fd6fe969e8c5838598d22fc343281e6d31afe11bf",
+      "current_sha256": "7357b1f552c2c0ab5159b83fd6fe969e8c5838598d22fc343281e6d31afe11bf",
+      "baseline_size_bytes": 198,
+      "current_size_bytes": 198
+    },
+    {
+      "path": "config/payment-qr/README.md",
+      "status": "unchanged",
+      "baseline_sha256": "2bf6c66ef9677c8fac978e57300843ac5ea762e431c1e0d7133478ae7c6607b3",
+      "current_sha256": "2bf6c66ef9677c8fac978e57300843ac5ea762e431c1e0d7133478ae7c6607b3",
+      "baseline_size_bytes": 1076,
+      "current_size_bytes": 1076
+    },
+    {
+      "path": "config/payment-qr/eclissi-receive-money.webp",
+      "status": "unchanged",
+      "baseline_sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f",
+      "current_sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f",
+      "baseline_size_bytes": 61858,
+      "current_size_bytes": 61858
+    },
+    {
+      "path": "config/worker.example.env",
+      "status": "unchanged",
+      "baseline_sha256": "d28504538568f12bc547eb47d0d2c9f587dc2a005c7e067a22739056a9cf32e5",
+      "current_sha256": "d28504538568f12bc547eb47d0d2c9f587dc2a005c7e067a22739056a9cf32e5",
+      "baseline_size_bytes": 1207,
+      "current_size_bytes": 1207
+    },
+    {
+      "path": "database/001_initial.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b",
+      "current_sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b",
+      "baseline_size_bytes": 29032,
+      "current_size_bytes": 29032
+    },
+    {
+      "path": "database/002_pos_access.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864",
+      "current_sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864",
+      "baseline_size_bytes": 1263,
+      "current_size_bytes": 1263
+    },
+    {
+      "path": "database/002_pos_access.php",
+      "status": "unchanged",
+      "baseline_sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+      "current_sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+      "baseline_size_bytes": 805,
+      "current_size_bytes": 805
+    },
+    {
+      "path": "database/003_small_cafe.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4",
+      "current_sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4",
+      "baseline_size_bytes": 862,
+      "current_size_bytes": 862
+    },
+    {
+      "path": "database/003_small_cafe.php",
+      "status": "unchanged",
+      "baseline_sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+      "current_sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+      "baseline_size_bytes": 727,
+      "current_size_bytes": 727
+    },
+    {
+      "path": "database/004_cafe_catalog.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a",
+      "current_sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a",
+      "baseline_size_bytes": 6880,
+      "current_size_bytes": 6880
+    },
+    {
+      "path": "database/004_cafe_catalog.php",
+      "status": "unchanged",
+      "baseline_sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+      "current_sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+      "baseline_size_bytes": 4968,
+      "current_size_bytes": 4968
+    },
+    {
+      "path": "database/005_billing_invoice.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65",
+      "current_sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65",
+      "baseline_size_bytes": 1431,
+      "current_size_bytes": 1431
+    },
+    {
+      "path": "database/005_billing_invoice.php",
+      "status": "unchanged",
+      "baseline_sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+      "current_sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+      "baseline_size_bytes": 1178,
+      "current_size_bytes": 1178
+    },
+    {
+      "path": "database/006_named_diners.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102",
+      "current_sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102",
+      "baseline_size_bytes": 1954,
+      "current_size_bytes": 1954
+    },
+    {
+      "path": "database/006_named_diners.php",
+      "status": "unchanged",
+      "baseline_sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+      "current_sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+      "baseline_size_bytes": 1249,
+      "current_size_bytes": 1249
+    },
+    {
+      "path": "database/007_service_control.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "5c355b68634c8c4a6d1764a97c576c288d9d9c884cd82198a4113c159e5c2c0f",
+      "current_sha256": "5c355b68634c8c4a6d1764a97c576c288d9d9c884cd82198a4113c159e5c2c0f",
+      "baseline_size_bytes": 2675,
+      "current_size_bytes": 2675
+    },
+    {
+      "path": "database/007_service_control.php",
+      "status": "unchanged",
+      "baseline_sha256": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275",
+      "current_sha256": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275",
+      "baseline_size_bytes": 2154,
+      "current_size_bytes": 2154
+    },
+    {
+      "path": "database/008_simple_operations.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "a1dba9b1633d6858d3fc213cf8188a328f32b50762a03dd8048f26b714bf700d",
+      "current_sha256": "a1dba9b1633d6858d3fc213cf8188a328f32b50762a03dd8048f26b714bf700d",
+      "baseline_size_bytes": 2141,
+      "current_size_bytes": 2141
+    },
+    {
+      "path": "database/008_simple_operations.php",
+      "status": "unchanged",
+      "baseline_sha256": "7546319af12b96d99f61f06ceff78bfd1545cec7bc4c39f7beecb3cde3f5bec4",
+      "current_sha256": "7546319af12b96d99f61f06ceff78bfd1545cec7bc4c39f7beecb3cde3f5bec4",
+      "baseline_size_bytes": 1458,
+      "current_size_bytes": 1458
+    },
+    {
+      "path": "database/009_manual_inventory.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "54fecc9bed0f3f039312f3a6abeefb7fe7d174f3be606e2379f1eb404993e7c5",
+      "current_sha256": "54fecc9bed0f3f039312f3a6abeefb7fe7d174f3be606e2379f1eb404993e7c5",
+      "baseline_size_bytes": 1938,
+      "current_size_bytes": 1938
+    },
+    {
+      "path": "database/009_manual_inventory.php",
+      "status": "unchanged",
+      "baseline_sha256": "931230ddb2d661ab0e39d11dc817cca6c735c699328f8e1a6ebc21bceaf616d3",
+      "current_sha256": "931230ddb2d661ab0e39d11dc817cca6c735c699328f8e1a6ebc21bceaf616d3",
+      "baseline_size_bytes": 1277,
+      "current_size_bytes": 1277
+    },
+    {
+      "path": "database/010_staff_access.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "47b91dab16afa8a650118dcd357519bd3a585899383c26a590c771e5d2a78688",
+      "current_sha256": "47b91dab16afa8a650118dcd357519bd3a585899383c26a590c771e5d2a78688",
+      "baseline_size_bytes": 1762,
+      "current_size_bytes": 1762
+    },
+    {
+      "path": "database/010_staff_access.php",
+      "status": "unchanged",
+      "baseline_sha256": "6c482ef1821263082ae91702bac531e3b34a89a1e7cf75b869dfdcf46e594070",
+      "current_sha256": "6c482ef1821263082ae91702bac531e3b34a89a1e7cf75b869dfdcf46e594070",
+      "baseline_size_bytes": 1376,
+      "current_size_bytes": 1376
+    },
+    {
+      "path": "database/011_inventory_operations.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "da958885d19fbb7805c7a813019c3dca3310abfbfd188f0bbdcead3ac1d8f2a9",
+      "current_sha256": "da958885d19fbb7805c7a813019c3dca3310abfbfd188f0bbdcead3ac1d8f2a9",
+      "baseline_size_bytes": 7821,
+      "current_size_bytes": 7821
+    },
+    {
+      "path": "database/011_inventory_operations.php",
+      "status": "unchanged",
+      "baseline_sha256": "cb84abe3195fdbcca292bdfc2677f0a810297e620b3eaaa8159d4425ae76eff8",
+      "current_sha256": "cb84abe3195fdbcca292bdfc2677f0a810297e620b3eaaa8159d4425ae76eff8",
+      "baseline_size_bytes": 5459,
+      "current_size_bytes": 5459
+    },
+    {
+      "path": "database/012_table_service.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "d2f4a367b642e73214c1ab47c25ba8b2f3d3b4f77f75e72929476f48563574e8",
+      "current_sha256": "d2f4a367b642e73214c1ab47c25ba8b2f3d3b4f77f75e72929476f48563574e8",
+      "baseline_size_bytes": 3570,
+      "current_size_bytes": 3570
+    },
+    {
+      "path": "database/012_table_service.php",
+      "status": "unchanged",
+      "baseline_sha256": "b1814d2972eaf96a17738f58c62f7a5be479bc0cfbbf11bb5a5e3399009b670c",
+      "current_sha256": "b1814d2972eaf96a17738f58c62f7a5be479bc0cfbbf11bb5a5e3399009b670c",
+      "baseline_size_bytes": 2208,
+      "current_size_bytes": 2208
+    },
+    {
+      "path": "database/013_owner_access.mysql.sql",
+      "status": "unchanged",
+      "baseline_sha256": "176f72079ec4538a071708f63e2b7a331a73ffe55cbb7241b8c2c0fd73eefa5a",
+      "current_sha256": "176f72079ec4538a071708f63e2b7a331a73ffe55cbb7241b8c2c0fd73eefa5a",
+      "baseline_size_bytes": 2078,
+      "current_size_bytes": 2078
+    },
+    {
+      "path": "database/013_owner_access.php",
+      "status": "unchanged",
+      "baseline_sha256": "500e41fd47a512b989ed2da669f67092b8b3187bcc8cde88069832ae32054cbb",
+      "current_sha256": "500e41fd47a512b989ed2da669f67092b8b3187bcc8cde88069832ae32054cbb",
+      "baseline_size_bytes": 1662,
+      "current_size_bytes": 1662
+    },
+    {
+      "path": "database/cafe_inventory.json",
+      "status": "unchanged",
+      "baseline_sha256": "8e2e8ff95c941a42fe697749281c5d64c27ff90f6dc183e6e619ee18cbf279ec",
+      "current_sha256": "8e2e8ff95c941a42fe697749281c5d64c27ff90f6dc183e6e619ee18cbf279ec",
+      "baseline_size_bytes": 26260,
+      "current_size_bytes": 26260
+    },
+    {
+      "path": "database/cafe_menu.json",
+      "status": "unchanged",
+      "baseline_sha256": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e",
+      "current_sha256": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e",
+      "baseline_size_bytes": 21243,
+      "current_size_bytes": 21243
+    },
+    {
+      "path": "database/schema.php",
+      "status": "unchanged",
+      "baseline_sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+      "current_sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+      "baseline_size_bytes": 18005,
+      "current_size_bytes": 18005
+    },
+    {
+      "path": "deploy/controls/Caddyfile",
+      "status": "unchanged",
+      "baseline_sha256": "f5a74b470899b2c4e57646b321dd29f850b71df14f44741374d591cfadd9f24b",
+      "current_sha256": "f5a74b470899b2c4e57646b321dd29f850b71df14f44741374d591cfadd9f24b",
+      "baseline_size_bytes": 349,
+      "current_size_bytes": 349
+    },
+    {
+      "path": "deploy/controls/privileges.template.sql",
+      "status": "unchanged",
+      "baseline_sha256": "6d2fe0c8f3917cb2b809ab0fe555f1a21ee24ae33b33bcb63ff631566b5183f0",
+      "current_sha256": "6d2fe0c8f3917cb2b809ab0fe555f1a21ee24ae33b33bcb63ff631566b5183f0",
+      "baseline_size_bytes": 164,
+      "current_size_bytes": 164
+    },
+    {
+      "path": "deploy/fresh/bootstrap.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "ce446c5ab51c370ed3f482e1256d172ffad61970c7dfd4017da68d4d2a2846b6",
+      "current_sha256": "ce446c5ab51c370ed3f482e1256d172ffad61970c7dfd4017da68d4d2a2846b6",
+      "baseline_size_bytes": 907,
+      "current_size_bytes": 907
+    },
+    {
+      "path": "deploy/fresh/configure.php",
+      "status": "unchanged",
+      "baseline_sha256": "1011a0864ac3a912a0e01f76cd0f5ce9a643f136312d25418a1f3e6f95b45704",
+      "current_sha256": "1011a0864ac3a912a0e01f76cd0f5ce9a643f136312d25418a1f3e6f95b45704",
+      "baseline_size_bytes": 4910,
+      "current_size_bytes": 4910
+    },
+    {
+      "path": "deploy/fresh/controls-ready.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "c2f23a5153b80a8b82e60f7fa5eaa9308864ccc125d4e8d9178aa055421737ff",
+      "current_sha256": "c2f23a5153b80a8b82e60f7fa5eaa9308864ccc125d4e8d9178aa055421737ff",
+      "baseline_size_bytes": 260,
+      "current_size_bytes": 260
+    },
+    {
+      "path": "deploy/lan/Caddyfile",
+      "status": "unchanged",
+      "baseline_sha256": "260ce95a63ecaaa3e34eb6a38c6d5c78a3eff2b379551a727cdc3eec1fff7143",
+      "current_sha256": "260ce95a63ecaaa3e34eb6a38c6d5c78a3eff2b379551a727cdc3eec1fff7143",
+      "baseline_size_bytes": 269,
+      "current_size_bytes": 269
+    },
+    {
+      "path": "deploy/lan/apache.conf",
+      "status": "unchanged",
+      "baseline_sha256": "2d7cfe2828c19c05e6dad719539476460a1cc5e233a2543eceea0bc94a82c5e6",
+      "current_sha256": "2d7cfe2828c19c05e6dad719539476460a1cc5e233a2543eceea0bc94a82c5e6",
+      "baseline_size_bytes": 666,
+      "current_size_bytes": 666
+    },
+    {
+      "path": "deploy/lan/entrypoint.sh",
+      "status": "unchanged",
+      "baseline_sha256": "0566b8573bae6a4b392c96ae2d84ebe7d401e651f8da1db34d6a5e83fff0cd4e",
+      "current_sha256": "0566b8573bae6a4b392c96ae2d84ebe7d401e651f8da1db34d6a5e83fff0cd4e",
+      "baseline_size_bytes": 593,
+      "current_size_bytes": 593
+    },
+    {
+      "path": "deploy/owner-demo/Dockerfile",
+      "status": "unchanged",
+      "baseline_sha256": "1ec10555020bae2be857ceefc005bd1f375054380dd8d2161388d4e16350e347",
+      "current_sha256": "1ec10555020bae2be857ceefc005bd1f375054380dd8d2161388d4e16350e347",
+      "baseline_size_bytes": 1618,
+      "current_size_bytes": 1618
+    },
+    {
+      "path": "deploy/owner-demo/Dockerfile.dockerignore",
+      "status": "unchanged",
+      "baseline_sha256": "dd2d1e6d1b4bd890d9d87b664c4b274486e4501c34c7471114d6db09a16be3dd",
+      "current_sha256": "dd2d1e6d1b4bd890d9d87b664c4b274486e4501c34c7471114d6db09a16be3dd",
+      "baseline_size_bytes": 539,
+      "current_size_bytes": 539
+    },
+    {
+      "path": "deploy/owner-demo/Profile.php",
+      "status": "unchanged",
+      "baseline_sha256": "8406cd86a30169a1834d1d08477543b201eab2f7d13bbc9bde26403a6971b677",
+      "current_sha256": "8406cd86a30169a1834d1d08477543b201eab2f7d13bbc9bde26403a6971b677",
+      "baseline_size_bytes": 12217,
+      "current_size_bytes": 12217
+    },
+    {
+      "path": "deploy/owner-demo/common.sh",
+      "status": "unchanged",
+      "baseline_sha256": "fc857606885dfb35b96556cef91642d21f36a6727678d31315334e8f3c2cfbc7",
+      "current_sha256": "fc857606885dfb35b96556cef91642d21f36a6727678d31315334e8f3c2cfbc7",
+      "baseline_size_bytes": 7974,
+      "current_size_bytes": 7974
+    },
+    {
+      "path": "deploy/owner-demo/profile.php",
+      "status": "unchanged",
+      "baseline_sha256": "1c0e62acdaa224038fda13279c08549ecf2bc6c547f317ab6d622e1eda741c07",
+      "current_sha256": "1c0e62acdaa224038fda13279c08549ecf2bc6c547f317ab6d622e1eda741c07",
+      "baseline_size_bytes": 2328,
+      "current_size_bytes": 2328
+    },
+    {
+      "path": "deploy/owner-demo/smtp.example.env",
+      "status": "unchanged",
+      "baseline_sha256": "29f778d9e4b15acecf44e6453a92b52cbcdbaaa5b2c7f38df9a8a91d1b6c2a3c",
+      "current_sha256": "29f778d9e4b15acecf44e6453a92b52cbcdbaaa5b2c7f38df9a8a91d1b6c2a3c",
+      "baseline_size_bytes": 553,
+      "current_size_bytes": 553
+    },
+    {
+      "path": "deploy/remote/Caddyfile",
+      "status": "unchanged",
+      "baseline_sha256": "d82262bde0d4a7ce7fd1dd9480f8f115af67001c23f5fb86e67cdb12519fc4c4",
+      "current_sha256": "d82262bde0d4a7ce7fd1dd9480f8f115af67001c23f5fb86e67cdb12519fc4c4",
+      "baseline_size_bytes": 1098,
+      "current_size_bytes": 1098
+    },
+    {
+      "path": "deploy/remote/Caddyfile.controls",
+      "status": "unchanged",
+      "baseline_sha256": "25cd9603cf89f75af325599ca322ab7314f28ef4b0c4b5b9cbe6ebaf36918cdf",
+      "current_sha256": "25cd9603cf89f75af325599ca322ab7314f28ef4b0c4b5b9cbe6ebaf36918cdf",
+      "baseline_size_bytes": 1178,
+      "current_size_bytes": 1178
+    },
+    {
+      "path": "deploy/remote/configure.php",
+      "status": "unchanged",
+      "baseline_sha256": "13505d263d17b0a52761eb41472b08bb0cca1aab5f51142c006b4bdb14020d6f",
+      "current_sha256": "13505d263d17b0a52761eb41472b08bb0cca1aab5f51142c006b4bdb14020d6f",
+      "baseline_size_bytes": 1799,
+      "current_size_bytes": 1799
+    },
+    {
+      "path": "deploy/remote/controls.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "c2f23a5153b80a8b82e60f7fa5eaa9308864ccc125d4e8d9178aa055421737ff",
+      "current_sha256": "c2f23a5153b80a8b82e60f7fa5eaa9308864ccc125d4e8d9178aa055421737ff",
+      "baseline_size_bytes": 260,
+      "current_size_bytes": 260
+    },
+    {
+      "path": "deploy/remote/launch-common.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "c85108375d2008023c713ee9c06352981211ed77529b870bba46616857b87c7d",
+      "current_sha256": "c85108375d2008023c713ee9c06352981211ed77529b870bba46616857b87c7d",
+      "baseline_size_bytes": 6022,
+      "current_size_bytes": 6022
+    },
+    {
+      "path": "deploy/remote/launch-common.sh",
+      "status": "unchanged",
+      "baseline_sha256": "bcab0c9a92b859e9d2e2917458f921108907950ad5540366d41400694f49df13",
+      "current_sha256": "bcab0c9a92b859e9d2e2917458f921108907950ad5540366d41400694f49df13",
+      "baseline_size_bytes": 4030,
+      "current_size_bytes": 4030
+    },
+    {
+      "path": "deploy/remote/tunnel-bootstrap.yaml",
+      "status": "unchanged",
+      "baseline_sha256": "91dc94e9b5762e8bd71c7bb71a356563d0b060b7ca83eeade6d6d91e0ec1b5ee",
+      "current_sha256": "91dc94e9b5762e8bd71c7bb71a356563d0b060b7ca83eeade6d6d91e0ec1b5ee",
+      "baseline_size_bytes": 1066,
+      "current_size_bytes": 1066
+    },
+    {
+      "path": "deploy/upgrade/dump-database.sh",
+      "status": "unchanged",
+      "baseline_sha256": "203c07f31585ad2e99f426ed6ae2a2faeb57943ea5151f36a548994fbdf7c7bb",
+      "current_sha256": "203c07f31585ad2e99f426ed6ae2a2faeb57943ea5151f36a548994fbdf7c7bb",
+      "baseline_size_bytes": 1902,
+      "current_size_bytes": 1902
+    },
+    {
+      "path": "deploy/upgrade/host-files.php",
+      "status": "unchanged",
+      "baseline_sha256": "533bb65182dd2658699e46a4bec8a7900dc620c34557daed49ab6336cf4d05bf",
+      "current_sha256": "533bb65182dd2658699e46a4bec8a7900dc620c34557daed49ab6336cf4d05bf",
+      "baseline_size_bytes": 15823,
+      "current_size_bytes": 15823
+    },
+    {
+      "path": "deployment/apache-example.conf",
+      "status": "unchanged",
+      "baseline_sha256": "990b6fc0289e2028e4f00525bc85fedf561b628ba0c05ba0818244e5255e6aa8",
+      "current_sha256": "990b6fc0289e2028e4f00525bc85fedf561b628ba0c05ba0818244e5255e6aa8",
+      "baseline_size_bytes": 1200,
+      "current_size_bytes": 1200
+    },
+    {
+      "path": "deployment/ec-ipoms-mail.service",
+      "status": "unchanged",
+      "baseline_sha256": "397b0d22173b3ef1da96d5be9a426616fe902427e9b81c3b9d0ea672bd333c78",
+      "current_sha256": "397b0d22173b3ef1da96d5be9a426616fe902427e9b81c3b9d0ea672bd333c78",
+      "baseline_size_bytes": 531,
+      "current_size_bytes": 531
+    },
+    {
+      "path": "deployment/ec-ipoms-mail.timer",
+      "status": "unchanged",
+      "baseline_sha256": "64c60b7b68b628b423eed00283095b44488a45e41d2cc0c107a4578bc0c11ce3",
+      "current_sha256": "64c60b7b68b628b423eed00283095b44488a45e41d2cc0c107a4578bc0c11ce3",
+      "baseline_size_bytes": 183,
+      "current_size_bytes": 183
+    },
+    {
+      "path": "deployment/install-mail-worker.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "95dc801eb795d7452de4421e65a577a3560ca6915802ab236c3db7d2df7bb0ec",
+      "current_sha256": "95dc801eb795d7452de4421e65a577a3560ca6915802ab236c3db7d2df7bb0ec",
+      "baseline_size_bytes": 3426,
+      "current_size_bytes": 3426
+    },
+    {
+      "path": "deployment/mail-worker.cron.example",
+      "status": "unchanged",
+      "baseline_sha256": "dd2f26aa6cabb6a9e1163b1c66c556c3c23ef6dfa0bf0a25d48e638e6bef7978",
+      "current_sha256": "dd2f26aa6cabb6a9e1163b1c66c556c3c23ef6dfa0bf0a25d48e638e6bef7978",
+      "baseline_size_bytes": 464,
+      "current_size_bytes": 464
+    },
+    {
+      "path": "deployment/privileges.example.sql",
+      "status": "unchanged",
+      "baseline_sha256": "c23d73c2e2ec0d939de139dac601c516c6ba47be9c19a5be9152005898f62ff7",
+      "current_sha256": "c23d73c2e2ec0d939de139dac601c516c6ba47be9c19a5be9152005898f62ff7",
+      "baseline_size_bytes": 11794,
+      "current_size_bytes": 11794
+    },
+    {
+      "path": "deployment/remove-mail-worker.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "e994d48de386d1eeb199d208fb70aa2ad527f7eafd7e806a4ec025527387e2a6",
+      "current_sha256": "e994d48de386d1eeb199d208fb70aa2ad527f7eafd7e806a4ec025527387e2a6",
+      "baseline_size_bytes": 477,
+      "current_size_bytes": 477
+    },
+    {
+      "path": "deployment/run-mail-worker.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "0d22ec0ea036e710b9377475718ec29e389421cae355db5966b6bd545672a0da",
+      "current_sha256": "0d22ec0ea036e710b9377475718ec29e389421cae355db5966b6bd545672a0da",
+      "baseline_size_bytes": 2119,
+      "current_size_bytes": 2119
+    },
+    {
+      "path": "public/.htaccess",
+      "status": "unchanged",
+      "baseline_sha256": "826f4d83a0f6c05484fd44513c0d01c7766ef281e3b56799d4697ed69393e02e",
+      "current_sha256": "826f4d83a0f6c05484fd44513c0d01c7766ef281e3b56799d4697ed69393e02e",
+      "baseline_size_bytes": 244,
+      "current_size_bytes": 244
+    },
+    {
+      "path": "public/assets/app.css",
+      "status": "changed",
+      "baseline_sha256": "6a71ebd6ae383b948c43ca4e69b5ea5c330a06e320c023ce719563ba9bf0cfe9",
+      "current_sha256": "078730d17550bebcbbee4275d4b0e5477c81f5b90edcba33225bee271bd843a0",
+      "baseline_size_bytes": 35864,
+      "current_size_bytes": 38268
+    },
+    {
+      "path": "public/assets/app.js",
+      "status": "changed",
+      "baseline_sha256": "b69e64e7d2ac539259fe80569bffe46e02ce04aeb7be4dbbe3771135afc0f77f",
+      "current_sha256": "fa8016f140476b36fac594892ef54b0e24ccdfe3566101ed19efb846bed8b951",
+      "baseline_size_bytes": 236608,
+      "current_size_bytes": 236775
+    },
+    {
+      "path": "public/assets/auth-v064.css",
+      "status": "changed",
+      "baseline_sha256": "63f0ebed7220c10ea75b49320daa667909b342fb411b8098324839d5864335f8",
+      "current_sha256": "99671d144d51a3d355045e398c71c9b18cd36a54a23d8460f7789a291f400afa",
+      "baseline_size_bytes": 10973,
+      "current_size_bytes": 18649
+    },
+    {
+      "path": "public/assets/auth-v064.js",
+      "status": "unchanged",
+      "baseline_sha256": "a5d11c912f1ec391d86ce52f2a36cb62af9f67f2f744129709827ee7f95bede8",
+      "current_sha256": "a5d11c912f1ec391d86ce52f2a36cb62af9f67f2f744129709827ee7f95bede8",
+      "baseline_size_bytes": 74240,
+      "current_size_bytes": 74240
+    },
+    {
+      "path": "public/assets/control.css",
+      "status": "unchanged",
+      "baseline_sha256": "5cb6838741bc096fc13f662a2068cff4058a0c7eee0f4eca80904d85ffea8b1b",
+      "current_sha256": "5cb6838741bc096fc13f662a2068cff4058a0c7eee0f4eca80904d85ffea8b1b",
+      "baseline_size_bytes": 105,
+      "current_size_bytes": 105
+    },
+    {
+      "path": "public/assets/control.js",
+      "status": "unchanged",
+      "baseline_sha256": "5cb6838741bc096fc13f662a2068cff4058a0c7eee0f4eca80904d85ffea8b1b",
+      "current_sha256": "5cb6838741bc096fc13f662a2068cff4058a0c7eee0f4eca80904d85ffea8b1b",
+      "baseline_size_bytes": 105,
+      "current_size_bytes": 105
+    },
+    {
+      "path": "public/assets/flavor-picker-v072.js",
+      "status": "unchanged",
+      "baseline_sha256": "d823924e98628ea0714dc1aca2c6345d4605a7561f8fd54595229051d38f481a",
+      "current_sha256": "d823924e98628ea0714dc1aca2c6345d4605a7561f8fd54595229051d38f481a",
+      "baseline_size_bytes": 11266,
+      "current_size_bytes": 11266
+    },
+    {
+      "path": "public/assets/inventory-v064.css",
+      "status": "changed",
+      "baseline_sha256": "d976f0ac066a7c13cc17ea31198da4df55a2e932a96974ea08f675d319cd2b4f",
+      "current_sha256": "0f36bd15b9ecd7f5d4cfe4b0de3d8c1f92c4f2a70fdd5f240873add4f2fca41a",
+      "baseline_size_bytes": 7808,
+      "current_size_bytes": 12776
+    },
+    {
+      "path": "public/assets/inventory-v064.js",
+      "status": "unchanged",
+      "baseline_sha256": "41f8f808ad2bd8604563b577a12a4c2e3a35518d19d98780455bccf197eabfa2",
+      "current_sha256": "41f8f808ad2bd8604563b577a12a4c2e3a35518d19d98780455bccf197eabfa2",
+      "baseline_size_bytes": 68284,
+      "current_size_bytes": 68284
+    },
+    {
+      "path": "public/assets/payment-qr-v064.css",
+      "status": "changed",
+      "baseline_sha256": "4932e6bb51f5ddcdba543c96d3c25b576b78b7e58dba4cfcd0ec3b3ffad04e64",
+      "current_sha256": "e95154ab5b5a36588af9357020895b514bd44190d615f36e38d2a0b118cc4ce3",
+      "baseline_size_bytes": 2279,
+      "current_size_bytes": 8157
+    },
+    {
+      "path": "public/assets/payment-qr-v064.js",
+      "status": "unchanged",
+      "baseline_sha256": "260752fc577d37d752390a0a65a807f4ab7b285dc3e583f9c24c7d7ebbb9f58a",
+      "current_sha256": "260752fc577d37d752390a0a65a807f4ab7b285dc3e583f9c24c7d7ebbb9f58a",
+      "baseline_size_bytes": 11094,
+      "current_size_bytes": 11094
+    },
+    {
+      "path": "public/assets/pos-icon.svg",
+      "status": "changed",
+      "baseline_sha256": "c559e5e2fc20c00b73d985fa3ee3e2c4cf4533c6295427d48a0efe99cdd78be4",
+      "current_sha256": "4073c6ad35047211aab275c8dd7dee02d63b4a6d1254541371b5f6ef3d74bc7f",
+      "baseline_size_bytes": 332,
+      "current_size_bytes": 332
+    },
+    {
+      "path": "public/assets/reports-v064.css",
+      "status": "changed",
+      "baseline_sha256": "c877a0e58fc41b7a74992154e5b21c69e144b0277bb41f3f05e229ff6f0f8536",
+      "current_sha256": "0fb03101fb17645b410c5db4a1ff6fbaae76c705ce6567e428033096d1c17d3d",
+      "baseline_size_bytes": 7991,
+      "current_size_bytes": 13458
+    },
+    {
+      "path": "public/assets/reports-v064.js",
+      "status": "unchanged",
+      "baseline_sha256": "29640f93e10f4c1730977cb628beba93b1b7a4522446995c4506b60552ca43da",
+      "current_sha256": "29640f93e10f4c1730977cb628beba93b1b7a4522446995c4506b60552ca43da",
+      "baseline_size_bytes": 25145,
+      "current_size_bytes": 25145
+    },
+    {
+      "path": "public/assets/service-v064.css",
+      "status": "changed",
+      "baseline_sha256": "4c89cb7908f11cb9e13fa40f3f56508dd8e2331d9711fe06e4b36f304a2c921a",
+      "current_sha256": "b8bee1ef725c33f40e80a8b11e62fae370189b8f0a3e60825ff2b1c2e9b94d48",
+      "baseline_size_bytes": 8889,
+      "current_size_bytes": 14893
+    },
+    {
+      "path": "public/assets/service-v064.js",
+      "status": "changed",
+      "baseline_sha256": "551c731709d5bfc27ff1f5be63fa6d9fe9ea26ec00c8c3f4b7397b975d138173",
+      "current_sha256": "3e6508c870557682291a68b7529a9466f39987fa84025b9b6210030d962d7f39",
+      "baseline_size_bytes": 9149,
+      "current_size_bytes": 9149
+    },
+    {
+      "path": "public/health.php",
+      "status": "unchanged",
+      "baseline_sha256": "ededa2ef73f9dc674abcfe68da91723890a2097756c88baf0f2d0e83345fe9f6",
+      "current_sha256": "ededa2ef73f9dc674abcfe68da91723890a2097756c88baf0f2d0e83345fe9f6",
+      "baseline_size_bytes": 1127,
+      "current_size_bytes": 1127
+    },
+    {
+      "path": "public/index.php",
+      "status": "unchanged",
+      "baseline_sha256": "c716789906ae1cd114d2a25d883d4b47f9a59035f5fe66800d263b2aec977fac",
+      "current_sha256": "c716789906ae1cd114d2a25d883d4b47f9a59035f5fe66800d263b2aec977fac",
+      "baseline_size_bytes": 715,
+      "current_size_bytes": 715
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "status": "changed",
+      "baseline_sha256": "574b19a3a861bdaa01a3d8e4136e3191f894de19ec1fdd7cc4c4f4cc271a7b33",
+      "current_sha256": "584ba8ce2f0364ffd99e315bf14ac940dcdf8e70b03940d9cda83266c1c690cf",
+      "baseline_size_bytes": 433,
+      "current_size_bytes": 433
+    },
+    {
+      "path": "public/router.php",
+      "status": "unchanged",
+      "baseline_sha256": "10059d083a3a53f00a7cd95d24377d2f1f5b2e2c44d3c8b50eef274d55fd303f",
+      "current_sha256": "10059d083a3a53f00a7cd95d24377d2f1f5b2e2c44d3c8b50eef274d55fd303f",
+      "baseline_size_bytes": 336,
+      "current_size_bytes": 336
+    },
+    {
+      "path": "setup-fresh.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "bb1d9aa86b3baab2b5f3d17c2a7e32ab3a33a9a852ddc56cb7ed7fe60b35e3ca",
+      "current_sha256": "bb1d9aa86b3baab2b5f3d17c2a7e32ab3a33a9a852ddc56cb7ed7fe60b35e3ca",
+      "baseline_size_bytes": 12541,
+      "current_size_bytes": 12541
+    },
+    {
+      "path": "setup-fresh.sh",
+      "status": "unchanged",
+      "baseline_sha256": "d93c106515e311d53e512ec06e6b8805272b2a4057e141c98d11544f8e99db6d",
+      "current_sha256": "d93c106515e311d53e512ec06e6b8805272b2a4057e141c98d11544f8e99db6d",
+      "baseline_size_bytes": 8625,
+      "current_size_bytes": 8625
+    },
+    {
+      "path": "setup-owner-demo.sh",
+      "status": "unchanged",
+      "baseline_sha256": "dc781a061a7c45830f5d3740cafc83be6545e2e23b7d0c4b77bd6edb9e06711c",
+      "current_sha256": "dc781a061a7c45830f5d3740cafc83be6545e2e23b7d0c4b77bd6edb9e06711c",
+      "baseline_size_bytes": 5059,
+      "current_size_bytes": 5059
+    },
+    {
+      "path": "setup-remote.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "0e204eafd6e9b83aed8ddfa3b9ff44029dc9c6d43fbf930604b8c326a409b5cb",
+      "current_sha256": "0e204eafd6e9b83aed8ddfa3b9ff44029dc9c6d43fbf930604b8c326a409b5cb",
+      "baseline_size_bytes": 1250,
+      "current_size_bytes": 1250
+    },
+    {
+      "path": "setup-remote.sh",
+      "status": "unchanged",
+      "baseline_sha256": "81dbf8d5bec36a8207f15c68e24cd7457b4ec90f6f963d5e3affec50d01373e4",
+      "current_sha256": "81dbf8d5bec36a8207f15c68e24cd7457b4ec90f6f963d5e3affec50d01373e4",
+      "baseline_size_bytes": 1685,
+      "current_size_bytes": 1685
+    },
+    {
+      "path": "start-development.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "98d44a67e3b3da088e6072c8d67032c888d0b54d37b0d82030d834ebba0db962",
+      "current_sha256": "98d44a67e3b3da088e6072c8d67032c888d0b54d37b0d82030d834ebba0db962",
+      "baseline_size_bytes": 1107,
+      "current_size_bytes": 1107
+    },
+    {
+      "path": "start-development.sh",
+      "status": "unchanged",
+      "baseline_sha256": "36aabc767c630c09bab0b9631ab1e88b3d89ab9eb794017a2b8b94f546abda3d",
+      "current_sha256": "36aabc767c630c09bab0b9631ab1e88b3d89ab9eb794017a2b8b94f546abda3d",
+      "baseline_size_bytes": 910,
+      "current_size_bytes": 910
+    },
+    {
+      "path": "start-fresh.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "d74c1f3e095ba08a074621c8b0b02fe5043185d236dcf5542e1f8d24d76db10e",
+      "current_sha256": "d74c1f3e095ba08a074621c8b0b02fe5043185d236dcf5542e1f8d24d76db10e",
+      "baseline_size_bytes": 5133,
+      "current_size_bytes": 5133
+    },
+    {
+      "path": "start-fresh.sh",
+      "status": "unchanged",
+      "baseline_sha256": "2e42559a68ec6395630d2f6ba868aa4fc8875072de746d6c462714baaeb32ed1",
+      "current_sha256": "2e42559a68ec6395630d2f6ba868aa4fc8875072de746d6c462714baaeb32ed1",
+      "baseline_size_bytes": 2784,
+      "current_size_bytes": 2784
+    },
+    {
+      "path": "start-lan.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "7db3d34dbc24b75c1948f82e789c0cdbfe68033c1a03cbe46ffb6973f01030eb",
+      "current_sha256": "7db3d34dbc24b75c1948f82e789c0cdbfe68033c1a03cbe46ffb6973f01030eb",
+      "baseline_size_bytes": 2218,
+      "current_size_bytes": 2218
+    },
+    {
+      "path": "start-lan.sh",
+      "status": "unchanged",
+      "baseline_sha256": "619b7b671a66a1e7983b42b7e88c41d6d311f62d79fc9f83459e09407c76c8a1",
+      "current_sha256": "619b7b671a66a1e7983b42b7e88c41d6d311f62d79fc9f83459e09407c76c8a1",
+      "baseline_size_bytes": 2359,
+      "current_size_bytes": 2359
+    },
+    {
+      "path": "start-owner-demo.sh",
+      "status": "unchanged",
+      "baseline_sha256": "e9ab9b66a48047ee307ebd33f0f8b51d9377bf0f08fdf4b40cd2eec1705b8242",
+      "current_sha256": "e9ab9b66a48047ee307ebd33f0f8b51d9377bf0f08fdf4b40cd2eec1705b8242",
+      "baseline_size_bytes": 1843,
+      "current_size_bytes": 1843
+    },
+    {
+      "path": "start-remote.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "7e9257cbd2eb8f4e4e73c3032dd6dd80b31b902568bacb9a0670566ab4afc9b0",
+      "current_sha256": "7e9257cbd2eb8f4e4e73c3032dd6dd80b31b902568bacb9a0670566ab4afc9b0",
+      "baseline_size_bytes": 1182,
+      "current_size_bytes": 1182
+    },
+    {
+      "path": "start-remote.sh",
+      "status": "unchanged",
+      "baseline_sha256": "3c72e3e7d3a2ca7dcd719ee0bab516e186b2a205223d8c303606f885b67cb2b4",
+      "current_sha256": "3c72e3e7d3a2ca7dcd719ee0bab516e186b2a205223d8c303606f885b67cb2b4",
+      "baseline_size_bytes": 1544,
+      "current_size_bytes": 1544
+    },
+    {
+      "path": "stop-owner-demo.sh",
+      "status": "unchanged",
+      "baseline_sha256": "487da9e2ea517c2e1744ebe090d212c5ddf8ea1ac0b9d696ceab2fac8f9db4b4",
+      "current_sha256": "487da9e2ea517c2e1744ebe090d212c5ddf8ea1ac0b9d696ceab2fac8f9db4b4",
+      "baseline_size_bytes": 1061,
+      "current_size_bytes": 1061
+    },
+    {
+      "path": "stop-remote.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "55b22c70e969f767697e14b2ae253e191e78a8c0a3f25252c7d2a0e6959bc2a7",
+      "current_sha256": "55b22c70e969f767697e14b2ae253e191e78a8c0a3f25252c7d2a0e6959bc2a7",
+      "baseline_size_bytes": 672,
+      "current_size_bytes": 672
+    },
+    {
+      "path": "stop-remote.sh",
+      "status": "unchanged",
+      "baseline_sha256": "62d127e6f82ca7869664a6bd7c6b3a34f579dfa59532e35544cb95866a1a8c8b",
+      "current_sha256": "62d127e6f82ca7869664a6bd7c6b3a34f579dfa59532e35544cb95866a1a8c8b",
+      "baseline_size_bytes": 1021,
+      "current_size_bytes": 1021
+    },
+    {
+      "path": "upgrade-system.ps1",
+      "status": "unchanged",
+      "baseline_sha256": "527ad356ad8ea2e8eb0e1356667fbbe1dfdc66bf8d08a44db9ff980209a27507",
+      "current_sha256": "527ad356ad8ea2e8eb0e1356667fbbe1dfdc66bf8d08a44db9ff980209a27507",
+      "baseline_size_bytes": 16985,
+      "current_size_bytes": 16985
+    },
+    {
+      "path": "upgrade-system.sh",
+      "status": "unchanged",
+      "baseline_sha256": "3a5c57d794e2f7fd1f3881f2348fd68d74759ab191474ac2fdfdad3efb66d332",
+      "current_sha256": "3a5c57d794e2f7fd1f3881f2348fd68d74759ab191474ac2fdfdad3efb66d332",
+      "baseline_size_bytes": 12793,
+      "current_size_bytes": 12793
+    },
+    {
+      "path": "views/control.php",
+      "status": "unchanged",
+      "baseline_sha256": "04e286935ab16a2b08f3d83089e6f77ae98cd0d15bc7632110af88e6a328e7fb",
+      "current_sha256": "04e286935ab16a2b08f3d83089e6f77ae98cd0d15bc7632110af88e6a328e7fb",
+      "baseline_size_bytes": 219,
+      "current_size_bytes": 219
+    },
+    {
+      "path": "views/shell.php",
+      "status": "changed",
+      "baseline_sha256": "6c69edb0ac3e7c17e5b59036e06cf8d9fee556a354c32c0c88f2ea7bebd46b76",
+      "current_sha256": "898cc2975a956fe1364af86e641a28e016bbb867f5eb8b512525ef06c9d895de",
+      "baseline_size_bytes": 1820,
+      "current_size_bytes": 1820
+    }
+  ]
+}

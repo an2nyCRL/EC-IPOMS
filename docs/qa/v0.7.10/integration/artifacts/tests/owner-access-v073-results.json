@@ -1,0 +1,163 @@
+{
+    "suite": "v0.7.3 secure multi-owner lifecycle",
+    "passed": 34,
+    "failed": 0,
+    "scope": "Actual PHP services with disposable native PDO SQLite records, real password verification, encrypted mail payloads and a local file mail sink. Includes two simultaneous PHP workers on one SQLite database, plus a MySQL-shaped lock-order trace and static privilege assertions; no MySQL server or live SMTP was exercised.",
+    "source_sha256": {
+        "app/Security/OwnerAccess.php": "a2ce8e60049c68ae619f43cb961184c4f00c1c860f0db0be122da8ea1cd48461",
+        "app/Security/AccountPassword.php": "ae88920fd44ec0587203adde7e0f495b1042753a49dd7f03fec60f96446e59d6",
+        "app/Security/Onboarding.php": "60b6726247647cd8ec2b4cb6afb9c8fd5e6eeff7794de772e94d362b5a80b2b6",
+        "app/Security/Identity.php": "03e48ed74bab505157bd1b9462cb90146067e58a4ba17c3c64d0b72c88e0b7e8",
+        "app/Security/TerminalAccess.php": "d03af377be7d46fcde32cead9b5c64cb6527837c3ec3296fbff39538a1e80978",
+        "app/Security/Gate.php": "e7d2a2cb901d5c0fa3c4d0f495f3dccc0367d0cc614ddeb8e766792058ec8198",
+        "app/Security/Governance.php": "ee7b4b67b85ff25fda921aa5dfaaa533be9fdee741fbd3cc37810af8c9fadfa4",
+        "app/Security/MailProofs.php": "17abb0da884e43e7a8e4b11eab233d20681964db63bc75f9f02dd476739113ee",
+        "app/Security/MailWorker.php": "a31f658cd83e2207c4b4aebae9bcebd43fb6b3a58b3ec276db7afa01da3ab0cc",
+        "app/Application.php": "7a6655083de88bad4312fd8d34fba1a42a11cdab8a248c97c8481f2629de727f",
+        "app/Http/Kernel.php": "8e4e6bf4e2facce93bc99b730a5ff8da720b382656e31d91cd772e7d26e9acd8",
+        "app/Core/Migrator.php": "ac8f21a054894f9592b1779c4482b21b3eb7090cd7672c824e45895799128e8d",
+        "app/Tools/Installer.php": "b1576cb9fd2cdbb6f2fad71acdb35b7aa2630717d1f549afb4f47eb31b221a00",
+        "database/013_owner_access.php": "500e41fd47a512b989ed2da669f67092b8b3187bcc8cde88069832ae32054cbb",
+        "database/013_owner_access.mysql.sql": "176f72079ec4538a071708f63e2b7a331a73ffe55cbb7241b8c2c0fd73eefa5a",
+        "deployment/privileges.example.sql": "02a19049a9abce79cf2d43e535bf2bca31e7208ccbd8d6a8cbc201f75943b85c",
+        "tests/owner-access-v073.php": "24ddcb0f3288d64c923a8a91352ca1cfd47ff969182f001de20e754ba9683f03"
+    },
+    "checks": [
+        {
+            "name": "Owner listing is restricted, bounded and omits credential material",
+            "pass": true
+        },
+        {
+            "name": "All owner writes require a current owner and recent password confirmation",
+            "pass": true
+        },
+        {
+            "name": "An invitation binds inviter authority and stores only a digest of its five-minute token",
+            "pass": true
+        },
+        {
+            "name": "Opening or scanning a valid owner link is read-only and returns the exact recipient contract",
+            "pass": true
+        },
+        {
+            "name": "A new recipient creates one owner without replacing any existing owner or signing in automatically",
+            "pass": true
+        },
+        {
+            "name": "New owner validation reports all empty fields and preserves the usable link",
+            "pass": true
+        },
+        {
+            "name": "Existing active employees prove their current password and retain their identity, password and history",
+            "pass": true
+        },
+        {
+            "name": "Existing-account acceptance refuses replacement names, passwords and alternate email fields",
+            "pass": true
+        },
+        {
+            "name": "Pending, disabled, unverified, unready, quarantined and unassigned recipients cannot gain ownership",
+            "pass": true
+        },
+        {
+            "name": "An unfinished signup is not silently promoted and a live owner invitation reserves its email",
+            "pass": true
+        },
+        {
+            "name": "Username conflicts roll back redemption and allow correcting the same invitation",
+            "pass": true
+        },
+        {
+            "name": "Resending respects cooldown and supersedes every previous link for that mailbox",
+            "pass": true
+        },
+        {
+            "name": "Owner invitations expire at five minutes and invalid links never become public owner setup",
+            "pass": true
+        },
+        {
+            "name": "Revocation checks record version, consumes the link and preserves its history",
+            "pass": true
+        },
+        {
+            "name": "Inviter password changes, demotion and deactivation invalidate outstanding authorization",
+            "pass": true
+        },
+        {
+            "name": "Recipient password, email or access changes invalidate the invitation without restoring earlier access",
+            "pass": true
+        },
+        {
+            "name": "A transaction failure rolls back the new owner, consumed link, invitation and audit together",
+            "pass": true
+        },
+        {
+            "name": "Demotion retains account credentials, contacts and historical ownership while revoking sessions",
+            "pass": true
+        },
+        {
+            "name": "Deactivated owners receive their personal notice but no later owner-only notices",
+            "pass": true
+        },
+        {
+            "name": "The last usable owner cannot leave when other owner rows are inactive or unverified",
+            "pass": true
+        },
+        {
+            "name": "Self leave signs out the departing owner and a stale second leave cannot remove the survivor",
+            "pass": true
+        },
+        {
+            "name": "A sole usable owner can invite a replacement and leave only after that recipient accepts",
+            "pass": true
+        },
+        {
+            "name": "Stale owner changes and invalid replacement roles leave the account and history untouched",
+            "pass": true
+        },
+        {
+            "name": "Two simultaneous self-removals serialize and leave exactly one usable owner",
+            "pass": true
+        },
+        {
+            "name": "MySQL-shaped mutation SQL locks shared state before staff rows and ownership writes",
+            "pass": true
+        },
+        {
+            "name": "Active profile, password, recovery, email and staff-review transactions follow owner lock ordering",
+            "pass": true
+        },
+        {
+            "name": "Password login, reauthentication and logout lock shared state before account or session mutations",
+            "pass": true
+        },
+        {
+            "name": "Active PIN and terminal device transactions take shared state before staff, credentials and sessions",
+            "pass": true
+        },
+        {
+            "name": "Employee management and archived governance proposals cannot bypass owner safeguards",
+            "pass": true
+        },
+        {
+            "name": "A sealed installation never reopens public owner bootstrap even with zero usable owners",
+            "pass": true
+        },
+        {
+            "name": "Mail delivery validates current invitation authority without reading password columns",
+            "pass": true
+        },
+        {
+            "name": "The mail worker discards a revoked or no-longer-authorized owner link",
+            "pass": true
+        },
+        {
+            "name": "List limits retain current owners first and expose truncation without leaking history secrets",
+            "pass": true
+        },
+        {
+            "name": "Migration, SQL export and privilege examples retain history without granting the mail worker secrets",
+            "pass": true
+        }
+    ]
+}

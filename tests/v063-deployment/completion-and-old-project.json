@@ -1,0 +1,35 @@
+{
+  "suite": "Final v0.6.3 deployment release metadata and coexistence checks",
+  "scope": "Ran the success and alongside_failed_old_project assertions from the supplied test sources with actual POSIX shell/PowerShell/PHP and mocked Docker. Only test definitions were loaded to avoid rerunning unrelated failure-injection cases. No live Docker, Tailscale, Windows/macOS filesystem or SMTP test.",
+  "passed": 5,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "sh LAN preserves profiles and records release 0.6.3",
+      "pass": true
+    },
+    {
+      "name": "sh remote preserves profiles and records release 0.6.3",
+      "pass": true
+    },
+    {
+      "name": "ps LAN preserves profiles and records release 0.6.3",
+      "pass": true
+    },
+    {
+      "name": "ps remote preserves profiles and records release 0.6.3",
+      "pass": true
+    },
+    {
+      "name": "PowerShell fresh v0.6.3 retains old v0.6.2 project and port 8445",
+      "pass": true
+    }
+  ],
+  "source_sha256": {
+    "upgrade-system.sh": "0c174eaee8af1b77dba10113472f96bcb50f5c88b1f0d2191761842158852eef",
+    "upgrade-system.ps1": "703e7c58129e12f20cbb7a6324ac2aebbbb75d708ae21e9b05cad09a5a40b804",
+    "deploy/upgrade/host-files.php": "9902f76ed95a209b01e50518ceb01ba2d9afa33a858a11f01f7da2e06dbcc77c",
+    "tests/upgrade-system.py": "e7a798320ab0fca27d0277299b2bffa0756ee3af05807e3150b752f0866a50f1",
+    "tests/fresh-powershell.py": "c1319566cfd6337affb3f5ae1522fc285f0b5db4b842523fb62d299214d720d7"
+  }
+}

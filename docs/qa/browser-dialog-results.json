@@ -1,0 +1,54 @@
+{
+  "scope": "Offline actual JS/CSS using captured server responses; no live browser navigation",
+  "screens": [
+    {
+      "screen": "receipt",
+      "pass": true
+    },
+    {
+      "screen": "order-detail",
+      "pass": true
+    },
+    {
+      "screen": "cash-checkout",
+      "pass": true
+    },
+    {
+      "screen": "discount",
+      "pass": true
+    },
+    {
+      "screen": "registration",
+      "pass": true
+    },
+    {
+      "screen": "forgot",
+      "pass": true
+    },
+    {
+      "screen": "mfa",
+      "pass": true
+    },
+    {
+      "screen": "enrollment",
+      "pass": true
+    },
+    {
+      "screen": "email",
+      "pass": true
+    },
+    {
+      "screen": "password",
+      "pass": true
+    },
+    {
+      "screen": "password-change",
+      "pass": true
+    },
+    {
+      "screen": "email-change",
+      "pass": true
+    }
+  ],
+  "uncaught_errors": []
+}

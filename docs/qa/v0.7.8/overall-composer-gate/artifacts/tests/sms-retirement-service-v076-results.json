@@ -1,0 +1,61 @@
+{
+    "suite": "Email-only account and SMS retirement v0.7.6",
+    "generated_at": "2026-12-05T02:19:23+00:00",
+    "passed": 13,
+    "failed": 0,
+    "scope": "Native PHP, sodium, Argon2id, disposable SQLite, in-process HTTP route dispatch and actual CLI subprocesses. Historical migration bytes and populated rows are checked. No real SMTP, SMS, provider network, rendered browser or MySQL server validation.",
+    "checks": [
+        {
+            "name": "Active application and account contracts are email-only despite obsolete or broken SMS settings",
+            "pass": true
+        },
+        {
+            "name": "All former SMS HTTP operations are unavailable and cannot change retained records",
+            "pass": true
+        },
+        {
+            "name": "Compatibility implementations never send, recover an account, read provider files or mutate history",
+            "pass": true
+        },
+        {
+            "name": "Migration 014 remains byte-identical and populated v0.7.5 SMS history survives preflight and migration",
+            "pass": true
+        },
+        {
+            "name": "First owner still requires the installer-selected email link and public setup closes after completion",
+            "pass": true
+        },
+        {
+            "name": "Employee self-registration uses email and still requires owner role approval",
+            "pass": true
+        },
+        {
+            "name": "An unfinished SMS-era registration can complete by email without attaching its old phone proof",
+            "pass": true
+        },
+        {
+            "name": "Pending employees can recover enrollment by email without an SMS gate or automatic activation",
+            "pass": true
+        },
+        {
+            "name": "Password recovery uses a five-minute email link and revokes sessions without reading old SMS history",
+            "pass": true
+        },
+        {
+            "name": "Additional owner accounts require a current owner invitation and the final active owner stays protected",
+            "pass": true
+        },
+        {
+            "name": "Legacy code-recovery and invitation routes remain retired after removing SMS",
+            "pass": true
+        },
+        {
+            "name": "Old worker and check CLI commands exit disabled before opening any configuration or database",
+            "pass": true
+        },
+        {
+            "name": "Live bindings and Composer commands cannot re-enable retired transport or SMS tests",
+            "pass": true
+        }
+    ]
+}

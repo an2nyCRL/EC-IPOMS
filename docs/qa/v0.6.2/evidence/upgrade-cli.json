@@ -1,0 +1,47 @@
+{
+    "suite": "v0.6.1 focused real-CLI upgrade integration",
+    "php": "8.4.27",
+    "database": "PDO SQLite disposable synthetic fixtures",
+    "passed": 9,
+    "failed": 0,
+    "total": 9,
+    "checks": [
+        {
+            "name": "Existing 008 exact v0.6.0 summary converts once; paid VAT and unconfirmed records stay unchanged",
+            "pass": true
+        },
+        {
+            "name": "Prior 007 with no saved profile adds 008/009 and initializes the supplied non-VAT summary",
+            "pass": true
+        },
+        {
+            "name": "Prior 007 exact shipped fictional defense VAT profile converts without rewriting its paid record",
+            "pass": true
+        },
+        {
+            "name": "Prior 007 changed defense profile is preserved with a review-needed result",
+            "pass": true
+        },
+        {
+            "name": "Prior 007 custom VAT profile is preserved with a review-needed result",
+            "pass": true
+        },
+        {
+            "name": "Existing 008 custom summary identity is preserved with a review-needed result",
+            "pass": true
+        },
+        {
+            "name": "Existing 008 registered profile is preserved with a review-needed result",
+            "pass": true
+        },
+        {
+            "name": "Fresh sh setup keeps prepare-cafe between owner creation and LAN configuration",
+            "pass": true
+        },
+        {
+            "name": "Fresh ps1 setup keeps prepare-cafe between owner creation and LAN configuration",
+            "pass": true
+        }
+    ],
+    "scope": "Actual upgrade-check, migrate, prepare-cafe and audit-check child processes against 007-shaped and current 008 SQLite fixtures. Paid VAT invoices and unconfirmed summaries, numbering, credentials, private profile/key bytes and replay behavior are checked. Owner authentication during fixture creation uses TestFactors. Fresh setup ordering is source inspection. No Docker/MySQL engine, Windows filesystem, SMTP delivery or registered tax status is tested."
+}

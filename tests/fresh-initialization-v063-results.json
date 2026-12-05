@@ -1,0 +1,214 @@
+{
+    "suite": "v0.6.3 fresh initialization and generated-account operations",
+    "generated_at": "2026-11-19T02:25:21+00:00",
+    "passed": 19,
+    "failed": 0,
+    "total": 19,
+    "runtime": {
+        "php": "8.4.27",
+        "database": "actual PdoDriver with native PDO SQLite",
+        "normalization": "native intl",
+        "factor_provider": "unchanged LibraryFactors; no synthetic factor provider",
+        "ffi_fallback": false
+    },
+    "source_sha256": {
+        "Installer.php": "ec63746e39f009ba85b597d54260bba31c998e270dcc595735c43fc8ec3c2c14",
+        "Pos.php": "c72fa27b0fc4ec1bc6e8caa8f0210422b231776edc72870b55d024e16a7fbf59",
+        "cafe_menu.json": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e",
+        "cafe_inventory.json": "8e2e8ff95c941a42fe697749281c5d64c27ff90f6dc183e6e619ee18cbf279ec"
+    },
+    "scope": "Actual CLI keys \u2192 migrate \u2192 seed-demo \u2192 seed-demo-owner \u2192 prepare-cafe in disposable copied runtimes; private generated credentials, empty transaction history, 91 supplied variants plus 3 previously authorized pitchers, 19 flavors, 101 zero-stock purchased definitions, non-VAT customer summaries, owner/password/PIN direct cancellation, ordinary sale, idempotent preservation and seed filesystem/commit failures.",
+    "cleanup": "All generated private credentials and disposable databases removed; no passwords or PINs included in this report.",
+    "not_tested": [
+        "Live Docker startup or target MySQL",
+        "Windows or macOS native installation",
+        "Native browser or physical mobile/tablet access",
+        "SMTP or inbox delivery",
+        "Physical owner hardware authentication"
+    ],
+    "cli_runs": [
+        {
+            "command": "keys",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "migrate",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "seed-demo",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "seed-demo-owner",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "prepare-cafe",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "prepare-cafe",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "migrate",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "seed-demo",
+            "expected_exit": 1,
+            "actual_exit": 1
+        },
+        {
+            "command": "seed-demo-owner",
+            "expected_exit": 1,
+            "actual_exit": 1
+        },
+        {
+            "command": "prepare-cafe",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "migrate",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "keys",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "migrate",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "seed-demo",
+            "expected_exit": 1,
+            "actual_exit": 1
+        },
+        {
+            "command": "seed-demo",
+            "expected_exit": 1,
+            "actual_exit": 1
+        },
+        {
+            "command": "seed-demo",
+            "expected_exit": 1,
+            "actual_exit": 1
+        },
+        {
+            "command": "seed-demo",
+            "expected_exit": 1,
+            "actual_exit": 1
+        },
+        {
+            "command": "seed-demo",
+            "expected_exit": 1,
+            "actual_exit": 1
+        },
+        {
+            "command": "seed-demo",
+            "expected_exit": 1,
+            "actual_exit": 1
+        },
+        {
+            "command": "seed-demo",
+            "expected_exit": 0,
+            "actual_exit": 0
+        },
+        {
+            "command": "seed-demo-owner",
+            "expected_exit": 0,
+            "actual_exit": 0
+        }
+    ],
+    "checks": [
+        {
+            "name": "Actual keys, migrate, seed-demo, seed-demo-owner and prepare-cafe CLI chain completes",
+            "pass": true
+        },
+        {
+            "name": "Fresh database has no orders, payments, diners, penalties, approvals, purchases or previous business days",
+            "pass": true
+        },
+        {
+            "name": "Installer generates private individual Lead Operator credentials and exact demo-owner identity",
+            "pass": true
+        },
+        {
+            "name": "All 91 supplied menu variants preserve their exact names, prices and package entitlements",
+            "pass": true
+        },
+        {
+            "name": "Exact wing, heat and fries choices and only the two statutory discount definitions are initialized",
+            "pass": true
+        },
+        {
+            "name": "Only the three previously authorized pitchers and limited temperature assumptions are added with provenance",
+            "pass": true
+        },
+        {
+            "name": "101 proposed purchased ingredient and packaging definitions start at zero without cooked rice or synthetic bottled stock",
+            "pass": true
+        },
+        {
+            "name": "Customer-summary identity records owner-reported non-VAT status without inventing tax registration",
+            "pass": true
+        },
+        {
+            "name": "Repeating prepare-cafe and migrate preserves all initialized data and private credentials byte for byte",
+            "pass": true
+        },
+        {
+            "name": "Re-seeding an installed database is refused without changing accounts, history or credentials",
+            "pass": true
+        },
+        {
+            "name": "Fresh demo owner logs in and directly cancels order 1 without an approval or hardware request",
+            "pass": true
+        },
+        {
+            "name": "Both generated Lead passwords work and a real enrolled browser PIN session directly cancels order 2",
+            "pass": true
+        },
+        {
+            "name": "Menu availability is manual, filters match their section, and zero stock does not block a non-VAT sale",
+            "pass": true
+        },
+        {
+            "name": "Preparing an already used installation preserves actual stock receiving, edited menu values and paid/cancelled history",
+            "pass": true
+        },
+        {
+            "name": "Existing private credential files and links are never overwritten and cause no seed writes",
+            "pass": true
+        },
+        {
+            "name": "A failed credential directory write rolls back employee, PIN, table, discount and audit records",
+            "pass": true
+        },
+        {
+            "name": "A database commit failure removes only the newly written access file and preserves earlier private keys",
+            "pass": true
+        },
+        {
+            "name": "Sealed or already invited ownership setup is not converted into a demo installation",
+            "pass": true
+        },
+        {
+            "name": "Retry after the isolated filesystem and commit faults creates working generated credentials once",
+            "pass": true
+        }
+    ]
+}

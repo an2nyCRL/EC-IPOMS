@@ -1,0 +1,352 @@
+{
+  "scope": "Actual fixed Docker HTTP request/parser/label validation against a synthetic loopback-only server via a test subclass. No Docker daemon or container lifecycle was executed.",
+  "transport": "test-only-loopback",
+  "production_socket_tested": false,
+  "actual_docker_tested": false,
+  "passed": 28,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Valid inspect returns only sanitized target state",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ]
+      ]
+    },
+    {
+      "name": "Chunked Docker response is parsed within size limit",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ]
+      ]
+    },
+    {
+      "name": "Empty exact label query cannot select any fallback container",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Multiple exact label candidates reject ambiguity",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Target rejection: project_mismatch",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Target rejection: service_mismatch",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Target rejection: missing_opt_in",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Target rejection: oneoff",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Target rejection: invalid_id",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Target rejection: inspect_labels_changed",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ]
+      ]
+    },
+    {
+      "name": "Target rejection: inspect_id_changed",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ]
+      ]
+    },
+    {
+      "name": "Readiness stays false: unhealthy",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ]
+      ]
+    },
+    {
+      "name": "Readiness stays false: no_health",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ]
+      ]
+    },
+    {
+      "name": "Readiness stays false: paused",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ]
+      ]
+    },
+    {
+      "name": "Only fixed start endpoint is posted",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ],
+        [
+          "POST",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/start"
+        ]
+      ]
+    },
+    {
+      "name": "Only fixed stop endpoint is posted",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ],
+        [
+          "POST",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/stop?t=10"
+        ]
+      ]
+    },
+    {
+      "name": "Only fixed restart endpoint is posted",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ],
+        [
+          "POST",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/restart?t=10"
+        ]
+      ]
+    },
+    {
+      "name": "Already stopped 304 acknowledgement accepted",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ],
+        [
+          "POST",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/stop?t=10"
+        ]
+      ]
+    },
+    {
+      "name": "Replaced supplied target cannot be operated",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ]
+      ]
+    },
+    {
+      "name": "Arbitrary command is rejected before any request",
+      "passed": true,
+      "requests": []
+    },
+    {
+      "name": "Path injection is rejected before any request",
+      "passed": true,
+      "requests": []
+    },
+    {
+      "name": "Malformed or refused response: redirect",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Malformed or refused response: invalid_json",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Malformed or refused response: docker_error",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Malformed or refused response: duplicate_length",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Malformed or refused response: too_big",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Truncated body is rejected",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ]
+      ]
+    },
+    {
+      "name": "Refused POST returns no raw daemon error",
+      "passed": true,
+      "requests": [
+        [
+          "GET",
+          "/v1.45/containers/json?all=1&filters=%7B%22label%22%3A%5B%22com.docker.compose.project%3Decipoms-protocol-test%22%2C%22com.docker.compose.service%3Dapp%22%2C%22com.docker.compose.oneoff%3DFalse%22%2C%22ecipoms.control%3Dpos-service%22%5D%7D"
+        ],
+        [
+          "GET",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/json"
+        ],
+        [
+          "POST",
+          "/v1.45/containers/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/stop?t=10"
+        ]
+      ]
+    }
+  ]
+}

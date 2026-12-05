@@ -1,0 +1,122 @@
+{
+  "release": "0.7.1",
+  "generated_at": "2026-12-04T16:27:48.612Z",
+  "passed": 26,
+  "failed": 0,
+  "scope": "Actual ESM application DOM and interaction checks using jsdom and fresh synthetic PHP responses. No rendered-browser or live-payment claim.",
+  "sources": {
+    "app.js": "a6447361b1aba070fbedc9dc73ebe1c9843bdb09d5e4ff344e7bf7a0cc1f2aab",
+    "app.css": "7a928c32761c0f69882e31633f8572b85d87fb8598b7ccb0606922867f4379b7",
+    "service-v064.js": "4b860f794839a1fe84330600874121825340efbbbb593d2847137b0f524b4a3a",
+    "service-v064.css": "d5e6a146fc3a11ea9eba8952633d390353580d4d9daaf8e221d507ec79b0c193",
+    "flavor-picker-v072.js": "d823924e98628ea0714dc1aca2c6345d4605a7561f8fd54595229051d38f481a",
+    "payment-qr-v064.js": "42d4566e1590f5c447f8f7c2b6bdf0f7a52fa5c82f483b93854f2a493c1efcf2",
+    "payment-qr-v064.css": "2025ec8708da791f8f810e327ee25fb853c231a3e77839efb3f3e18fd0a5d74d"
+  },
+  "checks": [
+    {
+      "name": "Owner dashboard mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner pos mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner orders mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner tables mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner sessions mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner kitchen mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner inventory mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner catalog mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner penalties mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner approvals mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner reports mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner adjustments mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner users mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner billing mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner paymentSettings mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Owner account mounts with labeled controls and a single main heading",
+      "pass": true
+    },
+    {
+      "name": "Navigation exposes current page, skip link and focus after a view change",
+      "pass": true
+    },
+    {
+      "name": "Exact supplied QR can be enlarged without losing the payment draft",
+      "pass": true
+    },
+    {
+      "name": "QR settings identify the included image and retain explicit saved precedence",
+      "pass": true
+    },
+    {
+      "name": "Flavor buttons add complete portions and expose completion and clear actions",
+      "pass": true
+    },
+    {
+      "name": "Shared dialogs retain drafts, focus server field errors and freeze pending edits",
+      "pass": true
+    },
+    {
+      "name": "Completed password change returns to sign-in with the completion message",
+      "pass": true
+    },
+    {
+      "name": "inventory navigation uses Inventory reports without closing controls",
+      "pass": true
+    },
+    {
+      "name": "inventory_viewer navigation uses Inventory reports without closing controls",
+      "pass": true
+    },
+    {
+      "name": "Public receipt entry explains the customer flow without exposing staff controls",
+      "pass": true
+    },
+    {
+      "name": "Malformed receipt links clear the URL and show a focused recovery message",
+      "pass": true
+    }
+  ]
+}

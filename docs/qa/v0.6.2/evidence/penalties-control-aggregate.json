@@ -1,0 +1,119 @@
+{
+  "revision": "v0.6.2",
+  "generated_at": "2026-11-19T00:09:15.775480+00:00",
+  "suite_count": 11,
+  "passed": 310,
+  "failed": 0,
+  "suites": [
+    {
+      "name": "v0.6.2 leftover checkout after timer expiry",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/work/EC-IPOMS/tests/penalties-v062-results.json",
+      "passed": 19,
+      "failed": 0,
+      "runtime": {
+        "php": "8.4.27",
+        "database": "native PDO SQLite",
+        "data": "isolated synthetic paid groups, diners and observations",
+        "factor_provider": "test double"
+      },
+      "scope": "Actual PHP services, exact deadline and Maintenance expiry, separate payment, shared-table release, stale forms and replay. Does not test target-host MySQL concurrency or the physical tablet browser."
+    },
+    {
+      "name": "v0.6.2 POS Controls retirement",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/work/EC-IPOMS/tests/control-retirement-results.json",
+      "passed": 8,
+      "failed": 0,
+      "runtime": {
+        "php": "8.4.27",
+        "database": "native PDO SQLite",
+        "data": "isolated synthetic historical state"
+      },
+      "scope": "Actual PHP construction, migration checksums, retained state, operational blockers and retired CLI execution; source assertions for inert compatibility assets and setup. Real Docker lifecycle and devices are not exercised."
+    },
+    {
+      "name": "v0.6.2 retired control HTTP boundary",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/work/EC-IPOMS/tests/control-retirement-http-results.json",
+      "passed": 7,
+      "failed": 0,
+      "runtime": null,
+      "scope": "Real PHP HTTP regression for removing control routes and the old admission latch.\n\nUses a disposable SQLite database, synthetic staff and the fixture factor provider.\nNo Docker daemon, real host shutdown, email delivery or physical tablet is tested."
+    },
+    {
+      "name": "start-lan-results",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/work/EC-IPOMS/tests/start-lan-results.json",
+      "passed": 24,
+      "failed": 0,
+      "runtime": null,
+      "scope": "Actual POSIX shell helper executed against a fake Docker executable and disposable synthetic profiles. No real Docker daemon, Compose parsing, build, volume, restart, private configuration, LAN, SSH, Wake-on-LAN or Android/browser/device tested. PowerShell guard checks are source inspection only."
+    },
+    {
+      "name": "Remote configuration, provider status and data preservation",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/qa/remote-config-retirement.json",
+      "passed": 58,
+      "failed": 0,
+      "runtime": "8.4.27",
+      "scope": "Actual PHP helper/services and native PDO SQLite read-only queries with disposable synthetic owner records, real sodium keys and synthetic provider JSON. No Docker, MySQL server, provider authentication, public URL, SMTP or device test."
+    },
+    {
+      "name": "Fresh Compose model validation",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/qa/fresh-compose-retirement.json",
+      "passed": 24,
+      "failed": 0,
+      "runtime": "Docker Compose version v5.8.0",
+      "scope": "Actual Compose parser and merged model assertions; no Docker daemon, image build, live container or network traffic."
+    },
+    {
+      "name": "Remote Compose models",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/qa/remote-compose-retirement.json",
+      "passed": 28,
+      "failed": 0,
+      "runtime": "Docker Compose version v5.8.0",
+      "scope": "Actual Compose parser checks; no daemon, account, image or internet deployment."
+    },
+    {
+      "name": "Fresh shell orchestration and guards",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/qa/fresh-shell-retirement.json",
+      "passed": 38,
+      "failed": 0,
+      "runtime": null,
+      "scope": "Execute the real fresh shell scripts against a disposable fake Docker CLI.\n\nNo Docker daemon, image build, PHP service, database, SMTP, device or certificate\ntrust is exercised. Native PHP helper and Compose model checks are separate."
+    },
+    {
+      "name": "Fresh PowerShell orchestration and guards",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/qa/fresh-powershell-retirement.json",
+      "passed": 37,
+      "failed": 0,
+      "runtime": "7.7.0",
+      "scope": "Execute native PowerShell scripts against disposable fake Docker fixtures.\n\nSet ECIPOMS_PWSH to a PowerShell executable. The executed runtime/platform is\nreported. This does not run Windows/NTFS when executed on Linux, build Docker\nimages, start MySQL, trust certificates, or send email."
+    },
+    {
+      "name": "Remote launcher orchestration",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/qa/remote-launchers-retirement.json",
+      "passed": 47,
+      "failed": 0,
+      "runtime": null,
+      "scope": "Run the shipped remote launchers against a disposable fake Docker executable.\n\nThis checks actual SH/PowerShell orchestration and refusal/failure behavior. The\nDocker, PHP helper, database, Tailscale authentication and Funnel operations are\ntest doubles. It does not establish a live deployment or public internet access.\nUse ECIPOMS_PWSH_BIN to add actual PowerShell execution (Linux runtime is enough\nfor script logic, but does not prove native Windows/Docker Desktop behavior)."
+    },
+    {
+      "name": "Remote Caddy routing and headers",
+      "path": "/workspace/scratch/8f574b96a42d/operations-v062/qa/remote-proxy-retirement.json",
+      "passed": 20,
+      "failed": 0,
+      "runtime": "v2.11.9 h1:bhZtcRKQOq0fuLvEgCdPYvUxXyGn9kzjG4lh2332DTE=",
+      "scope": "Execute actual Caddy routes against local HTTP fixtures.\n\nOnly upstream addresses and the listener port are substituted. The supplied\nFunnel headers are synthetic. No provider, Docker, public TLS, PHP or device is\nexercised; application authentication is tested separately."
+    }
+  ],
+  "baseline_finding": "Untouched v0.6.1 named-diner service and Maintenance expiry retained the group in the old picker, and after-expiry assessment already succeeded. The user-host disappearance was not reproduced; v0.6.2 makes checkout eligibility explicit and adds per-group entry/stale-form protection.",
+  "baseline_evidence": "/workspace/scratch/8f574b96a42d/operations-v062/qa/penalty-baseline-reproduction.json",
+  "control_removal": "All active control services, socket adapters, setup grants, application admission hooks and UI routes are retired. Old executable paths are inert compatibility files. Legacy private metadata and migration007 are retained. Parent-owned safe upgrader stops exact-project old control services.",
+  "not_exercised": [
+    "Actual Docker daemon, images/build/startup or host reboot",
+    "Native Windows PowerShell5.1/NTFS and Docker Desktop",
+    "Target-host MySQL concurrency",
+    "Physical Android/phone browser, certificate trust and file saving",
+    "Live remote provider authentication/public access",
+    "Live Gmail SMTP connection or inbox delivery"
+  ],
+  "sdd_figure": "/workspace/scratch/8f574b96a42d/operations-v062/qa/new-figures/physical-v062.png",
+  "sdd_suggestions": "/workspace/scratch/8f574b96a42d/operations-v062/qa/sdd-control-retirement-replacements.json"
+}

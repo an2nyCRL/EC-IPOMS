@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the EC-IPOMS mail worker automatically
+
+[Timer]
+OnBootSec=30s
+OnUnitInactiveSec=60s
+AccuracySec=5s
+Unit=ec-ipoms-mail.service
+
+[Install]
+WantedBy=timers.target

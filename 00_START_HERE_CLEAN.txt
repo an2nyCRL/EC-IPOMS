@@ -1,0 +1,19 @@
+EC-IPOMS v0.7.2 — START HERE
+
+Read README.md first.
+
+Already using the v0.6.3, v0.7.0 or v0.7.1 ec-ipoms-fresh-063 installation?
+Use UPDATING_v0.7.2.md. Keep the existing database and private configuration.
+Do not run a fresh installer or reseed accounts to update it.
+
+Installing on an empty host?
+Use SETUP_DOCKER_TAILSCALE.md. The first owner's email must be explicitly
+provided to setup-fresh. Complete the homepage email link to choose your
+own password; the fresh installer creates no default owner/staff accounts.
+
+Feature guide: docs/RELEASE_v0.7.2.md
+Current test evidence and limitations: docs/VERIFICATION_v0.7.2.md
+
+The supplied receiving QR is included unchanged. Saved owner settings or
+a recorded removal take priority. Check the recipient in your payment app
+before customer use. Checkout has an Enlarge QR button.

@@ -1,0 +1,343 @@
+{
+  "scope": "Actual frontend JS/CSS in Chromium, captured/synthetic HTTP responses and deliberate failure injection. Not live MySQL/browser or real-factor integration.",
+  "passed": 42,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "R09/R16: change and shortfall preview; accessible dialog name",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R09: noncash selection exposes and requires merchant evidence",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R02: access failure 401 LOGIN_REQUIRED clears dialogs and state",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R02: access failure 401 ACCESS_REVOKED clears dialogs and state",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R02: access failure 403 ACCESS_REVOKED clears dialogs and state",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R02: quiet-page idle lock clears a payment form",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R03: fresh factor preserves draft and never automatically replays payment",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R03: cancelling reauthentication retains the original form",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R04: older navigation response cannot overwrite the current page",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R04: obsolete error does not overwrite or alarm a new screen",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R05: in-flight cart commit blocks edits instead of dropping new lines",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R05: uncertain save reconciles existing order without a second create",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R09: ambiguous payment resolves its original key before retry",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R06: sign out stays reachable on a 600px-high laptop",
+      "pass": true,
+      "viewport": [
+        1366,
+        600
+      ]
+    },
+    {
+      "name": "R07: phone drawer closes with Escape or backdrop and restores focus",
+      "pass": true,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "name": "R08/R16: 36-item phone menu has reachable cart and 44px contextual controls",
+      "pass": true,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "name": "R10: history next-page and date search send explicit filters",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R11: Lead Operator is not offered cashier financial actions",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R11: approval review respects server-provided signer eligibility",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R12: pending edit offers additional available menu lines",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R12: pre-invoice correction has an operator proposal form",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R12: penalty payment can initiate its own net-amount refund",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R12: category list and edit form are reachable",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R12: manual receipt-code entry exists on sign-in screen",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R13: transient factor-enrollment failure retains its verified grant",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R13: enrollment-resume failure also retains the proof",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R15: corrected small-text colors exceed 4.5:1",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R17: inactive stock keeps lifecycle label without reorder alert",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R18: ingredient names and normal percentage units replace raw IDs/basis points",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R12: new pending-order line reaches the version-bound approval payload",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R12: pre-invoice correction submits precise payment/version/tender",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R12: penalty refund targets its own net settlement, not the food payment",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R12: category edit sends its original record version and changed values",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R18: normal 20 percent entry becomes 2000 basis points for the server",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R02: failed network logout still clears the shared display, with honest warning",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R02: revocation poll clears an otherwise quiet open payment dialog",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R02: passive session polling does not send activity heartbeats",
+      "pass": true,
+      "viewport": [
+        1366,
+        900
+      ]
+    },
+    {
+      "name": "R08/R16: mobile cart exposes a dialog and Escape restores cart-button focus",
+      "pass": true,
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "name": "Responsive layout sweep 320x740",
+      "pass": true,
+      "viewport": [
+        320,
+        740
+      ]
+    },
+    {
+      "name": "Responsive layout sweep 768x1024",
+      "pass": true,
+      "viewport": [
+        768,
+        1024
+      ]
+    },
+    {
+      "name": "Responsive layout sweep 1024x768",
+      "pass": true,
+      "viewport": [
+        1024,
+        768
+      ]
+    },
+    {
+      "name": "Responsive layout sweep 1366x600",
+      "pass": true,
+      "viewport": [
+        1366,
+        600
+      ]
+    }
+  ]
+}

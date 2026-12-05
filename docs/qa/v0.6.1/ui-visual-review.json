@@ -1,0 +1,12 @@
+{
+  "release": "0.6.1",
+  "generated_static_views": 22,
+  "visually_inspected_current_views": [
+    "summary-purpose-390",
+    "payment-summary-390",
+    "report-1200"
+  ],
+  "result": "passed",
+  "method": "Actual shipped DOM/CSS snapshots from jsdom, rendered by WeasyPrint with documented paged-media substitutions.",
+  "limits": "No native browser/touch/phone/QR camera/file-saving claim. Other unchanged UI layouts retain the separate v0.6.0 review evidence."
+}

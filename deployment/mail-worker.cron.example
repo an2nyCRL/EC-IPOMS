@@ -1,0 +1,4 @@
+# Optional alternative to systemd, not an additional concurrent schedule.
+# Install in the dedicated ecipoms-mail user's crontab after reviewing paths.
+# Keep the lock/log directory private and writable only by that account.
+* * * * * /usr/bin/flock -n /var/lib/ecipoms-mail/worker.lock /usr/bin/php -d display_errors=0 -d log_errors=0 /opt/ec-ipoms/bin/console.php mail-worker --worker=/etc/ec-ipoms/worker.env --limit=20 >> /var/log/ecipoms-mail/worker.log 2>&1

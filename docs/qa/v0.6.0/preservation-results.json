@@ -1,0 +1,92 @@
+{
+  "baseline_archive": "EC-IPOMS_v0.5.2_Presentation_Revision.zip",
+  "baseline_sha256": "739d17bdee83e4666771c2c83dda8a7e09449909d2313e19a43e2351c3ddff7b",
+  "checked": [
+    {
+      "path": "Dockerfile.lan",
+      "sha256": "fb9b6640f950db433b54965e550b5657ffa36340188dd3549c73683347984369",
+      "unchanged": true
+    },
+    {
+      "path": "composer.lock",
+      "sha256": "054f3a71cd762ec3656e35cc7ed1eb798292a321de6bdb08aae128c69c9e0f3f",
+      "unchanged": true
+    },
+    {
+      "path": "database/001_initial.mysql.sql",
+      "sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b",
+      "unchanged": true
+    },
+    {
+      "path": "database/002_pos_access.mysql.sql",
+      "sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864",
+      "unchanged": true
+    },
+    {
+      "path": "database/002_pos_access.php",
+      "sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+      "unchanged": true
+    },
+    {
+      "path": "database/003_small_cafe.mysql.sql",
+      "sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4",
+      "unchanged": true
+    },
+    {
+      "path": "database/003_small_cafe.php",
+      "sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+      "unchanged": true
+    },
+    {
+      "path": "database/004_cafe_catalog.mysql.sql",
+      "sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a",
+      "unchanged": true
+    },
+    {
+      "path": "database/004_cafe_catalog.php",
+      "sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+      "unchanged": true
+    },
+    {
+      "path": "database/005_billing_invoice.mysql.sql",
+      "sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65",
+      "unchanged": true
+    },
+    {
+      "path": "database/005_billing_invoice.php",
+      "sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+      "unchanged": true
+    },
+    {
+      "path": "database/006_named_diners.mysql.sql",
+      "sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102",
+      "unchanged": true
+    },
+    {
+      "path": "database/006_named_diners.php",
+      "sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+      "unchanged": true
+    },
+    {
+      "path": "database/007_service_control.mysql.sql",
+      "sha256": "5c355b68634c8c4a6d1764a97c576c288d9d9c884cd82198a4113c159e5c2c0f",
+      "unchanged": true
+    },
+    {
+      "path": "database/007_service_control.php",
+      "sha256": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275",
+      "unchanged": true
+    },
+    {
+      "path": "database/cafe_menu.json",
+      "sha256": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e",
+      "unchanged": true
+    },
+    {
+      "path": "database/schema.php",
+      "sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+      "unchanged": true
+    }
+  ],
+  "all_unchanged": true
+}

@@ -1,0 +1,122 @@
+{
+    "generated_at": "2026-11-18T22:49:14+00:00",
+    "php": "8.4.27",
+    "database": "native PDO SQLite with synthetic records",
+    "passed": 28,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Unconfigured and incomplete legacy registered flags remain explicit demonstration profiles",
+            "status": "PASS"
+        },
+        {
+            "name": "Only a fresh canonical owner can update settings; stale writes do not replace them",
+            "status": "PASS"
+        },
+        {
+            "name": "Development and synthetic-owner environments cannot activate a registered billing profile",
+            "status": "PASS"
+        },
+        {
+            "name": "VAT statutory example removes applicable VAT before the twenty-percent benefit",
+            "status": "PASS"
+        },
+        {
+            "name": "Non-VAT statutory sales have no fictitious VAT exemption or output VAT",
+            "status": "PASS"
+        },
+        {
+            "name": "Mixed sale discounts only the selected person portion and preserves regular VAT",
+            "status": "PASS"
+        },
+        {
+            "name": "Manual identity evidence is required even if a statutory catalog flag was corrupted",
+            "status": "PASS"
+        },
+        {
+            "name": "Digital and unified IDs retain manual verification with optional operator-reported registry evidence",
+            "status": "PASS"
+        },
+        {
+            "name": "Document punctuation cannot evade duplicate-beneficiary checks and overlapping quantities roll back",
+            "status": "PASS"
+        },
+        {
+            "name": "Student eligibility is required and one beneficiary cannot claim multiple Unli covers",
+            "status": "PASS"
+        },
+        {
+            "name": "Partial student statutory pricing uses regular rate and preserves other student participants",
+            "status": "PASS"
+        },
+        {
+            "name": "VAT student alternative uses frozen regular reference and never twenty-percent off promo price",
+            "status": "PASS"
+        },
+        {
+            "name": "Student fractional covers and a worse statutory alternative cannot mutate the promotion",
+            "status": "PASS"
+        },
+        {
+            "name": "Paid buyer details are encrypted, required for business purchases and frozen before invoice",
+            "status": "PASS"
+        },
+        {
+            "name": "Declared buyer withholding is rejected instead of silently reducing sale revenue",
+            "status": "PASS"
+        },
+        {
+            "name": "Invoice failure and later profile changes preserve reserved serial and invoice-only retry",
+            "status": "PASS"
+        },
+        {
+            "name": "Independently approved pre-invoice payment edit transfers tender once and locks after invoice",
+            "status": "PASS"
+        },
+        {
+            "name": "Serial exhaustion rejects a new payment while replay preserves the original reservation",
+            "status": "PASS"
+        },
+        {
+            "name": "A stock failure rolls back both payment and invoice-number reservation",
+            "status": "PASS"
+        },
+        {
+            "name": "Existing serial ranges cannot be reset, renamed in place or reused below issued numbers",
+            "status": "PASS"
+        },
+        {
+            "name": "Public token copies redact identity and buyer data even with an accidental actor argument",
+            "status": "PASS"
+        },
+        {
+            "name": "Real Dompdf generates escaped full and redacted PDFs without creating another financial event",
+            "status": "PASS"
+        },
+        {
+            "name": "Penalty PDF is a payment acknowledgment and does not add food sales or tax rows",
+            "status": "PASS"
+        },
+        {
+            "name": "Legacy schema-one VAT and non-VAT copies use original payment profile without rewriting invoice bytes",
+            "status": "PASS"
+        },
+        {
+            "name": "Corrupted snapshot and expired public token are rejected before PDF rendering",
+            "status": "PASS"
+        },
+        {
+            "name": "Sales report does not multiply multi-line multi-beneficiary orders or invoice replays",
+            "status": "PASS"
+        },
+        {
+            "name": "Legacy sale tax summaries recover stored discounts without changing invoice bytes",
+            "status": "PASS"
+        },
+        {
+            "name": "Tender transfers and refunds reconcile cash without becoming additional food sales",
+            "status": "PASS"
+        }
+    ],
+    "scope": "Real billing/settings/Pos/report services and pinned Dompdf PDF generation; manual identity and noncash merchant checks represented by synthetic fixture attestations; owner approval uses the explicit TestFactors provider. No genuine identity documents, real payment-provider settlement, BIR registration, tax return acceptance, EIS/PTI, real owner hardware, production records, SMTP or physical printer were tested. MySQL concurrency is a separate suite."
+}

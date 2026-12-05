@@ -1,0 +1,9 @@
+PASS Report staff options label ownership by the owner flag without renaming legacy administrator records
+PASS Actual purchase requests, review, order placement and delivery appear with each executor
+PASS Current menu, flavor and inventory-category actions appear in staff activity
+PASS Owner QR changes are reported without exposing the QR image or widening lead access
+PASS Individual completion and timed expiry are present in the dining activity section
+PASS Seven-day expiry warning uses the Manila date at 2026-12-05 00:00:01
+PASS Seven-day expiry warning uses the Manila date at 2026-12-05 07:59:59
+PASS Seven-day expiry warning uses the Manila date at 2026-12-05 08:00:00
+{"passed":8,"failed":0,"output":"\/workspace\/scratch\/000208be0394\/ec-ipoms-v078\/EC-IPOMS-v0.7.8\/docs\/qa\/v0.7.8\/operations-php-results.json"}

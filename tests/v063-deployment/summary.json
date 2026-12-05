@@ -1,0 +1,126 @@
+{
+  "scope": "Native Linux PHP, POSIX shell, PowerShell and Compose parsing with disposable files and mocked Docker/provider calls. No Docker daemon, image build, Windows/macOS filesystem, real Tailscale sign-in or network, SMTP delivery, mobile device or certificate-trust verification.",
+  "results": [
+    {
+      "suite": "fresh-shell",
+      "exit": 0,
+      "passed": 38,
+      "failed": 0,
+      "seconds": 24.1
+    },
+    {
+      "suite": "fresh-powershell",
+      "exit": 0,
+      "passed": 37,
+      "failed": 0,
+      "seconds": 87.4
+    },
+    {
+      "suite": "fresh-config",
+      "exit": 0,
+      "passed": 28,
+      "failed": 0,
+      "seconds": 5.0
+    },
+    {
+      "suite": "fresh-compose",
+      "exit": 0,
+      "passed": 25,
+      "failed": 0,
+      "seconds": 0.7
+    },
+    {
+      "suite": "remote-compose",
+      "exit": 0,
+      "passed": 28,
+      "failed": 0,
+      "seconds": 0.6
+    },
+    {
+      "suite": "remote-config",
+      "exit": 0,
+      "passed": 58,
+      "failed": 0,
+      "seconds": 0.2
+    },
+    {
+      "suite": "remote-launchers",
+      "exit": 0,
+      "passed": 47,
+      "failed": 0,
+      "seconds": 76.2
+    },
+    {
+      "suite": "upgrade-orchestration",
+      "exit": 0,
+      "passed": 49,
+      "failed": 0,
+      "seconds": 134.3
+    }
+  ],
+  "release": "0.6.3",
+  "identity": {
+    "project": "ec-ipoms-fresh-063",
+    "mysql_volume": "ec-ipoms-fresh-063_ec_ipoms_mysql",
+    "tunnel_volume": "ec-ipoms-fresh-063_ec_ipoms_remote_tailscale",
+    "subnet": "172.30.91.0/24",
+    "dynamic_pool": "172.30.91.128/25",
+    "lan_proxy": "172.30.91.2",
+    "remote_proxy": "172.30.91.3",
+    "lan_https_port": 8447,
+    "requested_tailscale_hostname": "ec-ipoms-fresh-host"
+  },
+  "additional_checks": [
+    {
+      "report": "syntax-and-caddy.json",
+      "passed": 11,
+      "failed": 0,
+      "scope": "Real Linux shell/PHP/PowerShell parsers and Caddy config validation/adaptation. No server startup, public route, mobile access, Windows/macOS filesystem or SMTP claim."
+    },
+    {
+      "report": "completion-and-old-project.json",
+      "passed": 5,
+      "failed": 0,
+      "scope": "Ran the success and alongside_failed_old_project assertions from the supplied test sources with actual POSIX shell/PowerShell/PHP and mocked Docker. Only test definitions were loaded to avoid rerunning unrelated failure-injection cases. No live Docker, Tailscale, Windows/macOS filesystem or SMTP test."
+    },
+    {
+      "report": "final-release-lint.json",
+      "passed": 3,
+      "failed": 0,
+      "scope": "Native shell, PowerShell and PHP syntax parsers after release/display update to 0.6.3."
+    }
+  ],
+  "evidence_notes": [
+    "The initial upgrade orchestration report uses the previous suite title. It exercised the new project and network; the follow-up completion checks exercised the final 0.6.3 display/completion release fields.",
+    "The initial PowerShell report retains one old test description mentioning 8444. Its executed fixture used the retained ec-ipoms-clean-demo project, subnet 172.30.87.0/24 and port 8445; the final coexistence check reran that same fixture with the corrected description.",
+    "The additional completion checks repeat selected successful orchestration cases and should not be presented as extra independent end-to-end deployment tests."
+  ],
+  "source_sha256": {
+    "compose.fresh.yaml": "380f89ee2a45fd70c42c29aec5a9acab0ff72148ea3d0a7c5ba85c8381989f03",
+    "compose.remote.yaml": "35d9d19205fcd008231dede1c6fed7fbba1827e7f746d3c1b9997de237a3094e",
+    "deploy/fresh/bootstrap.yaml": "ce446c5ab51c370ed3f482e1256d172ffad61970c7dfd4017da68d4d2a2846b6",
+    "deploy/fresh/configure.php": "f469b45fa98aeac014bb333d3978ba6b1d24b23ec53e053547826cf9a5693f56",
+    "deploy/remote/tunnel-bootstrap.yaml": "91dc94e9b5762e8bd71c7bb71a356563d0b060b7ca83eeade6d6d91e0ec1b5ee",
+    "deploy/remote/launch-common.sh": "bcab0c9a92b859e9d2e2917458f921108907950ad5540366d41400694f49df13",
+    "deploy/remote/launch-common.ps1": "c85108375d2008023c713ee9c06352981211ed77529b870bba46616857b87c7d",
+    "deploy/upgrade/host-files.php": "9902f76ed95a209b01e50518ceb01ba2d9afa33a858a11f01f7da2e06dbcc77c",
+    "setup-fresh.sh": "e32d5a3293aead3e646f56866e91a3a5f7a31592b38b98fbd4088b2fd6f638d1",
+    "setup-fresh.ps1": "281400c6387045ea841e4848d8014e30e634169133ab23b120debf002a8f8b6f",
+    "start-fresh.sh": "2e42559a68ec6395630d2f6ba868aa4fc8875072de746d6c462714baaeb32ed1",
+    "start-fresh.ps1": "d74c1f3e095ba08a074621c8b0b02fe5043185d236dcf5542e1f8d24d76db10e",
+    "setup-remote.sh": "81dbf8d5bec36a8207f15c68e24cd7457b4ec90f6f963d5e3affec50d01373e4",
+    "setup-remote.ps1": "0e204eafd6e9b83aed8ddfa3b9ff44029dc9c6d43fbf930604b8c326a409b5cb",
+    "upgrade-system.sh": "0c174eaee8af1b77dba10113472f96bcb50f5c88b1f0d2191761842158852eef",
+    "upgrade-system.ps1": "703e7c58129e12f20cbb7a6324ac2aebbbb75d708ae21e9b05cad09a5a40b804",
+    "app/Tools/RemoteSetup.php": "06f40501353a42ecd6f8132107e556f20488731f462413697af3ad1279506cb2",
+    "tests/fresh-install.py": "b8119dd826b6445517afece5f2b346acff624b993e6de04e58ed2962b7138790",
+    "tests/fresh-powershell.py": "c1319566cfd6337affb3f5ae1522fc285f0b5db4b842523fb62d299214d720d7",
+    "tests/fresh-config.py": "483e0000920a32426268a7ea13f75fa704b871c61981894348931ac8ec3c7251",
+    "tests/fresh-compose.py": "97b131489c11e71168fdf4598aed8e5a9b20e6369ae645b1859dfb9a60335dbc",
+    "tests/remote-compose.py": "e70e543169593b258a35faf98a75600582b71118fa99039364f64a239d0d1863",
+    "tests/remote-config.php": "92396010ca08d31f69acd52cd82798dad8d5aa9b53e76f0ae3e1a5baef2ed97b",
+    "tests/remote-launchers.py": "7aa705412c100845ad4a0f19f0bfe1475e0815cb1289cd97dc43ad7a645d61d6",
+    "tests/upgrade-system.py": "e7a798320ab0fca27d0277299b2bffa0756ee3af05807e3150b752f0866a50f1",
+    "tests/upgrade-fixture.php": "5c9d3df5b9d183e4ee574a351810f963d1087aa9499dda1c1b6b2bb89ac8c659"
+  }
+}

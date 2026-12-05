@@ -1,0 +1,10 @@
+(node:210) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS Batch waste dialog uses the balance from its latest inventory refresh
+PASS Inventory history distinguishes entries with the same month and day in different years
+PASS Read-only inventory empty states refer additions to authorized staff
+PASS Serving from a table stays single-submit while the write is pending
+PASS A committed table serving remains served when refreshing the table list fails
+PASS A committed table release closes its dialog and shows the table available after refresh failure
+PASS Replaying an old table release does not claim that a possibly reused table is available
+{"passed":7,"failed":0,"output":"/workspace/scratch/000208be0394/ec-ipoms-v078/EC-IPOMS-v0.7.8/docs/qa/v0.7.8/operations-second-pass-results.json"}

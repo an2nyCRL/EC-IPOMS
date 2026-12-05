@@ -1,0 +1,33 @@
+{
+  "suite": "v0.6.1 focused shell and PowerShell prepare-cafe result flow",
+  "passed": 6,
+  "failed": 0,
+  "total": 6,
+  "checks": [
+    {
+      "name": "sh: actual console applied result remains visible and preserves the upgrade flow",
+      "pass": true
+    },
+    {
+      "name": "sh: actual console replayed result remains visible and preserves the upgrade flow",
+      "pass": true
+    },
+    {
+      "name": "sh: actual console review_needed result remains visible and preserves the upgrade flow",
+      "pass": true
+    },
+    {
+      "name": "ps: actual console applied result remains visible and preserves the upgrade flow",
+      "pass": true
+    },
+    {
+      "name": "ps: actual console replayed result remains visible and preserves the upgrade flow",
+      "pass": true
+    },
+    {
+      "name": "ps: actual console review_needed result remains visible and preserves the upgrade flow",
+      "pass": true
+    }
+  ],
+  "scope": "Actual sh and PowerShell 7 runners with the existing mocked Docker orchestration harness and real PHP profile/backup helpers. Captured real-CLI applied, replayed and review-needed JSON is substituted only for the fake prepare-cafe console output. This checks caller output/ordering/preservation, not real Docker/MySQL execution or a Windows host."
+}

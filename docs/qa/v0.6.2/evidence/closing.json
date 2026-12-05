@@ -1,0 +1,37 @@
+{
+    "suite": "v0.6.2 closing and operational completion",
+    "passed": 7,
+    "failed": 0,
+    "total": 7,
+    "scope": "Native PHP services with PDO SQLite, synthetic actors and clock. Not a MySQL concurrency or device test.",
+    "checks": [
+        {
+            "name": "Closing preview identifies an unfinished order without mutating the ledger",
+            "pass": true
+        },
+        {
+            "name": "Paid but unserved groups keep closing blocked by group and kitchen state",
+            "pass": true
+        },
+        {
+            "name": "Two-hour expiry does not permit closing before leftover review and group release",
+            "pass": true
+        },
+        {
+            "name": "Unpaid leftover collection is visible in closing preview and preserves the open day",
+            "pass": true
+        },
+        {
+            "name": "Settled and released group permits one balanced close with exact separate collections",
+            "pass": true
+        },
+        {
+            "name": "Stored closing snapshot and its hash remain stable after close",
+            "pass": true
+        },
+        {
+            "name": "Suggested zero-stock items with a zero reorder threshold create no false low-stock alerts",
+            "pass": true
+        }
+    ]
+}

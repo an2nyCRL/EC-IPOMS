@@ -1,0 +1,137 @@
+{
+    "suite": "SMS verification v0.7.5",
+    "generated_at": "2026-12-04T02:01:03+00:00",
+    "passed": 32,
+    "failed": 0,
+    "scope": "Native PHP, Argon2id, sodium and disposable SQLite with constructor-injected fake SMS provider. No real SMS, provider network, handset, browser or MySQL server validation.",
+    "checks": [
+        {
+            "name": "Disabled is the default; broken configured SMS fails closed and status sends nothing",
+            "pass": true
+        },
+        {
+            "name": "Only correctly normalized Philippine mobile numbers are accepted",
+            "pass": true
+        },
+        {
+            "name": "Requests only queue encrypted delivery; dispatch sends once outside a transaction and purges payloads",
+            "pass": true
+        },
+        {
+            "name": "Codes expire at exactly five minutes and a successful code is single-use",
+            "pass": true
+        },
+        {
+            "name": "Wrong attempts commit, survive resends and browser changes, and block paid resends after five",
+            "pass": true
+        },
+        {
+            "name": "Context, purpose and deployment epoch cannot be exchanged between verification paths",
+            "pass": true
+        },
+        {
+            "name": "Registration proof binds one signup and email, supports identical retry, and expires after five minutes",
+            "pass": true
+        },
+        {
+            "name": "A rolled-back signup does not consume proof; phone verification alone grants no employee access",
+            "pass": true
+        },
+        {
+            "name": "Employee registration still requires email and independent approval after the phone proof",
+            "pass": true
+        },
+        {
+            "name": "Pending employees can repeat phone and email setup without replacing trusted phone early",
+            "pass": true
+        },
+        {
+            "name": "Fresh owner creation remains bound to the installer mailbox and the email link",
+            "pass": true
+        },
+        {
+            "name": "New invited owners need phone proof; existing employee promotions retain separate invitation authorization",
+            "pass": true
+        },
+        {
+            "name": "Ordinary profile and emergency contacts never become trusted recovery destinations",
+            "pass": true
+        },
+        {
+            "name": "Unknown, dormant, unverified and quarantined recovery requests use the same public response and decoys",
+            "pass": true
+        },
+        {
+            "name": "Every failed public verification has one response even for absent, exhausted, expired and aliased accounts",
+            "pass": true
+        },
+        {
+            "name": "Candidate-phone probes have equal public responses in both reset and registration directions",
+            "pass": true
+        },
+        {
+            "name": "SMS-backed employee links reject another browser and roll back account, link, audit and phone changes",
+            "pass": true
+        },
+        {
+            "name": "First-owner phone binding remains browser-bound even if SMS is disabled before email completion",
+            "pass": true
+        },
+        {
+            "name": "Another browser cannot replace a pending employee phone or password through a restarted email signup",
+            "pass": true
+        },
+        {
+            "name": "Email-only registration remains usable in another browser when no SMS proof was attached",
+            "pass": true
+        },
+        {
+            "name": "SMS password reset requires a verified destination, preserves role/status and revokes every session and stale proof",
+            "pass": true
+        },
+        {
+            "name": "Recovery grants expire and become invalid after access or verified-phone changes",
+            "pass": true
+        },
+        {
+            "name": "Phone changes require normal-session password proof and cannot be verified by another account or public endpoint",
+            "pass": true
+        },
+        {
+            "name": "A verified phone belongs to one staff account and failed changes leave the old number intact",
+            "pass": true
+        },
+        {
+            "name": "Provider failures are redacted, consume committed allowance and never retry automatically",
+            "pass": true
+        },
+        {
+            "name": "Expired, superseded and interrupted delivery jobs are purged without duplicate sends",
+            "pass": true
+        },
+        {
+            "name": "Queued recovery is cancelled if account eligibility changes before delivery",
+            "pass": true
+        },
+        {
+            "name": "Hourly and daily global caps remain effective across different IPs, accounts and numbers",
+            "pass": true
+        },
+        {
+            "name": "IP, account, number and one-minute cooldown limits cannot be bypassed by varying the other dimensions",
+            "pass": true
+        },
+        {
+            "name": "Phone and recovery mutations take the shared system-state lock before account or SMS row locks",
+            "pass": true
+        },
+        {
+            "name": "Request and worker APIs reject nested transactions so send budgets cannot be rolled back",
+            "pass": true
+        },
+        {
+            "name": "The new migration is additive, contains unique phone/proof constraints and translates to MySQL",
+            "pass": true
+        }
+    ]
+}

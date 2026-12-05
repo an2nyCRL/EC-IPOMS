@@ -1,0 +1,13 @@
+PASS Receiving records actual expiry, preserves replay and rejects expired/future receipts
+PASS Preparation consumes earliest expiry across batches while expired stock remains for waste
+PASS Unverified old stock cannot be used; classification and splitting preserve total quantity
+PASS No-expiry packaging is explicit and unknown batches are blocked even before item review
+PASS A stock count records an observation; independent approval applies it once with lot accounting
+PASS Count corrections reject changed stock and positive corrections require real expiry details
+PASS Inventory staff can work, viewers can only read, and cashier/kitchen cannot reach inventory
+PASS Purchase approval is separate from receipt and Lead Operators cannot approve their own request
+PASS Partial deliveries update stock once, reject overreceipts, and preserve cancelled remainder history
+PASS Multi-item receipt is atomic when one batch is invalid and closes after all quantities arrive
+PASS Reorder recommendations subtract usable stock and approved incoming without inventing orders
+PASS Supplier edits retain historical names and archive blocks open purchase orders
+PASS Inventory audit history includes the employee who received, used, counted and reviewed stock

@@ -1,0 +1,1684 @@
+{
+  "format": 1,
+  "release": "0.5.2 fresh-start add-on 1",
+  "covers": "Every file except this self-describing manifest. Historical source-manifest.json covers the original engine.",
+  "base_original_files": 263,
+  "new_files_excluding_manifest": 16,
+  "records_sha256": "a503262ad27110d10e8cb44a788bb96a16d784931345d94abd29da940d3c4cf3",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "bytes": 40,
+      "sha256": "c65eaa738c83326da92c6c53613a4136d81e67afbfe251fba4155ec017954cb7",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": ".env.example",
+      "bytes": 1091,
+      "sha256": "185ef05c70fc4f0ff49fb0861520188cdaf1c329f68b8d530bc43a5441bd0f44",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 128,
+      "sha256": "17554bbb6cdbbc15d405b9334a821caa5689882623020b1a845d53b462a40af6",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "00_START_HERE_FRESH.txt",
+      "bytes": 1215,
+      "sha256": "17f34e23c852278f0d449623a011764f87a2eb31c0f0d57333939669a40c5535",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "Dockerfile",
+      "bytes": 595,
+      "sha256": "7bb1cb9cc82bead5b6c0ba366cf41103a06e23cc7a11e07e521dad6882c06535",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "Dockerfile.lan",
+      "bytes": 1052,
+      "sha256": "99f7367c7776154c074ee03a19a4363373d656970eb5bc5e8fb62751a64fb382",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "FRESH_RELEASE.json",
+      "bytes": 1622,
+      "sha256": "9fcd79686b363b9caccdd8c0b3bf9c528157e73d8e61c5346e468a83f3c75974",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "FRESH_START.md",
+      "bytes": 10892,
+      "sha256": "e2396c933e2f93d793dae9671b0ae128bb69addc104ea493c10888ae56e1d74e",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "MANIFEST.sha256",
+      "bytes": 24186,
+      "sha256": "9b5539c0a6abff1fe88d5d7b8fa599394a972255fe0ae31a3fa241cd58ff422d",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8135,
+      "sha256": "9c0987c114d6430d5cb00ac055c8cd938abc2fc0a59dac871e0af05f4d6fc06e",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "RELEASE.json",
+      "bytes": 702,
+      "sha256": "393d334a5c940579909af4de0255097494671ef4b86356baa016f13d9dfed7e1",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "START_HERE.md",
+      "bytes": 8492,
+      "sha256": "72735b01ea38d5ffac3cf16ca641939be68e2662f3da5def2b484c34349c6879",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "26e0ab83aa1ff6bd0ae3882787a92663aa19db128e1241ffc99375fb9ca0c121",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Application.php",
+      "bytes": 3737,
+      "sha256": "1afcddc6e048dd50d63ce585307c95e8b621c60d1cb24b1b4244089a711265c8",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Audit.php",
+      "bytes": 2083,
+      "sha256": "90946580784c05ddbcd802a64a99fc0768ca17d95638146f3031ee8e5ff2502f",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Clock.php",
+      "bytes": 665,
+      "sha256": "2d1654aab950d261dd3822259376d296d57afec3d7ef08ee1b09eebbb0116a14",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Config.php",
+      "bytes": 1291,
+      "sha256": "7707c35172a013a47eefc04471bb3056e68b00107dd71ca08435d14658c9100c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Crypto.php",
+      "bytes": 3037,
+      "sha256": "5bbe639d19f02d526d7cc32b5ac32ec5899df0576c7c28ff63eb3e27bb317a4e",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Database.php",
+      "bytes": 2969,
+      "sha256": "0a3cd699dd03fde9015b6a729afac2b671eaf461cee8f39b9b6c96b66319aa99",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Decimal.php",
+      "bytes": 1361,
+      "sha256": "5d4883fa66d7570420f17788d657fef94cd8171c5448461e1eab2c74d8fb055d",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Driver.php",
+      "bytes": 324,
+      "sha256": "b6fac6f9b111ba6fdad8f60a2b4171bb0349c2468a799f959ca6d4760a73c42a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Input.php",
+      "bytes": 2951,
+      "sha256": "f2ff224ca945783a7354b52486740fc02b13612b63cdd18262619808409a6b80",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Migrator.php",
+      "bytes": 15772,
+      "sha256": "f13772c50e926000f6f72c50ce7e01b89dde9ad960cc4e9aaf37d64e408ebbe2",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Page.php",
+      "bytes": 894,
+      "sha256": "46b32545d471c636eae884fba0a792c99ea2e797a220c57f1b1d5f0e00cd7176",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/PdoDriver.php",
+      "bytes": 1799,
+      "sha256": "3a99340ea140240c015c0abea9210d428fd71f4b807337b47b6e95382a242519",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Core/Problem.php",
+      "bytes": 458,
+      "sha256": "9b760213dfaf4cf444a82337c14051ab3c7f64cab43dd741be4588d7afac9ecb",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Http/Kernel.php",
+      "bytes": 29661,
+      "sha256": "17cc4c6fa494731367fa9c995ba439427f0618791c68b7d7de7d84f9a231cbdf",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/Billing.php",
+      "bytes": 6815,
+      "sha256": "5fae3d69cf46ec9e25daa00ee69e34d483b8e3ea5799338bb326d2789e9c089d",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/BillingSettings.php",
+      "bytes": 12264,
+      "sha256": "d33c6297af643dd5fefb97b676deea5c0e797458115ed2630476edbce005cf98",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/Catalog.php",
+      "bytes": 19990,
+      "sha256": "2cd390c7150f894c12e20c22bf3550488bf0548d33a7d0be54e6a26031cff34c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/CatalogImport.php",
+      "bytes": 19696,
+      "sha256": "3bb8a3ecd54f7d571630b31d349463355d6e234abddfdd65aaad35e36312df7f",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/DefenseSetup.php",
+      "bytes": 12300,
+      "sha256": "4dce3bfb453d4e9e2245970ccf916cd7d54e8e71aaac217ad3ed1bd8c2994cd0",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/DiningGroups.php",
+      "bytes": 6498,
+      "sha256": "97660928d1dc122a96dbac19f85cfa091a98c493cbb670cb8ae1a61a07279c03",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/DiscountVerification.php",
+      "bytes": 10103,
+      "sha256": "d2f7e01a24fcf7bff76c5da65b9b38496297aef714fbdaf4d415d618c1c942f5",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/Finance.php",
+      "bytes": 8152,
+      "sha256": "95e4e122c2fc0e6dee4c7003f23ced5abc68feb82dcad67a012353d003d6680b",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/Inventory.php",
+      "bytes": 22904,
+      "sha256": "649d21a26834b3cd88dd3327832c01dd6018ae503c8af67703e05452f9948fc0",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/InvoiceDocument.php",
+      "bytes": 11478,
+      "sha256": "eabd5aa7b22608ec4155cdc7186a8b321b1eeee3658a3f11feb38942a1d43fa7",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/MenuOptions.php",
+      "bytes": 8035,
+      "sha256": "c5d518d3ef3afd70ee1720a14a8bf5ddf6ee9a5eea98290e7cdb942da7ac8a0c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/Penalties.php",
+      "bytes": 4600,
+      "sha256": "1df0a061da6ea88b1c550a13a403cdebe1be22db8b74ba06ef33fb53c48f9a99",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/Pos.php",
+      "bytes": 48180,
+      "sha256": "f95f0d1f1253234b0a60b673b24f16899eb8d47e0af27c1046540cb2d28a64b7",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/Reports.php",
+      "bytes": 18981,
+      "sha256": "0533c2ee87b1aef57cf02b9564b87113b6132ef37ac369e8869163b0adf33f05",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/ServiceControl.php",
+      "bytes": 10567,
+      "sha256": "3fd34edb5a29fb40b806f74e82a392e04b1e89f32c388d6a1acb000e7ab01401",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Modules/Sessions.php",
+      "bytes": 40880,
+      "sha256": "b6f31e90ed1aaa2c606cccfc1a7246d98cc0a7203b769d7d665156b88ba99d80",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/BootstrapOwners.php",
+      "bytes": 5124,
+      "sha256": "514bf5582084ee3bca9dba466de2ebd6609e543b2bfd6f4a57d9ea2289c91fd0",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/DemoOwner.php",
+      "bytes": 1582,
+      "sha256": "a973952238a85a7a89b1e4a935ca6f4ef345994e65478b02a9ee9eef5c3dc561",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/FactorProvider.php",
+      "bytes": 723,
+      "sha256": "47f01d41264255f4df2b3aa8af1d1d1907810241c9e0042ed761f61faea5ea36",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/Factors.php",
+      "bytes": 9081,
+      "sha256": "0d18720250909edfc9829992e427d42fe5012f0d9db7205218dafe8bef71add5",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/Gate.php",
+      "bytes": 4002,
+      "sha256": "3abac2ed0191dfe4e77b78ec6dea02b2fdaf93727c8920f03f13e71d007400b2",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/Governance.php",
+      "bytes": 22114,
+      "sha256": "a19484c21835bebe7fc186cb361eedbea02128cb3d080d3a7c42e31fcedb6d29",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/Identity.php",
+      "bytes": 34281,
+      "sha256": "964bcc1574943e37baa2507dc59669501f8fad6e5af06f73c9883cdd456d812a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/LibraryFactors.php",
+      "bytes": 7487,
+      "sha256": "1c59b64176d1684e1d08a7a8a99c096d25c3ebfccfb63df5aa87cd2be3a43e91",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/MailProofs.php",
+      "bytes": 6231,
+      "sha256": "3b5df8373262843894657ede09c2dd18f39982db49f367b6ea46a3826728a432",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/MailWorker.php",
+      "bytes": 14818,
+      "sha256": "92358e3c528932551b8968d3f0b991ca40d37127164c831ede9b8289c7cf57d8",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/RateLimiter.php",
+      "bytes": 2517,
+      "sha256": "c953afc410e0f2639498cc87786d27f3108d2ba9a78159eff7d62710f0279770",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/Recovery.php",
+      "bytes": 12868,
+      "sha256": "8ec91f17300ef96d22f2e7831600339b773b21217503b795b0334b9b7a030071",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Security/TerminalAccess.php",
+      "bytes": 14647,
+      "sha256": "b90ee17aae12bb9ac2159cdff8b2ae64b0c7a6fac1d8cd01bd048867a694ff3a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Tools/AppContainerControl.php",
+      "bytes": 315,
+      "sha256": "dcc45bbbf94bda28b2bb9c92067e6631d113729c4213252e113d467b90bd215b",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Tools/ControlSetup.php",
+      "bytes": 11857,
+      "sha256": "b4045f643707034c8dc6163a100bc544b5e5b943a164a78d50ef9547644eacb5",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Tools/DockerAppControl.php",
+      "bytes": 7861,
+      "sha256": "d6d9066a90b8173bdd92d46b217b9c34db60838f6360a414463892400f35de4f",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Tools/Installer.php",
+      "bytes": 17667,
+      "sha256": "033adfbae3c2f64a55a682f6813765dfcd0eff7c573a4758ca14243f1cd77d86",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Tools/LanSetup.php",
+      "bytes": 5998,
+      "sha256": "d901664f7ba45f3f1b59c81c2294c39134fddef54350f4e6f64aa73a9e8ba007",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Tools/Maintenance.php",
+      "bytes": 10942,
+      "sha256": "7a9caf1aeae0045cdc55975cc327eaada2f631a16649f170e654f41cd4f4a7c3",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Tools/ServiceControlLock.php",
+      "bytes": 2006,
+      "sha256": "dddec11295f25c5526f6289e53b0205fc0ba4d45829c645fbdafad4d92bb1ddb",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "app/Tools/ServiceControlWorker.php",
+      "bytes": 11217,
+      "sha256": "f626a3719085f8db45ffda88258fe4dc3306c5c1a72851df621f535bfa54aac9",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "bin/console.php",
+      "bytes": 8314,
+      "sha256": "cbef47b05492fa3c539a75a1b70b17616735029355b812a2a91e814ef3c6531c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "bin/container-health.php",
+      "bytes": 293,
+      "sha256": "131aa12de433b02705c6e51059809af2bb51760f8e3850a42f5c84ae18ce37fb",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "bin/control-runner.php",
+      "bytes": 1732,
+      "sha256": "fab633463511f0f431db126ac9203f5157ec0bb91930c5a25b1ffa4a8cf52c35",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "bootstrap.php",
+      "bytes": 342,
+      "sha256": "1a82b50260a8b93ed8dab0034b5609584b973bf6b748680304fdc432f9f15043",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "compose.controls.yaml",
+      "bytes": 1849,
+      "sha256": "3ae98fb6a807ff19ad9a463b1dd5a8bd960652b5450189a0a22de97fc6581438",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "compose.fresh.yaml",
+      "bytes": 2131,
+      "sha256": "a9410c3acab32c3c48c7c99b3ebf5bbf9ea255aa6889f60b09454724a8c2bcac",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "compose.lan.yaml",
+      "bytes": 2142,
+      "sha256": "439f158a21f9ccca22896bd155db4667ae7659ce62e08cf1b77ad343c10ad88f",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "compose.override.yaml",
+      "bytes": 384,
+      "sha256": "c152209f17fc6d4802ee38718d2efd4554c55f286bfd1be028596251b8e7149c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "compose.yaml",
+      "bytes": 730,
+      "sha256": "63598f6ea36087d436254434e2470d7b82be23903e28f5ae3e5cdc45d9e6c4ce",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "composer.json",
+      "bytes": 1787,
+      "sha256": "d60e30cefa38d599509a5c6788bcc92afe708ae928ad43c98a4e7e1b59c1978a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "composer.lock",
+      "bytes": 138993,
+      "sha256": "054f3a71cd762ec3656e35cc7ed1eb798292a321de6bdb08aae128c69c9e0f3f",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "config/archive.example.env",
+      "bytes": 359,
+      "sha256": "dd2f3c0ac3a3ff49f311ab8fc0223b424e26effae176906323673426d3731503",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "config/backup.example.env",
+      "bytes": 182,
+      "sha256": "6af5d70ac95b38b614a3acc4faec3c00c74a826d86eb0c5e10580989d69e6abf",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "config/migration.example.env",
+      "bytes": 213,
+      "sha256": "c89e1f70d702a02985322b2105309f1eadc65e350d4491a8445ef03d41a01fb1",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "config/password-blocklist.txt",
+      "bytes": 198,
+      "sha256": "7357b1f552c2c0ab5159b83fd6fe969e8c5838598d22fc343281e6d31afe11bf",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "config/worker.example.env",
+      "bytes": 1034,
+      "sha256": "c5332a0edb53f71c755e81fbb12c3e47bdcb442fdaf370380b21fbc6b88a6cf1",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/001_initial.mysql.sql",
+      "bytes": 29032,
+      "sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/002_pos_access.mysql.sql",
+      "bytes": 1263,
+      "sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/002_pos_access.php",
+      "bytes": 805,
+      "sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/003_small_cafe.mysql.sql",
+      "bytes": 862,
+      "sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/003_small_cafe.php",
+      "bytes": 727,
+      "sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/004_cafe_catalog.mysql.sql",
+      "bytes": 6880,
+      "sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/004_cafe_catalog.php",
+      "bytes": 4968,
+      "sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/005_billing_invoice.mysql.sql",
+      "bytes": 1431,
+      "sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/005_billing_invoice.php",
+      "bytes": 1178,
+      "sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/006_named_diners.mysql.sql",
+      "bytes": 1954,
+      "sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/006_named_diners.php",
+      "bytes": 1249,
+      "sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/007_service_control.mysql.sql",
+      "bytes": 2675,
+      "sha256": "5c355b68634c8c4a6d1764a97c576c288d9d9c884cd82198a4113c159e5c2c0f",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/007_service_control.php",
+      "bytes": 2154,
+      "sha256": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/cafe_menu.json",
+      "bytes": 21243,
+      "sha256": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "database/schema.php",
+      "bytes": 18005,
+      "sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deploy/controls/Caddyfile",
+      "bytes": 1705,
+      "sha256": "6bcbf406253d6260866e11e6b8ede04bd932ace40fd65b5a87832588fb5744bf",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deploy/controls/privileges.template.sql",
+      "bytes": 2373,
+      "sha256": "1265082ee4c12e99f64d1d94d0981682d3e2230b5b1bdf033b22a14e97f686d4",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deploy/fresh/bootstrap.yaml",
+      "bytes": 908,
+      "sha256": "3e1d7b466113c8bb32b9501f3c13de714c169f18358966b3d33d63e11362f5b2",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "deploy/fresh/configure.php",
+      "bytes": 4780,
+      "sha256": "defb1f94c3be1ff37faa495c420b7363d119d7e6a1e22085743db4ad8b8ce920",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "deploy/fresh/controls-ready.yaml",
+      "bytes": 247,
+      "sha256": "1f63ce778a453f235ee8f522fc5f5ad4f64c5a0ee1456c0a2dd27039f2156199",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "deploy/lan/Caddyfile",
+      "bytes": 269,
+      "sha256": "260ce95a63ecaaa3e34eb6a38c6d5c78a3eff2b379551a727cdc3eec1fff7143",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deploy/lan/apache.conf",
+      "bytes": 666,
+      "sha256": "2d7cfe2828c19c05e6dad719539476460a1cc5e233a2543eceea0bc94a82c5e6",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deploy/lan/entrypoint.sh",
+      "bytes": 671,
+      "sha256": "2e0b1035ef3de1e0639bdc8fa84bb45a8bedb9b477093123c844c2d18a669ec6",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deployment/apache-example.conf",
+      "bytes": 1200,
+      "sha256": "990b6fc0289e2028e4f00525bc85fedf561b628ba0c05ba0818244e5255e6aa8",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deployment/ec-ipoms-mail.service",
+      "bytes": 531,
+      "sha256": "397b0d22173b3ef1da96d5be9a426616fe902427e9b81c3b9d0ea672bd333c78",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deployment/ec-ipoms-mail.timer",
+      "bytes": 183,
+      "sha256": "64c60b7b68b628b423eed00283095b44488a45e41d2cc0c107a4578bc0c11ce3",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deployment/install-mail-worker.ps1",
+      "bytes": 3426,
+      "sha256": "95dc801eb795d7452de4421e65a577a3560ca6915802ab236c3db7d2df7bb0ec",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deployment/mail-worker.cron.example",
+      "bytes": 464,
+      "sha256": "dd2f26aa6cabb6a9e1163b1c66c556c3c23ef6dfa0bf0a25d48e638e6bef7978",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deployment/privileges.example.sql",
+      "bytes": 8985,
+      "sha256": "3179550706c9d287675c1a7e8d02c898f31f2ca67eb331b4147f2b9f48435cc6",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deployment/remove-mail-worker.ps1",
+      "bytes": 477,
+      "sha256": "e994d48de386d1eeb199d208fb70aa2ad527f7eafd7e806a4ec025527387e2a6",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "deployment/run-mail-worker.ps1",
+      "bytes": 2119,
+      "sha256": "0d22ec0ea036e710b9377475718ec29e389421cae355db5966b6bd545672a0da",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/API_ROUTES.md",
+      "bytes": 10208,
+      "sha256": "eebbab9d4bf5a6b3004c7631855263052c59d227eb7157007b86a592edfdc098",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/BILLING_AND_DISCOUNTS.md",
+      "bytes": 30452,
+      "sha256": "61f39d7144910c85ca98d3b433d028d1a14ddbf61b5bbae6a2e106b62746005d",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/CATALOG_AND_INVENTORY.md",
+      "bytes": 27861,
+      "sha256": "c72b032880a337ee01782cde0c655dedc79373526568324725a1ea12beab6642",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/CORRECTIVE_RELEASE.md",
+      "bytes": 9585,
+      "sha256": "aaf74cc77b1d20103af531d8a6f5160ae7c8516821077b2bde948567712006cf",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/DEFENSE_START.md",
+      "bytes": 13496,
+      "sha256": "d44ef02a73e0ce3bbd284fd953191288337a6718cfae15268e05b9befb29955c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/DEMO_OWNER_SHOWCASE.md",
+      "bytes": 4941,
+      "sha256": "3b03e6c6084ab9463a58a529e7512a2d8ad9f1df063c71b0f003716ea7b0c9e4",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/DEPLOYMENT_LAN.md",
+      "bytes": 16095,
+      "sha256": "902ec6662fac1eb8ba5afaa4663ea5115602c0e90d3ac0b86fa4b1f237fcc0fa",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/IMPLEMENTATION_STATUS.md",
+      "bytes": 1583,
+      "sha256": "797fa9d83e53c8b09aa714b43b2be2de539ecc0b40937e24035f3d8cff29c982",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/MAIL_SETUP.md",
+      "bytes": 12637,
+      "sha256": "791c75f453e9aa0a149719f765f0ea492bb5e1a27796302a0fce790e51247714",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/MYSQL_TESTING.md",
+      "bytes": 5369,
+      "sha256": "45e3aee98be00ade4545ff03811384b400068b53bac43871cc9694ac9285ce30",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/MYSQL_V050_TESTING.md",
+      "bytes": 6245,
+      "sha256": "38f226397c31497d4cfb38195e1a81d4ad1c16ceb8d29d02204d4a9804180326",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/MYSQL_V051_TESTING.md",
+      "bytes": 6448,
+      "sha256": "187bf77f080bf26ea09f4627f288d59ae4bd2ebeecaadc3481d58ebb5734b4d1",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/MYSQL_V052_TESTING.md",
+      "bytes": 2964,
+      "sha256": "04900be9dea1ce1d60a8c10f33b61051b3d51e2b41c5a0b5e22a2219b5675516",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "bytes": 8425,
+      "sha256": "090a08ad4bdec7a6d874b0b9bf5d0817ce58d50cb320c84d554e0a3cd59da0d6",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/RELEASE_VERIFICATION.md",
+      "bytes": 6875,
+      "sha256": "d78ecf5b6c7385e09fde29917415b0ed79a08dc730f65118b6f720c003d2eca3",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/SECURITY.md",
+      "bytes": 13227,
+      "sha256": "5870128f7cb247c6466ca76bcac2bf5ae0215a251fb2a363f38a982dba0a9a77",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/SIMPLICITY_RELEASE.md",
+      "bytes": 8351,
+      "sha256": "24e0fe511d0bd700cc247f7c425423cef34845ed04192a25bd96ddffe83ca756",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/TABLET_CONTROLS.md",
+      "bytes": 15657,
+      "sha256": "694d5fdc0c5460bccd993817bbfa492e293aae466ad3effc65d435646616fdea",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/TESTING.md",
+      "bytes": 4895,
+      "sha256": "e5a16fe2fe5a1d65004e278db244d1a3abd5bb562d7a80b7c35e3a93d71613e3",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/TESTING_V040_HISTORICAL.md",
+      "bytes": 7218,
+      "sha256": "d6c1c33096f260cc4ba41947ce75b6ea02b9577a17eecb0d8cb6988c3672dc0a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/TRACEABILITY.md",
+      "bytes": 1860,
+      "sha256": "57ada93a1f00594a7048144c2d9d2181277647c50a7f23b9706bc96985a03740",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/UPGRADE_0.4.0.md",
+      "bytes": 20105,
+      "sha256": "b1087ab8400dbf2a7d73054161834602651642764d68bc44dd49bd699f74bcb5",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/UPGRADE_0.5.0.md",
+      "bytes": 21357,
+      "sha256": "92f1c0be75e66de90953987601293596948cecdec62f8dc153da4bbf5d8f4e23",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/UPGRADE_0.5.1.md",
+      "bytes": 23406,
+      "sha256": "27b062d4ac222ceec7645d7e706ae94bcea86aab61dd23301bb63548ff78f0b8",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/UPGRADE_0.5.2.md",
+      "bytes": 11786,
+      "sha256": "831c892f79c08e86019fe1fe6e01cf93623ed4e7d937f3263626cbbdc5f712e5",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/V040_IMPLEMENTATION_STATUS.md",
+      "bytes": 5609,
+      "sha256": "682054de05cb005e7f4525074caab04cba10e91825cca2a200663e3a5d91dddd",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/V040_TRACEABILITY.md",
+      "bytes": 4240,
+      "sha256": "630e628662cbaba8a7761b30ea670c3a6f155dc12c74938255b2f6a60cce10c2",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/README.md",
+      "bytes": 213,
+      "sha256": "4cccade5f3ef8dec47b858bf988105fb58812e2a4887f66c5732fc93c25acc0f",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/browser-dialog-results.json",
+      "bytes": 877,
+      "sha256": "a95c0cf07f24d4379e801fc53af326a6941acf654b30c3f44354d8deeff3535e",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/browser-http-attempt.json",
+      "bytes": 574,
+      "sha256": "f5f0c5ecf035e16bc6eb1fd71a6443263da5613cd1b88f8214b992c51058d8ce",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/browser-view-results.json",
+      "bytes": 5662,
+      "sha256": "856799054df6ac0600a9e7e33812bc88e335b93f13bf0813972b2e746b1c7d86",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/corrective-browser-results.json",
+      "bytes": 7150,
+      "sha256": "a92ba8f5016caa2a57665b7170ae68d3c54fc7e8c2e1f17e619ab12d47777fdf",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/corrective-module-results.json",
+      "bytes": 3051,
+      "sha256": "a580ae5446bd9da30d08b4d8357ca1543c545e03690dc079c17b1b6023831be0",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/domain-results.json",
+      "bytes": 6454,
+      "sha256": "50219a2cccb16bc0ffdcbb2abed537280c9a89976b1210993fed3c972d591d03",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/fresh-compose-results.json",
+      "bytes": 2617,
+      "sha256": "58f6265e195f5dde050f3d04570a07942868dbeeb2ced445b9f8fcce69fc93b5",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "docs/qa/fresh-config-results.json",
+      "bytes": 2874,
+      "sha256": "1fe43cb724dc7eb823147d0e45a10e20234c4822b0592b2a756652e95e4cfa49",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "docs/qa/fresh-shell-results.json",
+      "bytes": 3828,
+      "sha256": "8c7fde19f2aec03f04174f8f0da76d024cb078229a33c050b2478e7f49f8d880",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "docs/qa/fresh-start-verification.json",
+      "bytes": 4119,
+      "sha256": "592783d1a43097895fd42878a9b15cf151f456517e636fec32610f4bc4a91ffe",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "docs/qa/http-results.json",
+      "bytes": 5968,
+      "sha256": "80f191141a546ab2314108a51f8994a3cea115ca978a3b67a4f33ee130e907e0",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/security-results.json",
+      "bytes": 2298,
+      "sha256": "51c4dd93b2bac7aa4726134acf3ea06b0171c34832cb463cf766c74ef0b87e06",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/simplicity-summary.json",
+      "bytes": 2300,
+      "sha256": "ad2707ff21a6779b19d3b37827d0e88ec82d8d3810b1832d692f75ba653e7cff",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/source-check-results.json",
+      "bytes": 1086,
+      "sha256": "9e0b2a4cfaefa299b471ba4857142d1c5c44ee6ab35fc087e777389ca81eef3a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/syntax-results.json",
+      "bytes": 202,
+      "sha256": "a54321587466bf8dfed98e00b6937a7fce41a6de5e935fa6947dcb5a3052221a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/terminal-browser-results.json",
+      "bytes": 1946,
+      "sha256": "7d1897f7fb29865bfa9f7d300e375e337779366b409dcb65b681dd8ce605930c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/terminal-service-results.json",
+      "bytes": 4263,
+      "sha256": "777577e078df95ab6dc9c5e59ca2fb1af556d6be14b484043cc8875987be1719",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/v0.2.0-verification-summary.json",
+      "bytes": 2232,
+      "sha256": "c0698cd23454ea78b0b7651272b17785e78922c4ce40e7e50c4c59067f8c2e0d",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/v0.4.0-verification.json",
+      "bytes": 11089,
+      "sha256": "d563b808146365258c1a6e1f193421370f8cb116aa0444d2320611f3c43d91d6",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/v0.5.0-verification.json",
+      "bytes": 6238,
+      "sha256": "19681528ce602b5b0a213b851e4999d92ae27eb5a9b79d63b1cbe859666fb2d3",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/v0.5.1-ui-layout.json",
+      "bytes": 3779,
+      "sha256": "0a45bf2f570fa5f46685a6deb9b3b383eaefa9e5af358b4a1c5ede7046889105",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/v0.5.1-verification.json",
+      "bytes": 14297,
+      "sha256": "7ebe1bacb1d0e4c60ea55b48845028781d2d8e0aaefd81fbc2485645e9a12be2",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/v0.5.2-dependency-audit.json",
+      "bytes": 84,
+      "sha256": "0046e84f375c11ed2bdc90e758acd0530b66a6905121613e20e9fac2525684f2",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/v0.5.2-ui-layout.json",
+      "bytes": 6395,
+      "sha256": "58c3045bcfafb3162d0a572eb89cd9bb6f13c5199ab7b9b731b6572f30fb8f71",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/v0.5.2-verification.json",
+      "bytes": 18890,
+      "sha256": "bcd7f2940c095b6b9f4b5debe7e0be45cc2cb3c542c9c489c9d5e61bb3f6a072",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/qa/verification-summary.json",
+      "bytes": 2300,
+      "sha256": "ad2707ff21a6779b19d3b37827d0e88ec82d8d3810b1832d692f75ba653e7cff",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "docs/screenshots/README.md",
+      "bytes": 164,
+      "sha256": "5c82b6314873cd45d1f8e355e779902b00ee301d82f0d14cdd4f1e47c94c5ebb",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "public/.htaccess",
+      "bytes": 244,
+      "sha256": "826f4d83a0f6c05484fd44513c0d01c7766ef281e3b56799d4697ed69393e02e",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "public/assets/app.css",
+      "bytes": 28006,
+      "sha256": "d22f8cfc5363f615e88015a6c5d3e71f193f25473432d814f9f92be872ca83ba",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "public/assets/app.js",
+      "bytes": 212118,
+      "sha256": "234efea5fc6bf42eae8ecef8267dce5b62ceb4658c35e66581c83da5b11977ef",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "public/assets/control.css",
+      "bytes": 3616,
+      "sha256": "936049afb140b4f37019cf16b72fe54b2c63d72ba2058d3dc4f9804cf378018e",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "public/assets/control.js",
+      "bytes": 15958,
+      "sha256": "7aa94371ccba08d8cf0c5f7ba1777b2c825b3cd30aa9e021a9723ec07ab600bb",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "public/assets/pos-icon.svg",
+      "bytes": 332,
+      "sha256": "c559e5e2fc20c00b73d985fa3ee3e2c4cf4533c6295427d48a0efe99cdd78be4",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "public/health.php",
+      "bytes": 1129,
+      "sha256": "d6c0a97e72460a4863158c295ec908cd518047e83166777bbaf2a2b739bf57cd",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "public/index.php",
+      "bytes": 715,
+      "sha256": "c716789906ae1cd114d2a25d883d4b47f9a59035f5fe66800d263b2aec977fac",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "bytes": 433,
+      "sha256": "574b19a3a861bdaa01a3d8e4136e3191f894de19ec1fdd7cc4c4f4cc271a7b33",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "public/router.php",
+      "bytes": 336,
+      "sha256": "10059d083a3a53f00a7cd95d24377d2f1f5b2e2c44d3c8b50eef274d55fd303f",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "setup-fresh.sh",
+      "bytes": 8618,
+      "sha256": "787a11ae40d60334e1e12c4bc9f453f180a9681b2e3c3a504a0d842332f6aa3c",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 46435,
+      "sha256": "18d002771c4d0db4ec084d68580c15bb8b11b7b25d4d55d4bb3bdcd4d8292ada",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "start-development.ps1",
+      "bytes": 1107,
+      "sha256": "98d44a67e3b3da088e6072c8d67032c888d0b54d37b0d82030d834ebba0db962",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "start-development.sh",
+      "bytes": 910,
+      "sha256": "36aabc767c630c09bab0b9631ab1e88b3d89ab9eb794017a2b8b94f546abda3d",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "start-fresh.sh",
+      "bytes": 3078,
+      "sha256": "c6ef08826627260eabdb843a38b9410128497d8247a0a663d02c61cd84c80847",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "start-lan.ps1",
+      "bytes": 2772,
+      "sha256": "460b2a67651c694a23288abeb77c5dc3b64f8ab2d249dc8db6ac23c7fc3ac559",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "start-lan.sh",
+      "bytes": 2874,
+      "sha256": "7d67f6e8495c355740a346acae0d3484d8528cdd9bba04982f22f20ced2d8b58",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/Fixtures.php",
+      "bytes": 6916,
+      "sha256": "2af703d189acbd7d0ebfa9a948258f2dfdbfaa13a0743907901fc5567410c8b9",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ServiceControlFixtures.php",
+      "bytes": 5087,
+      "sha256": "c57e2ad03d2e309a059246eaa2bcf38d9f17fb343b3ca3b216abbcfdfa685a4d",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/SqliteFfiDriver.php",
+      "bytes": 3269,
+      "sha256": "849c0baf2510fdb5f9879ca4d02fbf677c1b671e1eac027c79ec267eb1165e8a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/SqlitePdoDriver.php",
+      "bytes": 1313,
+      "sha256": "aee2e130b7150b0a5f7bc165cf38ba91b339a0f525684d22372a21bd685b498c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/billing-invoice-results.json",
+      "bytes": 5144,
+      "sha256": "42fdb828d556808244b985c417d36b2993db40bb4358a17662f92abf356766cf",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/billing-invoice.php",
+      "bytes": 33260,
+      "sha256": "c1654b9ccfb9b64057bdabf6d948cbcf604ecdbe4e4b5215a762fd2ba7bd53f3",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/browser-results.json",
+      "bytes": 2661,
+      "sha256": "b3ffaadd42425c209e938d343d118878acbe3171dadf369885fe46060f223325",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/cafe-catalog-results.json",
+      "bytes": 5296,
+      "sha256": "355d096186934ba6f0075ca5b316360204ce68180694643b0546f46122b64f1d",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/cafe-catalog.php",
+      "bytes": 37513,
+      "sha256": "cd6663ed39377007fa25f07950e67a32dfbd3f41afcdf5fc388fb99201fcf164",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/compose-model.py",
+      "bytes": 5329,
+      "sha256": "f3e30d32016edbaf1299b6386a029d59f6829387f58384d41a9fbfbd2b8829a4",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/compose-results.json",
+      "bytes": 1439,
+      "sha256": "466dce056b86642e7ac29dfbebc6999deb49163cdd91363f7e7a33c6cf17d028",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/control-dom-results.json",
+      "bytes": 3795,
+      "sha256": "e43b3c094173e62826a6799fcb0602e360cea0dea9f636fd0c1707191e442b75",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/control-https-results.json",
+      "bytes": 2131,
+      "sha256": "5882e900b332cea2f7b6eecc1769794f9a4ffbf10eb7547bd690e83de7169d1c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/control-surface-http-results.json",
+      "bytes": 9079,
+      "sha256": "d57e8fe4452a9cf64ee0e06e775e22dd199668e312fae258cd8ee57ea9fca250",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/corrective-results.json",
+      "bytes": 3072,
+      "sha256": "f8f1402d4cd6bda0671ed87fba89aa18723e2a5a082c12c89ae3965e0c6ff1ab",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/corrective.php",
+      "bytes": 13116,
+      "sha256": "e6b9ce7856b4929b9e73f8b805083035468db537c9473be2b8e3bc359339c532",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/defense-billing-results.json",
+      "bytes": 3695,
+      "sha256": "0df457be1e612aa57ec865c8cf26327d0f3cd43893c2547c80f1c6c5b9968c95",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/defense-billing.php",
+      "bytes": 23630,
+      "sha256": "f9e370e758030571862825279c9746d85cef29eefedadd39d30876b673e281ff",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/defense-setup-results.json",
+      "bytes": 2834,
+      "sha256": "3303c870a0142b1ff846f61b2d96844f1de03b300582880bdde7e37a7695dab9",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/defense-setup.php",
+      "bytes": 9592,
+      "sha256": "d31b4ce39f9376b0e402be6dcf74c7d12ba4585120a782cc593c5aeea4ff2153",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/demo-owner-results.json",
+      "bytes": 1755,
+      "sha256": "76b0c18fb97e53259ffbbb92f2dd22710ef57401c137db32dd968418647a1816",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/demo-owner.php",
+      "bytes": 9238,
+      "sha256": "eb308d845b5d8288dd0023b846d1bcae25095ff5d3b11fa3507be13fcedf5233",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/dependency-audit.json",
+      "bytes": 76,
+      "sha256": "3cace2035e38f15a3323d7713f18632c84301fa5ae6e355fa09ec4c45e11691e",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/diners-inventory-results.json",
+      "bytes": 5280,
+      "sha256": "8d3d0bf30840294103b11710bff2daa3caad565a71df09b5b22dc2a4cff6c0ef",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/diners-inventory.php",
+      "bytes": 25266,
+      "sha256": "a418fc721294f97de4073dc84c40d9db7e536099aa4a951de2a951ffa463f0f1",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/docker-control-client.php",
+      "bytes": 1543,
+      "sha256": "1ab6bcc18d97e70c08f7b200519ae93761839e947f6698a3afd8ce3df0145b67",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/docker-control-protocol-results.json",
+      "bytes": 13743,
+      "sha256": "89b587c436fe9cb816ba8a8d1dd57f79d5288b175f06cb447123daa74927f24f",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/docker-control-protocol.py",
+      "bytes": 8760,
+      "sha256": "7d4ab3e2d29e395b08951596420cd8ecca461075ce338a3dcdba1b46f50c7883",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/dom-results.json",
+      "bytes": 3241,
+      "sha256": "d0b3a4c15d3b2c67eb6b9796f9e3e9d0c3b90653d45c7db01082039a0640882a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/fresh-compose.py",
+      "bytes": 6344,
+      "sha256": "016ae267f8aba25cc4fe87037293dc99bb3fbacd91113cf8ad13b6d58e78681d",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "tests/fresh-config.py",
+      "bytes": 13146,
+      "sha256": "4eee3b3c5311ac620ccbda2f12e8fe629d4ea6d7229959357d0766bbb554cd8d",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "tests/fresh-install.py",
+      "bytes": 12536,
+      "sha256": "71c7b1f3f32a75c7237354fafa174439e3074deccfa8d8292c219ae76007994e",
+      "origin": "fresh-start add-on"
+    },
+    {
+      "path": "tests/health-results.json",
+      "bytes": 1071,
+      "sha256": "c9633242be3a641052fc17cb2e38fc7693b67642084ae3d401926b0aaf935fb3",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/browser_e2e.py",
+      "bytes": 5255,
+      "sha256": "5bab51eb27b6a9b6dd532e66df5dff9af766056bf00425eabd1489be87f71e66",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/checks.py",
+      "bytes": 21200,
+      "sha256": "fafc5835156a02fba45ff9db8c7341b1eb76a18a09a973829f11b45c182f19f6",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/control-https.py",
+      "bytes": 9985,
+      "sha256": "059fbb34be16fb44aa506d1b6ae099917a604d543e719f637160280c45976b4c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/control-surface.py",
+      "bytes": 20966,
+      "sha256": "bd10022d4d6763a25c897c969004884ca7b7dd8acf3c3c64c96d272cc0450197",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/control.php",
+      "bytes": 1889,
+      "sha256": "17abcdb2164b56ef8f2367156de1bee90bab76be9d8ceb075f89413ad2317389",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/health.py",
+      "bytes": 4153,
+      "sha256": "5f8dbba7aa6c645df8472049e86c6fbf89496799105886eb93fb8a2c425e92fc",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/https.py",
+      "bytes": 5978,
+      "sha256": "241c9186f0e2ba948e2de24c04960bd252ab0f1de3b49a9ff6ce7fd1b600646e",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/init.php",
+      "bytes": 2654,
+      "sha256": "95763ed214ba814dac3d1ec5dc9317897e932496104d836f6c6e24e2b5cc37ed",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/receipt-download.py",
+      "bytes": 13234,
+      "sha256": "ccdd37ffc029358d34cd284997b5b0d11009de21c1f30ffdf139e2a7dd7eb83c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/router.php",
+      "bytes": 1409,
+      "sha256": "ef4781920e5ccfbd092f2d447d7f6ede326afbb9be7d4dc9ed58d09ea8606a30",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/run.py",
+      "bytes": 2154,
+      "sha256": "ae287cbc122b93686f89658f6c8b3f07562261c5399aab5682106773a31ff614",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http/small-cafe-browser.cjs",
+      "bytes": 17590,
+      "sha256": "4ee5bae476ed0b145b2ea881c285a52571d87292dcefa5427a994076e621314a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/http-results.json",
+      "bytes": 8216,
+      "sha256": "e2139da5299a02b3a32f0dbef57988917a968d49ec854dd4d6d2afee74870c30",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/https-results.json",
+      "bytes": 1398,
+      "sha256": "4667c385d4ae80865b52a43a4adc71d36b97db5e9e1a649dba46dcbf8ed849b5",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/lan-results.json",
+      "bytes": 2182,
+      "sha256": "892620ccf5ff020e767cd176c8f3008bf5162f7012fb74f0ab11d908b10b3b31",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/lan-security.php",
+      "bytes": 7828,
+      "sha256": "dfb88df60ff9e8d127d7c022bcc5886da82b613da6bf0a1970ffb4a5cb228440",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/last-results.json",
+      "bytes": 6526,
+      "sha256": "409bbfde7597a4399a5f5103e20c4d228c06c4a838c042d5a95b7ba1b9c5b59d",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mail-results.json",
+      "bytes": 2821,
+      "sha256": "1839b8b19967d0e2fee170fa6d32149773f3db9416e2fbc3018758b738d0ea3f",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mail-worker.php",
+      "bytes": 10139,
+      "sha256": "450daf49915f62ec7c5e4b5806161c46c5abe2ef805d73f4ea9617f9d1776a23",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-baseline-seed.php",
+      "bytes": 7533,
+      "sha256": "6334d11978cf218f9d59b90f747adb6505770ecb758866ad2dff67d919b4c2b7",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-results.json",
+      "bytes": 28155,
+      "sha256": "cfd762319334c7e26c2cb5203b194cd1da3cdb696698748ed95865b8428dbfce",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-upgrade.php",
+      "bytes": 27271,
+      "sha256": "9781e41bf665eb54ba029fb8066b2757206d3551c650f2c53cd91f1c39088472",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-v040-seed.php",
+      "bytes": 7876,
+      "sha256": "477258b8d5ed1da2e45031bdaee1a9e4a460cb1ecf618a50e456784b78cd05c8",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-v050-results.json",
+      "bytes": 31504,
+      "sha256": "405f8f2a54efcb90b7d212db8c75e96cd6f061096bf7e75627431dc8bec87c6b",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-v050-seed.php",
+      "bytes": 8325,
+      "sha256": "d58e04667461f6461d295f345c7161f67b4a67ba14f483a24a6e360c89d15d76",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-v050.php",
+      "bytes": 39702,
+      "sha256": "913f278b9f2029fdb0e9d725fc65e3a45e5ba3151c52aca19f7b9c3fdcf39270",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-v051-results.json",
+      "bytes": 39035,
+      "sha256": "6947e221008475b97b4650e22963a414eaab3157727f9a4619d603f5a55b730e",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-v051-seed.php",
+      "bytes": 9518,
+      "sha256": "5d374422fe091dcfd6d486973d6438eaae16c7b39f1cb6c82ff95a502cf179b9",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-v051.php",
+      "bytes": 49128,
+      "sha256": "a8ae74e24dc1868781d32b444ec14e48a748b8ecc9bf0030aae57134ab7d7cff",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-v052-results.json",
+      "bytes": 31124,
+      "sha256": "196caf68d289c22248b3fdd502368d982c08aedcf478c3fc9040355bda97d012",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/mysql-v052.php",
+      "bytes": 30644,
+      "sha256": "f85dc975e3902bec40124609bad91e30b00f9057d7edee18540912a7273516ab",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/receipt-dom-results.json",
+      "bytes": 2758,
+      "sha256": "191f887c95052d4c59f6200ba079162fb4863d9ff097138c5c70944acc567fe5",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/receipt-http-results.json",
+      "bytes": 2499,
+      "sha256": "ea0df18c35c1fb4cf72dd05db275d2932273c7f1c08123d85afdb6d97c9a53b0",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/run.php",
+      "bytes": 25687,
+      "sha256": "3867ddd68a2f802748fa72b7212aba2ae497cd89f641c40261d823f5226cbc8c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/security-and-tools.php",
+      "bytes": 10957,
+      "sha256": "e9ca047f20a45958cead0ec8baf480288d6ccb84a65181d6e0917f355ee3c147",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/security-results.json",
+      "bytes": 2371,
+      "sha256": "d8e20005e4413e981ada2e6f665b1c668d41fbc77994a557074b5c5dda6e3593",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/service-control-results.json",
+      "bytes": 4985,
+      "sha256": "65d604d2f4a605c92b364b6cde630853af8d96282367b2f19f3c2e4223fa5c67",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/service-control.php",
+      "bytes": 14954,
+      "sha256": "e7147d9c8b375e1a82546987bc2ecb217683b9c32c764d69436fedf56fb66337",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/small-cafe-results.json",
+      "bytes": 3636,
+      "sha256": "ace058b0f1d24c539c9983ac9823a5162497a5a733df720f7d02f81b39f6cffa",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/small-cafe.php",
+      "bytes": 28174,
+      "sha256": "7a81d639d4f1692d22e8f1ed35ad007466eeec0ef2ecbf655fa8bc51b9232ba0",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/source-check-results.json",
+      "bytes": 1109,
+      "sha256": "7ad06a74dfcb2489d603e825513f00819f6bae55c56388588e21e6d3361c0d52",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/start-lan-results.json",
+      "bytes": 4283,
+      "sha256": "0ae4f146bcf999acd2e482c571c05f6b1b8ff3c1cab0e5c56e17d4662c219964",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/start-lan.py",
+      "bytes": 11110,
+      "sha256": "cf3fd52a41dd99180ff88187a72c9930f3775b99c622779512a1df7512b41999",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/terminal-access.php",
+      "bytes": 14825,
+      "sha256": "ddc86aaa67525538816037e82d7a0c49e1e25ae166c2b6f54c31b0f0b26f3ec7",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/terminal-results.json",
+      "bytes": 4315,
+      "sha256": "c474a028d55736a65000877a2ec5a2c80572232e8e8d4774b0908402f2c7acf8",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/control-surface.cjs",
+      "bytes": 24546,
+      "sha256": "60fdddd04248d16a6fab90cd3b1af2e029f4e186f3d6f57f32de82b9f3a3cb13",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/corrective_visual.py",
+      "bytes": 26749,
+      "sha256": "9a37cf2631fbe41d2088a425a0c3b87a44dd2a8be67b153325a09e39473378a8",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/dialog_visual.py",
+      "bytes": 2601,
+      "sha256": "d058938d4688333c231348905c16868df86c41fa269e96483351dc5a2cd900ed",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/dom-current.cjs",
+      "bytes": 15807,
+      "sha256": "5d4692cf43fb3706043d9878d31079ef7f0571ce007829657329371ee5405aa8",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/export-fixture.php",
+      "bytes": 10984,
+      "sha256": "90592048a552478a34f22e5286d1986036f8dffb7b7fd2908fecbe3cab413e1c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/offline_visual.py",
+      "bytes": 3155,
+      "sha256": "b80a2a67ffe633bb4ac31f48d631305cedf11c142b2f77c23282216525a004c2",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/receipt-download.cjs",
+      "bytes": 13733,
+      "sha256": "eceb66c509983ba087b2651578bb347880e39c2a279a28fbfe2a39c31fd82b9a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/render-control-static.py",
+      "bytes": 2698,
+      "sha256": "95eeaaba7327439190d64857fe7ee40c4ee00c8dcd6b8caadf928d071fbc9c0b",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/render-receipt-static.py",
+      "bytes": 3157,
+      "sha256": "5fcfa5d2e8d1ab9f8f90f9a6d4fa11871e916505bef2a8698f48c8b1597c6006",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/render-static.py",
+      "bytes": 3579,
+      "sha256": "816172f6b1a5d5a2c88fbd4643e360befdbeec15bb971f1fc831a6c660f5022a",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/ui/terminal_visual.py",
+      "bytes": 10133,
+      "sha256": "164cc680c1ea16ecef7fabb25456f290ea32883482243a78078f16843a2b5e61",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/upgrade-preflight-results.json",
+      "bytes": 1949,
+      "sha256": "974667c7fe84615181329aa2a3864e79cb921cc44e4d24aca251e177eaa0fb84",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/upgrade-preflight.php",
+      "bytes": 11373,
+      "sha256": "046096f5bbdce3067f49c8e0e604090dab96a91994a850eec418038ff421e753",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/vendor-results.json",
+      "bytes": 953,
+      "sha256": "a0798c9bdfa43393c74b301cd4b7dfaccebc49bbbe6ac3b48439243aa91c2697",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tests/vendor-smoke.php",
+      "bytes": 4318,
+      "sha256": "90e6bd6d0251a5ef6149a92305f55aa54e9c56744d1ea5eaa07ee71b42ad1378",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "tools/check_source.py",
+      "bytes": 3511,
+      "sha256": "4ead6a274fa63b66b66932ee757b67cf1993b6f57c00ca15e72857ca4976847c",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "views/control.php",
+      "bytes": 838,
+      "sha256": "c2c628075e6d495d51986a30b5b687a4f9b1cb32395d7b12150ae64546b730d0",
+      "origin": "original v0.5.2"
+    },
+    {
+      "path": "views/shell.php",
+      "bytes": 865,
+      "sha256": "d62bbc405f706381a78a544deaa5871550a41fc1c8e581694d7ce6fc68d46d89",
+      "origin": "original v0.5.2"
+    }
+  ]
+}

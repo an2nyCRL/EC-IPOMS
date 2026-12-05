@@ -1,0 +1,107 @@
+{
+  "scope": "WeasyPrint paged-media inspection; responsive width rules selected explicitly, closed mobile sidebar hidden, and open dialog isolated. Scrolling, native dialog layer and device rendering are not verified.",
+  "views": [
+    {
+      "name": "pos-pitcher-1200",
+      "width": 1200,
+      "pages": 1,
+      "open_dialog_isolated": false,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "sessions-1200",
+      "width": 1200,
+      "pages": 2,
+      "open_dialog_isolated": false,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "sessions-820",
+      "width": 820,
+      "pages": 2,
+      "open_dialog_isolated": false,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "register-diners-390",
+      "width": 390,
+      "pages": 1,
+      "open_dialog_isolated": true,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "named-refill-390",
+      "width": 390,
+      "pages": 1,
+      "open_dialog_isolated": true,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "lead-new-inventory-390",
+      "width": 390,
+      "pages": 1,
+      "open_dialog_isolated": true,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "discount-dialog-1200",
+      "width": 1200,
+      "pages": 1,
+      "open_dialog_isolated": true,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "invoice-1200",
+      "width": 1200,
+      "pages": 1,
+      "open_dialog_isolated": false,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "billing-1200",
+      "width": 1200,
+      "pages": 1,
+      "open_dialog_isolated": false,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "lead-inventory-390",
+      "width": 390,
+      "pages": 2,
+      "open_dialog_isolated": false,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "tablet-access-1200",
+      "width": 1200,
+      "pages": 1,
+      "open_dialog_isolated": true,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "defense-setup-1200",
+      "width": 1200,
+      "pages": 1,
+      "open_dialog_isolated": true,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "sales-report-1200",
+      "width": 1200,
+      "pages": 1,
+      "open_dialog_isolated": false,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    },
+    {
+      "name": "kitchen-1200",
+      "width": 1200,
+      "pages": 1,
+      "open_dialog_isolated": false,
+      "scope": "Static source DOM/CSS inspection; no native-browser or physical-device claim"
+    }
+  ],
+  "inspected_at": "2026-11-18T10:32:02.741642+00:00",
+  "observations": "Reviewed all14 source-DOM layout views, including full-size mobile registration/refill/item forms and URL/QR, receipt/billing/discount views, and continuation pages. No clipped form controls or overlapping text observed in inspected static views. Mobile tables require horizontal scrolling in the browser; the paged renderer cannot verify scrolling or Android layout.",
+  "actual_browser_tested": false,
+  "physical_device_tested": false
+}

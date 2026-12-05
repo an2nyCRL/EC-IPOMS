@@ -1,0 +1,27 @@
+{
+  "package": "EC-IPOMS-Pending-Order-Fix-v3",
+  "revision": 3,
+  "files": {
+    "fix-upgrade-pending-order.sh": "6acf04f3ad2fa491d4deeb80f175c0a0a18a146617a585fc6a9482b7a5e50ac5",
+    "deploy/hotfix/pending-order.php": "3718c237bb7d9a433314f608d98cd1d11f2b70d1a491466cd34843072524dd3e",
+    "docs/PENDING_ORDER_UPGRADE_FIX.md": "9e073e3f8ccc39ea90ca2f2e90ba18c5a9ee100bb5d6a7cfc486d7d9bdd087b6",
+    "tests/direct-cancellation.php": "23838d601970588dbd2da7ba48a60dda77f6d4dc6224a401284b7f01447a4cb8",
+    "tests/terminal-access.php": "85e5b4479f227a70c789f5d110cfcf9f1da125169b9c0eb37661e88500036d40",
+    "tests/pending-cancellation-hotfix.php": "0ae8f9b0c4cc266e5ebeaf2525fa8ca93dfa1ca3d3b38557321baaab021eb788",
+    "tests/ui/direct-cancellation.cjs": "91ae22de51a17b362f892e4c7b5b3b67ec960b6ef7cec40036223c2287ba1d3d",
+    "tests/pending-hotfix-installer.py": "2d6aaaf16bdaa3d3a26f240d7422e3b69124e542f19b7c3e5d3d00bac2c11bf1",
+    "tests/pending-path-identity.py": "8613dfa3f5a325a9e66b9998979980e136f68595fcf1d932ab2eabe0cccede33",
+    "docs/qa/direct-cancellation/VERIFICATION.md": "1739c1e4e3c7ce1f34e3055b6f870bd5368c4f4036a82104fd77660173618484",
+    "docs/qa/direct-cancellation/backend-results.json": "3d9d93055f9668b10fbad78d74b186ca75f4f1c67ee5b162501c6ddee054d1ac",
+    "docs/qa/direct-cancellation/caddy-results.json": "84bd09778f4db2478d2cdea2684cdfe8b5ccb374925bec97e5ec35c9e4983e7e",
+    "docs/qa/direct-cancellation/folder-identity-change.diff": "8c5f12eae3d285c76a7a914987c07aec54b76513c8965710c0dd9b41092534b4",
+    "docs/qa/direct-cancellation/installer-results.json": "16d891f7704b15215097e928618d225fdd089985582aa60bbc3296f3664eebc5",
+    "docs/qa/direct-cancellation/layout-results.json": "2f84b50c4d636ee3ea2178f31424073c4aa76e27b57ee889a6502c980ccbafbe",
+    "docs/qa/direct-cancellation/path-identity-results.json": "3524e8649b3199a9091c2ae56be8a88a5e08d5782e5728037f239193d92f41af",
+    "docs/qa/direct-cancellation/source-change.diff": "4be78c7b77245824ad6d487f23ddac9d46d2ba2237e5c9bd769ecca004279802",
+    "docs/qa/direct-cancellation/source-sha256.json": "4a01af1fee7eb9c17a538591378d6a20d8c8ab24939aa5930f7749588f9e59d2",
+    "docs/qa/direct-cancellation/terminal-results.json": "22e27ab77572a89131bcc2dd03e18b7a087bcee9f57bf3203cf77cbed807a0e4",
+    "docs/qa/direct-cancellation/ui-v061-results.json": "0305357ff02b638b5e1a82b0ca167d46191da267b693b32d87da589e2e91f238",
+    "docs/qa/direct-cancellation/ui-v062-results.json": "bd91e30848d6a9450b867c6660d175ba9e4af4cb8fa11a996b9443776d4f943a"
+  }
+}

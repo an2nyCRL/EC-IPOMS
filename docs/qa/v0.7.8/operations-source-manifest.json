@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-05T02:24:50.068359+00:00",
+  "sha256": {
+    "app/Modules/InventoryLots.php": "12b0b897853fb2d51623c40d15f2778cd568b75473692b7ae8db96b4c50cdae6",
+    "app/Modules/OperationalReports.php": "ed785a5861672dfce9e9c461470104d93df71ebf0083b7b572ea4ff947a0f2e5",
+    "public/assets/payment-qr-v064.js": "61ad677395f878b72a17a6496600430ce0bbf5f32f11cbc321290d789ce43e5d",
+    "public/assets/reports-v064.js": "9f203bf49f7495bc702610a29d773d1d15c27cc46b02cdb40677070d1027b629",
+    "public/assets/inventory-v064.js": "b07b3dd95ecded6ae058d52e5ddac12cceb0c5bc61b3a250a7f4a46f2caa6873",
+    "public/assets/service-v064.js": "cf7a106eecac2fd57b5256d018ec2f54ee9eb015632703f9847c6d8304b78aeb",
+    "tests/operations-v078.php": "f618c1733e54b707a43a55a9d3bed34bab9eaf0913d1615bc5028f02f4ec86f9",
+    "tests/ui/operations-v078.cjs": "85aa06ede4eabf646ca48a7c48a6e024b7126ab7a6dcd87e5094a7b35891ad2c",
+    "tests/ui/operations-second-pass-v078.cjs": "0fe3f0a47dbbf2557b05453cfed2fd352d6ac0aae877113aad02828422b7ce1f",
+    "docs/qa/v0.7.8/operations-review.md": "ec5d4237ce9bc17fc72fe757c0f0886f2cc2c4db75a56e698834dac349777007",
+    "docs/qa/v0.7.8/operations-coverage-matrix.md": "b7c5c10e598aab3bddd3f1cd6f372df88611de76ed9464f4c035fff8bbc052c3"
+  }
+}

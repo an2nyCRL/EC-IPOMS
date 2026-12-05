@@ -1,0 +1,36 @@
+# First-run tools only. No app port is published. -p is fixed by setup-fresh.sh.
+name: ec-ipoms-fresh-063
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: local_root_development_only
+      MYSQL_DATABASE: ec_ipoms
+      MYSQL_USER: ec_ipoms_dev
+      MYSQL_PASSWORD: local_development_only
+    volumes:
+      - ec_ipoms_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 4s
+      retries: 30
+    networks: [backend]
+  setup:
+    build:
+      context: ../..
+      dockerfile: Dockerfile
+    environment:
+      ECIPOMS_DOCKER: "1"
+    volumes:
+      - ../..:/app
+    networks: [backend]
+networks:
+  backend:
+    ipam:
+      config:
+        - subnet: 172.30.91.0/24
+          ip_range: 172.30.91.128/25
+volumes:
+  ec_ipoms_mysql:

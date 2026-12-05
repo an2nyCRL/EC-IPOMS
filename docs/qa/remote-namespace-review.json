@@ -1,0 +1,21 @@
+{
+  "reviewed_at_utc": "2026-11-18T13:14:45.327506+00:00",
+  "review_type": "Official source and resolved Compose models, not a Docker execution",
+  "compose_version_reviewed": "v5.8.0",
+  "source_urls": [
+    "https://raw.githubusercontent.com/docker/compose/v5.8.0/pkg/compose/reconcile.go",
+    "https://raw.githubusercontent.com/docker/compose/v5.8.0/pkg/compose/reconcile_test.go",
+    "https://docs.docker.com/compose/how-tos/startup-order/"
+  ],
+  "findings": [
+    "serviceHashWithResolvedRefs hashes the currently resolved namespace parent container identity, detecting a replacement made before the full project up.",
+    "parentNamespaceRecreated forces namespace-dependent recreation when its parent is recreated in the same full plan.",
+    "The upstream source includes TestReconcileContainers_NamespaceParentRecreated_CascadesToDependent for network_mode:service references. These upstream tests were inspected, not executed here.",
+    "Bootstrap and final remote-tunnel service definitions and network identities resolve identically in the shipped files.",
+    "Daily reduced bootstrap startup should use --no-recreate; final full-model up can reconcile any needed parent/dependent replacement together."
+  ],
+  "limits": [
+    "No daemon, container recreation, network namespace lifecycle, host reboot or actual tunnel was executed.",
+    "Use the supplied full-project start helper after restarting Docker; public reachability still requires the deployment acceptance check."
+  ]
+}

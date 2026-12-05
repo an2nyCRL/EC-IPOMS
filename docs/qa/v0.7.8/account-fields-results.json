@@ -1,0 +1,45 @@
+{
+    "suite": "v0.7.8 account identity and optional contact parity",
+    "passed": 8,
+    "failed": 0,
+    "scope": "Actual PHP services with disposable native PDO SQLite, encrypted synthetic outbox and contact records. No live account or external email; reports contain no tokens, credentials or contact values.",
+    "source_sha256": {
+        "app/Security/AccountText.php": "dbe59473103f29d7e244e0f059281c2ee9e3b602f7de2801c257614301072214",
+        "app/Security/Onboarding.php": "60b6726247647cd8ec2b4cb6afb9c8fd5e6eeff7794de772e94d362b5a80b2b6",
+        "app/Security/OwnerAccess.php": "a2ce8e60049c68ae619f43cb961184c4f00c1c860f0db0be122da8ea1cd48461"
+    },
+    "checks": [
+        {
+            "name": "Account text uses normalized character limits and rejects invalid/control text without weakening required fields",
+            "pass": true
+        },
+        {
+            "name": "Employee identity accepts 100 Unicode characters but rejects 101, bad usernames and owner-role injection",
+            "pass": true
+        },
+        {
+            "name": "First-owner Unicode identity still requires the configured mailbox and seals the one-time setup",
+            "pass": true
+        },
+        {
+            "name": "Invited-owner name validation preserves its link and existing accounts; Unicode action reasons retain their limit",
+            "pass": true
+        },
+        {
+            "name": "Optional contact details preserve Unicode names, trim pasted whitespace and stay encrypted and absent from audit payloads",
+            "pass": true
+        },
+        {
+            "name": "Overlong optional fields reject atomically; blank optional Unicode fields save as empty",
+            "pass": true
+        },
+        {
+            "name": "Expired and replaced registration links cannot create an account from stale identity details",
+            "pass": true
+        },
+        {
+            "name": "Profile conflicts and changed owner authority remain protected after account-field normalization",
+            "pass": true
+        }
+    ]
+}

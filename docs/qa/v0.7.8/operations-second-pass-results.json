@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-05T02:26:33.724Z",
+  "passed": 7,
+  "failed": 0,
+  "scope": "Actual application modules in jsdom with synthetic HTTP. No rendered-browser, live-payment or production-data assertion.",
+  "sha256": {
+    "public/assets/inventory-v064.js": "b07b3dd95ecded6ae058d52e5ddac12cceb0c5bc61b3a250a7f4a46f2caa6873",
+    "public/assets/service-v064.js": "cf7a106eecac2fd57b5256d018ec2f54ee9eb015632703f9847c6d8304b78aeb",
+    "tests/ui/operations-second-pass-v078.cjs": "0fe3f0a47dbbf2557b05453cfed2fd352d6ac0aae877113aad02828422b7ce1f"
+  },
+  "checks": [
+    {
+      "name": "Batch waste dialog uses the balance from its latest inventory refresh",
+      "pass": true
+    },
+    {
+      "name": "Inventory history distinguishes entries with the same month and day in different years",
+      "pass": true
+    },
+    {
+      "name": "Read-only inventory empty states refer additions to authorized staff",
+      "pass": true
+    },
+    {
+      "name": "Serving from a table stays single-submit while the write is pending",
+      "pass": true
+    },
+    {
+      "name": "A committed table serving remains served when refreshing the table list fails",
+      "pass": true
+    },
+    {
+      "name": "A committed table release closes its dialog and shows the table available after refresh failure",
+      "pass": true
+    },
+    {
+      "name": "Replaying an old table release does not claim that a possibly reused table is available",
+      "pass": true
+    }
+  ]
+}

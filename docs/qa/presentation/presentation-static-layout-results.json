@@ -1,0 +1,144 @@
+{
+  "scope": "Static WeasyPrint 70 rendering of actual jsdom DOM snapshots. Native Chromium launch was blocked before page load by the runtime socket policy. Responsive media rules were selected by width; closed sidebar and details states were represented explicitly; open dialogs were isolated for inspection. This is paged-layout inspection, not native browser, focus, scrolling, touch, physical-device or Dompdf evidence.",
+  "views": [
+    {
+      "name": "login-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "login-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "owner-dashboard-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "owner-dashboard-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "owner-security-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "owner-account-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "billing-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "catalog-390",
+      "width": 390,
+      "pages": 6,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "pitchers-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "invoice-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "billing-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "pos-pitcher-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "lead-inventory-390",
+      "width": 390,
+      "pages": 2,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "kitchen-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "sales-report-1200",
+      "width": 1200,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "customer-receipt-ready-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "customer-receipt-preview-390",
+      "width": 390,
+      "pages": 1,
+      "method": "WeasyPrint static rendering of source DOM and CSS; selected responsive width rules; hid collapsed details and closed mobile sidebar; isolated open modal when present."
+    },
+    {
+      "name": "receipt-sample-private",
+      "pages": 1,
+      "method": "Actual PHP invoice HTML rendered by WeasyPrint. Separate real Dompdf output is available in qa/dompdf."
+    },
+    {
+      "name": "receipt-sample-public",
+      "pages": 1,
+      "method": "Actual PHP invoice HTML rendered by WeasyPrint. Separate real Dompdf output is available in qa/dompdf."
+    },
+    {
+      "name": "receipt-verified-fixture",
+      "pages": 1,
+      "method": "Actual PHP invoice HTML rendered by WeasyPrint. Separate real Dompdf output is available in qa/dompdf."
+    }
+  ],
+  "visual_review": {
+    "inspected_views": [
+      "login-1200",
+      "login-390",
+      "billing-390",
+      "pitchers-390",
+      "customer-receipt-ready-390",
+      "owner-security-390",
+      "invoice-1200"
+    ],
+    "observations": [
+      "Desktop login has ordinary cafe branding and retained sign-in, invitation, recovery and receipt access controls.",
+      "Desktop invoice has a compact sample/tax status with readable item and payment totals; no repeated red demo banner.",
+      "Mobile customer receipt download panel is readable, retains a single compact sample notice and explains preview/download behavior.",
+      "Owner account security dialog retains the truthful simulated-authentication status and does not claim hardware verification.",
+      "Mobile login, billing input controls and pitcher grid show horizontal clipping in the paged renderer. Source uses responsive width and grid constraints; this static tool cannot establish whether equivalent clipping occurs in a real browser. No production CSS was changed solely from these renderer-specific results.",
+      "Static catalog spans six pages and inventory spans two. Paged layout is not evidence of browser scrolling or overflow."
+    ],
+    "native_browser_status": "Not run: Chromium process launch failed before page load with FATAL:chrome/browser/process_singleton_posix.cc:297 socket() failed: Operation not permitted (1). No permissions bypass was attempted.",
+    "remaining_check": "Inspect responsive layout and actual download behavior in Chrome or Edge on the deployed host and phone/tablet.",
+    "separate_pdf_evidence": "Actual locked Dompdf output and Poppler checks are recorded under qa/dompdf; the public receipt PNG was independently inspected and is readable without overlap."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "release": "0.7.4",
+  "generated_at_utc": "2026-12-02T04:23:50.731728+00:00",
+  "checks_pass": true,
+  "runtime_source_sha256": "2e8b1031f36a51879930f4ede6227491e3b3a36419af039f5c0d8bec94bf3fd7",
+  "runtime_file_count": 192,
+  "current_evidence_source_hashes_match": true,
+  "required_deliverables_present": [
+    "README.md",
+    "START_HERE.md",
+    "SETUP_DOCKER_TAILSCALE.md",
+    "UPDATING_v0.7.4.md",
+    "docs/RELEASE_v0.7.4.md",
+    "docs/VERIFICATION_v0.7.4.md",
+    "docs/OWNER_ACCOUNTS_v0.7.3.md",
+    "docs/OWNER_DEMO_v0.7.3.md",
+    "config/payment-qr/eclissi-receive-money.webp",
+    "public/assets/flavor-picker-v072.js",
+    "database/013_owner_access.php",
+    "database/013_owner_access.mysql.sql",
+    "tools/check_presentation_delta_v074.py",
+    "tests/ui/css-redesign-v074.cjs",
+    "tests/ui/design-snapshots-v074.cjs",
+    "tests/ui/render-design-v074.py"
+  ],
+  "relative_current_guide_links_valid": true,
+  "private_runtime_files_excluded": true,
+  "scope": "Current acceptance evidence and exact source hashes checked before archive creation. Archive CRC and all checksums are verified immediately after writing."
+}

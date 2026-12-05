@@ -1,0 +1,4 @@
+PASS Actual PHP shell versions both module and stylesheet URLs by their current bytes
+PASS A JavaScript change produces a new JavaScript URL without changing the stylesheet URL
+PASS A stylesheet change produces a new stylesheet URL without changing the JavaScript URL
+{"passed":3,"failed":0,"total":3,"shell_sha256":"e7daae3ef11c6ba2665ca37405b2c6e13ff77f43702a4a8c60674603fc31054e"}

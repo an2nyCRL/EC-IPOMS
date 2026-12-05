@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-11-18T11:25:13.863Z",
+  "scope": "Actual app.js executed in jsdom with synthetic actual-service responses. DOM/form/filter checks only; dialog and matchMedia test shims. Static layout rendering is separately inspected. No real browser/mobile rendering claim.",
+  "passed": 26,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Owner page renders with invoice settings navigation",
+      "pass": true
+    },
+    {
+      "name": "All 91 supplied menu variants plus three marked samples render in POS DOM",
+      "pass": true
+    },
+    {
+      "name": "Cold filter renders only declared cold variants",
+      "pass": true
+    },
+    {
+      "name": "Pitcher filter shows the three explicit defense assumptions",
+      "pass": true
+    },
+    {
+      "name": "Wing basket choice offers wing and heat flavors only",
+      "pass": true
+    },
+    {
+      "name": "Phone UI DOM includes responsive cart controls",
+      "pass": true
+    },
+    {
+      "name": "Shared table exposes separate groups, entitlements and timers",
+      "pass": true
+    },
+    {
+      "name": "Refill selector excludes fries from a group without that entitlement",
+      "pass": true
+    },
+    {
+      "name": "Kitchen distinguishes wing pieces, fries flavor and rice portions",
+      "pass": true
+    },
+    {
+      "name": "Inventory exposes measured recipe coverage and independent pagers",
+      "pass": true
+    },
+    {
+      "name": "Owner menu form exposes hierarchy, serving, temperature and package fields",
+      "pass": true
+    },
+    {
+      "name": "Discount evidence includes current digital IDs and honest registry assertions",
+      "pass": true
+    },
+    {
+      "name": "Report regeneration replaces its preview without duplicate output",
+      "pass": true
+    },
+    {
+      "name": "Invoice copy displays saved flavor and downloadable-PDF control",
+      "pass": true
+    },
+    {
+      "name": "Buyer form exposes declared-withholding restriction",
+      "pass": true
+    },
+    {
+      "name": "Penalty copy is an acknowledgment without food tax or CWT rows",
+      "pass": true
+    },
+    {
+      "name": "Owner billing page exposes actual seller and registration fields",
+      "pass": true
+    },
+    {
+      "name": "Lead profile hides owner settings while retaining routine pages",
+      "pass": true
+    },
+    {
+      "name": "Diner registration form binds one nickname to each paid slot",
+      "pass": true
+    },
+    {
+      "name": "Named refill dialog offers only eligible people for fries",
+      "pass": true
+    },
+    {
+      "name": "Diner name correction includes version without a timer reset field",
+      "pass": true
+    },
+    {
+      "name": "Lead new-item form offers flexible units and no editable balance",
+      "pass": true
+    },
+    {
+      "name": "Phone/tablet access dialog shows a configured URL and honest reachability boundary",
+      "pass": true
+    },
+    {
+      "name": "Defense menu preview requires a separate explicit review step",
+      "pass": true
+    },
+    {
+      "name": "Home-screen shortcut does not register an offline sales worker",
+      "pass": true
+    },
+    {
+      "name": "No uncaught source DOM errors in inspected paths",
+      "pass": true
+    }
+  ]
+}

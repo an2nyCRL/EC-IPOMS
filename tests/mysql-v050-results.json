@@ -1,0 +1,725 @@
+{
+    "generated_at": "2026-11-18T01:53:38+00:00",
+    "passed": 23,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Untouched v0.4 source installs and populates all 53 legacy MySQL tables",
+            "status": "PASS",
+            "detail": {
+                "legacy_tables": 53,
+                "source_version": "0.4.0",
+                "paid_orders": 2,
+                "immutable_invoices": 2
+            }
+        },
+        {
+            "name": "Wrong epoch rejects before schema mutation and matching preflight remains read-only",
+            "status": "PASS",
+            "detail": {
+                "read_only": true,
+                "pending": [
+                    "004_cafe_catalog",
+                    "005_billing_invoice"
+                ]
+            }
+        },
+        {
+            "name": "Additive 004 and 005 preserve every legacy row byte and all three migration records",
+            "status": "PASS",
+            "detail": {
+                "tables": 53,
+                "changed_legacy_rows": 0,
+                "credentials_ciphertext_invoice_audit_bytes": "preserved",
+                "sessions_revoked": 0,
+                "approvals_cancelled": 0
+            }
+        },
+        {
+            "name": "Existing PIN and password sessions stay usable without repeat revocation",
+            "status": "PASS",
+            "detail": {
+                "existing_sessions": "active",
+                "password_and_pin": "preserved",
+                "pending_approval": "pending"
+            }
+        },
+        {
+            "name": "Repeated v0.5 migration makes no row or session changes",
+            "status": "PASS",
+            "detail": {
+                "changed_rows": 0
+            }
+        },
+        {
+            "name": "Shipped application grants permit runtime and deny DDL and immutable deletes",
+            "status": "PASS",
+            "detail": {
+                "statements": 65,
+                "subsequent_workflows": "temporary least-privilege application principal",
+                "denied_mysql_errors": [
+                    1142,
+                    1142,
+                    1142,
+                    1142
+                ]
+            }
+        },
+        {
+            "name": "MySQL foreign keys and CHECK constraints protect new invoice and cohort rows",
+            "status": "PASS",
+            "detail": {
+                "native_mysql_errors": [
+                    1452,
+                    3819,
+                    3819
+                ]
+            }
+        },
+        {
+            "name": "Legacy invoice reprints remain byte-preserved and create no financial event",
+            "status": "PASS",
+            "detail": {
+                "real_pdf": true,
+                "legacy_vat_profile_preserved": true,
+                "legacy_snapshot_changes": 0,
+                "new_financial_rows": 0
+            }
+        },
+        {
+            "name": "Owner saves new serial settings through sample grants while Lead is refused",
+            "status": "PASS",
+            "detail": {
+                "owner_setting_version": 1,
+                "mode": "demo"
+            }
+        },
+        {
+            "name": "Two native payment requests commit one payment stock movement and serial reservation",
+            "status": "PASS",
+            "detail": {
+                "independent_processes": 2,
+                "payment_rows": 1,
+                "ledger_rows": 1,
+                "stock_delta_q4": -20000,
+                "serials_consumed": 1
+            }
+        },
+        {
+            "name": "Concurrent invoice requests create one immutable snapshot with reserved serial",
+            "status": "PASS",
+            "detail": {
+                "independent_processes": 2,
+                "invoices": 1,
+                "snapshots": 1,
+                "payment_repeats": 0
+            }
+        },
+        {
+            "name": "Native invoice-write failure rolls back invoice only and retry freezes original profile",
+            "status": "PASS",
+            "detail": {
+                "payment_retained": true,
+                "invoice_retry_only": true,
+                "frozen_profile_and_serial": true
+            }
+        },
+        {
+            "name": "Native encrypted buyer details and public PDF redaction preserve financial counts",
+            "status": "PASS",
+            "detail": {
+                "encrypted": true,
+                "public_redacted": true,
+                "download_financial_writes": 0
+            }
+        },
+        {
+            "name": "Owner menu import uses native new-table grants and repeated import adds no duplicates",
+            "status": "PASS",
+            "detail": {
+                "profiles": 91,
+                "legacy_menu_rows_unchanged": 2,
+                "duplicate_profiles_added": 0
+            }
+        },
+        {
+            "name": "Two distinct concurrent paid cohorts join an occupied physical table independently",
+            "status": "PASS",
+            "detail": {
+                "independent_processes": 2,
+                "physical_tables": 1,
+                "unreleased_cohorts": 3,
+                "new_entitlement_snapshots": 2,
+                "legacy_pointer_retained": true
+            }
+        },
+        {
+            "name": "Shared-table timers and side entitlements belong to each paid cohort",
+            "status": "PASS",
+            "detail": {
+                "cohort_timers_seconds": 7200,
+                "cross_cohort_fries": "rejected",
+                "initial_wings_per_person": 6,
+                "positive_fries_preparation": {
+                    "principal": "shipped restricted application grants",
+                    "owner_recipe_approvals": 3,
+                    "approval_factor": "TestFactors synthetic assertion",
+                    "portions": 1,
+                    "base_potato_q4": 500000,
+                    "base_seasoning_q4": 10000,
+                    "selected_flavor_seasoning_q4": 20000,
+                    "combined_seasoning_q4": 30000,
+                    "unselected_flavor_delta_q4": 0,
+                    "stock_movements": 2,
+                    "replay_or_completion_extra_movements": 0,
+                    "snapshot_frozen": true
+                }
+            }
+        },
+        {
+            "name": "Concurrent wing-refill retry creates one request and one completed stock deduction",
+            "status": "PASS",
+            "detail": {
+                "requests": 1,
+                "stock_delta_q4": -40000,
+                "service_kind": "wings"
+            }
+        },
+        {
+            "name": "Releasing a cohort retains occupied table until the last cohort departs",
+            "status": "PASS",
+            "detail": {
+                "concurrent_final_releases": 2,
+                "last_only_makes_available": true
+            }
+        },
+        {
+            "name": "Concurrent stock receiving and stale physical count protections hold natively",
+            "status": "PASS",
+            "detail": {
+                "receiving_posts": 1,
+                "receiving_stock_delta_q4": 50000,
+                "stale_count": "rejected"
+            }
+        },
+        {
+            "name": "Native student statutory alternative uses regular price and report totals do not multiply",
+            "status": "PASS",
+            "detail": {
+                "two_student_covers_after_one_statutory_benefit_centavos": 75820,
+                "food_collections_centavos": 214234,
+                "duplicated_invoice_or_report_revenue": 0
+            }
+        },
+        {
+            "name": "Lead closes balanced native ledger and retains stable historical closing snapshot",
+            "status": "PASS",
+            "detail": {
+                "variance_centavos": 0,
+                "snapshot_hash_valid": true
+            }
+        },
+        {
+            "name": "Shipped mail grants permit encrypted file-sink processing without password or finance access",
+            "status": "PASS",
+            "detail": {
+                "statements": 4,
+                "denied_mysql_errors": [
+                    1143,
+                    1142,
+                    1142
+                ],
+                "transport": "private_file_sink",
+                "smtp_tested": false,
+                "accepted": 14,
+                "expired": 3,
+                "retry": 0,
+                "failed": 0
+            }
+        },
+        {
+            "name": "Final audit chain stock reconciliation and original immutable invoice bytes remain valid",
+            "status": "PASS",
+            "detail": {
+                "audit_events": 101,
+                "inventory_discrepancies": 0,
+                "original_invoice_changes": 0,
+                "encrypted_context_samples": 3
+            }
+        }
+    ],
+    "server_version": "8.4.13",
+    "php_version": "8.4.27",
+    "schema": "ec_ipoms_test_8aafade1cd0b",
+    "synthetic_only": true,
+    "baseline_version": "0.4.0",
+    "target_version": "0.5.0",
+    "pdo_emulated_prepares": false,
+    "factor_provider": "TestFactors; no physical hardware exercised",
+    "evidence": {
+        "baseline_counts": {
+            "roles": 4,
+            "staff": 6,
+            "system_state": 1,
+            "bootstrap_consents": 0,
+            "invitations": 1,
+            "registration_requests": 0,
+            "authenticators": 8,
+            "recovery_codes": 0,
+            "authentication_sessions": 4,
+            "email_challenges": 3,
+            "verification_grants": 3,
+            "email_outbox": 11,
+            "rate_limits": 21,
+            "webauthn_challenges": 1,
+            "approval_requests": 1,
+            "approval_decisions": 0,
+            "incident_holds": 0,
+            "recovery_cases": 0,
+            "audit_events": 27,
+            "customers": 0,
+            "inventory_categories": 1,
+            "inventory_items": 1,
+            "suppliers": 0,
+            "purchases": 1,
+            "inventory_transactions": 2,
+            "menu_items": 2,
+            "flavors": 1,
+            "stock_mappings": 2,
+            "business_days": 1,
+            "customer_orders": 2,
+            "order_items": 2,
+            "discounts": 1,
+            "order_discounts": 1,
+            "discount_allocations": 1,
+            "dining_tables": 1,
+            "dining_sessions": 1,
+            "initial_batches": 1,
+            "initial_batch_flavors": 1,
+            "refill_requests": 0,
+            "refill_flavors": 0,
+            "leftover_penalties": 0,
+            "payments": 2,
+            "payment_adjustment_logs": 0,
+            "sales_invoices": 2,
+            "invoice_snapshots": 2,
+            "qr_invoice_downloads": 2,
+            "financial_adjustments": 0,
+            "financial_entries": 2,
+            "report_logs": 0,
+            "pos_terminals": 1,
+            "pos_credentials": 3,
+            "pos_sessions": 1,
+            "inventory_counts": 1
+        },
+        "baseline_migrations": [
+            {
+                "id": "001_initial",
+                "checksum": "58f7c516c1f7540a4ba1520eca72c73c944735ae888b9fa21a620d1c6669f9db",
+                "state": "applied",
+                "applied_at": "2026-11-18 01:53:28"
+            },
+            {
+                "id": "002_pos_access",
+                "checksum": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+                "state": "applied",
+                "applied_at": "2026-11-18 01:53:28"
+            },
+            {
+                "id": "003_small_cafe",
+                "checksum": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+                "state": "applied",
+                "applied_at": "2026-11-18 01:53:28"
+            }
+        ],
+        "upgrade_preflight": {
+            "read_only": true,
+            "installation": "existing",
+            "migrations": {
+                "001_initial": "applied",
+                "002_pos_access": "applied",
+                "003_small_cafe": "applied",
+                "004_cafe_catalog": "pending",
+                "005_billing_invoice": "pending"
+            },
+            "pending_migrations": [
+                "004_cafe_catalog",
+                "005_billing_invoice"
+            ],
+            "private_key_format": "valid",
+            "deployment_epoch": "matched",
+            "audit_events_verified": 27,
+            "audit_key_evidence": "verified_against_existing_events",
+            "encrypted_samples_verified": 2,
+            "encryption_key_evidence": "verified_against_existing_ciphertext",
+            "one_time_access_reset_pending": false,
+            "remaining_checks": [
+                "Preserve TOKEN_PEPPER and the original outbox/backup keys from verified private custody. Legacy rows cannot establish every key match from application configuration alone.",
+                "An empty audit chain or absence of encrypted samples cannot prove the corresponding key matches an earlier installation.",
+                "Use mail-check with the preserved private worker file for its keypair/epoch check; SMTP delivery, backup restoration and target-host permissions require separate deployment checks."
+            ]
+        },
+        "preserved_tables": {
+            "roles": {
+                "rows": 4,
+                "before_sha256": "b742df28d29d7a20b284d0db0e36f6da69c52a2a9db8e559a6406c9bd9548684",
+                "after_sha256": "b742df28d29d7a20b284d0db0e36f6da69c52a2a9db8e559a6406c9bd9548684"
+            },
+            "staff": {
+                "rows": 6,
+                "before_sha256": "da1039d7d940700739cd543af7b16f8b3c270db4377c051f0898a75b45792b6e",
+                "after_sha256": "da1039d7d940700739cd543af7b16f8b3c270db4377c051f0898a75b45792b6e"
+            },
+            "system_state": {
+                "rows": 1,
+                "before_sha256": "4aa12a89ba329e69167218d2816479487a01c64276070caf752868ec865bcd02",
+                "after_sha256": "4aa12a89ba329e69167218d2816479487a01c64276070caf752868ec865bcd02"
+            },
+            "bootstrap_consents": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "invitations": {
+                "rows": 1,
+                "before_sha256": "ffeddc9ff5c97e49ec02a27d3c96956c612f2373bc5ac01c44c1619a6649fedb",
+                "after_sha256": "ffeddc9ff5c97e49ec02a27d3c96956c612f2373bc5ac01c44c1619a6649fedb"
+            },
+            "registration_requests": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "authenticators": {
+                "rows": 8,
+                "before_sha256": "0b6a5ea646302ab5830fb396cbc4e524cd8134baf089a41b63e37d8fd9ab581a",
+                "after_sha256": "0b6a5ea646302ab5830fb396cbc4e524cd8134baf089a41b63e37d8fd9ab581a"
+            },
+            "recovery_codes": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "authentication_sessions": {
+                "rows": 4,
+                "before_sha256": "174f202a70a5b093aaf0f01bc2c8901b9fbd2cb12ecc5ee6abb81008e3e0ce67",
+                "after_sha256": "174f202a70a5b093aaf0f01bc2c8901b9fbd2cb12ecc5ee6abb81008e3e0ce67"
+            },
+            "email_challenges": {
+                "rows": 3,
+                "before_sha256": "5c54e8d4a5e24309fbc6e400fd228053244218751e55b222e37253c8f4055caa",
+                "after_sha256": "5c54e8d4a5e24309fbc6e400fd228053244218751e55b222e37253c8f4055caa"
+            },
+            "verification_grants": {
+                "rows": 3,
+                "before_sha256": "c565c87c0ff9a6e8dfcb357a4269bab753f3d33d2d8c36e00857b5d77eb5f950",
+                "after_sha256": "c565c87c0ff9a6e8dfcb357a4269bab753f3d33d2d8c36e00857b5d77eb5f950"
+            },
+            "email_outbox": {
+                "rows": 11,
+                "before_sha256": "65ba0a3224b5fc9e39e6a60be3ba48abb9bae8d07dd369557688b39aa79da86c",
+                "after_sha256": "65ba0a3224b5fc9e39e6a60be3ba48abb9bae8d07dd369557688b39aa79da86c"
+            },
+            "rate_limits": {
+                "rows": 21,
+                "before_sha256": "543b19449b749aafb8e9a0e31b750207dc8d63d3c0f6083e3e94d6233913d029",
+                "after_sha256": "543b19449b749aafb8e9a0e31b750207dc8d63d3c0f6083e3e94d6233913d029"
+            },
+            "webauthn_challenges": {
+                "rows": 1,
+                "before_sha256": "bf05c0467fa4fa01b88069ccff9d74e224116ec1cb5eea8b1e913935d65bf956",
+                "after_sha256": "bf05c0467fa4fa01b88069ccff9d74e224116ec1cb5eea8b1e913935d65bf956"
+            },
+            "approval_requests": {
+                "rows": 1,
+                "before_sha256": "b748971e85c81fcb45a0dfa9c4f608a92e4326621449026724661138181aee2e",
+                "after_sha256": "b748971e85c81fcb45a0dfa9c4f608a92e4326621449026724661138181aee2e"
+            },
+            "approval_decisions": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "incident_holds": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "recovery_cases": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "audit_events": {
+                "rows": 27,
+                "before_sha256": "d9196978d4af887b2492cbb83068c42948b080ae9e0ee47cb3dc36722fca43e6",
+                "after_sha256": "d9196978d4af887b2492cbb83068c42948b080ae9e0ee47cb3dc36722fca43e6"
+            },
+            "customers": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "inventory_categories": {
+                "rows": 1,
+                "before_sha256": "0b5f233a2798fead20a307803c7f53fca0593a01377fef355849a74902e4f81f",
+                "after_sha256": "0b5f233a2798fead20a307803c7f53fca0593a01377fef355849a74902e4f81f"
+            },
+            "inventory_items": {
+                "rows": 1,
+                "before_sha256": "9c50a374a64a46284fc20faacef53513a14743f4af93b8ec340b52881686dc21",
+                "after_sha256": "9c50a374a64a46284fc20faacef53513a14743f4af93b8ec340b52881686dc21"
+            },
+            "suppliers": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "purchases": {
+                "rows": 1,
+                "before_sha256": "b042e5590f5c0342d5d025252f6bef3b41fc3f52bdea3b1768e6d30d3ff4f392",
+                "after_sha256": "b042e5590f5c0342d5d025252f6bef3b41fc3f52bdea3b1768e6d30d3ff4f392"
+            },
+            "inventory_transactions": {
+                "rows": 2,
+                "before_sha256": "ce06df3ebaa499e8912c2269b84b5c5d669a4b29887e6587a981c5e55b57c7be",
+                "after_sha256": "ce06df3ebaa499e8912c2269b84b5c5d669a4b29887e6587a981c5e55b57c7be"
+            },
+            "menu_items": {
+                "rows": 2,
+                "before_sha256": "d5129c4b216c5c4bf71367598a4a6e6684c75179193c74a88a2dbae6a9f29cb1",
+                "after_sha256": "d5129c4b216c5c4bf71367598a4a6e6684c75179193c74a88a2dbae6a9f29cb1"
+            },
+            "flavors": {
+                "rows": 1,
+                "before_sha256": "c896857b6ba24ce1e72522fdc3d126385b26e128a365818e24863c300c61c608",
+                "after_sha256": "c896857b6ba24ce1e72522fdc3d126385b26e128a365818e24863c300c61c608"
+            },
+            "stock_mappings": {
+                "rows": 2,
+                "before_sha256": "0862e11503c2ab2e5d3dd3131f5acd67e1fb0a5f3a2a14999b344b9241e2d2fd",
+                "after_sha256": "0862e11503c2ab2e5d3dd3131f5acd67e1fb0a5f3a2a14999b344b9241e2d2fd"
+            },
+            "business_days": {
+                "rows": 1,
+                "before_sha256": "89cd5c39c73ef17e020d5a0be818af344b0b23369f69dd1126dbc101b17cd34f",
+                "after_sha256": "89cd5c39c73ef17e020d5a0be818af344b0b23369f69dd1126dbc101b17cd34f"
+            },
+            "customer_orders": {
+                "rows": 2,
+                "before_sha256": "c69c0dd9f0c85b3f8d6b1c20e9594cc4ecd1ebd3f54eafadb1a4f8392a09c197",
+                "after_sha256": "c69c0dd9f0c85b3f8d6b1c20e9594cc4ecd1ebd3f54eafadb1a4f8392a09c197"
+            },
+            "order_items": {
+                "rows": 2,
+                "before_sha256": "36532b4975f4730504da04d6e1282341dba9c1c4d0d0c4759866d894ebf16ec9",
+                "after_sha256": "36532b4975f4730504da04d6e1282341dba9c1c4d0d0c4759866d894ebf16ec9"
+            },
+            "discounts": {
+                "rows": 1,
+                "before_sha256": "8aa498b76378bbbb9a8c701a21581d39d4c94f9d2ccb3ca03cf8b4d973aca348",
+                "after_sha256": "8aa498b76378bbbb9a8c701a21581d39d4c94f9d2ccb3ca03cf8b4d973aca348"
+            },
+            "order_discounts": {
+                "rows": 1,
+                "before_sha256": "cd67ee7b50eaccb3039241e9f8820e05abb619447d540c11e0a275cd471a8c41",
+                "after_sha256": "cd67ee7b50eaccb3039241e9f8820e05abb619447d540c11e0a275cd471a8c41"
+            },
+            "discount_allocations": {
+                "rows": 1,
+                "before_sha256": "319a563c67bea223285bb3493553f126d6d19cb8e83c4ab7b56650348b5ca832",
+                "after_sha256": "319a563c67bea223285bb3493553f126d6d19cb8e83c4ab7b56650348b5ca832"
+            },
+            "dining_tables": {
+                "rows": 1,
+                "before_sha256": "cf4452355bfb66ed9a276b27a31e62979ea11e74d84e4c0ac14d1f6494d468c7",
+                "after_sha256": "cf4452355bfb66ed9a276b27a31e62979ea11e74d84e4c0ac14d1f6494d468c7"
+            },
+            "dining_sessions": {
+                "rows": 1,
+                "before_sha256": "0c1aa27eca8e230af80aec25b7181ff3f9a7d619311342c03679e6aae7480d31",
+                "after_sha256": "0c1aa27eca8e230af80aec25b7181ff3f9a7d619311342c03679e6aae7480d31"
+            },
+            "initial_batches": {
+                "rows": 1,
+                "before_sha256": "2483019eb92f4c137a21d78d86a241d45b35517ce1019f3efe224e515bef6034",
+                "after_sha256": "2483019eb92f4c137a21d78d86a241d45b35517ce1019f3efe224e515bef6034"
+            },
+            "initial_batch_flavors": {
+                "rows": 1,
+                "before_sha256": "f8b1215c1beb780a13d691b79d339f83f7888f0e3f659e294e64ae4f08f61176",
+                "after_sha256": "f8b1215c1beb780a13d691b79d339f83f7888f0e3f659e294e64ae4f08f61176"
+            },
+            "refill_requests": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "refill_flavors": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "leftover_penalties": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "payments": {
+                "rows": 2,
+                "before_sha256": "c4f4531bf862501c0d090c7f621403626ed928cdcbe3e97a665c5327c7ad5690",
+                "after_sha256": "c4f4531bf862501c0d090c7f621403626ed928cdcbe3e97a665c5327c7ad5690"
+            },
+            "payment_adjustment_logs": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "sales_invoices": {
+                "rows": 2,
+                "before_sha256": "7b5a1cc02591712e3e50af4d92f0f5658c854c63043ff4d9fffecc92ffd74806",
+                "after_sha256": "7b5a1cc02591712e3e50af4d92f0f5658c854c63043ff4d9fffecc92ffd74806"
+            },
+            "invoice_snapshots": {
+                "rows": 2,
+                "before_sha256": "98464f5c57916758f0f90ccdc317b317a45eaeb4a05f049722595ed9952b9b04",
+                "after_sha256": "98464f5c57916758f0f90ccdc317b317a45eaeb4a05f049722595ed9952b9b04"
+            },
+            "qr_invoice_downloads": {
+                "rows": 2,
+                "before_sha256": "cb7677b801b9abaedc246e0a6cec7fc97fa690808dfc5eaf31cb3d3b66c906d2",
+                "after_sha256": "cb7677b801b9abaedc246e0a6cec7fc97fa690808dfc5eaf31cb3d3b66c906d2"
+            },
+            "financial_adjustments": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "financial_entries": {
+                "rows": 2,
+                "before_sha256": "eb6ecd00d503e045fff3b6d3bad3e86deae3249c74c419e6d84b0ca7da7d2394",
+                "after_sha256": "eb6ecd00d503e045fff3b6d3bad3e86deae3249c74c419e6d84b0ca7da7d2394"
+            },
+            "report_logs": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "pos_terminals": {
+                "rows": 1,
+                "before_sha256": "7eb07b2c63b72ce822a5dc2dc0c65bb5f961e28e544a5975e80129dd0241da62",
+                "after_sha256": "7eb07b2c63b72ce822a5dc2dc0c65bb5f961e28e544a5975e80129dd0241da62"
+            },
+            "pos_credentials": {
+                "rows": 3,
+                "before_sha256": "8f9037338995d1b7194e5a1dfc0160857f1244700bc5bd191124a59cc64cddb0",
+                "after_sha256": "8f9037338995d1b7194e5a1dfc0160857f1244700bc5bd191124a59cc64cddb0"
+            },
+            "pos_sessions": {
+                "rows": 1,
+                "before_sha256": "878796cc055c5e0c266cab9b1f25712d25b91087ecdce0377faf1fe925b79d4e",
+                "after_sha256": "878796cc055c5e0c266cab9b1f25712d25b91087ecdce0377faf1fe925b79d4e"
+            },
+            "inventory_counts": {
+                "rows": 1,
+                "before_sha256": "e057f1208f667a8f22556489807f0a4fcc177af75167b234a1c9239eff0e4534",
+                "after_sha256": "e057f1208f667a8f22556489807f0a4fcc177af75167b234a1c9239eff0e4534"
+            }
+        },
+        "application_grants": {
+            "statements": 65,
+            "subsequent_workflows": "temporary least-privilege application principal",
+            "denied_mysql_errors": [
+                1142,
+                1142,
+                1142,
+                1142
+            ]
+        },
+        "payment_race": {
+            "independent_processes": 2,
+            "payment_rows": 1,
+            "ledger_rows": 1,
+            "stock_delta_q4": -20000,
+            "serials_consumed": 1
+        },
+        "invoice_race": {
+            "independent_processes": 2,
+            "invoices": 1,
+            "snapshots": 1,
+            "payment_repeats": 0
+        },
+        "menu_import": {
+            "profiles": 91,
+            "legacy_menu_rows_unchanged": 2,
+            "duplicate_profiles_added": 0
+        },
+        "shared_table_race": {
+            "independent_processes": 2,
+            "physical_tables": 1,
+            "unreleased_cohorts": 3,
+            "new_entitlement_snapshots": 2,
+            "legacy_pointer_retained": true
+        },
+        "fries_preparation": {
+            "principal": "shipped restricted application grants",
+            "owner_recipe_approvals": 3,
+            "approval_factor": "TestFactors synthetic assertion",
+            "portions": 1,
+            "base_potato_q4": 500000,
+            "base_seasoning_q4": 10000,
+            "selected_flavor_seasoning_q4": 20000,
+            "combined_seasoning_q4": 30000,
+            "unselected_flavor_delta_q4": 0,
+            "stock_movements": 2,
+            "replay_or_completion_extra_movements": 0,
+            "snapshot_frozen": true
+        },
+        "report_totals": {
+            "food_collections": 214234,
+            "penalty_collections": 0,
+            "refunds": 0,
+            "net_receipts": 214234,
+            "sale_transaction_count": 8,
+            "gross_food_amount": 223500,
+            "statutory_discounts": 9159,
+            "promotion_discounts": 0,
+            "vat_removed": 107,
+            "vatable_sales": 36518,
+            "vat_amount": 4382,
+            "vat_exempt_sales": 714,
+            "non_vat_sales": 172620,
+            "food_sales_before_statutory_discount_ex_vat": 219011,
+            "by_method": {
+                "cash": 214234,
+                "gcash": 0,
+                "card": 0
+            }
+        },
+        "worker_grants": {
+            "statements": 4,
+            "denied_mysql_errors": [
+                1143,
+                1142,
+                1142
+            ],
+            "transport": "private_file_sink",
+            "smtp_tested": false,
+            "accepted": 14,
+            "expired": 3,
+            "retry": 0,
+            "failed": 0
+        },
+        "final_preflight_encrypted_samples": 3,
+        "final_audit_events": 101
+    },
+    "temporary_principals_removed": 2,
+    "temporary_schema_removed": true,
+    "limitations": [
+        "Only a disposable native MySQL 8.4 loopback server and synthetic records were used.",
+        "The original v0.4 source was installed separately. All 53 legacy table snapshots were compared before any new workflow changes. Empty legacy tables were also checked.",
+        "Temporary principals use the shipped sample application/mail grants. Actual deployment credentials, host ACLs and OS permissions were not tested.",
+        "Concurrent cases use two independent PHP/PDO processes, not a sustained load or failover test.",
+        "No BIR registration, EIS/PTI, government ID lookup, genuine ID document, real owner key, SMTP delivery, scheduled-worker installation/reboot or physical printer was tested."
+    ]
+}

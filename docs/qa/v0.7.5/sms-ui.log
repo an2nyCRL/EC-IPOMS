@@ -1,0 +1,39 @@
+PASS Required registration has uniform inline errors, valid labels, and no native required popups
+PASS Registration validates Philippine mobile numbers and sends only allowed identity fields after SMS verification
+PASS First-owner registration also verifies a phone and never sends an employee role
+PASS SMS-backed employee and first-owner email instructions require the same browser
+PASS Password completion shows same-browser guidance from the actual SMS binding even when SMS is later disabled
+PASS A signup browser-context mismatch restarts verification with public identity drafts and no password
+PASS An unavailable required SMS configuration blocks account creation while email recovery remains usable
+PASS Missing SMS options retain the email-only registration and account contracts
+PASS Incomplete or nonnumeric codes stay inline and never invoke verification
+PASS A rejected code is cleared with a focused server error and permits a corrected code
+PASS Uniform public code errors keep the same retry controls and preserve email recovery without revealing attempts
+PASS Opaque public registration requests show identical conditional instructions without assuming delivery
+PASS Resend waits 60 seconds, is deliberate, and verification uses the replacement challenge
+PASS Pending verification freezes code and navigation across timer ticks and duplicate submits
+PASS A slow resend stays disabled after cooldown ticks and cannot send duplicate requests
+PASS Five-minute code expiry clears the input and keeps editable registration drafts
+PASS Expired registration proof on email resend restarts SMS while keeping only nonsecret drafts
+PASS Server proof expiry also returns registration to verification without losing its draft
+PASS A non-proof registration failure can retry the same unexpired proof without sending another SMS
+PASS Editing a verified registration identity requires a fresh phone proof before its new email request
+PASS SMS recovery keeps recipient details generic and resets through labeled password/reveal controls
+PASS Expired reset proof discards passwords and returns to SMS request with the identifier preserved
+PASS Server reset-proof rejection recovers to a new SMS request without automatic replay
+PASS Replacing the auth mount ignores late SMS requests and late verification success
+PASS SMS timers clean up on editing, canceling, remounting and detached views
+PASS New invited owners verify their bound email and mobile before choosing a password
+PASS Existing employees accept owner promotion with their current password and no new SMS enrollment
+PASS Changing an invited owner mobile number keeps names, discards passwords and retains the original invitation
+PASS An invitation expiring during SMS verification routes only to owner-invitation recovery
+PASS An invited owner proof rejection keeps names and asks for mobile verification again
+PASS My Account separates verified SMS recovery from optional contact and emergency numbers
+PASS Recovery enrollment clears the current password, verifies the challenge and completes deferred sign-out
+PASS Authenticated account-code exhaustion still uses its precise cooldown and disables further verification
+PASS Enrollment request failures keep the number and require re-entering the current password
+PASS Account resend asks for the current password again and does not store or automatically replay it
+PASS Account code cancellation preserves other forms and closes only recovery settings
+PASS A successful recovery-number verification still signs out when the old account view detaches
+PASS A stale account enrollment request cannot replace a newer account view
+{"passed":38,"failed":0}

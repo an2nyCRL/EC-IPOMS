@@ -1,0 +1,57 @@
+{
+  "suite": "Actual Dompdf output text and pagination",
+  "passed": 7,
+  "failed": 0,
+  "scope": "Actual Dompdf3.1.6 output from synthetic saved snapshots, extracted with Poppler. Checks one-page layout, exact disclosure, stored serial, precise amounts, sensitive-data redaction and registered-path fields. PNG renders created for visual inspection; no physical device/download test.",
+  "cases": [
+    {
+      "file": "receipt-legacy-fixture-dompdf.pdf",
+      "pages": 1,
+      "pass": true,
+      "bytes": 27261,
+      "sha256": "b975be8821ff9381cd5e10f7bd8220e568774a0863142a216629277e56ebec07"
+    },
+    {
+      "file": "receipt-sample-non-vat-dompdf.pdf",
+      "pages": 1,
+      "pass": true,
+      "bytes": 26410,
+      "sha256": "4ac5034d80468ef666dc78a36c973edac696e35fa8dd3cf1d2b1448f16632aa0"
+    },
+    {
+      "file": "receipt-sample-penalty-dompdf.pdf",
+      "pages": 1,
+      "pass": true,
+      "bytes": 25328,
+      "sha256": "a38002de36288030f90f310f23edbbb3107df8ee5dafc66c3cf8ce6970480ea2"
+    },
+    {
+      "file": "receipt-sample-private-dompdf.pdf",
+      "pages": 1,
+      "pass": true,
+      "bytes": 26621,
+      "sha256": "edb13e2efc45bd13f6a5b344539f025f5909f2822f20df425c56a0f84543d40c"
+    },
+    {
+      "file": "receipt-sample-public-dompdf.pdf",
+      "pages": 1,
+      "pass": true,
+      "bytes": 28171,
+      "sha256": "88aef65eef4176b3601d338a613f9bf02f601e5b5edf23d765f866fef0b4ac34"
+    },
+    {
+      "file": "receipt-verified-fixture-dompdf.pdf",
+      "pages": 1,
+      "pass": true,
+      "bytes": 27140,
+      "sha256": "e2c6473dd861db043caa9d37add6a87c1b17054aa41a6aaa59de8765b9660eea"
+    },
+    {
+      "file": "receipt-verified-non-vat-fixture-dompdf.pdf",
+      "pages": 1,
+      "pass": true,
+      "bytes": 27173,
+      "sha256": "4d6167f0916ca89e227555c5ccc6be65a8823f96545bcbf96be2a1f096b299f9"
+    }
+  ]
+}

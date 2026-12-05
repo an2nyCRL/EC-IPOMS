@@ -1,0 +1,643 @@
+{
+    "generated_at": "2026-10-21T21:13:19+00:00",
+    "passed": 18,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Original v0.3.0 installer created populated MySQL 001/002 baseline",
+            "status": "PASS",
+            "detail": {
+                "staff": 6,
+                "paid_orders": 2,
+                "invoices": 2,
+                "personal_pins": 3,
+                "original_schema_files_unchanged": true
+            }
+        },
+        {
+            "name": "Mismatched deployment epoch rejects upgrade before any schema or row mutation",
+            "status": "PASS",
+            "detail": {
+                "wrong_epoch": "rejected_before_mutation",
+                "matched_epoch": "passed",
+                "existing_audit_events_verified": 25,
+                "encrypted_samples_verified": 2,
+                "pending_migrations": [
+                    "003_small_cafe"
+                ]
+            }
+        },
+        {
+            "name": "Forward migration preserves all existing rows, credentials, ciphertext, invoices and audit bytes",
+            "status": "PASS",
+            "detail": {
+                "legacy_tables_checked": 52,
+                "intentional_changes": [
+                    "revoked prior authentication sessions",
+                    "cancelled prior pending approval requests"
+                ],
+                "rows_deleted": 0
+            }
+        },
+        {
+            "name": "Old sessions are rejected and existing employee password/PIN still work after upgrade",
+            "status": "PASS",
+            "detail": {
+                "staff_password": "preserved",
+                "personal_pin": "preserved",
+                "owner_hardware_step": "still_required"
+            }
+        },
+        {
+            "name": "Migration rerun is a no-op and keeps newly created sessions active",
+            "status": "PASS",
+            "detail": {
+                "rerun_changed_rows": 0
+            }
+        },
+        {
+            "name": "Sample application grants permit runtime access while denying DDL and immutable-record deletes",
+            "status": "PASS",
+            "detail": {
+                "grant_statements": 53,
+                "subsequent_operational_tests": "separate sample runtime principal",
+                "forbidden_operations_mysql_errors": [
+                    1142,
+                    1142,
+                    1142
+                ]
+            }
+        },
+        {
+            "name": "Legacy non-owner administrator gains no owner authority; MySQL IDs remain unchanged",
+            "status": "PASS",
+            "detail": {
+                "stored_role_ids_preserved": true,
+                "client_owner_forgery": "rejected"
+            }
+        },
+        {
+            "name": "Native MySQL foreign keys and CHECK constraints reject invalid records",
+            "status": "PASS",
+            "detail": {
+                "mysql_error_codes": [
+                    1452,
+                    3819,
+                    3819
+                ]
+            }
+        },
+        {
+            "name": "Insufficient payment rolls back all financial and stock effects under InnoDB",
+            "status": "PASS",
+            "detail": {
+                "partial_financial_writes": 0
+            }
+        },
+        {
+            "name": "Two concurrent payment submissions create one payment, ledger entry and stock deduction",
+            "status": "PASS",
+            "detail": {
+                "concurrent_processes": 2,
+                "payment_rows": 1,
+                "ledger_rows": 1,
+                "stock_delta_q4": -20000,
+                "replayed_responses": 1
+            }
+        },
+        {
+            "name": "Two concurrent invoice requests produce one immutable invoice snapshot",
+            "status": "PASS",
+            "detail": {
+                "concurrent_processes": 2,
+                "invoice_rows": 1,
+                "snapshots": 1
+            }
+        },
+        {
+            "name": "Two concurrent stock receipt submissions post one purchase and one movement",
+            "status": "PASS",
+            "detail": {
+                "concurrent_processes": 2,
+                "purchases": 1,
+                "movements": 1,
+                "stock_delta_q4": 50000
+            }
+        },
+        {
+            "name": "Lead PIN records physical counts without rewriting stock and rejects stale versions",
+            "status": "PASS",
+            "detail": {
+                "immutable_count_rows": 1,
+                "automatic_stock_adjustment": false,
+                "stale_version": "rejected"
+            }
+        },
+        {
+            "name": "Same Lead PIN completes preserved Unli initial kitchen work, refill, session and release",
+            "status": "PASS",
+            "detail": {
+                "initial_pieces": 6,
+                "refill_pieces": 4,
+                "timer_seconds": 7200,
+                "table": "released"
+            }
+        },
+        {
+            "name": "Lead PIN reports and closes a balanced day; stored closing snapshot remains stable",
+            "status": "PASS",
+            "detail": {
+                "expected_cash_centavos": 53700,
+                "variance_centavos": 0,
+                "approval_needed_for_balanced_close": false
+            }
+        },
+        {
+            "name": "Sample worker grants validate queue access and deny passwords/financial writes",
+            "status": "PASS",
+            "detail": {
+                "grant_statements": 4,
+                "key_and_epoch_check": "passed",
+                "queue_status": "passed",
+                "password_read_financial_write_delete_mysql_errors": [
+                    1143,
+                    1142,
+                    1142
+                ]
+            }
+        },
+        {
+            "name": "Restricted MySQL worker processes preserved encrypted messages through private file sink only",
+            "status": "PASS",
+            "detail": {
+                "accepted": 8,
+                "expired": 3,
+                "retry": 0,
+                "failed": 0,
+                "transport": "private_file_sink",
+                "smtp_tested": false
+            }
+        },
+        {
+            "name": "Audit chain and stock reconciliation remain valid after upgraded MySQL workflows",
+            "status": "PASS",
+            "detail": {
+                "audit_events": 45,
+                "inventory_discrepancies": 0,
+                "legacy_invoice_bytes": "unchanged"
+            }
+        }
+    ],
+    "server_version": "8.0.46-0ubuntu0.24.04.3",
+    "php_version": "8.4.27",
+    "schema": "ec_ipoms_test_c702a56dfbe7",
+    "synthetic_only": true,
+    "baseline_version": "0.3.0",
+    "target_version": "0.4.0",
+    "pdo_emulated_prepares": false,
+    "factor_provider": "TestFactors; physical hardware assertions not exercised",
+    "evidence": {
+        "baseline_counts": {
+            "roles": 4,
+            "staff": 6,
+            "system_state": 1,
+            "bootstrap_consents": 0,
+            "invitations": 1,
+            "registration_requests": 0,
+            "authenticators": 8,
+            "recovery_codes": 0,
+            "authentication_sessions": 4,
+            "email_challenges": 3,
+            "verification_grants": 3,
+            "email_outbox": 11,
+            "rate_limits": 21,
+            "webauthn_challenges": 1,
+            "approval_requests": 1,
+            "approval_decisions": 0,
+            "incident_holds": 0,
+            "recovery_cases": 0,
+            "audit_events": 25,
+            "customers": 0,
+            "inventory_categories": 1,
+            "inventory_items": 1,
+            "suppliers": 0,
+            "purchases": 1,
+            "inventory_transactions": 2,
+            "menu_items": 2,
+            "flavors": 1,
+            "stock_mappings": 2,
+            "business_days": 1,
+            "customer_orders": 2,
+            "order_items": 2,
+            "discounts": 1,
+            "order_discounts": 1,
+            "discount_allocations": 1,
+            "dining_tables": 1,
+            "dining_sessions": 1,
+            "initial_batches": 1,
+            "initial_batch_flavors": 1,
+            "refill_requests": 0,
+            "refill_flavors": 0,
+            "leftover_penalties": 0,
+            "payments": 2,
+            "payment_adjustment_logs": 0,
+            "sales_invoices": 2,
+            "invoice_snapshots": 2,
+            "qr_invoice_downloads": 2,
+            "financial_adjustments": 0,
+            "financial_entries": 2,
+            "report_logs": 0,
+            "pos_terminals": 1,
+            "pos_credentials": 3,
+            "pos_sessions": 1
+        },
+        "baseline_migrations": [
+            {
+                "id": "001_initial",
+                "checksum": "58f7c516c1f7540a4ba1520eca72c73c944735ae888b9fa21a620d1c6669f9db",
+                "state": "applied",
+                "applied_at": "2026-10-21 21:13:15"
+            },
+            {
+                "id": "002_pos_access",
+                "checksum": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+                "state": "applied",
+                "applied_at": "2026-10-21 21:13:15"
+            }
+        ],
+        "upgrade_preflight": {
+            "wrong_epoch": "rejected_before_mutation",
+            "matched_epoch": "passed",
+            "existing_audit_events_verified": 25,
+            "encrypted_samples_verified": 2,
+            "pending_migrations": [
+                "003_small_cafe"
+            ]
+        },
+        "preserved_tables": {
+            "roles": {
+                "rows": 4,
+                "before_sha256": "dc1a3f2280be14bfdb0adb2fee9c6fa3614898955b7bf53ed2a8cbee7b132eba",
+                "after_sha256": "dc1a3f2280be14bfdb0adb2fee9c6fa3614898955b7bf53ed2a8cbee7b132eba",
+                "intended_change": null
+            },
+            "staff": {
+                "rows": 6,
+                "before_sha256": "99fb6aa68bd1b147ba54c295d60f6ca924847c27b09c3a584c970fa47049cdff",
+                "after_sha256": "99fb6aa68bd1b147ba54c295d60f6ca924847c27b09c3a584c970fa47049cdff",
+                "intended_change": null
+            },
+            "system_state": {
+                "rows": 1,
+                "before_sha256": "c2ab192a8e9b7dc866ef77a2b5fcc2ce77bf7ebde06f78c3fd8794b032c91c20",
+                "after_sha256": "c2ab192a8e9b7dc866ef77a2b5fcc2ce77bf7ebde06f78c3fd8794b032c91c20",
+                "intended_change": null
+            },
+            "bootstrap_consents": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "invitations": {
+                "rows": 1,
+                "before_sha256": "c27871d285eb5d2d3e36937ee226852da4eee0576ffa5fb46f629205232b9221",
+                "after_sha256": "c27871d285eb5d2d3e36937ee226852da4eee0576ffa5fb46f629205232b9221",
+                "intended_change": null
+            },
+            "registration_requests": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "authenticators": {
+                "rows": 8,
+                "before_sha256": "1a2cef856c743306b394ef62f1649787d3b597b5dd20f9073a1a39b9bd8ad124",
+                "after_sha256": "1a2cef856c743306b394ef62f1649787d3b597b5dd20f9073a1a39b9bd8ad124",
+                "intended_change": null
+            },
+            "recovery_codes": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "authentication_sessions": {
+                "rows": 4,
+                "before_sha256": "aa49a7d0bb73a200f0bf1d57d301bbaceee8147be3f46e38089e496ed3c89a22",
+                "after_sha256": "c136148098e857e5c8f3a6ccc8f1401816993ec451383bcfcf5d1e2e87eecd55",
+                "intended_change": "Only session revocation / pending-proposal cancellation"
+            },
+            "email_challenges": {
+                "rows": 3,
+                "before_sha256": "7561698f97946895c0913a45c39c220dfd434e52f344bc8d91747a7fa07181d0",
+                "after_sha256": "7561698f97946895c0913a45c39c220dfd434e52f344bc8d91747a7fa07181d0",
+                "intended_change": null
+            },
+            "verification_grants": {
+                "rows": 3,
+                "before_sha256": "1204f86feb2f72b27fbc265cacb1d36f9d27c6b27a6dc55b97056c98eebad43f",
+                "after_sha256": "1204f86feb2f72b27fbc265cacb1d36f9d27c6b27a6dc55b97056c98eebad43f",
+                "intended_change": null
+            },
+            "email_outbox": {
+                "rows": 11,
+                "before_sha256": "471d98536d26c62c9b26402b94bf515df92841b4b44e1f33d885bae328d5bcf6",
+                "after_sha256": "471d98536d26c62c9b26402b94bf515df92841b4b44e1f33d885bae328d5bcf6",
+                "intended_change": null
+            },
+            "rate_limits": {
+                "rows": 21,
+                "before_sha256": "c4356ffb714d1e40c8fd9f15965a801fa9269d0d35c5e209dd08fbd72fda7cc3",
+                "after_sha256": "c4356ffb714d1e40c8fd9f15965a801fa9269d0d35c5e209dd08fbd72fda7cc3",
+                "intended_change": null
+            },
+            "webauthn_challenges": {
+                "rows": 1,
+                "before_sha256": "44f9a2ad86bc0ddb18be0e843df8638338271828061f0fdaf7a4cf494152895e",
+                "after_sha256": "44f9a2ad86bc0ddb18be0e843df8638338271828061f0fdaf7a4cf494152895e",
+                "intended_change": null
+            },
+            "approval_requests": {
+                "rows": 1,
+                "before_sha256": "9c0ceee9ea0554b6d7ca9c53156413fef566ced29d185869fce3274a3b28ccc0",
+                "after_sha256": "bcd0858b007f185ee1eaddf704c241b0728f7394b4a0fc4b4e0a8bf3496656b1",
+                "intended_change": "Only session revocation / pending-proposal cancellation"
+            },
+            "approval_decisions": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "incident_holds": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "recovery_cases": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "audit_events": {
+                "rows": 25,
+                "before_sha256": "777b24d4609bac6fe98beb796fd34e17569a57ef38fc9ea9f7d4cb76e597e5fa",
+                "after_sha256": "777b24d4609bac6fe98beb796fd34e17569a57ef38fc9ea9f7d4cb76e597e5fa",
+                "intended_change": null
+            },
+            "customers": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "inventory_categories": {
+                "rows": 1,
+                "before_sha256": "0b5f233a2798fead20a307803c7f53fca0593a01377fef355849a74902e4f81f",
+                "after_sha256": "0b5f233a2798fead20a307803c7f53fca0593a01377fef355849a74902e4f81f",
+                "intended_change": null
+            },
+            "inventory_items": {
+                "rows": 1,
+                "before_sha256": "e97c21f91535fad8d6370013bb6161045d09cbb4b47d94fe1231166a111e2e0a",
+                "after_sha256": "e97c21f91535fad8d6370013bb6161045d09cbb4b47d94fe1231166a111e2e0a",
+                "intended_change": null
+            },
+            "suppliers": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "purchases": {
+                "rows": 1,
+                "before_sha256": "639d06e17633ee1bd6c6c759d779888dba1f00526e4f517120f928d663040428",
+                "after_sha256": "639d06e17633ee1bd6c6c759d779888dba1f00526e4f517120f928d663040428",
+                "intended_change": null
+            },
+            "inventory_transactions": {
+                "rows": 2,
+                "before_sha256": "a769ca5f0470f9b5843ea6fd4d20074cc57eeb837ee2c0ad84eff510b13c8e28",
+                "after_sha256": "a769ca5f0470f9b5843ea6fd4d20074cc57eeb837ee2c0ad84eff510b13c8e28",
+                "intended_change": null
+            },
+            "menu_items": {
+                "rows": 2,
+                "before_sha256": "d5129c4b216c5c4bf71367598a4a6e6684c75179193c74a88a2dbae6a9f29cb1",
+                "after_sha256": "d5129c4b216c5c4bf71367598a4a6e6684c75179193c74a88a2dbae6a9f29cb1",
+                "intended_change": null
+            },
+            "flavors": {
+                "rows": 1,
+                "before_sha256": "c896857b6ba24ce1e72522fdc3d126385b26e128a365818e24863c300c61c608",
+                "after_sha256": "c896857b6ba24ce1e72522fdc3d126385b26e128a365818e24863c300c61c608",
+                "intended_change": null
+            },
+            "stock_mappings": {
+                "rows": 2,
+                "before_sha256": "f439af2e471c72c9ee797f648b8422efc7087be69269e8d0bcbf1ad35583b83a",
+                "after_sha256": "f439af2e471c72c9ee797f648b8422efc7087be69269e8d0bcbf1ad35583b83a",
+                "intended_change": null
+            },
+            "business_days": {
+                "rows": 1,
+                "before_sha256": "91262535cc61a91dd494d13d7bd9418084283ee3b588940b925534e47bebe5ff",
+                "after_sha256": "91262535cc61a91dd494d13d7bd9418084283ee3b588940b925534e47bebe5ff",
+                "intended_change": null
+            },
+            "customer_orders": {
+                "rows": 2,
+                "before_sha256": "a966e2ea51313c5220f33566b49074ec7655330cb7e2ead66ca31a77e8a3dd90",
+                "after_sha256": "a966e2ea51313c5220f33566b49074ec7655330cb7e2ead66ca31a77e8a3dd90",
+                "intended_change": null
+            },
+            "order_items": {
+                "rows": 2,
+                "before_sha256": "36532b4975f4730504da04d6e1282341dba9c1c4d0d0c4759866d894ebf16ec9",
+                "after_sha256": "36532b4975f4730504da04d6e1282341dba9c1c4d0d0c4759866d894ebf16ec9",
+                "intended_change": null
+            },
+            "discounts": {
+                "rows": 1,
+                "before_sha256": "8aa498b76378bbbb9a8c701a21581d39d4c94f9d2ccb3ca03cf8b4d973aca348",
+                "after_sha256": "8aa498b76378bbbb9a8c701a21581d39d4c94f9d2ccb3ca03cf8b4d973aca348",
+                "intended_change": null
+            },
+            "order_discounts": {
+                "rows": 1,
+                "before_sha256": "78c2e0896dbb55293863582168da84190444c5382cb882f1093f38415d6f9dc9",
+                "after_sha256": "78c2e0896dbb55293863582168da84190444c5382cb882f1093f38415d6f9dc9",
+                "intended_change": null
+            },
+            "discount_allocations": {
+                "rows": 1,
+                "before_sha256": "319a563c67bea223285bb3493553f126d6d19cb8e83c4ab7b56650348b5ca832",
+                "after_sha256": "319a563c67bea223285bb3493553f126d6d19cb8e83c4ab7b56650348b5ca832",
+                "intended_change": null
+            },
+            "dining_tables": {
+                "rows": 1,
+                "before_sha256": "cf4452355bfb66ed9a276b27a31e62979ea11e74d84e4c0ac14d1f6494d468c7",
+                "after_sha256": "cf4452355bfb66ed9a276b27a31e62979ea11e74d84e4c0ac14d1f6494d468c7",
+                "intended_change": null
+            },
+            "dining_sessions": {
+                "rows": 1,
+                "before_sha256": "0c1aa27eca8e230af80aec25b7181ff3f9a7d619311342c03679e6aae7480d31",
+                "after_sha256": "0c1aa27eca8e230af80aec25b7181ff3f9a7d619311342c03679e6aae7480d31",
+                "intended_change": null
+            },
+            "initial_batches": {
+                "rows": 1,
+                "before_sha256": "2483019eb92f4c137a21d78d86a241d45b35517ce1019f3efe224e515bef6034",
+                "after_sha256": "2483019eb92f4c137a21d78d86a241d45b35517ce1019f3efe224e515bef6034",
+                "intended_change": null
+            },
+            "initial_batch_flavors": {
+                "rows": 1,
+                "before_sha256": "f8b1215c1beb780a13d691b79d339f83f7888f0e3f659e294e64ae4f08f61176",
+                "after_sha256": "f8b1215c1beb780a13d691b79d339f83f7888f0e3f659e294e64ae4f08f61176",
+                "intended_change": null
+            },
+            "refill_requests": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "refill_flavors": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "leftover_penalties": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "payments": {
+                "rows": 2,
+                "before_sha256": "25f533b9d75ca9ea7cbf3d759f8886ff64c669b4fee6c0b2c1645b94f77e6e05",
+                "after_sha256": "25f533b9d75ca9ea7cbf3d759f8886ff64c669b4fee6c0b2c1645b94f77e6e05",
+                "intended_change": null
+            },
+            "payment_adjustment_logs": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "sales_invoices": {
+                "rows": 2,
+                "before_sha256": "0ecfe9795552aa96878f25499c58e9cf5591db4fcf2aeefc3581ff557c446430",
+                "after_sha256": "0ecfe9795552aa96878f25499c58e9cf5591db4fcf2aeefc3581ff557c446430",
+                "intended_change": null
+            },
+            "invoice_snapshots": {
+                "rows": 2,
+                "before_sha256": "5d8574716b925253153cfc1f57a7a59207161ce44640887f7fe6d82abaaa8684",
+                "after_sha256": "5d8574716b925253153cfc1f57a7a59207161ce44640887f7fe6d82abaaa8684",
+                "intended_change": null
+            },
+            "qr_invoice_downloads": {
+                "rows": 2,
+                "before_sha256": "1bf2ee0594081826ff1ddf34ab5af289c05c7bb4858143a5f558d7faabebb6b5",
+                "after_sha256": "1bf2ee0594081826ff1ddf34ab5af289c05c7bb4858143a5f558d7faabebb6b5",
+                "intended_change": null
+            },
+            "financial_adjustments": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "financial_entries": {
+                "rows": 2,
+                "before_sha256": "b4eb736c6306d28be305f1b1e1eb24ac64f57f95f018cfbce2f793dbdf1dc22c",
+                "after_sha256": "b4eb736c6306d28be305f1b1e1eb24ac64f57f95f018cfbce2f793dbdf1dc22c",
+                "intended_change": null
+            },
+            "report_logs": {
+                "rows": 0,
+                "before_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "after_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+                "intended_change": null
+            },
+            "pos_terminals": {
+                "rows": 1,
+                "before_sha256": "6cfb045abc5b4cbc3e813f78444aae4e7a31a12826a72a686a00006aadc0920d",
+                "after_sha256": "6cfb045abc5b4cbc3e813f78444aae4e7a31a12826a72a686a00006aadc0920d",
+                "intended_change": null
+            },
+            "pos_credentials": {
+                "rows": 3,
+                "before_sha256": "47882777820d4f35d64b269d06e76131c40c4ad02fa861e358d9e9df946327da",
+                "after_sha256": "47882777820d4f35d64b269d06e76131c40c4ad02fa861e358d9e9df946327da",
+                "intended_change": null
+            },
+            "pos_sessions": {
+                "rows": 1,
+                "before_sha256": "878796cc055c5e0c266cab9b1f25712d25b91087ecdce0377faf1fe925b79d4e",
+                "after_sha256": "878796cc055c5e0c266cab9b1f25712d25b91087ecdce0377faf1fe925b79d4e",
+                "intended_change": null
+            }
+        },
+        "sample_application_privileges": {
+            "grant_statements": 53,
+            "subsequent_operational_tests": "separate sample runtime principal",
+            "forbidden_operations_mysql_errors": [
+                1142,
+                1142,
+                1142
+            ]
+        },
+        "payment_race": {
+            "concurrent_processes": 2,
+            "payment_rows": 1,
+            "ledger_rows": 1,
+            "stock_delta_q4": -20000,
+            "replayed_responses": 1
+        },
+        "invoice_race": {
+            "concurrent_processes": 2,
+            "invoice_rows": 1,
+            "snapshots": 1
+        },
+        "receiving_race": {
+            "concurrent_processes": 2,
+            "purchases": 1,
+            "movements": 1,
+            "stock_delta_q4": 50000
+        },
+        "closing": {
+            "expected_cash_centavos": 53700,
+            "variance_centavos": 0,
+            "approval_needed_for_balanced_close": false
+        },
+        "sample_worker_privileges": {
+            "grant_statements": 4,
+            "key_and_epoch_check": "passed",
+            "queue_status": "passed",
+            "password_read_financial_write_delete_mysql_errors": [
+                1143,
+                1142,
+                1142
+            ]
+        },
+        "final_audit_events": 45
+    },
+    "test_principals_removed": 2,
+    "test_schema_removed": true,
+    "limitations": [
+        "Only an isolated MySQL 8.x local socket server with synthetic records was used.",
+        "The sample application and worker database grants were applied to temporary principals on this server; actual deployment principals, OS file permissions and MySQL 8.4 were not verified.",
+        "No production database, restore drill, actual cashier device, Gmail credentials/delivery, real owner hardware key or Windows scheduler was tested.",
+        "The concurrent cases use two independent PHP/PDO processes and are not a sustained multi-terminal load test."
+    ]
+}

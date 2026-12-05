@@ -1,0 +1,79 @@
+{
+  "release": "0.7.7",
+  "generated_at_utc": "2026-12-04T16:30:50.928253+00:00",
+  "runtime_source_sha256": "a6f26fb7420d22d0c1c55b9025d8611a3c6b186c4a01d085d84a2dd44eea1230",
+  "current_ui_checks_pass": true,
+  "scope": "Actual-module DOM checks with synthetic HTTP, CSS parsing/cascade contracts, source syntax, byte-preservation checks, and static document previews. No native browser or live deployment acceptance.",
+  "frontend": {
+    "dom_checks": 150,
+    "runner_checks": 151,
+    "failed": 0,
+    "report": "frontend-results.json"
+  },
+  "email_only": {
+    "checks": 14,
+    "failed": 0,
+    "report": "email-only-results.json"
+  },
+  "css": {
+    "stylesheets": 6,
+    "checks": 15,
+    "failed": 0,
+    "report": "css-contract-results.json"
+  },
+  "asset_versions": {
+    "checks": 3,
+    "failed": 0,
+    "report": "asset-versions-results.json"
+  },
+  "source": {
+    "checks": 9,
+    "php_files": 171,
+    "failed": 0,
+    "report": "source-results.json"
+  },
+  "control_inventory": {
+    "screen_count": 104,
+    "button_instances": 2659,
+    "field_instances": 361,
+    "enumeration_instances": 117,
+    "executed_interaction_count": 129,
+    "error_count": 0,
+    "review_count": 0,
+    "failure_count": 0
+  },
+  "static_previews": {
+    "states": 37,
+    "widths": [
+      1440,
+      900,
+      390
+    ],
+    "renders": 111,
+    "renderer": "WeasyPrint 70.0",
+    "native_browser_equivalent": false,
+    "report": "static-visuals/manifest.json"
+  },
+  "native_browser": {
+    "status": "NOT_RUN",
+    "report": "browser-layout/manifest.json"
+  },
+  "runtime_preservation": {
+    "files": 201,
+    "changed": 14,
+    "identical": 187,
+    "report": "runtime-delta.json"
+  },
+  "backend_and_migrations_byte_identical_to_v076": true,
+  "supplied_qr_sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f",
+  "corrected_sdd_sha256": "61427cec77f19e91a6b4617a93f86fc89b8c128ca0d1ea62dcf562ef137e56d6",
+  "historical_service_evidence": "../v0.7.6/service-results.json",
+  "historical_service_suites_rerun_for_v077": false,
+  "counting_note": "The maintained runner includes one repeated PHP filter case, excluded from 150 DOM checks. Control inventory overlaps other scenarios. No combined grand total is asserted. The v076-specific restoration-to-v074 hash gate is obsolete for this redesign; its observed mismatch is recorded separately and the 14 unchanged behavior tests pass in the v077 runner.",
+  "limitations": [
+    "No native browser, physical phone/tablet, browser autofill or assistive-technology verification.",
+    "Document previews approximate layout; warnings and known differences are retained in the QA guide.",
+    "No live SMTP inbox, receiving payment, physical printer, Docker engine, MySQL server, backup restore, macOS or Windows execution.",
+    "The existing café installation and GitHub repository were not accessed or changed."
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "release": "0.5.2",
+  "reviewed_at": "2026-11-18T11:28:08.886993+00:00",
+  "scope": "Actual source DOM executed in jsdom and rendered with explicitly resolved media rules in WeasyPrint. Static layout review, not a browser/camera/Android/touch/accessibility pass.",
+  "actual_browser_tested": false,
+  "physical_device_tested": false,
+  "reviews": [
+    {
+      "surface": "Receipt landing",
+      "scope": "WeasyPrint static inspection only; camera scan, native anchor download, OS save/share, touch and scrolling remain target-browser checks.",
+      "views": [
+        {
+          "name": "customer-receipt-ready-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "Static source DOM/CSS inspection, width media and details visibility selected explicitly. No native browser or physical device claim."
+        },
+        {
+          "name": "customer-receipt-ready-820",
+          "width": 820,
+          "pages": 1,
+          "scope": "Static source DOM/CSS inspection, width media and details visibility selected explicitly. No native browser or physical device claim."
+        },
+        {
+          "name": "customer-receipt-preview-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "Static source DOM/CSS inspection, width media and details visibility selected explicitly. No native browser or physical device claim."
+        },
+        {
+          "name": "customer-receipt-entry-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "Static source DOM/CSS inspection, width media and details visibility selected explicitly. No native browser or physical device claim."
+        },
+        {
+          "name": "customer-receipt-unavailable-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "Static source DOM/CSS inspection, width media and details visibility selected explicitly. No native browser or physical device claim."
+        }
+      ],
+      "visual_review": {
+        "status": "passed",
+        "reviewed_views": 5,
+        "findings": "All five static views were visually inspected. Prominent download/preview links, 390px stacking, amount/number summary, privacy note, expanded receipt, entry and unavailable states are readable without overlap or clipping in these renders.",
+        "limits": "WeasyPrint selects responsive media and details visibility explicitly; native browser rendering, camera scanning, OS download/preview/save/share and actual Android/iOS hardware are not verified."
+      }
+    },
+    {
+      "surface": "Tablet controls",
+      "scope": "Static source-DOM/CSS review only; focus, native credential dialog, touch, scrolling, browser history restoration and actual phone/tablet rendering remain deployment checks.",
+      "views": [
+        {
+          "name": "control-login-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "WeasyPrint static source-DOM/CSS review. Responsive media and container width resolved explicitly; no native browser or physical-device claim."
+        },
+        {
+          "name": "control-pin-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "WeasyPrint static source-DOM/CSS review. Responsive media and container width resolved explicitly; no native browser or physical-device claim."
+        },
+        {
+          "name": "control-owner-factor-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "WeasyPrint static source-DOM/CSS review. Responsive media and container width resolved explicitly; no native browser or physical-device claim."
+        },
+        {
+          "name": "control-running-820",
+          "width": 820,
+          "pages": 1,
+          "scope": "WeasyPrint static source-DOM/CSS review. Responsive media and container width resolved explicitly; no native browser or physical-device claim."
+        },
+        {
+          "name": "control-running-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "WeasyPrint static source-DOM/CSS review. Responsive media and container width resolved explicitly; no native browser or physical-device claim."
+        },
+        {
+          "name": "control-stopped-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "WeasyPrint static source-DOM/CSS review. Responsive media and container width resolved explicitly; no native browser or physical-device claim."
+        },
+        {
+          "name": "control-blocked-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "WeasyPrint static source-DOM/CSS review. Responsive media and container width resolved explicitly; no native browser or physical-device claim."
+        },
+        {
+          "name": "control-confirm-stop-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "WeasyPrint static source-DOM/CSS review. Responsive media and container width resolved explicitly; no native browser or physical-device claim."
+        },
+        {
+          "name": "control-uncertain-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "WeasyPrint static source-DOM/CSS review. Responsive media and container width resolved explicitly; no native browser or physical-device claim."
+        },
+        {
+          "name": "control-locked-390",
+          "width": 390,
+          "pages": 1,
+          "scope": "WeasyPrint static source-DOM/CSS review. Responsive media and container width resolved explicitly; no native browser or physical-device claim."
+        }
+      ],
+      "visual_review": {
+        "status": "passed",
+        "reviewed_views": 10,
+        "findings": "Inspected ten full static renders: account, enrolled PIN, owner factor, running (390/820), stopped, blockers, stop confirmation, uncertain command retry, and uncertain sign-out local lock. Text, cards, status facts, notices and action labels are readable without clipping or overlap.",
+        "limits": "WeasyPrint is paged media and does not establish native control hit areas, browser focus/dialogs, history cache behavior or physical touch/phone rendering."
+      }
+    }
+  ],
+  "views_inspected": 15,
+  "observations": "All5 receipt and10 control views at390/820px were visually reviewed. Download-ready/preview/entry/expiry, login/PIN/owner-factor, healthy/stopped/blocked/confirmation/uncertain/locally-locked states had no observed clipped or overlapping text in these static renderings."
+}

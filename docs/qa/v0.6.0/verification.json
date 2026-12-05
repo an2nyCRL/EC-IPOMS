@@ -1,0 +1,94 @@
+{
+  "release": "0.6.0",
+  "date": "2026-11-19",
+  "timezone": "Asia/Manila",
+  "basis": "Current source checks only; earlier saved reports are historical provenance. One entry per executed suite, no double counting.",
+  "passed": 594,
+  "failed": 0,
+  "parts": [
+    {
+      "name": "Native PHP domain/service suites",
+      "passed": 498,
+      "failed": 0,
+      "evidence": "domain-verification.json",
+      "sha256": "4c1c8e946d7e8a9e8acee44369e8f5be35a77628e758728e8b836bc026e19a87",
+      "scope": "Native PHP 8.4 / PDO SQLite / pinned Composer dependencies"
+    },
+    {
+      "name": "Actual Kernel route dispatch",
+      "passed": 10,
+      "failed": 0,
+      "evidence": "simple-routes-results.json",
+      "sha256": "ba39721edbc44c15f113b1349d6df9b1125a4dcc873622f94d25b81b42b7d4ea",
+      "scope": "Actual Kernel dispatch, SQLite services, password and PIN sessions with synthetic owner factors. No socket/HTTP, CSRF transport, native browser, live device, SMTP or deployment assertion."
+    },
+    {
+      "name": "Shipped frontend in jsdom",
+      "passed": 30,
+      "failed": 0,
+      "evidence": "simple-ui-results.json",
+      "sha256": "89f23dae59466c1e8eeb2f73b0125d794421ab19869105234160a96dd16f368e",
+      "scope": "Actual shipped frontend executed in jsdom against actual native PHP/SQLite service-generated synthetic response fixtures. Writes are intercepted to verify request contracts and retries; no native browser, network, Docker, SMTP, physical device or end-to-end authenticated HTTP claim."
+    },
+    {
+      "name": "Upgrade shell/PowerShell orchestration",
+      "passed": 47,
+      "failed": 0,
+      "evidence": "upgrade-system-results.json",
+      "sha256": "da05c1005167a0aeb74c2aaffba57b661aa5a9b56bb9d7d4e736a58b30431f60",
+      "scope": "Executed shell and PowerShell with a fake Docker adapter, actual native PHP private-profile/snapshot/verification helper, byte-preserving copy fixtures and failure injection. Actual mysqldump invocation is mocked; no Docker engine, real MySQL backup/restore, Windows PowerShell 5.1/NTFS, SMTP delivery or physical device was exercised."
+    },
+    {
+      "name": "Actual readiness entrypoint through CLI",
+      "passed": 9,
+      "failed": 0,
+      "evidence": "health-cli-results.json",
+      "sha256": "c37cc3115933533b0f41b36592d3164ca27af293aa9befa8f0a2f4863a0f4ab1",
+      "scope": "Actual public/health.php included by isolated native PHP child processes with PDO SQLite and disposable configuration. Captures status and exact JSON body and verifies no database mutations. No HTTP socket, actual HTTP headers, Docker healthcheck scheduler, Windows host, physical device or external service is tested."
+    }
+  ],
+  "visuals": {
+    "method": "Actual DOM/CSS snapshots rendered in WeasyPrint70 and visually inspected; actual payment-summary PDFs rendered with locked Dompdf3.1.6. Native Chromium could not launch under runtime socket restrictions.",
+    "ui_views": 21,
+    "evidence": "simple-static-layout-results.json",
+    "substitutions": "Paged-media width selection, closed/collapsed controls, modal isolation and hidden mobile sidebar are explicitly substituted.",
+    "not_proven": [
+      "Native browser focus/scroll/touch",
+      "Android/iOS rendering",
+      "Physical QR camera or save dialog",
+      "Authenticated end-to-end HTTP"
+    ]
+  },
+  "deployment_checks_remaining": [
+    "Real Docker image build and service lifecycle on the existing host",
+    "Native MySQL8.4 migration008, concurrency and separate backup restore rehearsal",
+    "Windows PowerShell5.1/NTFS execution",
+    "Same-network phone/tablet and remote HTTPS reachability",
+    "Real Gmail SMTP and inbox delivery for invitation/verification/password reset",
+    "Authentic owner hardware-factor enrollment",
+    "Actual seller tax registration and compliant fiscal invoicing",
+    "Government ID authenticity and business confirmation of portions/assumed pitchers"
+  ],
+  "preservation_review": {
+    "baseline_archive": "EC-IPOMS_v0.5.2_Presentation_Revision.zip",
+    "baseline_sha256": "739d17bdee83e4666771c2c83dda8a7e09449909d2313e19a43e2351c3ddff7b",
+    "expected_unchanged": [
+      "database/schema.php and database/001–007 definitions",
+      "database/cafe_menu.json",
+      "Dockerfile.lan",
+      "composer.lock"
+    ],
+    "independent_upgrade_source_review": "Completed; no blocking preservation issue identified. Mock orchestration is not actual host deployment.",
+    "exact_files_compared": 17,
+    "evidence": "preservation-results.json"
+  },
+  "syntax": {
+    "php_files": 117,
+    "javascript_files": [
+      "public/assets/app.js",
+      "public/assets/control.js"
+    ],
+    "evidence": "source-check-results.json",
+    "note": "Syntax/structural checks are separate from the594 behavior checks."
+  }
+}

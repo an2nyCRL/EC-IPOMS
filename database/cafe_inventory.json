@@ -1,0 +1,612 @@
+{
+  "source_key": "proposed-purchased-stock-0.6.2-v1",
+  "notice": "Proposed zero-stock starter definitions inferred from the supplied menu, not confirmed cafe recipes, suppliers, stock quantities or purchase prices. Review, rename or archive definitions before routine use.",
+  "items": [
+    {
+      "code": "raw-wings",
+      "name": "Raw chicken wings",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "raw-chicken",
+      "name": "Raw chicken cuts",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "uncooked-rice",
+      "name": "Uncooked rice",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "beef",
+      "name": "Raw beef",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "pork",
+      "name": "Raw pork",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "fish-fillet",
+      "name": "Frozen fish fillet",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "bangus",
+      "name": "Bangus / milkfish",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "longganisa",
+      "name": "Garlic longganisa",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "burger-patties",
+      "name": "Burger patties",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "ham",
+      "name": "Ham",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "bacon",
+      "name": "Bacon",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient for the supplied meals. Confirm the product, storage unit and actual menu use with the cafe; no recipe quantity is assumed."
+    },
+    {
+      "code": "eggs",
+      "name": "Eggs",
+      "unit": "piece",
+      "note": "Proposed purchased ingredient. Count individual eggs; no recipe quantity is assumed."
+    },
+    {
+      "code": "frozen-fries",
+      "name": "Frozen potato fries",
+      "unit": "gram",
+      "note": "Proposed purchased snack ingredient. Confirm the actual product and preparation method; no recipe quantity is assumed."
+    },
+    {
+      "code": "kamote",
+      "name": "Raw sweet potato / kamote",
+      "unit": "gram",
+      "note": "Proposed purchased snack ingredient. Confirm the actual product and preparation method; no recipe quantity is assumed."
+    },
+    {
+      "code": "frozen-wedges",
+      "name": "Frozen potato wedges",
+      "unit": "gram",
+      "note": "Proposed purchased snack ingredient. Confirm the actual product and preparation method; no recipe quantity is assumed."
+    },
+    {
+      "code": "nacho-chips",
+      "name": "Nacho chips",
+      "unit": "gram",
+      "note": "Proposed purchased snack ingredient. Confirm the actual product and preparation method; no recipe quantity is assumed."
+    },
+    {
+      "code": "coffee-beans",
+      "name": "Coffee beans",
+      "unit": "gram",
+      "note": "Proposed purchased drink ingredient. Confirm the brand, formulation and storage unit; it is not a confirmed cafe recipe."
+    },
+    {
+      "code": "black-tea",
+      "name": "Black tea leaves",
+      "unit": "gram",
+      "note": "Proposed purchased drink ingredient. Confirm the brand, formulation and storage unit; it is not a confirmed cafe recipe."
+    },
+    {
+      "code": "thai-tea",
+      "name": "Thai tea mix",
+      "unit": "gram",
+      "note": "Proposed purchased drink ingredient. Confirm the brand, formulation and storage unit; it is not a confirmed cafe recipe."
+    },
+    {
+      "code": "matcha",
+      "name": "Matcha powder",
+      "unit": "gram",
+      "note": "Proposed purchased drink ingredient. Confirm the brand, formulation and storage unit; it is not a confirmed cafe recipe."
+    },
+    {
+      "code": "cocoa",
+      "name": "Cocoa / chocolate powder",
+      "unit": "gram",
+      "note": "Proposed purchased drink ingredient. Confirm the brand, formulation and storage unit; it is not a confirmed cafe recipe."
+    },
+    {
+      "code": "frappe-base",
+      "name": "Frappe base powder",
+      "unit": "gram",
+      "note": "Proposed purchased drink ingredient. Confirm the brand, formulation and storage unit; it is not a confirmed cafe recipe."
+    },
+    {
+      "code": "sugar",
+      "name": "Sugar",
+      "unit": "gram",
+      "note": "Proposed purchased drink ingredient. Confirm the brand, formulation and storage unit; it is not a confirmed cafe recipe."
+    },
+    {
+      "code": "cookies",
+      "name": "Cookies and cream biscuit crumbs",
+      "unit": "gram",
+      "note": "Proposed purchased drink ingredient. Confirm the brand, formulation and storage unit; it is not a confirmed cafe recipe."
+    },
+    {
+      "code": "frozen-boba",
+      "name": "Frozen boba / tapioca pearls",
+      "unit": "gram",
+      "note": "Proposed purchased drink ingredient. Confirm the brand, formulation and storage unit; it is not a confirmed cafe recipe."
+    },
+    {
+      "code": "milk",
+      "name": "Fresh milk",
+      "unit": "millilitre",
+      "note": "Proposed purchased dairy or drink ingredient. Confirm which products are actually used; no recipe quantity is assumed."
+    },
+    {
+      "code": "condensed-milk",
+      "name": "Condensed milk",
+      "unit": "millilitre",
+      "note": "Proposed purchased dairy or drink ingredient. Confirm which products are actually used; no recipe quantity is assumed."
+    },
+    {
+      "code": "cream",
+      "name": "Cream",
+      "unit": "millilitre",
+      "note": "Proposed purchased dairy or drink ingredient. Confirm which products are actually used; no recipe quantity is assumed."
+    },
+    {
+      "code": "whipping-cream",
+      "name": "Whipping cream",
+      "unit": "millilitre",
+      "note": "Proposed purchased dairy or drink ingredient. Confirm which products are actually used; no recipe quantity is assumed."
+    },
+    {
+      "code": "coffee-creamer",
+      "name": "Liquid creamer",
+      "unit": "millilitre",
+      "note": "Proposed purchased dairy or drink ingredient. Confirm which products are actually used; no recipe quantity is assumed."
+    },
+    {
+      "code": "milk-tea-classic",
+      "name": "Classic milk tea powder",
+      "unit": "gram",
+      "note": "Proposed purchased milk tea powder. The menu flavor is confirmed, but the powder brand and actual preparation method require cafe review."
+    },
+    {
+      "code": "milk-tea-taro",
+      "name": "Taro milk tea powder",
+      "unit": "gram",
+      "note": "Proposed purchased milk tea powder. The menu flavor is confirmed, but the powder brand and actual preparation method require cafe review."
+    },
+    {
+      "code": "milk-tea-wintermelon",
+      "name": "Wintermelon milk tea powder",
+      "unit": "gram",
+      "note": "Proposed purchased milk tea powder. The menu flavor is confirmed, but the powder brand and actual preparation method require cafe review."
+    },
+    {
+      "code": "milk-tea-red-velvet",
+      "name": "Red velvet milk tea powder",
+      "unit": "gram",
+      "note": "Proposed purchased milk tea powder. The menu flavor is confirmed, but the powder brand and actual preparation method require cafe review."
+    },
+    {
+      "code": "milk-tea-matcha",
+      "name": "Matcha milk tea powder",
+      "unit": "gram",
+      "note": "Proposed purchased milk tea powder. The menu flavor is confirmed, but the powder brand and actual preparation method require cafe review."
+    },
+    {
+      "code": "milk-tea-cookies-cream",
+      "name": "Cookies and cream milk tea powder",
+      "unit": "gram",
+      "note": "Proposed purchased milk tea powder. The menu flavor is confirmed, but the powder brand and actual preparation method require cafe review."
+    },
+    {
+      "code": "milk-tea-strawberry",
+      "name": "Strawberry milk tea powder",
+      "unit": "gram",
+      "note": "Proposed purchased milk tea powder. The menu flavor is confirmed, but the powder brand and actual preparation method require cafe review."
+    },
+    {
+      "code": "milk-tea-okinawa",
+      "name": "Okinawa milk tea powder",
+      "unit": "gram",
+      "note": "Proposed purchased milk tea powder. The menu flavor is confirmed, but the powder brand and actual preparation method require cafe review."
+    },
+    {
+      "code": "syrup-caramel",
+      "name": "Caramel syrup",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-salted-caramel",
+      "name": "Salted caramel syrup",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-vanilla",
+      "name": "Vanilla syrup",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-almond",
+      "name": "Roasted almond syrup",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-chocolate",
+      "name": "Chocolate sauce",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-white-chocolate",
+      "name": "White chocolate sauce",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-strawberry",
+      "name": "Strawberry concentrate",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-mango",
+      "name": "Mango concentrate / puree",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-passion",
+      "name": "Passion fruit concentrate",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-lemon",
+      "name": "Lemon juice / concentrate",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-mint",
+      "name": "Mint syrup",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-lemongrass",
+      "name": "Lemongrass tea concentrate",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-winter-tea",
+      "name": "Winter tea concentrate",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "syrup-house-fruit-tea",
+      "name": "House fruit tea concentrate",
+      "unit": "millilitre",
+      "note": "Proposed purchased flavoring. Confirm whether the cafe buys this product or prepares its own blend, especially Eclissi/Kasemon drinks; no formulation is asserted."
+    },
+    {
+      "code": "ice-cream",
+      "name": "Vanilla ice cream",
+      "unit": "gram",
+      "note": "Optional purchased product for the supplied drinks. Archive if made in-house or not separately tracked; no starting stock is assumed."
+    },
+    {
+      "code": "ice",
+      "name": "Purchased ice",
+      "unit": "gram",
+      "note": "Optional purchased product for the supplied drinks. Archive if made in-house or not separately tracked; no starting stock is assumed."
+    },
+    {
+      "code": "pasta",
+      "name": "Dry pasta",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "ramyun",
+      "name": "Dry ramyun noodles",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "pizza-bases",
+      "name": "Pizza bases / dough",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "bread",
+      "name": "Sliced bread",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "flour",
+      "name": "Flour",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "pancake-mix",
+      "name": "Pancake / waffle mix",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "bread-crumbs",
+      "name": "Breading / bread crumbs",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "tuna",
+      "name": "Canned tuna",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "pepperoni",
+      "name": "Pepperoni",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "pineapple",
+      "name": "Pineapple pieces",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "mozzarella",
+      "name": "Mozzarella cheese",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "cheddar",
+      "name": "Cheddar cheese",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "parmesan",
+      "name": "Parmesan cheese",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "cream-cheese",
+      "name": "Cream cheese",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "butter",
+      "name": "Butter",
+      "unit": "gram",
+      "note": "Proposed purchased kitchen ingredient or prepared mix. Confirm the actual supplier product; an in-house recipe is not being assumed."
+    },
+    {
+      "code": "oil",
+      "name": "Cooking oil",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "mayo",
+      "name": "Mayonnaise",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "pesto",
+      "name": "Pesto sauce",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "tomato-sauce",
+      "name": "Tomato / pizza sauce",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "soy-sauce",
+      "name": "Soy sauce",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "vinegar",
+      "name": "Vinegar",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "honey",
+      "name": "Honey",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "sriracha",
+      "name": "Sriracha sauce",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "hot-sauce",
+      "name": "Hot sauce",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "bbq-sauce",
+      "name": "Hickory BBQ sauce",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "teriyaki-sauce",
+      "name": "Teriyaki sauce",
+      "unit": "millilitre",
+      "note": "Proposed purchased sauce or base ingredient for the supplied menu. Confirm which are bought versus prepared in-house; no sauce recipe is defined."
+    },
+    {
+      "code": "garlic",
+      "name": "Garlic",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "onion",
+      "name": "Onion",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "pepper",
+      "name": "Black pepper",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "salt",
+      "name": "Salt",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "lettuce",
+      "name": "Lettuce",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "tomato",
+      "name": "Tomato",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "chili",
+      "name": "Chili / habanero",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "gochujang",
+      "name": "Gochujang / Korean chili paste",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "salted-egg-seasoning",
+      "name": "Salted egg seasoning",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "cheese-seasoning",
+      "name": "Cheese seasoning",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "sour-cream-seasoning",
+      "name": "Sour cream seasoning",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "bbq-seasoning",
+      "name": "BBQ seasoning",
+      "unit": "gram",
+      "note": "Proposed purchased ingredient or seasoning for the supplied meals/flavors. Confirm the product used; extreme-heat levels and wing sauce ratios are not invented."
+    },
+    {
+      "code": "cold-cups",
+      "name": "Plastic cold-drink cups",
+      "unit": "piece",
+      "note": "Proposed purchased packaging. Confirm actual sizes and whether stock is counted individually or by pack; no usage per menu item is assumed."
+    },
+    {
+      "code": "cold-lids",
+      "name": "Cold-drink lids",
+      "unit": "piece",
+      "note": "Proposed purchased packaging. Confirm actual sizes and whether stock is counted individually or by pack; no usage per menu item is assumed."
+    },
+    {
+      "code": "straws",
+      "name": "Drinking straws",
+      "unit": "piece",
+      "note": "Proposed purchased packaging. Confirm actual sizes and whether stock is counted individually or by pack; no usage per menu item is assumed."
+    },
+    {
+      "code": "hot-cups",
+      "name": "Hot-drink cups",
+      "unit": "piece",
+      "note": "Proposed purchased packaging. Confirm actual sizes and whether stock is counted individually or by pack; no usage per menu item is assumed."
+    },
+    {
+      "code": "hot-lids",
+      "name": "Hot-drink cup lids",
+      "unit": "piece",
+      "note": "Proposed purchased packaging. Confirm actual sizes and whether stock is counted individually or by pack; no usage per menu item is assumed."
+    },
+    {
+      "code": "food-boxes",
+      "name": "Food takeaway boxes",
+      "unit": "piece",
+      "note": "Proposed purchased packaging. Confirm actual sizes and whether stock is counted individually or by pack; no usage per menu item is assumed."
+    },
+    {
+      "code": "pizza-boxes",
+      "name": "Pizza boxes",
+      "unit": "piece",
+      "note": "Proposed purchased packaging. Confirm actual sizes and whether stock is counted individually or by pack; no usage per menu item is assumed."
+    },
+    {
+      "code": "paper-bags",
+      "name": "Paper takeaway bags",
+      "unit": "piece",
+      "note": "Proposed purchased packaging. Confirm actual sizes and whether stock is counted individually or by pack; no usage per menu item is assumed."
+    },
+    {
+      "code": "napkins",
+      "name": "Paper napkins",
+      "unit": "piece",
+      "note": "Proposed purchased packaging. Confirm actual sizes and whether stock is counted individually or by pack; no usage per menu item is assumed."
+    }
+  ]
+}

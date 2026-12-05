@@ -1,0 +1,19 @@
+PASS Login blank-field errors are uniform, editable, and focus the first invalid field
+PASS Sign-in request locks navigation, ignores duplicate submits, masks passwords, and preserves failed input
+PASS Registration keeps non-secret drafts, explains role scope, and uses a separate owner flow
+PASS Slow email resend remains disabled across timer ticks and retains edit details
+PASS Link completion keeps server role labels, validates blank confirmation, and clears password on leaving
+PASS A superseded auth load cannot replace the current sign-in view
+PASS My Account groups optional emergency contacts and validates phone fields consistently
+PASS Profile save retains other account drafts and reports a saved state if navigation refresh fails
+PASS Confirmed password-change logout still calls the sign-in callback after the account view detaches
+PASS Pending employees are prominent, roles are explained, and legacy unassigned staff require a choice
+PASS Saving one employee preserves another unsaved role through filters and search
+PASS Staff password confirmation preserves the chosen role and never replays an access change
+PASS Staff conflict keeps drafts for refresh, and deactivation carries no unintended role change
+PASS Repeated staff mounts do not leave duplicate status-filter handlers
+PASS Password confirmation is one labeled dialog and restores prior focus on cancellation
+PASS Busy password confirmation blocks cancel and reports a failed password beside the form
+{"passed":16,"failed":0}
+(node:11) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

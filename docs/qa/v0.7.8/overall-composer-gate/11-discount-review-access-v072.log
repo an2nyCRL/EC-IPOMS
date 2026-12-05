@@ -1,0 +1,12 @@
+PASS Cashier can inspect their own encrypted review without changing pending totals
+PASS Only the originating cashier sees their case; unrelated cashiers and leads cannot inspect it
+PASS Cashier remains unable to inspect a lead requester’s protected evidence
+PASS Owner evidence viewing and independent approval retain recent-password requirements
+PASS Cashier execution requires an independent owner decision and matches the displayed availability
+PASS Approval does not let another cashier, lead or reviewing owner execute the requester’s case
+PASS Changed evidence and stale order versions cannot consume a cashier’s approval
+PASS Expired, rejected and revoked-owner decisions remain unusable by the cashier
+PASS Disabled or changed requester access is rechecked before protected reads and writes
+PASS Owner requesters still need another owner and consumed approvals cannot be reused
+PASS An enrolled cashier PIN can read and execute its own approved review without signing it
+{"passed":11,"failed":0}

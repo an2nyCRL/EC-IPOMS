@@ -1,0 +1,42 @@
+{
+  "passed": 9,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Fresh key setup binds the worker to the same trusted origin without creating staff",
+      "pass": true
+    },
+    {
+      "name": "Local owner selection changes only the allowlist setting and creates no account",
+      "pass": true
+    },
+    {
+      "name": "Owner allowlist is repeat-safe and cannot silently change an existing selection",
+      "pass": true
+    },
+    {
+      "name": "The fresh prepare-cafe CLI loads the supplied cafe before any owner is created",
+      "pass": true
+    },
+    {
+      "name": "A fresh LAN profile retains keys, selected mailbox and historical RP configuration",
+      "pass": true
+    },
+    {
+      "name": "New shared-address preparation supports a configured first owner without demo passwords",
+      "pass": true
+    },
+    {
+      "name": "Existing owner accounts always close the local first-owner selection command",
+      "pass": true
+    },
+    {
+      "name": "CLI mail worker sends an account link with only its restricted configuration",
+      "pass": true
+    },
+    {
+      "name": "Fresh launcher definitions require owner selection and never seed demonstration accounts",
+      "pass": true
+    }
+  ]
+}

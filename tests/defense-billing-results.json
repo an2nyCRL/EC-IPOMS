@@ -1,0 +1,91 @@
+{
+    "suite": "v0.5.1 defense billing and identity review",
+    "executed_at": "2026-11-19T00:03:04+00:00",
+    "php_version": "8.4.27",
+    "passed": 20,
+    "failed": 0,
+    "total": 20,
+    "tests": [
+        {
+            "name": "Defense profile uses supplied seller facts and visibly non-government tax placeholders",
+            "status": "PASS"
+        },
+        {
+            "name": "Defense load enforces canonical fresh owner, version and nonproduction boundary",
+            "status": "PASS"
+        },
+        {
+            "name": "Defense replay preserves its allocated serial and does not replace a registered profile",
+            "status": "PASS"
+        },
+        {
+            "name": "Defense placeholders cannot be activated as registered values by changing only mode or flag",
+            "status": "PASS"
+        },
+        {
+            "name": "Official source guide distinguishes Baguio coverage, National ID checks and NCSC information",
+            "status": "PASS"
+        },
+        {
+            "name": "New checklist requires both explicit checks and prevents a guidance page being claimed as a registry",
+            "status": "PASS"
+        },
+        {
+            "name": "Document inspection applies the unchanged statutory VAT arithmetic without an online lookup",
+            "status": "PASS"
+        },
+        {
+            "name": "Official registry observations are recorded as staff assertions with source and time",
+            "status": "PASS"
+        },
+        {
+            "name": "Registry absence and outages are inconclusive and do not automatically deny valid manual evidence",
+            "status": "PASS"
+        },
+        {
+            "name": "An actual mismatch cannot be applied by a staff or owner assertion alone",
+            "status": "PASS"
+        },
+        {
+            "name": "Unconfirmed holder and document checks remain truthful in a pending independent review",
+            "status": "PASS"
+        },
+        {
+            "name": "Pending evidence is encrypted, financially inert, deduplicated, and inaccessible to unrelated staff",
+            "status": "PASS"
+        },
+        {
+            "name": "A recorded unresolved review cannot be bypassed by clearing the concern checkbox",
+            "status": "PASS"
+        },
+        {
+            "name": "An independent owner decision binds execution to the exact encrypted evidence and requester",
+            "status": "PASS"
+        },
+        {
+            "name": "The owner requester cannot approve their own identity-review proposal",
+            "status": "PASS"
+        },
+        {
+            "name": "A changed order cannot consume the old identity review",
+            "status": "PASS"
+        },
+        {
+            "name": "Expired, rejected, or revoked-owner approval cannot apply a benefit",
+            "status": "PASS"
+        },
+        {
+            "name": "Enrolled personal PIN staff can request and execute an approved case but cannot sign it",
+            "status": "PASS"
+        },
+        {
+            "name": "Defense PDF is downloadable, marked fictional, private by scope and financially read-only",
+            "status": "PASS"
+        },
+        {
+            "name": "Changing to the defense profile preserves every existing issued snapshot byte and hash",
+            "status": "PASS"
+        }
+    ],
+    "scope": "Actual BillingSettings, DiscountVerification, Pos, Governance, PIN access and pinned Dompdf on isolated SQLite. Government observations, buyer IDs and owner factor proofs are synthetic fixture assertions. No government API/real credential/SMTP/BIR registration/Android/device/physical printer tested."
+}

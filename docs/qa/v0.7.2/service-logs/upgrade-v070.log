@@ -1,0 +1,9 @@
+Original v0.6.3 fixture created with real receipts, usage, counts, payment, encrypted buyer, invoice, named diners and running timers.
+PASS New maintenance blocker reader works on the untouched old schema before migration
+PASS Read-only preflight recognizes all nine original migrations and three additive upgrades
+PASS Maintenance checks retain old blockers and add the adopted table visit after migration
+PASS Every existing business, staff, security, inventory and financial row is preserved
+PASS Inventory starts unclassified without fabricated lots, expiry dates or purchase orders
+PASS New table visits adopt the open group without rewriting its paid entitlement or diner clocks
+PASS A repeated upgrade changes no rows and the original audit chain still verifies
+7/7 passed

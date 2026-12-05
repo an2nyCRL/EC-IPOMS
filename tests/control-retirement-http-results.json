@@ -1,0 +1,36 @@
+{
+  "suite": "v0.6.2 retired control HTTP boundary",
+  "passed": 7,
+  "failed": 0,
+  "scope": "Real PHP HTTP regression for removing control routes and the old admission latch.\n\nUses a disposable SQLite database, synthetic staff and the fixture factor provider.\nNo Docker daemon, real host shutdown, email delivery or physical tablet is tested.",
+  "cases": [
+    {
+      "name": "Legacy control surface environment cannot expose the removed page",
+      "pass": true
+    },
+    {
+      "name": "Normal application and customer receipt pages remain reachable",
+      "pass": true
+    },
+    {
+      "name": "Anonymous menu access still requires authentication",
+      "pass": true
+    },
+    {
+      "name": "Authenticated staff cannot read retired control status",
+      "pass": true
+    },
+    {
+      "name": "Authenticated staff cannot queue a retired service command",
+      "pass": true
+    },
+    {
+      "name": "A retained stopped flag and enabled control profile do not block actual order POST dispatch",
+      "pass": true
+    },
+    {
+      "name": "Retired state, jobs and event history remain byte-for-byte unchanged as rows",
+      "pass": true
+    }
+  ]
+}

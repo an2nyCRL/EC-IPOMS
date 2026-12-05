@@ -1,0 +1,100 @@
+{
+    "suite": "simple-catalog",
+    "passed": 23,
+    "failed": 0,
+    "results": [
+        {
+            "name": "Fresh automatic setup works before staff bootstrap and never invents stock",
+            "status": "PASS"
+        },
+        {
+            "name": "Confirmed source prices, hot/cold variants and flavor lists are loaded exactly",
+            "status": "PASS"
+        },
+        {
+            "name": "Exact preserved seed menu examples archive without changing custom rows or old stock",
+            "status": "PASS"
+        },
+        {
+            "name": "Eligible classroom setup reuses prior portion and pitcher assumptions with zero added stock",
+            "status": "PASS"
+        },
+        {
+            "name": "Earlier cooked-rice definitions are retained without blocking menu display or adding recipes",
+            "status": "PASS"
+        },
+        {
+            "name": "Configured classroom portions survive automatic assumptions without replacing their ingredients",
+            "status": "PASS"
+        },
+        {
+            "name": "Setup replay preserves edited menu, recipes, custom items and audit state exactly",
+            "status": "PASS"
+        },
+        {
+            "name": "Earlier reviewed import is adopted without resetting edited prices or configured portions",
+            "status": "PASS"
+        },
+        {
+            "name": "Same-name custom prices are preserved while the supplied variant is installed",
+            "status": "PASS"
+        },
+        {
+            "name": "A prior exact source row is linked and preexisting custom piece mappings are retained",
+            "status": "PASS"
+        },
+        {
+            "name": "Owner can directly create and edit menu items with one audit and versioned changes",
+            "status": "PASS"
+        },
+        {
+            "name": "Lead price editing and stale owner authentication remain blocked without mutations",
+            "status": "PASS"
+        },
+        {
+            "name": "Lead may toggle availability but cannot smuggle a price or bypass a stale version",
+            "status": "PASS"
+        },
+        {
+            "name": "Food and drink taxonomy offers only relevant groups, servings and temperatures",
+            "status": "PASS"
+        },
+        {
+            "name": "Retired recipe editor preserves existing mapping and stock regardless of requested edits",
+            "status": "PASS"
+        },
+        {
+            "name": "Unused flavor options can be cleared and Unli covers cannot acquire a sale-time recipe",
+            "status": "PASS"
+        },
+        {
+            "name": "New flavored wing items require a positive piece count without inventory linkage",
+            "status": "PASS"
+        },
+        {
+            "name": "Finite wing basket labels and flavor selection need no ingredient mapping",
+            "status": "PASS"
+        },
+        {
+            "name": "Paid order snapshots keep their names and prices after menu edits; used package changes are refused",
+            "status": "PASS"
+        },
+        {
+            "name": "Student packages cannot point at mismatched inclusions or exceed their paired regular price",
+            "status": "PASS"
+        },
+        {
+            "name": "Direct serving-label editing is protected and preserves historical mapping rows",
+            "status": "PASS"
+        },
+        {
+            "name": "Retired flavor recipes cannot be changed but manual flavor availability still works",
+            "status": "PASS"
+        },
+        {
+            "name": "Serving labels support named-diner refills while physical stock is recorded separately",
+            "status": "PASS"
+        }
+    ],
+    "scope": "Native PHP 8.4 with SQLite fixtures and synthetic authentication factors. No browser, hardware, SMTP, deployed database or physical stock claims."
+}

@@ -1,0 +1,33 @@
+{
+  "application_version": "0.5.2",
+  "bundle_revision": "fresh-start-1",
+  "source_zip": "EC-IPOMS_v0.5.2_Fresh_Start.zip",
+  "created_date": "2026-11-18",
+  "display_timezone": "Asia/Manila",
+  "start_here": "FRESH_START.md",
+  "first_command": "sh setup-fresh.sh --host=YOUR_LAPTOP_PRIVATE_IPV4",
+  "later_command": "sh start-fresh.sh",
+  "supported_wrapper_platforms": [
+    "macOS with Docker Desktop",
+    "Linux with Docker Engine and Compose"
+  ],
+  "demo_project": "ec-ipoms-fresh-demo",
+  "default_https_port": 8444,
+  "private_docker_subnet": "172.30.86.0/24",
+  "trusted_proxy": "172.30.86.2",
+  "tablet_controls_default": true,
+  "email_transport_default": "file",
+  "original_engine_manifest": "source-manifest.json",
+  "bundle_manifest": "fresh-source-manifest.json",
+  "verification": "docs/qa/fresh-start-verification.json",
+  "base_archive": "EC-IPOMS_POS_v0.5.2_Defense_Revision.zip",
+  "base_archive_sha256": "505e50073c2799aada8c7be0fac1eebc39a6457af10cc9d5fd235bba1032caac",
+  "original_files_byte_identical": 263,
+  "historical_release_note": "RELEASE.json and the original source-manifest.json intentionally describe the unchanged v0.5.2 engine. This file and fresh-source-manifest.json describe the complete fresh-start bundle.",
+  "matching_engine_sdd": "EC-IPOMS_SDD_v0.5.2_Defense_Revision.docx",
+  "matching_engine_rtm": "ENGGSF2_RTM_Checklist_EC-IPOMS_v0.5.2_Revised.docx",
+  "scope": "Complete existing application source plus additive fresh setup wrappers, guide and bounded verification. No prebuilt Docker images, dependency vendor tree, private deployment state or real SMTP secrets.",
+  "historical_record": true,
+  "superseded_by": "RELEASE.json (v0.6.0)",
+  "metadata_note": "Historical build metadata retained for provenance. This does not describe or verify the current v0.6.0 source; see RELEASE.json and docs/qa/v0.6.0/verification.json."
+}

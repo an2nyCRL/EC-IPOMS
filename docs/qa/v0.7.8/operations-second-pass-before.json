@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-05T02:19:12.720Z",
+  "passed": 0,
+  "failed": 4,
+  "scope": "Actual application modules in jsdom with synthetic HTTP. No rendered-browser, live-payment or production-data assertion.",
+  "sha256": {
+    "public/assets/inventory-v064.js": "8979f6160015bc1153e2d7fd5bd2728a41a21b00f47ddd196566c09d4bdbb291",
+    "public/assets/service-v064.js": "4b860f794839a1fe84330600874121825340efbbbb593d2847137b0f524b4a3a",
+    "tests/ui/operations-second-pass-v078.cjs": "42a772f20f84b5799a0dcc56047cdeb77c83f24f954bc931da9ae921d2f9230e"
+  },
+  "checks": [
+    {
+      "name": "Batch waste dialog uses the balance from its latest inventory refresh",
+      "pass": false,
+      "error": "The input did not match the regular expression /Remaining: 2 piece\\./. Input:\n\n'Record waste from this batch×Inventory itemSynthetic chicken wings · pieceUsable for preparation: 2 piece · Physically on hand: 2 pieceRecord waste from batch SYNTHETIC-LOT. Remaining: 12 piece.Quantitypiece · whole numbersReason / detailsOnly the selected batch will be reduced.CancelRecord waste'\n"
+    },
+    {
+      "name": "Inventory history distinguishes entries with the same month and day in different years",
+      "pass": false,
+      "error": "Historical inventory timestamps omit their year"
+    },
+    {
+      "name": "Read-only inventory empty states refer additions to authorized staff",
+      "pass": false,
+      "error": "The input did not match the regular expression /inventory staff|manager/i. Input:\n\n'Search items Include archivedRefreshNo inventory items yet. Add your first item, then record an actual delivery. Record actual supplies used or wasted. Orders and refills do not automatically deduct ingredients.'\n"
+    },
+    {
+      "name": "Serving from a table stays single-submit while the write is pending",
+      "pass": false,
+      "error": "Filtering recreates an enabled serving button during the same write"
+    }
+  ]
+}

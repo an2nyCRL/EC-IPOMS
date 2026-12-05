@@ -1,0 +1,22 @@
+{
+  "suite": "PHP shell content-based asset versions",
+  "passed": 3,
+  "failed": 0,
+  "total": 3,
+  "shell_sha256": "d694b026324357515205f50140eb3db59a09d095e8c7b01b38799226ca022f88",
+  "scope": "Native PHP renders the actual shell and isolated copies with changed asset bytes. Does not claim a real browser cache or deployed proxy test.",
+  "checks": [
+    {
+      "name": "Actual PHP shell versions both module and stylesheet URLs by their current bytes",
+      "pass": true
+    },
+    {
+      "name": "A JavaScript change produces a new JavaScript URL without changing the stylesheet URL",
+      "pass": true
+    },
+    {
+      "name": "A stylesheet change produces a new stylesheet URL without changing the JavaScript URL",
+      "pass": true
+    }
+  ]
+}

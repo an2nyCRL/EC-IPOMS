@@ -1,0 +1,139 @@
+{
+  "release": "0.7.3",
+  "generated_at_utc": "2026-11-25T12:58:08.529753+00:00",
+  "passed": 7,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Prior schema and migration files remain byte-identical to v0.7.2",
+      "pass": true,
+      "detail": {
+        "compared": 26,
+        "changed": []
+      }
+    },
+    {
+      "name": "Existing host setup/start/stop/updater entry points are preserved",
+      "pass": true,
+      "detail": {
+        "compared": 12,
+        "changed": []
+      }
+    },
+    {
+      "name": "Supplied receiving QR is preserved exactly",
+      "pass": true,
+      "detail": {
+        "sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f",
+        "bytes": 61858
+      }
+    },
+    {
+      "name": "POSIX shell syntax",
+      "pass": true,
+      "detail": {
+        "files": 15
+      }
+    },
+    {
+      "name": "Release and nested module cache identifiers",
+      "pass": true,
+      "detail": {
+        "version": "0.7.3"
+      }
+    },
+    {
+      "name": "New owner migration and isolated demo source present",
+      "pass": true,
+      "detail": {
+        "new_migration": "013_owner_access"
+      }
+    },
+    {
+      "name": "CSV exports retain complete rows and safe units",
+      "pass": true,
+      "detail": {
+        "checks": 2
+      }
+    }
+  ],
+  "shell_files": [
+    {
+      "file": "deploy/lan/entrypoint.sh",
+      "pass": true,
+      "sha256": "0566b8573bae6a4b392c96ae2d84ebe7d401e651f8da1db34d6a5e83fff0cd4e"
+    },
+    {
+      "file": "deploy/owner-demo/common.sh",
+      "pass": true,
+      "sha256": "fc857606885dfb35b96556cef91642d21f36a6727678d31315334e8f3c2cfbc7"
+    },
+    {
+      "file": "deploy/remote/launch-common.sh",
+      "pass": true,
+      "sha256": "bcab0c9a92b859e9d2e2917458f921108907950ad5540366d41400694f49df13"
+    },
+    {
+      "file": "deploy/upgrade/dump-database.sh",
+      "pass": true,
+      "sha256": "203c07f31585ad2e99f426ed6ae2a2faeb57943ea5151f36a548994fbdf7c7bb"
+    },
+    {
+      "file": "setup-fresh.sh",
+      "pass": true,
+      "sha256": "d93c106515e311d53e512ec06e6b8805272b2a4057e141c98d11544f8e99db6d"
+    },
+    {
+      "file": "setup-owner-demo.sh",
+      "pass": true,
+      "sha256": "dc781a061a7c45830f5d3740cafc83be6545e2e23b7d0c4b77bd6edb9e06711c"
+    },
+    {
+      "file": "setup-remote.sh",
+      "pass": true,
+      "sha256": "81dbf8d5bec36a8207f15c68e24cd7457b4ec90f6f963d5e3affec50d01373e4"
+    },
+    {
+      "file": "start-development.sh",
+      "pass": true,
+      "sha256": "36aabc767c630c09bab0b9631ab1e88b3d89ab9eb794017a2b8b94f546abda3d"
+    },
+    {
+      "file": "start-fresh.sh",
+      "pass": true,
+      "sha256": "2e42559a68ec6395630d2f6ba868aa4fc8875072de746d6c462714baaeb32ed1"
+    },
+    {
+      "file": "start-lan.sh",
+      "pass": true,
+      "sha256": "619b7b671a66a1e7983b42b7e88c41d6d311f62d79fc9f83459e09407c76c8a1"
+    },
+    {
+      "file": "start-owner-demo.sh",
+      "pass": true,
+      "sha256": "e9ab9b66a48047ee307ebd33f0f8b51d9377bf0f08fdf4b40cd2eec1705b8242"
+    },
+    {
+      "file": "start-remote.sh",
+      "pass": true,
+      "sha256": "3c72e3e7d3a2ca7dcd719ee0bab516e186b2a205223d8c303606f885b67cb2b4"
+    },
+    {
+      "file": "stop-owner-demo.sh",
+      "pass": true,
+      "sha256": "487da9e2ea517c2e1744ebe090d212c5ddf8ea1ac0b9d696ceab2fac8f9db4b4"
+    },
+    {
+      "file": "stop-remote.sh",
+      "pass": true,
+      "sha256": "62d127e6f82ca7869664a6bd7c6b3a34f579dfa59532e35544cb95866a1a8c8b"
+    },
+    {
+      "file": "upgrade-system.sh",
+      "pass": true,
+      "sha256": "3a5c57d794e2f7fd1f3881f2348fd68d74759ab191474ac2fdfdad3efb66d332"
+    }
+  ],
+  "node_version": "v24.22.3",
+  "scope": "Final source/migration/QR preservation, syntax and export contracts. Not target-host deployment or visual verification."
+}

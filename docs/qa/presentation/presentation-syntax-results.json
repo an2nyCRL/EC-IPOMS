@@ -1,0 +1,61 @@
+{
+  "scope": "PHP syntax validation of every changed PHP source/test and view file using the verified private PHP 8.4.27 runtime.",
+  "passed": 9,
+  "failed": 0,
+  "checks": [
+    {
+      "file": "app/Modules/BillingSettings.php",
+      "exit_code": 0,
+      "result": "No syntax errors detected in presentation-cleanup/work/EC-IPOMS/app/Modules/BillingSettings.php",
+      "error": ""
+    },
+    {
+      "file": "app/Modules/DefenseSetup.php",
+      "exit_code": 0,
+      "result": "No syntax errors detected in presentation-cleanup/work/EC-IPOMS/app/Modules/DefenseSetup.php",
+      "error": ""
+    },
+    {
+      "file": "app/Modules/Inventory.php",
+      "exit_code": 0,
+      "result": "No syntax errors detected in presentation-cleanup/work/EC-IPOMS/app/Modules/Inventory.php",
+      "error": ""
+    },
+    {
+      "file": "app/Modules/InvoiceDocument.php",
+      "exit_code": 0,
+      "result": "No syntax errors detected in presentation-cleanup/work/EC-IPOMS/app/Modules/InvoiceDocument.php",
+      "error": ""
+    },
+    {
+      "file": "app/Tools/Installer.php",
+      "exit_code": 0,
+      "result": "No syntax errors detected in presentation-cleanup/work/EC-IPOMS/app/Tools/Installer.php",
+      "error": ""
+    },
+    {
+      "file": "views/shell.php",
+      "exit_code": 0,
+      "result": "No syntax errors detected in presentation-cleanup/work/EC-IPOMS/views/shell.php",
+      "error": ""
+    },
+    {
+      "file": "tests/defense-billing.php",
+      "exit_code": 0,
+      "result": "No syntax errors detected in presentation-cleanup/work/EC-IPOMS/tests/defense-billing.php",
+      "error": ""
+    },
+    {
+      "file": "tests/defense-setup.php",
+      "exit_code": 0,
+      "result": "No syntax errors detected in presentation-cleanup/work/EC-IPOMS/tests/defense-setup.php",
+      "error": ""
+    },
+    {
+      "file": "tests/presentation-receipts.php",
+      "exit_code": 0,
+      "result": "No syntax errors detected in presentation-cleanup/work/EC-IPOMS/tests/presentation-receipts.php",
+      "error": ""
+    }
+  ]
+}

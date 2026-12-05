@@ -1,0 +1,12 @@
+{
+  "id": "/",
+  "name": "Eclissi Cafe POS",
+  "short_name": "Eclissi POS",
+  "description": "Open the cafe POS on an authorized browser. A running server and network connection are required.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f2ec",
+  "theme_color": "#8a3028",
+  "icons": [{"src": "/assets/pos-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

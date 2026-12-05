@@ -1,0 +1,285 @@
+{
+  "scope": "Offline rendering of actual frontend source with HTTP-response fixtures; not a live browser/server end-to-end test",
+  "cases": [
+    {
+      "viewport": 1440,
+      "role": "cashier",
+      "screen": "dashboard",
+      "errors": [],
+      "title": [
+        "A good day starts here."
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "cashier",
+      "screen": "pos",
+      "errors": [],
+      "title": [
+        "Point of sale"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "cashier",
+      "screen": "orders",
+      "errors": [],
+      "title": [
+        "Order history"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "cashier",
+      "screen": "sessions",
+      "errors": [],
+      "title": [
+        "Dining sessions"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "cashier",
+      "screen": "kitchen",
+      "errors": [],
+      "title": [
+        "Kitchen queue"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "cashier",
+      "screen": "penalties",
+      "errors": [],
+      "title": [
+        "Leftover penalties"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "cashier",
+      "screen": "account",
+      "errors": [],
+      "title": [
+        "Unable to load this view"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "admin",
+      "screen": "dashboard",
+      "errors": [],
+      "title": [
+        "A good day starts here."
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "admin",
+      "screen": "inventory",
+      "errors": [],
+      "title": [
+        "Inventory"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "admin",
+      "screen": "catalog",
+      "errors": [],
+      "title": [
+        "Menu & service setup"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "admin",
+      "screen": "users",
+      "errors": [],
+      "title": [
+        "Staff access"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "admin",
+      "screen": "approvals",
+      "errors": [],
+      "title": [
+        "Approvals"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "admin",
+      "screen": "adjustments",
+      "errors": [],
+      "title": [
+        "Financial adjustments"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 1440,
+      "role": "admin",
+      "screen": "reports",
+      "errors": [],
+      "title": [
+        "Reports & daily closing"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "cashier",
+      "screen": "dashboard",
+      "errors": [],
+      "title": [
+        "A good day starts here."
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "cashier",
+      "screen": "pos",
+      "errors": [],
+      "title": [
+        "Point of sale"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "cashier",
+      "screen": "orders",
+      "errors": [],
+      "title": [
+        "Order history"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "cashier",
+      "screen": "sessions",
+      "errors": [],
+      "title": [
+        "Dining sessions"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "cashier",
+      "screen": "kitchen",
+      "errors": [],
+      "title": [
+        "Kitchen queue"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "cashier",
+      "screen": "penalties",
+      "errors": [],
+      "title": [
+        "Leftover penalties"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "cashier",
+      "screen": "account",
+      "errors": [],
+      "title": [
+        "Unable to load this view"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "admin",
+      "screen": "dashboard",
+      "errors": [],
+      "title": [
+        "A good day starts here."
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "admin",
+      "screen": "inventory",
+      "errors": [],
+      "title": [
+        "Inventory"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "admin",
+      "screen": "catalog",
+      "errors": [],
+      "title": [
+        "Menu & service setup"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "admin",
+      "screen": "users",
+      "errors": [],
+      "title": [
+        "Staff access"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "admin",
+      "screen": "approvals",
+      "errors": [],
+      "title": [
+        "Approvals"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "admin",
+      "screen": "adjustments",
+      "errors": [],
+      "title": [
+        "Financial adjustments"
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "viewport": 390,
+      "role": "admin",
+      "screen": "reports",
+      "errors": [],
+      "title": [
+        "Reports & daily closing"
+      ],
+      "horizontal_overflow": false
+    }
+  ]
+}

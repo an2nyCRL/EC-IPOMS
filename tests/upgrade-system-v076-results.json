@@ -1,0 +1,170 @@
+{
+  "suite": "v0.7.6 safe upgrade orchestration, retired SMS workers and saved profile preservation",
+  "modes_exercised": [
+    "sh"
+  ],
+  "platform": "Linux",
+  "powershell": "not exercised",
+  "passed": 39,
+  "failed": 0,
+  "total": 39,
+  "checks": [
+    {
+      "name": "sh: preserved LAN upgrade with controls=False",
+      "pass": true
+    },
+    {
+      "name": "sh: preserved LAN upgrade with controls=True",
+      "pass": true
+    },
+    {
+      "name": "sh: preserved remote upgrade with controls=False",
+      "pass": true
+    },
+    {
+      "name": "sh: preserved remote upgrade with controls=True",
+      "pass": true
+    },
+    {
+      "name": "sh: check-only leaves services and saved data alone",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at missing-volume",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at build",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at check-files",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at upgrade-check",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at check-database",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at snapshot",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at dump",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at verify-backup",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at migrate",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at prepare-cafe",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at audit-check",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at restart",
+      "pass": true
+    },
+    {
+      "name": "sh: truncated transferred dump cannot trigger migration",
+      "pass": true
+    },
+    {
+      "name": "sh: existing container with wrong volume is refused",
+      "pass": true
+    },
+    {
+      "name": "sh: real private-profile helper refuses changed keys",
+      "pass": true
+    },
+    {
+      "name": "sh: linked private backup source is refused",
+      "pass": true
+    },
+    {
+      "name": "sh: concurrent new-file after snapshot blocks migration",
+      "pass": true
+    },
+    {
+      "name": "sh: concurrent changed-file after snapshot blocks migration",
+      "pass": true
+    },
+    {
+      "name": "sh: mismatched legacy container labels block retirement before changes",
+      "pass": true
+    },
+    {
+      "name": "sh: retired local marker does not require an invented remote-control profile",
+      "pass": true
+    },
+    {
+      "name": "sh: v0.7.0 owner profile is preserved in LAN mode",
+      "pass": true
+    },
+    {
+      "name": "sh: v0.7.0 owner profile is preserved in remote mode",
+      "pass": true
+    },
+    {
+      "name": "sh: TUNNEL_RUNNING mismatch fails before building or downtime",
+      "pass": true
+    },
+    {
+      "name": "sh: TUNNEL_VOLUME mismatch fails before building or downtime",
+      "pass": true
+    },
+    {
+      "name": "sh: TUNNEL_PROJECT mismatch fails before building or downtime",
+      "pass": true
+    },
+    {
+      "name": "sh: changing source release after backup blocks migration",
+      "pass": true
+    },
+    {
+      "name": "sh: installation without an SMS worker never addresses a nonexistent Compose service",
+      "pass": true
+    },
+    {
+      "name": "sh: an already stopped SMS worker remains stopped with restart disabled",
+      "pass": true
+    },
+    {
+      "name": "sh: an SMS container from another project is rejected before mutation",
+      "pass": true
+    },
+    {
+      "name": "sh: an SMS container with another service label is rejected before mutation",
+      "pass": true
+    },
+    {
+      "name": "sh: failure disabling SMS restart blocks backup and migration",
+      "pass": true
+    },
+    {
+      "name": "sh: failure stopping the SMS worker blocks backup and migration",
+      "pass": true
+    },
+    {
+      "name": "sh: running orphan SMS worker is detected even when Compose ps omits it",
+      "pass": true
+    },
+    {
+      "name": "real shell dump wrapper uses private defaults, byte output, hash and no overwrite with mock mysqldump",
+      "pass": true
+    }
+  ],
+  "scope": "Executed shell with a fake Docker adapter, actual native PHP private-profile/snapshot/verification helper, byte-preserving copy fixtures and failure injection. Existing SMS containers are simulated outside the current Compose model. Actual mysqldump invocation is mocked; no Docker engine, real MySQL backup/restore, Windows PowerShell 5.1/NTFS, SMTP/SMS delivery or physical device was exercised."
+}

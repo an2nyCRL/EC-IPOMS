@@ -1,0 +1,38 @@
+{
+  "release": "0.7.8",
+  "baseline_release": "0.7.7",
+  "generated_at_utc": "2026-12-05T02:28:16.470013+00:00",
+  "runtime_source_sha256": "f1b1f89bd97e7c84c75e16eab585cb45ec0e33a15def63797b9d6f149e570819",
+  "runtime_file_count": 202,
+  "changed_file_count": 18,
+  "added_file_count": 1,
+  "removed_file_count": 0,
+  "unchanged_file_count": 183,
+  "changed": [
+    "VERSION",
+    "app/Core/Crypto.php",
+    "app/Modules/InventoryLots.php",
+    "app/Modules/OperationalReports.php",
+    "app/Security/AccountPassword.php",
+    "app/Security/Onboarding.php",
+    "app/Security/OwnerAccess.php",
+    "app/Tools/Installer.php",
+    "composer.json",
+    "config/password-blocklist.txt",
+    "public/assets/app.css",
+    "public/assets/app.js",
+    "public/assets/auth-v064.js",
+    "public/assets/inventory-v064.js",
+    "public/assets/payment-qr-v064.js",
+    "public/assets/reports-v064.js",
+    "public/assets/service-v064.js",
+    "views/shell.php"
+  ],
+  "added": [
+    "app/Security/AccountText.php"
+  ],
+  "removed": [],
+  "schema_migrations_unchanged": true,
+  "qr_unchanged": true,
+  "sdd_unchanged": true
+}

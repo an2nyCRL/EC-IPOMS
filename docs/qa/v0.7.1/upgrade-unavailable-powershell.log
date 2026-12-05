@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/000208be0394/ec-ipoms/EC-IPOMS-v0.6.3/tests/upgrade-system.py", line 307, in <module>
+    ps_version=subprocess.run([PWSH,'-NoLogo','-NoProfile','-Command','$PSVersionTable.PSVersion.ToString()'],text=True,capture_output=True).stdout.strip() if 'ps' in MODES else 'not exercised'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'pwsh'

@@ -1,0 +1,9 @@
+PASS Public SMS options expose capability but no credentials or recovery numbers
+PASS SMS requests reject missing CSRF and foreign origins before queuing
+PASS Registration cannot omit required mobile proof or inject ownership fields
+PASS An authorized request queues encrypted delivery and the injected worker sends once
+PASS Code redemption is bound to the original browser and cannot be replayed
+PASS Eligible, unknown and unverified-phone recovery requests have the same public shape
+PASS SMS reset requires CSRF and session proof, signs out old sessions and permits normal login
+PASS Recovery-number settings require sign-in and expose only the masked verified number
+{"passed": 8, "failed": 0}

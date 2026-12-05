@@ -1,0 +1,33 @@
+{
+    "suite": "Remote connection help PHP",
+    "runtime": "8.4.27",
+    "scope": "Actual private connection-help method and existing owner gate with read-only synthetic records. No live database, HTTP, QR renderer, hardware or browser.",
+    "passed": 6,
+    "failed": 0,
+    "cases": [
+        {
+            "name": "remote connection help preserves exact canonical address and reports configuration only",
+            "pass": true
+        },
+        {
+            "name": "remote instructions cover internet, individual accounts and shared data without local CA installation",
+            "pass": true
+        },
+        {
+            "name": "local LAN instructions remain available",
+            "pass": true
+        },
+        {
+            "name": "lifecycle explanation continues to require the host and closed operational work",
+            "pass": true
+        },
+        {
+            "name": "Lead Operator cannot retrieve owner-only connection settings",
+            "pass": true
+        },
+        {
+            "name": "remote help does not bypass real owner hardware freshness",
+            "pass": true
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+{
+    "suite": "v0.6.1 owner-reported non-VAT confirmation",
+    "php": "8.4.27",
+    "database": "native PDO SQLite synthetic fixtures",
+    "dompdf": "v3.1.6",
+    "passed": 16,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Known fresh caf\u00e9 records owner-reported non-VAT provenance without claiming invoice readiness",
+            "pass": true
+        },
+        {
+            "name": "The business assertion is not assigned to an unrelated fresh caf\u00e9 or conflicting configuration",
+            "pass": true
+        },
+        {
+            "name": "Exact unconfirmed summary upgrades once while preserving keys, paid snapshots and counters",
+            "pass": true
+        },
+        {
+            "name": "Exact retired fictional defense profile converts while retaining its issued VAT document and serial",
+            "pass": true
+        },
+        {
+            "name": "Changed fictional VAT or registered profiles are preserved for review",
+            "pass": true
+        },
+        {
+            "name": "Conflicting unconfirmed summary metadata is never silently normalized by the upgrade",
+            "pass": true
+        },
+        {
+            "name": "Changing a summary footer retains the reported status and exact provenance",
+            "pass": true
+        },
+        {
+            "name": "Editing preserved unconfirmed display details does not fabricate tax confirmation",
+            "pass": true
+        },
+        {
+            "name": "Both statutory benefits use twenty percent of a non-VAT selling price",
+            "pass": true
+        },
+        {
+            "name": "Mixed portions retain the other diner price and no discount overlap is accepted",
+            "pass": true
+        },
+        {
+            "name": "Centavo rounding uses the eligible selling price without dividing it by 1.12",
+            "pass": true
+        },
+        {
+            "name": "Old unconfirmed totals retain their classification when recomputed with their saved profile",
+            "pass": true
+        },
+        {
+            "name": "One mixed sales report preserves historical VAT and unconfirmed buckets without counting twice",
+            "pass": true
+        },
+        {
+            "name": "An unpaid order keeps its old profile until an explicit versioned refresh",
+            "pass": true
+        },
+        {
+            "name": "Invalid summary tax combinations fail rather than silently applying a new tax interpretation",
+            "pass": true
+        },
+        {
+            "name": "New downloadable summary stays a private-safe payment document rather than a tax invoice",
+            "pass": true
+        }
+    ],
+    "scope": "Actual Billing, BillingSettings, Pos, Reports, audit and locked PDF rendering. Confirmation provenance is the owner assertion relayed by the project user on 19 November 2026 Asia/Manila; not government verification. TestFactors and private synthetic identity data are used. No actual government-ID lookup, real owner hardware, MySQL concurrency, Docker host, Gmail delivery or device network test."
+}

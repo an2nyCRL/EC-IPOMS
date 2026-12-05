@@ -1,0 +1,148 @@
+{
+    "generated_at": "2026-11-18T16:14:58+00:00",
+    "scope": "Actual PHP modules with isolated SQLite and synthetic sessions; Docker adapter is a test double. No actual Docker daemon, Unix socket integration or host power tested.",
+    "passed": 35,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Additive 007 is repeatable and creates only three empty control tables",
+            "passed": true
+        },
+        {
+            "name": "Existing unmanaged installation accepts operations without enabling service commands",
+            "passed": true
+        },
+        {
+            "name": "A matching recent runner is required before any command",
+            "passed": true
+        },
+        {
+            "name": "Stable heartbeat leaves state version unchanged and exposes allowed actions",
+            "passed": true
+        },
+        {
+            "name": "Command requires an actual valid authenticated session and rejects forged session identity",
+            "passed": true
+        },
+        {
+            "name": "Lead enrolled PIN can queue service control but owner PIN cannot",
+            "passed": true
+        },
+        {
+            "name": "Business Owner with a completed normal session can control the app",
+            "passed": true
+        },
+        {
+            "name": "Partial authentication and unexpected lifecycle fields are rejected",
+            "passed": true
+        },
+        {
+            "name": "Stale version cannot queue a new command",
+            "passed": true
+        },
+        {
+            "name": "Stop and restart reject OPEN_DAY",
+            "passed": true
+        },
+        {
+            "name": "Stop and restart reject PENDING_ORDERS",
+            "passed": true
+        },
+        {
+            "name": "Stop and restart reject DINING_GROUPS",
+            "passed": true
+        },
+        {
+            "name": "Stop and restart reject INITIAL_KITCHEN",
+            "passed": true
+        },
+        {
+            "name": "Stop and restart reject REFILL_KITCHEN",
+            "passed": true
+        },
+        {
+            "name": "Exact request retries do not queue twice; conflicting actions reject the key",
+            "passed": true
+        },
+        {
+            "name": "Queued command closes admission before runner execution and active request blocks another",
+            "passed": true
+        },
+        {
+            "name": "Confirmed stop only stops app and appends queued running completed history",
+            "passed": true
+        },
+        {
+            "name": "Start opens admissions only after the same app is healthy",
+            "passed": true
+        },
+        {
+            "name": "Restart requires healthy confirmation and completes once",
+            "passed": true
+        },
+        {
+            "name": "Unknown or unhealthy startup never reopens admissions",
+            "passed": true
+        },
+        {
+            "name": "Failed stop remains closed even when app is observed healthy afterwards",
+            "passed": true
+        },
+        {
+            "name": "Expired queued job never reaches Docker and stays closed",
+            "passed": true
+        },
+        {
+            "name": "Revoked session queued job is rejected before Docker",
+            "passed": true
+        },
+        {
+            "name": "Changed access version invalidates a queued command",
+            "passed": true
+        },
+        {
+            "name": "Expired terminal and replaced PIN reject queued PIN commands",
+            "passed": true
+        },
+        {
+            "name": "Runner rejects changed epoch rather than executing an older command",
+            "passed": true
+        },
+        {
+            "name": "Final pre-POST check rejects expiry during Docker target lookup",
+            "passed": true
+        },
+        {
+            "name": "Final pre-POST check rejects session revocation during Docker target lookup",
+            "passed": true
+        },
+        {
+            "name": "Runner rechecks unfinished work before Docker action",
+            "passed": true
+        },
+        {
+            "name": "A recreated target must be reviewed through a new request",
+            "passed": true
+        },
+        {
+            "name": "Interrupted running job is not replayed and never auto-opens admissions",
+            "passed": true
+        },
+        {
+            "name": "Missing or ambiguous target exposes only sanitized failure and closes admissions",
+            "passed": true
+        },
+        {
+            "name": "Loss of health after running closes admission and requires explicit recovery",
+            "passed": true
+        },
+        {
+            "name": "Dispatch lock preserves payment commit when actual invoice transaction fails",
+            "passed": true
+        },
+        {
+            "name": "Lifecycle admission refuses accidental nested transaction wrapping",
+            "passed": true
+        }
+    ]
+}

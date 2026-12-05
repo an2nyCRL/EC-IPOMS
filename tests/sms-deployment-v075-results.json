@@ -1,0 +1,120 @@
+{
+  "suite": "SMS deployment v0.7.5",
+  "runtime": "Python 3.12.16",
+  "executed_at_utc": "2026-12-04T01:58:09.857527+00:00",
+  "compose_runtime": "Docker Compose version 2.26.1-4",
+  "model_mode": "official Docker Compose config --format json; no daemon connection",
+  "compose_profiles_parsed": [
+    "fresh",
+    "remote",
+    "lan"
+  ],
+  "passed": 17,
+  "failed": 0,
+  "scope": "Temporary shell fixtures; mocked Docker status calls; daemonless Compose parsing or explicitly labeled static YAML fallback. No Docker daemon, real deployment, provider connection, SMS/email, existing private profile or native Windows execution.",
+  "source_sha256": {
+    "setup-sms.sh": "d9dd405225c6cb063d8c2d90ed503f077b35a95b11e238dd522f38ab2db63777",
+    "setup-sms.ps1": "03f11fd85f3d52ca2eec7e682ff6fcaf85cc4854b4fa35147fb3fd8abcd800de",
+    "config/sms.example.env": "95f730a21284d30438c134a74063b501bfab69fee28d4fa72b49485b98f794ab",
+    "setup-fresh.sh": "6f825db60c349bd99edc46e0f2cd718f41cd2348a28a102980fe8ccfe755e86f",
+    "setup-fresh.ps1": "017111072b17a60347d69ba688ccc0ee319a25836ca18f05d1fc49ea542a04ce",
+    "compose.remote.yaml": "9761eab60594458c2a110da13757cfabe372f02926eea0503d6b7696b199cdcf",
+    "compose.fresh.yaml": "311898b338d674e211028dc80d9fd315d997ef61bc70fc5334146d05b268da9c",
+    "compose.lan.yaml": "00d4ce4fc8a05a7825e99e44b0cdc6da9ae458c7f49465503e63088e43d77693",
+    "deploy/lan/entrypoint.sh": "22fe1eb44adfdbda3516914a3a2b0fe2e8fc33e5a403074bc1618c3e52726cc9",
+    "Dockerfile.lan": "fb9b6640f950db433b54965e550b5657ffa36340188dd3549c73683347984369",
+    "upgrade-system.sh": "333a119c8b6c32e8390e7a05439c8e82312899d4fbdc3618649cdc9189547ed4",
+    "upgrade-system.ps1": "62b377369dcc5a3f73e077a804ea868bb7849703996c2a57f6e541627a4bacc7",
+    "start-fresh.sh": "2e42559a68ec6395630d2f6ba868aa4fc8875072de746d6c462714baaeb32ed1",
+    "start-remote.sh": "3c72e3e7d3a2ca7dcd719ee0bab516e186b2a205223d8c303606f885b67cb2b4",
+    "deploy/remote/launch-common.sh": "bcab0c9a92b859e9d2e2917458f921108907950ad5540366d41400694f49df13",
+    "tests/sms-deployment-v075.py": "579fe29e466d56a163f837be5e4b3d88aac1204f73cebf7e19249e8316d003bd"
+  },
+  "cases": [
+    {
+      "name": "Setup creates only disabled SMS settings with directory 700/file 600",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Repeated setup preserves enabled SMS and existing app/mail/tunnel profiles",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Setup rejects linked storage",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Setup rejects linked storage/private",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Setup rejects linked storage/private/sms",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Setup rejects a linked provider file without reading its secret",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Setup rejects a dangling provider link",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Setup rejects an occupied SMS directory path",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Setup rejects a directory used as provider.env",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Unsupported setup arguments cannot create settings",
+      "evidence": "executed synthetic shell",
+      "pass": true
+    },
+    {
+      "name": "Fresh status inspects without starting workers or creating SMS settings",
+      "evidence": "executed shell with Docker mock",
+      "pass": true
+    },
+    {
+      "name": "Remote status retains read-only profile/tunnel inspection",
+      "evidence": "executed shell with Docker mock",
+      "pass": true
+    },
+    {
+      "name": "Three Compose profiles retain private origins, read-only SMS mounts and isolated workers",
+      "evidence": "daemonless Compose or static YAML; see model_mode",
+      "pass": true
+    },
+    {
+      "name": "Apache receives a private readable SMS copy; CLI retains the saved app profile",
+      "evidence": "source-reviewed assertions",
+      "pass": true
+    },
+    {
+      "name": "Fresh installers create the private SMS directory before first stack startup",
+      "evidence": "source-reviewed shell and PowerShell assertions",
+      "pass": true
+    },
+    {
+      "name": "Both upgraders stop/check SMS writers before snapshot, dump and migration",
+      "evidence": "source-reviewed shell and PowerShell assertions",
+      "pass": true
+    },
+    {
+      "name": "Windows SMS helper retains private ACL, reparse rejection and no-overwrite setup",
+      "evidence": "PowerShell source-reviewed only; not executed on Windows",
+      "pass": true
+    }
+  ]
+}

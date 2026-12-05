@@ -1,0 +1,61 @@
+(node:263) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS Moving an open phone cart to a wide layout restores the menu
+PASS Changing a phone cart quantity keeps keyboard focus on that control
+PASS Navigation expansion state resets when its drawer is closed by resizing
+PASS Removing the final phone cart line returns focus to a visible cart control
+PASS Workspace header uses the same Manila date zone as transactions
+PASS The kitchen all-diners shortcut clears a previous table-only service view
+PASS Order search uses one custom-validation path for buttons and form submission
+PASS Historical financial dates include the Manila year and keep neutral amount labels
+PASS Tables, receipt settings and payment QR have intentional navigation icons
+{
+  "suite": "responsive-review-v078",
+  "generated_at": "2026-12-05T02:26:38.345Z",
+  "passed": 9,
+  "failed": 0,
+  "total": 9,
+  "scope": "Actual staged app DOM with disposable PHP fixtures. Responsive attributes, focus and navigation are checked; no rendered-browser geometry is claimed.",
+  "sources": {
+    "app.js": "e0ee7bc3300fad923cf3f8896a442039d0187988fa942ae9ed71ce7462ec9d6c",
+    "app.css": "05843243631b0880283ccc0c6926f5445bc9859c9f0d37a122509d1176e4cbc7"
+  },
+  "checks": [
+    {
+      "name": "Moving an open phone cart to a wide layout restores the menu",
+      "pass": true
+    },
+    {
+      "name": "Changing a phone cart quantity keeps keyboard focus on that control",
+      "pass": true
+    },
+    {
+      "name": "Navigation expansion state resets when its drawer is closed by resizing",
+      "pass": true
+    },
+    {
+      "name": "Removing the final phone cart line returns focus to a visible cart control",
+      "pass": true
+    },
+    {
+      "name": "Workspace header uses the same Manila date zone as transactions",
+      "pass": true
+    },
+    {
+      "name": "The kitchen all-diners shortcut clears a previous table-only service view",
+      "pass": true
+    },
+    {
+      "name": "Order search uses one custom-validation path for buttons and form submission",
+      "pass": true
+    },
+    {
+      "name": "Historical financial dates include the Manila year and keep neutral amount labels",
+      "pass": true
+    },
+    {
+      "name": "Tables, receipt settings and payment QR have intentional navigation icons",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "executed_at_utc": "2026-11-25T01:49:35.924719+00:00",
+  "runtime": "PHP8.4.27 / native PDO SQLite",
+  "suites": [
+    {
+      "suite": "accounts",
+      "runner": "tests/staff-access-v064.php",
+      "exit_code": 0,
+      "passed": 32,
+      "failed": 0,
+      "log": "docs/qa/v0.7.1/accounts.log"
+    },
+    {
+      "suite": "installer-worker",
+      "runner": "tests/installer-access-v064.php",
+      "exit_code": 0,
+      "passed": 9,
+      "failed": 0,
+      "log": "docs/qa/v0.7.1/installer-worker.log"
+    },
+    {
+      "suite": "inventory",
+      "runner": "tests/inventory-v064.php",
+      "exit_code": 0,
+      "passed": 13,
+      "failed": 0,
+      "log": "docs/qa/v0.7.1/inventory.log"
+    },
+    {
+      "suite": "reports",
+      "runner": "tests/reports-v064.php",
+      "exit_code": 0,
+      "passed": 15,
+      "failed": 0,
+      "log": "docs/qa/v0.7.1/reports.log"
+    },
+    {
+      "suite": "table-service",
+      "runner": "tests/table-service-v070.php",
+      "exit_code": 0,
+      "passed": 12,
+      "failed": 0,
+      "log": "docs/qa/v0.7.1/table-service.log"
+    },
+    {
+      "suite": "roles",
+      "runner": "tests/roles-v070.php",
+      "exit_code": 0,
+      "passed": 15,
+      "failed": 0,
+      "log": "docs/qa/v0.7.1/roles.log"
+    },
+    {
+      "suite": "upgrade",
+      "runner": "tests/upgrade-v070.php",
+      "exit_code": 0,
+      "passed": 7,
+      "failed": 0,
+      "log": "docs/qa/v0.7.1/upgrade.log"
+    },
+    {
+      "suite": "inventory-compatible",
+      "runner": "tests/inventory-v060.php",
+      "exit_code": 0,
+      "passed": 24,
+      "failed": 0,
+      "log": "docs/qa/v0.7.1/inventory-compatible.log"
+    },
+    {
+      "suite": "remote-preservation",
+      "runner": "tests/remote-config.php",
+      "exit_code": 0,
+      "passed": 58,
+      "failed": 0,
+      "log": "docs/qa/v0.7.1/remote-preservation.log"
+    },
+    {
+      "suite": "payment-qr",
+      "runner": "tests/payment-qr-v071.php",
+      "exit_code": 0,
+      "passed": 13,
+      "failed": 0,
+      "log": "docs/qa/v0.7.1/payment-qr.log"
+    }
+  ],
+  "passed": 198,
+  "failed": 0,
+  "all_exit_zero": true
+}

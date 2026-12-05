@@ -1,0 +1,121 @@
+{
+  "suite": "Native PHP fresh configuration contracts",
+  "scope": "Run the fresh configuration helper with real PHP in disposable source copies.\n\nUses real Installer::keys and LanSetup::prepare, with no database connection.\nGenerated keys remain inside temporary directories and are never included in\nthe report. This does not test Docker, SMTP, browser access or certificate trust.\nRequires PHP 8.4+ with sodium; use --php or ECIPOMS_TEST_PHP for its executable.",
+  "php_version": "8.4.27",
+  "passed": 28,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "real keys and prepare preserve matching database, epoch, crypto and private permissions",
+      "pass": true
+    },
+    {
+      "name": "real LAN preparation and network helper only change the fresh proxy address",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses missing marker",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses wrong project marker",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses previous failed fresh marker",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses production app",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses verified billing",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses nonloopback origin",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses SMTP worker",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses empty deployment epoch",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses mismatched worker epoch",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses mismatched outbox public key",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses existing employee access",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses existing owner access",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses linked app file",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses linked worker file before either write",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses linked private directory",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses linked storage directory",
+      "pass": true
+    },
+    {
+      "name": "prepare refuses linked project marker",
+      "pass": true
+    },
+    {
+      "name": "network refuses old Compose project",
+      "pass": true
+    },
+    {
+      "name": "network refuses previous failed fresh Compose project",
+      "pass": true
+    },
+    {
+      "name": "network refuses production LAN app",
+      "pass": true
+    },
+    {
+      "name": "network refuses verified LAN billing",
+      "pass": true
+    },
+    {
+      "name": "network refuses disabled LAN",
+      "pass": true
+    },
+    {
+      "name": "network refuses unexpected proxy",
+      "pass": true
+    },
+    {
+      "name": "network refuses linked LAN app file",
+      "pass": true
+    },
+    {
+      "name": "network refuses linked Compose profile",
+      "pass": true
+    },
+    {
+      "name": "unknown mode refuses without changes",
+      "pass": true
+    }
+  ]
+}

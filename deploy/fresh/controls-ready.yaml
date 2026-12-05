@@ -1,0 +1,4 @@
+# POS Controls retired in v0.6.2. Inert compatibility overlay for existing folders.
+# The upgrade stops only the saved project control-web/control-runner containers.
+# No containers, volumes, private profiles or database history are deleted here.
+services: {}

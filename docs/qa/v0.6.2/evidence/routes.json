@@ -1,0 +1,60 @@
+{
+    "suite": "v0.6.2 route dispatch integration",
+    "passed": 13,
+    "failed": 0,
+    "checks": [
+        {
+            "name": "Owner direct menu route edits price using the authenticated owner session",
+            "pass": true
+        },
+        {
+            "name": "Lead direct menu price route remains forbidden",
+            "pass": true
+        },
+        {
+            "name": "Receiving route accepts typed supplier and real image bytes without manual reference",
+            "pass": true
+        },
+        {
+            "name": "Private image route binds purchase id and returns safe inline raster metadata",
+            "pass": true
+        },
+        {
+            "name": "Anonymous numeric purchase id does not expose its photo",
+            "pass": true
+        },
+        {
+            "name": "New refund proposals are rejected before creating requests or notices",
+            "pass": true
+        },
+        {
+            "name": "PIN route allowlist includes operational additions and excludes owner editing",
+            "pass": true
+        },
+        {
+            "name": "Actual PIN session can view a receipt photo and change only availability",
+            "pass": true
+        },
+        {
+            "name": "Actual PIN session cannot call owner menu editor",
+            "pass": true
+        },
+        {
+            "name": "Sale report counts an owner-confirmed non-VAT summary exactly once",
+            "pass": true
+        },
+        {
+            "name": "Actual employee PIN can record ingredient usage and replay without a second deduction",
+            "pass": true
+        },
+        {
+            "name": "Actual employee PIN can request checkout candidates independently of session view filters",
+            "pass": true
+        },
+        {
+            "name": "Retired control routes cannot issue commands even to the authenticated owner",
+            "pass": true
+        }
+    ],
+    "scope": "Actual Kernel dispatch, SQLite services, password and PIN sessions with synthetic owner factors. No socket/HTTP, CSRF transport, native browser, live device, SMTP or deployment assertion."
+}

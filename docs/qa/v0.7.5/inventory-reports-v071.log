@@ -1,0 +1,16 @@
+PASS Inventory tabs support arrow keys and live search preserves focus and caret
+PASS Whole-unit receiving rejects fractions inline and keeps the entered receipt
+PASS Unknown expiry requires a date or an explicit no-expiry choice while preserving the date
+PASS Partial purchase receipt hides unused batch inputs and submits only arrived quantities
+PASS Fill outstanding quantities activates batch validation and prevents over-receiving
+PASS Purchase drafts show totals, flag duplicate items and restore focus after removing a line
+PASS Successful receipt followed by refresh failure closes the form and clearly reports saved state
+PASS Interrupted stock-count submission freezes the draft and retries the exact same key and values
+PASS Read-only inventory role has useful context and no mutation controls
+PASS Report options failure offers a working retry without an unhandled rejection
+PASS Business-day failure leaves report generation available and can be retried independently
+PASS Report generation locks filters, preserves displayed results on failure and marks changed filters
+PASS Long report sections expand and collapse with focus retained, while CSV includes every row
+{"passed":13,"failed":0}
+(node:40) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

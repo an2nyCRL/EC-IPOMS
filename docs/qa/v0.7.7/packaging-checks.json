@@ -1,0 +1,13 @@
+{
+  "release": "0.7.7",
+  "generated_at_utc": "2026-12-04T16:30:50.928253+00:00",
+  "checks_pass": true,
+  "runtime_source_sha256": "a6f26fb7420d22d0c1c55b9025d8611a3c6b186c4a01d085d84a2dd44eea1230",
+  "current_evidence_hashes_match": true,
+  "backend_and_migrations_preserved": true,
+  "supplied_qr_preserved": true,
+  "corrected_sdd_preserved": true,
+  "private_runtime_paths_excluded": true,
+  "current_guide_links_valid": true,
+  "guide_shell_syntax_valid": true
+}

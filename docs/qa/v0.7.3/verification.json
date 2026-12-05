@@ -1,0 +1,39 @@
+{
+  "release": "0.7.3",
+  "generated_at_utc": "2026-11-25T12:59:08.909536+00:00",
+  "all_current_acceptance_gates_pass": true,
+  "service_checks": 285,
+  "service_suites": 17,
+  "frontend_dom_checks": 150,
+  "frontend_suites": 8,
+  "owner_http_checks": 10,
+  "demo_launcher_checks": 11,
+  "upgrade_shell_checks": 32,
+  "source_checks": 9,
+  "php_files_linted": 161,
+  "shell_files_syntax_checked": 15,
+  "csv_checks": 2,
+  "owner_lifecycle_checks": 34,
+  "owner_activity_report_checks": 8,
+  "owner_demo_profile_checks": 8,
+  "evidence": {
+    "services": "service-results.json",
+    "frontend": "frontend-results.json",
+    "owner_http": "../../../tests/owner-http-v073-results.json",
+    "demo_launchers": "../../../tests/owner-demo-launchers-v073-results.json",
+    "upgrade": "upgrade-orchestration.json",
+    "source": "source-results.json",
+    "source_preservation": "final-contracts.json",
+    "csv": "csv-results.json"
+  },
+  "scope": "Native PHP and PDO SQLite services, actual Kernel over loopback HTTP, JavaScript DOM scenarios with synthetic APIs, real shell scripts with mocked Docker, syntax and source preservation. Synthetic records only.",
+  "limitations": [
+    "No installed cafe account, Mac database or private host configuration was accessed or reset.",
+    "Actual Docker builds/startup, MySQL server locking and backups/restores, real SMTP delivery and target Mac browser rendering remain unverified.",
+    "Concurrent owner removals were executed using two PHP processes against SQLite; MySQL-shaped traces verify targeted SQL ordering, not live MySQL concurrency or global deadlock elimination.",
+    "The current owner UI bounds each owner/invitation list to 100 records and discloses totals/truncation.",
+    "The release supports several owners of one cafe; organization/branch data isolation, mandatory owner MFA and independent two-person approval remain future work.",
+    "Historical versioned evidence is retained but is not counted as newly executed acceptance."
+  ],
+  "runtime_source_sha256": "2c5855f3861d1b22cb3fc0a10f44615c4b5aae50a1881db970411de4a6d08eb0"
+}

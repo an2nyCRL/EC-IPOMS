@@ -1,0 +1,40 @@
+{
+  "suite": "Owner demo profile and normal owner-link services v0.7.3",
+  "passed": 8,
+  "failed": 0,
+  "validation": "Native PHP with isolated SQLite and a test-only private mail sink. No Docker daemon, MySQL container, SMTP connection, real email or browser was used.",
+  "tests": [
+    {
+      "name": "New profiles contain only generated demo identities and allowlisted SMTP sender fields",
+      "pass": true
+    },
+    {
+      "name": "Named runs have distinct cryptographic keys, credentials, project and profile names",
+      "pass": true
+    },
+    {
+      "name": "Existing profiles refuse overwrite and invalid names or placeholder emails cannot create a profile",
+      "pass": true
+    },
+    {
+      "name": "SMTP file transport is rejected and sender edits cannot change deployment identity",
+      "pass": true
+    },
+    {
+      "name": "Current migrations and fresh cafe preparation create no owner, staff, opening stock or orders",
+      "pass": true
+    },
+    {
+      "name": "An unselected mailbox cannot claim the fresh owner demo",
+      "pass": true
+    },
+    {
+      "name": "The normal five-minute email-link service creates the first owner only after confirmation",
+      "pass": true
+    },
+    {
+      "name": "A claimed demo profile is preserved and a separate named profile remains unclaimed",
+      "pass": true
+    }
+  ]
+}

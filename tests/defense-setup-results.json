@@ -1,0 +1,87 @@
+{
+    "suite": "v0.6.2 optional classroom menu display and preserved inventory",
+    "executed_at": "2026-11-19T00:03:53+00:00",
+    "php": "8.4.27",
+    "total": 19,
+    "passed": 19,
+    "failed": 0,
+    "cases": [
+        {
+            "name": "Defense catalog refuses a non-development installation",
+            "status": "PASS"
+        },
+        {
+            "name": "Defense catalog refuses an unseeded populated installation",
+            "status": "PASS"
+        },
+        {
+            "name": "Lead Operator cannot load defense setup",
+            "status": "PASS"
+        },
+        {
+            "name": "Defense setup requires the reviewed original menu import",
+            "status": "PASS"
+        },
+        {
+            "name": "Preview makes no inventory, catalog or audit mutations",
+            "status": "PASS"
+        },
+        {
+            "name": "Unconfirmed fictional values require explicit acknowledgement",
+            "status": "PASS"
+        },
+        {
+            "name": "Catalog changes invalidate a stale defense preview",
+            "status": "PASS"
+        },
+        {
+            "name": "Reviewed samples add exactly three marked pitchers without replacing supplied items",
+            "status": "PASS"
+        },
+        {
+            "name": "Sample pitcher prices are 228,228,248 pesos and do not invent owner confirmation",
+            "status": "PASS"
+        },
+        {
+            "name": "Sample setup keeps preexisting wing stock unchanged and new stock at zero by default",
+            "status": "PASS"
+        },
+        {
+            "name": "Optional display setup rejects invented receiving and leaves all stock untouched",
+            "status": "PASS"
+        },
+        {
+            "name": "Retrying sample setup never duplicates receipts or replaces later edits",
+            "status": "PASS"
+        },
+        {
+            "name": "Side serving labels add no invented weight, stock or recipe dependency",
+            "status": "PASS"
+        },
+        {
+            "name": "Fries flavor choices remain available without fabricated seasoning recipes",
+            "status": "PASS"
+        },
+        {
+            "name": "Existing confirmed side recipe is not overwritten by defense assumptions",
+            "status": "PASS"
+        },
+        {
+            "name": "Existing cooked-rice records do not block menu display setup and are never adopted or changed",
+            "status": "PASS"
+        },
+        {
+            "name": "A confirmed temperature classification is retained",
+            "status": "PASS"
+        },
+        {
+            "name": "Audit chain remains valid after the complete marked sample import",
+            "status": "PASS"
+        },
+        {
+            "name": "Previously committed classroom stock assumptions replay without rewriting historical rows",
+            "status": "PASS"
+        }
+    ],
+    "scope": "Isolated SQLite service execution. Fictional fixtures only; no deployment, real stock or SMTP."
+}

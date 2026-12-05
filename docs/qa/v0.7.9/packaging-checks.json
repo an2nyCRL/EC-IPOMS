@@ -1,0 +1,26 @@
+{
+  "release": "0.7.9",
+  "checks_pass": true,
+  "runtime_source_sha256": "9e06690511e0dde09f5f9f381d500ec3061790f337d80547c29396689891363d",
+  "required_deliverables_present": [
+    "README.md",
+    "START_HERE.md",
+    "UPDATING_v0.7.9.md",
+    "docs/TEACHER_WALKTHROUGH_v0.7.9.md",
+    "docs/OWNER_ACCOUNTS_v0.7.9.md",
+    "docs/OWNER_DEMO_v0.7.9.md",
+    "docs/GITHUB_UPLOAD_v0.7.9.md",
+    "docs/RELEASE_v0.7.9.md",
+    "docs/VERIFICATION_v0.7.9.md",
+    "docs/SDD_CHANGE_NOTE_v0.7.9.md",
+    "load-classroom-inventory.sh",
+    "app/Tools/ClassroomInventory.php",
+    "database/classroom_inventory.json",
+    "config/payment-qr/eclissi-receive-money.webp",
+    "docs/academic/EC-IPOMS_SDD_v0.7.6_Revised.docx"
+  ],
+  "current_guide_links_valid": true,
+  "private_runtime_paths_excluded": true,
+  "source_matches_executed_checks": true,
+  "generated_at_utc": "2026-12-05T03:24:51.051362+00:00"
+}

@@ -1,0 +1,172 @@
+{
+  "runtime": "Native PHP 8.4 / PDO SQLite / pinned Composer dependencies",
+  "passed": 498,
+  "failed": 0,
+  "suites": [
+    {
+      "suite": "run",
+      "passed": 45,
+      "failed": 0,
+      "total": 45,
+      "log": "domain-run.log"
+    },
+    {
+      "suite": "corrective",
+      "passed": 21,
+      "failed": 0,
+      "total": 21,
+      "log": "domain-corrective.log"
+    },
+    {
+      "suite": "security-and-tools",
+      "passed": 14,
+      "failed": 0,
+      "total": 14,
+      "log": "domain-security-and-tools.log"
+    },
+    {
+      "suite": "small-cafe",
+      "passed": 21,
+      "failed": 0,
+      "total": 21,
+      "log": "domain-small-cafe.log"
+    },
+    {
+      "suite": "terminal-access",
+      "passed": 31,
+      "failed": 0,
+      "total": 31,
+      "log": "domain-terminal-access.log"
+    },
+    {
+      "suite": "cafe-catalog",
+      "passed": 32,
+      "failed": 0,
+      "total": 32,
+      "log": "domain-cafe-catalog.log"
+    },
+    {
+      "suite": "diners-inventory",
+      "passed": 31,
+      "failed": 0,
+      "total": 31,
+      "log": "domain-diners-inventory.log"
+    },
+    {
+      "suite": "service-control",
+      "passed": 35,
+      "failed": 0,
+      "total": 35,
+      "log": "domain-service-control.log"
+    },
+    {
+      "suite": "mail-worker",
+      "passed": 17,
+      "failed": 0,
+      "total": 17,
+      "log": "domain-mail-worker.log"
+    },
+    {
+      "suite": "demo-owner",
+      "passed": 9,
+      "failed": 0,
+      "total": 9,
+      "log": "domain-demo-owner.log"
+    },
+    {
+      "suite": "upgrade-preflight",
+      "passed": 10,
+      "failed": 0,
+      "total": 10,
+      "log": "domain-upgrade-preflight.log"
+    },
+    {
+      "suite": "defense-setup",
+      "passed": 18,
+      "failed": 0,
+      "total": 18,
+      "log": "domain-defense-setup.log"
+    },
+    {
+      "suite": "lan-security",
+      "passed": 14,
+      "failed": 0,
+      "total": 14,
+      "log": "domain-lan-security.log"
+    },
+    {
+      "suite": "remote-config",
+      "passed": 56,
+      "failed": 0,
+      "total": 56,
+      "log": "domain-remote-config.log"
+    },
+    {
+      "suite": "remote-access-ui",
+      "passed": 6,
+      "failed": 0,
+      "total": 6,
+      "log": "domain-remote-access-ui.log"
+    },
+    {
+      "suite": "vendor-smoke",
+      "passed": 6,
+      "failed": 0,
+      "total": 6,
+      "log": "domain-vendor-smoke.log"
+    },
+    {
+      "suite": "customer-summaries",
+      "passed": 17,
+      "failed": 0,
+      "total": 17,
+      "log": "domain-customer-summaries.log"
+    },
+    {
+      "suite": "billing-invoice",
+      "passed": 28,
+      "failed": 0,
+      "total": 28,
+      "log": "domain-billing-invoice.log"
+    },
+    {
+      "suite": "defense-billing",
+      "passed": 20,
+      "failed": 0,
+      "total": 20,
+      "log": "domain-defense-billing.log"
+    },
+    {
+      "suite": "presentation-receipts",
+      "passed": 20,
+      "failed": 0,
+      "total": 20,
+      "log": "domain-presentation-receipts.log"
+    },
+    {
+      "suite": "simple-catalog",
+      "passed": 23,
+      "failed": 0,
+      "total": 23,
+      "report": "simple-catalog.json"
+    },
+    {
+      "suite": "inventory-v060",
+      "passed": 24,
+      "failed": 0,
+      "total": 24,
+      "log": "domain-inventory-v060.log"
+    }
+  ],
+  "limitations": [
+    "Synthetic SQLite fixtures and test-only owner factor providers; no physical owner authentication claim.",
+    "Mail tests use encrypted outbox and private file sink; no Gmail connection or delivery.",
+    "Lifecycle tests use a restricted Docker protocol test double; no real Docker/host power operation.",
+    "No MySQL race, external deployment, phone/tablet, government ID or tax-registration validation."
+  ],
+  "test_adaptations": [
+    "Older-version fixtures now exclude migration008 when rebuilding the intended old schema boundary.",
+    "New refunds are rejected; historical settling refund is inserted explicitly as a pre-upgrade fixture and reconciled while preserving invoice and stock.",
+    "ECIPOMS_TEST_PHP explicitly carries this environment's native PHP extension wrapper into real CLI subprocess tests."
+  ]
+}

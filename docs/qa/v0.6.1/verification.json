@@ -1,0 +1,140 @@
+{
+  "release": "0.6.1",
+  "date": "2026-11-19",
+  "display_timezone": "Asia/Manila",
+  "total_passed": 250,
+  "total_failed": 0,
+  "counting_note": "250 scoped automated checks, each suite counted once. Includes seven real-CLI scenarios and two automated fresh-script order inspections in the nine-case upgrade suite. Separate syntax/structure and visual evidence are not added.",
+  "suites": [
+    {
+      "name": "Owner-reported non-VAT confirmation",
+      "passed": 16,
+      "failed": 0,
+      "evidence": "nonvat-confirmation-results.json",
+      "sha256": "32b412ba2048739d26458d765776aec18cbfc1242c1a8a3f5534a8e83dd49224",
+      "scope": "Native PHP/PDO SQLite; guarded confirmation, arithmetic, mixed historical reports, snapshots and real Dompdf PDF."
+    },
+    {
+      "name": "Customer summaries and deferred refunds",
+      "passed": 17,
+      "failed": 0,
+      "evidence": "customer-summary-results.json",
+      "sha256": "86ffe74221279efbb6e8fbc425d18fb52e0b686e9daa3b34bc58d7c437315257",
+      "scope": "Native PHP/PDO SQLite and actual locked Dompdf; saved payment/summary preservation and privacy."
+    },
+    {
+      "name": "Main integration regression",
+      "passed": 45,
+      "failed": 0,
+      "evidence": "integration-results.json",
+      "sha256": "156b2aadf54cf206d8d710edb2d816d43f31cf52524b5cb7c988c2c2a1c19bb1",
+      "scope": "Native PHP/PDO SQLite with synthetic owner factors and file-mail sink; no live external service."
+    },
+    {
+      "name": "Billing and invoice regression",
+      "passed": 28,
+      "failed": 0,
+      "evidence": "billing-invoice-results.json",
+      "sha256": "450998efa4d83acff9ce3d538d4571accf9ba6f6e0f05012e801b7f0f815b694",
+      "scope": "Native PHP/PDO SQLite and locked PDF dependencies; legacy VAT/non-VAT and financial reports."
+    },
+    {
+      "name": "Defense billing regression",
+      "passed": 20,
+      "failed": 0,
+      "evidence": "defense-billing-results.json",
+      "sha256": "d40d947f81a415b33af8dd0fd0cf42f2e7662c26b5f76bd9e5db907b7df22425",
+      "scope": "Retained billing and evidence review tests rerun on current source. The suite label preserves its original feature version."
+    },
+    {
+      "name": "Presentation PDF regression",
+      "passed": 20,
+      "failed": 0,
+      "evidence": "presentation-receipt-results.json",
+      "sha256": "d1b07a45ea2671dc21c4f8ba650345c909b8de750e682438385eaa687b9cb489",
+      "scope": "Actual locked Dompdf 3.1.6 output, including retained historical VAT/non-VAT documents; no official invoice acceptance."
+    },
+    {
+      "name": "Kernel route dispatch",
+      "passed": 10,
+      "failed": 0,
+      "evidence": "simple-routes-results.json",
+      "sha256": "0f4d5885fd1a3510a21abba682cf7fd88a34db4ff88bb6ee5d34100f0852b44a",
+      "scope": "Actual Kernel dispatch and synthetic sessions; no HTTP socket or transport/CSRF test."
+    },
+    {
+      "name": "Shipped frontend JavaScript",
+      "passed": 32,
+      "failed": 0,
+      "evidence": "simple-ui-results.json",
+      "sha256": "8711dbb93b5ff820835eb2904e195f703677768c6676d489b0aa0571a6f1cfa1",
+      "scope": "Actual app.js in jsdom with PHP-generated response fixtures; write requests intercepted, no native browser or phone."
+    },
+    {
+      "name": "Upgrade orchestration regression",
+      "passed": 47,
+      "failed": 0,
+      "evidence": "upgrade-system-results.json",
+      "sha256": "76a0d53bf4ab5fe6c9a6fcfd7d72c202a63d48576a6046f95639a686f918acec",
+      "scope": "Actual sh and PowerShell7 on Linux, mocked Docker/mysqldump, actual PHP profile and backup helpers."
+    },
+    {
+      "name": "Real CLI upgrade and fresh setup order",
+      "passed": 9,
+      "failed": 0,
+      "evidence": "upgrade-nonvat-cli-results.json",
+      "sha256": "b22ec1978dc0c2b0230ee5720c5896c261e68d2666d58744d7e5bd762bba6b91",
+      "scope": "Seven real CLI scenarios on native PDO SQLite plus two automated fresh-script order inspections. No actual Docker/MySQL or Windows host."
+    },
+    {
+      "name": "Preparation result handling",
+      "passed": 6,
+      "failed": 0,
+      "evidence": "upgrade-result-flow-results.json",
+      "sha256": "60f5afa49904de2d7035f876a82856cabdfcd25bc995f98426c82bbffe81fe3f",
+      "scope": "Six actual shell/PowerShell runner flows with mocked Docker and captured applied/replayed/review-needed CLI results."
+    }
+  ],
+  "business_fact": {
+    "tax_status": "non_vat",
+    "source": "business_owner_via_project_user",
+    "reported_on": "2026-11-19",
+    "government_registration_verified_by_system": false
+  },
+  "source_gate": {
+    "php_files": 119,
+    "javascript_files": [
+      "public/assets/app.js",
+      "public/assets/control.js"
+    ],
+    "retained_gate_passed": 8,
+    "protected_files_unchanged": 19,
+    "evidence": "source-check-results.json",
+    "counted_in_total": false
+  },
+  "visuals": {
+    "static_views_generated": 22,
+    "current_static_views_visually_inspected": 3,
+    "static_review": "ui-visual-review.json",
+    "pdf_review": "pdf-visual-review.json",
+    "native_browser_tested": false
+  },
+  "historical_evidence": [
+    {
+      "release": "0.6.0",
+      "passed": 594,
+      "failed": 0,
+      "index": "../v0.6.0/verification.json",
+      "counted_in_current_total": false
+    }
+  ],
+  "remaining_deployment_checks": [
+    "Actual Docker build/start and MySQL upgrade/backup restoration",
+    "Windows PowerShell5.1 and NTFS",
+    "Physical phone/tablet touch, QR and PDF save over LAN/remote URL",
+    "Real Gmail SMTP and inbox delivery",
+    "Real owner hardware authentication",
+    "Actual invoice registration, seller identifiers and ID acceptance"
+  ],
+  "runtime_source_sha256": "b1ad84a6b53c9653a2c24d8fef0396db33933bfd1be47c15c0f720ecd5a22eaa"
+}

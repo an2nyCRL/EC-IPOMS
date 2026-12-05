@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-11-18T11:25:13.840709+00:00",
+  "passed": 9,
+  "failed": 0,
+  "scope": "Actual downloaded Caddy reverse proxy and PHP kernel with synthetic SQLite data, a temporary local CA and explicit client certificate trust. Same Caddy directives with loopback upstream and skipped OS trust installation. Not Docker image execution, router configuration or a physical Android test.",
+  "tests": [
+    {
+      "name": "HTTPS-required kernel refuses direct plaintext requests",
+      "pass": true
+    },
+    {
+      "name": "Untrusted client cannot forge TLS with a forwarded header",
+      "pass": true
+    },
+    {
+      "name": "Configured host is checked even for a trusted proxy",
+      "pass": true
+    },
+    {
+      "name": "Fresh local CA is not trusted implicitly by an ordinary client",
+      "pass": true
+    },
+    {
+      "name": "Explicit CA trust yields a real HTTPS application response",
+      "pass": true
+    },
+    {
+      "name": "HTTPS session cookie is Secure, HttpOnly and SameSite Strict",
+      "pass": true
+    },
+    {
+      "name": "Caddy overwrites caller-supplied TLS and client-IP headers",
+      "pass": true
+    },
+    {
+      "name": "Authenticated application request succeeds through trusted HTTPS proxy",
+      "pass": true
+    },
+    {
+      "name": "Authenticated HTTPS response retains the personal Lead profile",
+      "pass": true
+    }
+  ]
+}

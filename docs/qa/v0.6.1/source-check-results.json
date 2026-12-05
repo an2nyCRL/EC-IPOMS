@@ -1,0 +1,300 @@
+{
+  "scope": "Syntax and structural source checks only. Not static type analysis, dependency resolution, MySQL, real-factor or SMTP verification.",
+  "php_files": 119,
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "PHP syntax",
+      "pass": true,
+      "detail": "119 files; no syntax failures"
+    },
+    {
+      "name": "JavaScript syntax",
+      "pass": true,
+      "detail": "app.js and control.js"
+    },
+    {
+      "name": "PSR-4 namespace mapping",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Application classes match autoload paths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Real factory requires production dependency lock",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Runtime does not select the injected test-factor provider",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Public directory does not expose tests/configuration",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Authored browser source is readable",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "suite": "v0.6.1 final syntax and source-structure gate",
+  "behavior_test": false,
+  "php_version": "8.4.27",
+  "node_version": "v24.22.3",
+  "checked_source_hashes": {
+    "app/Application.php": "1afcddc6e048dd50d63ce585307c95e8b621c60d1cb24b1b4244089a711265c8",
+    "app/Core/Audit.php": "90946580784c05ddbcd802a64a99fc0768ca17d95638146f3031ee8e5ff2502f",
+    "app/Core/Clock.php": "2d1654aab950d261dd3822259376d296d57afec3d7ef08ee1b09eebbb0116a14",
+    "app/Core/Config.php": "7707c35172a013a47eefc04471bb3056e68b00107dd71ca08435d14658c9100c",
+    "app/Core/Crypto.php": "5bbe639d19f02d526d7cc32b5ac32ec5899df0576c7c28ff63eb3e27bb317a4e",
+    "app/Core/Database.php": "0a3cd699dd03fde9015b6a729afac2b671eaf461cee8f39b9b6c96b66319aa99",
+    "app/Core/Decimal.php": "5d4883fa66d7570420f17788d657fef94cd8171c5448461e1eab2c74d8fb055d",
+    "app/Core/Driver.php": "b6fac6f9b111ba6fdad8f60a2b4171bb0349c2468a799f959ca6d4760a73c42a",
+    "app/Core/Input.php": "f2ff224ca945783a7354b52486740fc02b13612b63cdd18262619808409a6b80",
+    "app/Core/Migrator.php": "05174808b97795ed14f18c5cbaf4fb19b18adb47bf68b5eb7f4faa89964eca56",
+    "app/Core/Page.php": "46b32545d471c636eae884fba0a792c99ea2e797a220c57f1b1d5f0e00cd7176",
+    "app/Core/PdoDriver.php": "3a99340ea140240c015c0abea9210d428fd71f4b807337b47b6e95382a242519",
+    "app/Core/Problem.php": "9b760213dfaf4cf444a82337c14051ab3c7f64cab43dd741be4588d7afac9ecb",
+    "app/Http/Kernel.php": "5a30505b6dfb20dbce5c61cc4e3f277278ed56d38d1ca2813fea4d00a30a8e79",
+    "app/Modules/Billing.php": "a209666104353ad54ab17fa5595d61273672e54e4d1ed9c3170fdd3ae7532b5f",
+    "app/Modules/BillingSettings.php": "ec9831d13b3001dc74393a0cd1daff0570867a99346a79a67438b68863c5ea9f",
+    "app/Modules/Catalog.php": "260aab3bafbe575a74f032911a180161d32bff3a72c37b022e4d4776a8bfc523",
+    "app/Modules/CatalogImport.php": "f833faa372e29b7c107a90ea450734d4c05e514a991acc894e4fa41b20fdf5c9",
+    "app/Modules/DefenseSetup.php": "f02b370d65c7f9e313629e0d2f9b23f1537659c35867c2161b9d2e1d5e3b22a1",
+    "app/Modules/DiningGroups.php": "97660928d1dc122a96dbac19f85cfa091a98c493cbb670cb8ae1a61a07279c03",
+    "app/Modules/DiscountVerification.php": "d2f7e01a24fcf7bff76c5da65b9b38496297aef714fbdaf4d415d618c1c942f5",
+    "app/Modules/Finance.php": "6e4828b9944cac5528488f392ee79a94e9c7057dd503c7005040ee2ffa9ad0df",
+    "app/Modules/Inventory.php": "647a99d9276d0dc6aa40ddf8b20633250fb8da346f83d32eab8b4a6ad6601ce2",
+    "app/Modules/InvoiceDocument.php": "1df9c0f7af0f7f02ac9ffd46d6671b30f142e4751677988fe334692e4a25f78f",
+    "app/Modules/MenuOptions.php": "c5d518d3ef3afd70ee1720a14a8bf5ddf6ee9a5eea98290e7cdb942da7ac8a0c",
+    "app/Modules/Penalties.php": "1df0a061da6ea88b1c550a13a403cdebe1be22db8b74ba06ef33fb53c48f9a99",
+    "app/Modules/Pos.php": "4e09d67207b37deaaa5a9aacf35f236015bef04934645414ab6bb9b6a39fb072",
+    "app/Modules/Reports.php": "b4d86ec769cf1174b47783d768f37fc3d83a836a57af68740ab3afe1fcd469f9",
+    "app/Modules/ServiceControl.php": "3fd34edb5a29fb40b806f74e82a392e04b1e89f32c388d6a1acb000e7ab01401",
+    "app/Modules/Sessions.php": "b6f31e90ed1aaa2c606cccfc1a7246d98cc0a7203b769d7d665156b88ba99d80",
+    "app/Modules/StockReceiptImages.php": "028ef71982238b0b9f685e6b24761e88c4f0df06295ed23d2948c9a247b60653",
+    "app/Security/BootstrapOwners.php": "514bf5582084ee3bca9dba466de2ebd6609e543b2bfd6f4a57d9ea2289c91fd0",
+    "app/Security/DemoOwner.php": "a973952238a85a7a89b1e4a935ca6f4ef345994e65478b02a9ee9eef5c3dc561",
+    "app/Security/FactorProvider.php": "47f01d41264255f4df2b3aa8af1d1d1907810241c9e0042ed761f61faea5ea36",
+    "app/Security/Factors.php": "0d18720250909edfc9829992e427d42fe5012f0d9db7205218dafe8bef71add5",
+    "app/Security/Gate.php": "3abac2ed0191dfe4e77b78ec6dea02b2fdaf93727c8920f03f13e71d007400b2",
+    "app/Security/Governance.php": "51cfbd1d04b73e6f997e836714711780af4093b522901bdf4a71124a719a4a2f",
+    "app/Security/Identity.php": "964bcc1574943e37baa2507dc59669501f8fad6e5af06f73c9883cdd456d812a",
+    "app/Security/LibraryFactors.php": "1c59b64176d1684e1d08a7a8a99c096d25c3ebfccfb63df5aa87cd2be3a43e91",
+    "app/Security/MailProofs.php": "3b5df8373262843894657ede09c2dd18f39982db49f367b6ea46a3826728a432",
+    "app/Security/MailWorker.php": "92358e3c528932551b8968d3f0b991ca40d37127164c831ede9b8289c7cf57d8",
+    "app/Security/RateLimiter.php": "c953afc410e0f2639498cc87786d27f3108d2ba9a78159eff7d62710f0279770",
+    "app/Security/Recovery.php": "8ec91f17300ef96d22f2e7831600339b773b21217503b795b0334b9b7a030071",
+    "app/Security/TerminalAccess.php": "638aaad2c320ab27d6b4c29d2af945126a6a7b0afcbec2c039524d370b4a83ce",
+    "app/Tools/AppContainerControl.php": "dcc45bbbf94bda28b2bb9c92067e6631d113729c4213252e113d467b90bd215b",
+    "app/Tools/CafeCatalogUpgrade.php": "f64810b43986b780779c7b077977629eacdd9c577828c8338fa666ed4f52e403",
+    "app/Tools/ControlSetup.php": "b4045f643707034c8dc6163a100bc544b5e5b943a164a78d50ef9547644eacb5",
+    "app/Tools/DockerAppControl.php": "d6d9066a90b8173bdd92d46b217b9c34db60838f6360a414463892400f35de4f",
+    "app/Tools/Installer.php": "12e599d501c2faddf76090bdc384a1a261ae7a2e5dbf296078f64004fcbc6a6a",
+    "app/Tools/LanSetup.php": "d901664f7ba45f3f1b59c81c2294c39134fddef54350f4e6f64aa73a9e8ba007",
+    "app/Tools/Maintenance.php": "7a9caf1aeae0045cdc55975cc327eaada2f631a16649f170e654f41cd4f4a7c3",
+    "app/Tools/RemoteSetup.php": "0d8ccebb8556c0e17eba2e8be0def6da368a5d7695d96f5a020323ad54de8d02",
+    "app/Tools/ServiceControlLock.php": "dddec11295f25c5526f6289e53b0205fc0ba4d45829c645fbdafad4d92bb1ddb",
+    "app/Tools/ServiceControlWorker.php": "f626a3719085f8db45ffda88258fe4dc3306c5c1a72851df621f535bfa54aac9",
+    "bin/console.php": "cf6e00aa57bb56640f8a3663200b4b44dd2ed223dbc40728a1aea83f52ce251a",
+    "bin/container-health.php": "131aa12de433b02705c6e51059809af2bb51760f8e3850a42f5c84ae18ce37fb",
+    "bin/control-runner.php": "fab633463511f0f431db126ac9203f5157ec0bb91930c5a25b1ffa4a8cf52c35",
+    "bootstrap.php": "1a82b50260a8b93ed8dab0034b5609584b973bf6b748680304fdc432f9f15043",
+    "database/002_pos_access.php": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+    "database/003_small_cafe.php": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+    "database/004_cafe_catalog.php": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+    "database/005_billing_invoice.php": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+    "database/006_named_diners.php": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+    "database/007_service_control.php": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275",
+    "database/008_simple_operations.php": "7546319af12b96d99f61f06ceff78bfd1545cec7bc4c39f7beecb3cde3f5bec4",
+    "database/schema.php": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+    "deploy/fresh/configure.php": "96f31b00578ae161604c3f7c7290e337b4734954a0f638a3efc1fb54401b4436",
+    "deploy/remote/configure.php": "13505d263d17b0a52761eb41472b08bb0cca1aab5f51142c006b4bdb14020d6f",
+    "deploy/upgrade/host-files.php": "021430721504c9634f46cab42c93dcab2eb4f5be2f91431bf4471d9e186e33a2",
+    "public/health.php": "1c661dcff4fb8e8d16f396f70bdaac1247ddfab8118dc010c9421192cb9c1130",
+    "public/index.php": "c716789906ae1cd114d2a25d883d4b47f9a59035f5fe66800d263b2aec977fac",
+    "public/router.php": "10059d083a3a53f00a7cd95d24377d2f1f5b2e2c44d3c8b50eef274d55fd303f",
+    "tests/Fixtures.php": "2af703d189acbd7d0ebfa9a948258f2dfdbfaa13a0743907901fc5567410c8b9",
+    "tests/ServiceControlFixtures.php": "c57e2ad03d2e309a059246eaa2bcf38d9f17fb343b3ca3b216abbcfdfa685a4d",
+    "tests/SqliteFfiDriver.php": "849c0baf2510fdb5f9879ca4d02fbf677c1b671e1eac027c79ec267eb1165e8a",
+    "tests/SqlitePdoDriver.php": "aee2e130b7150b0a5f7bc165cf38ba91b339a0f525684d22372a21bd685b498c",
+    "tests/billing-invoice.php": "c1654b9ccfb9b64057bdabf6d948cbcf604ecdbe4e4b5215a762fd2ba7bd53f3",
+    "tests/cafe-catalog.php": "4e5c78971f4e1dbcdac22112b376e62f43f3c7200d0e2cf1ae25589f1dd80320",
+    "tests/corrective.php": "e6b9ce7856b4929b9e73f8b805083035468db537c9473be2b8e3bc359339c532",
+    "tests/customer-summaries.php": "ec3c8d8457f36bd12f112a7038375db92fc61dc6117c9c5f4face1326739355f",
+    "tests/defense-billing.php": "ebd923111fcc157f200afe52a711f7ee807beb2ee31bec08974af97166aa2c73",
+    "tests/defense-setup.php": "b3163a09fda9a7048095b7a0dd3f6a3cde6341e7cd1ca47b552206a7f81f9fe1",
+    "tests/demo-owner.php": "eb308d845b5d8288dd0023b846d1bcae25095ff5d3b11fa3507be13fcedf5233",
+    "tests/diners-inventory.php": "df8908633d88a04f4989bef31aed001214b6bee14ab0562ebe8adca5d1e6597d",
+    "tests/docker-control-client.php": "1ab6bcc18d97e70c08f7b200519ae93761839e947f6698a3afd8ce3df0145b67",
+    "tests/health-cli.php": "cf3ee6f5f0c3d5a54aa608d06a22dbb58caa65c1e883be40dc00cd5af7f0fbb7",
+    "tests/http/control.php": "17abcdb2164b56ef8f2367156de1bee90bab76be9d8ceb075f89413ad2317389",
+    "tests/http/init.php": "95763ed214ba814dac3d1ec5dc9317897e932496104d836f6c6e24e2b5cc37ed",
+    "tests/http/router.php": "ef4781920e5ccfbd092f2d447d7f6ede326afbb9be7d4dc9ed58d09ea8606a30",
+    "tests/inventory-v060.php": "8d63de2c3731b7f59ca05a96da5e030148c166541ba02e1a2adddc0e7ccd7209",
+    "tests/lan-security.php": "dfb88df60ff9e8d127d7c022bcc5886da82b613da6bf0a1970ffb4a5cb228440",
+    "tests/mail-worker.php": "450daf49915f62ec7c5e4b5806161c46c5abe2ef805d73f4ea9617f9d1776a23",
+    "tests/mysql-baseline-seed.php": "6334d11978cf218f9d59b90f747adb6505770ecb758866ad2dff67d919b4c2b7",
+    "tests/mysql-upgrade.php": "9781e41bf665eb54ba029fb8066b2757206d3551c650f2c53cd91f1c39088472",
+    "tests/mysql-v040-seed.php": "477258b8d5ed1da2e45031bdaee1a9e4a460cb1ecf618a50e456784b78cd05c8",
+    "tests/mysql-v050-seed.php": "d58e04667461f6461d295f345c7161f67b4a67ba14f483a24a6e360c89d15d76",
+    "tests/mysql-v050.php": "913f278b9f2029fdb0e9d725fc65e3a45e5ba3151c52aca19f7b9c3fdcf39270",
+    "tests/mysql-v051-seed.php": "5d374422fe091dcfd6d486973d6438eaae16c7b39f1cb6c82ff95a502cf179b9",
+    "tests/mysql-v051.php": "a8ae74e24dc1868781d32b444ec14e48a748b8ecc9bf0030aae57134ab7d7cff",
+    "tests/mysql-v052.php": "f85dc975e3902bec40124609bad91e30b00f9057d7edee18540912a7273516ab",
+    "tests/nonvat-confirmation.php": "8714a6af6ea9f79248632ab07637e205421436833fddb8990454370da0a4aa10",
+    "tests/presentation-receipts.php": "bd35a93712d8ff4bcc4fe3a99c1cbedd7d63125bfdb588290553e4becda56f3e",
+    "tests/remote-access-ui.php": "7b853a94c8c5f09e1f50fac0d4e00e3204b06baad5570b25a30e300bd51a98ab",
+    "tests/remote-config.php": "9bbea82e3ee8655dd9f27793ec90c5e570f2f8eaeb43a4908c7e339d41caa627",
+    "tests/run.php": "12a1922005f5841faacd7e3688d0747ed1251cbc901469cbeb4717e6df7a6e49",
+    "tests/security-and-tools.php": "e9ca047f20a45958cead0ec8baf480288d6ccb84a65181d6e0917f355ee3c147",
+    "tests/service-control.php": "cf8bca763935e90a3d07d23b2bf25642b0007b3638e07b56cbcc4995359a220a",
+    "tests/simple-catalog.php": "7b028d6652f2e370e375d77a3cbc94129aec226306d884dcc0c1eb97b889bef0",
+    "tests/simple-routes.php": "1709b3300ed5e7a2da326f7abaaf9ccaa464305be0b1c2b8765551bd1e707f8c",
+    "tests/small-cafe.php": "d74fef0bd431a58ad3304c3996b4d22b45fbb4256071b816f52b09c329a72dce",
+    "tests/terminal-access.php": "ddc86aaa67525538816037e82d7a0c49e1e25ae166c2b6f54c31b0f0b26f3ec7",
+    "tests/ui/export-fixture.php": "90592048a552478a34f22e5286d1986036f8dffb7b7fd2908fecbe3cab413e1c",
+    "tests/ui/simple-ui-fixture.php": "c2a178478bd67f51d934948d4e08a1aaf48cc9d0051801663717c9ad3039e312",
+    "tests/upgrade-fixture.php": "731d8965dc1432f52b59b1f5fea5be5d337ea1a0ec47ad1369c5e2f2759d6716",
+    "tests/upgrade-nonvat.php": "59d8908135c8cdd7ee28d50cd27801628fb68983d8b7e34ebc51d76786b24ab1",
+    "tests/upgrade-preflight.php": "a9a59780385bf0acabc19844c99e94cdbae5959adc71bcd7001d2c42baad5e6f",
+    "tests/vendor-smoke.php": "90e6bd6d0251a5ef6149a92305f55aa54e9c56744d1ea5eaa07ee71b42ad1378",
+    "views/control.php": "c2c628075e6d495d51986a30b5b687a4f9b1cb32395d7b12150ae64546b730d0",
+    "views/shell.php": "2c2cf5b97e36c29a0be4f0ce45a2e7a96fd690bbf2021ab96f406007cf337211",
+    "public/assets/app.js": "dbd31c6e3368c2eaf437d366d030e6807bd7730cdb20ff96b7a1ff938405aa5b",
+    "public/assets/control.js": "7aa94371ccba08d8cf0c5f7ba1777b2c825b3cd30aa9e021a9723ec07ab600bb"
+  },
+  "checked_sources_unchanged_during_gate": true,
+  "immutable_baseline": {
+    "artifact": "EC-IPOMS_v0.6.0_Complete.zip",
+    "artifact_sha256": "0130f9cfa7fba0bd5c712424c3a794550b2461b6577de859d070e49fef79927b",
+    "migration_schema_file_set_identical": true,
+    "files_compared": 19,
+    "byte_identical": 19,
+    "mismatches": [],
+    "files": [
+      {
+        "file": "database/001_initial.mysql.sql",
+        "byte_identical": true,
+        "baseline_sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b",
+        "current_sha256": "4248dc0b8f881b35df9916dfa23b5ee7768b016de350e72294d3a7783c462a5b"
+      },
+      {
+        "file": "database/002_pos_access.mysql.sql",
+        "byte_identical": true,
+        "baseline_sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864",
+        "current_sha256": "d067f33270ebdf2d484cc55a697f799ee6be1d1b919f4b9549a106edfc04f864"
+      },
+      {
+        "file": "database/002_pos_access.php",
+        "byte_identical": true,
+        "baseline_sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4",
+        "current_sha256": "bcbc56e091eb93e16e73c3a1da0bc919e8ae7e61b34e357ba875c6935f3aeed4"
+      },
+      {
+        "file": "database/003_small_cafe.mysql.sql",
+        "byte_identical": true,
+        "baseline_sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4",
+        "current_sha256": "e5c5487bf64d190351c8ff569e32a3f0029d31318f463248b7d6707ab67369c4"
+      },
+      {
+        "file": "database/003_small_cafe.php",
+        "byte_identical": true,
+        "baseline_sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa",
+        "current_sha256": "cb6c55fe129d754ee0e99555d169fb79bb58e51e0adc3bd5e522be7688c292aa"
+      },
+      {
+        "file": "database/004_cafe_catalog.mysql.sql",
+        "byte_identical": true,
+        "baseline_sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a",
+        "current_sha256": "41d1d6529d4fab9c77d826f35ecaf9156857589f8f3022bc96d1cc056ac4df5a"
+      },
+      {
+        "file": "database/004_cafe_catalog.php",
+        "byte_identical": true,
+        "baseline_sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e",
+        "current_sha256": "93f035c6e74b6e33e87aeca465108332aaa5e2a68ba8c0e48a88d01b6da8934e"
+      },
+      {
+        "file": "database/005_billing_invoice.mysql.sql",
+        "byte_identical": true,
+        "baseline_sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65",
+        "current_sha256": "5c553086b5487a30ea85daa09589cb0d7513340638eb4b5e4c7ae2d9f1e8fa65"
+      },
+      {
+        "file": "database/005_billing_invoice.php",
+        "byte_identical": true,
+        "baseline_sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce",
+        "current_sha256": "e1172eadb14bf7cceab9bd6e95d728dc81f6082d45b7c44ed33285734cbb78ce"
+      },
+      {
+        "file": "database/006_named_diners.mysql.sql",
+        "byte_identical": true,
+        "baseline_sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102",
+        "current_sha256": "c446b3914a99cde1b11dc5a915973278380dff65db9adc1c3df506eb839c1102"
+      },
+      {
+        "file": "database/006_named_diners.php",
+        "byte_identical": true,
+        "baseline_sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d",
+        "current_sha256": "00d9b8ed2e8b59c47df0083eb8832d3bff3380238b58286ae472beed94429f6d"
+      },
+      {
+        "file": "database/007_service_control.mysql.sql",
+        "byte_identical": true,
+        "baseline_sha256": "5c355b68634c8c4a6d1764a97c576c288d9d9c884cd82198a4113c159e5c2c0f",
+        "current_sha256": "5c355b68634c8c4a6d1764a97c576c288d9d9c884cd82198a4113c159e5c2c0f"
+      },
+      {
+        "file": "database/007_service_control.php",
+        "byte_identical": true,
+        "baseline_sha256": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275",
+        "current_sha256": "3d10bf69c59fe1a71d376d2c96d7d5f89b0e39294f91ec898c3f2ab2f3be7275"
+      },
+      {
+        "file": "database/008_simple_operations.mysql.sql",
+        "byte_identical": true,
+        "baseline_sha256": "a1dba9b1633d6858d3fc213cf8188a328f32b50762a03dd8048f26b714bf700d",
+        "current_sha256": "a1dba9b1633d6858d3fc213cf8188a328f32b50762a03dd8048f26b714bf700d"
+      },
+      {
+        "file": "database/008_simple_operations.php",
+        "byte_identical": true,
+        "baseline_sha256": "7546319af12b96d99f61f06ceff78bfd1545cec7bc4c39f7beecb3cde3f5bec4",
+        "current_sha256": "7546319af12b96d99f61f06ceff78bfd1545cec7bc4c39f7beecb3cde3f5bec4"
+      },
+      {
+        "file": "database/schema.php",
+        "byte_identical": true,
+        "baseline_sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad",
+        "current_sha256": "ff65ed91b59a9e9075113a7d4e57cb52fe021469cf1eda392b8080253c3ec7ad"
+      },
+      {
+        "file": "database/cafe_menu.json",
+        "byte_identical": true,
+        "baseline_sha256": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e",
+        "current_sha256": "174a0f29ec526ab135510a179de891d440d66d503f5fdf42e16ad732a26f722e"
+      },
+      {
+        "file": "composer.lock",
+        "byte_identical": true,
+        "baseline_sha256": "054f3a71cd762ec3656e35cc7ed1eb798292a321de6bdb08aae128c69c9e0f3f",
+        "current_sha256": "054f3a71cd762ec3656e35cc7ed1eb798292a321de6bdb08aae128c69c9e0f3f"
+      },
+      {
+        "file": "Dockerfile.lan",
+        "byte_identical": true,
+        "baseline_sha256": "fb9b6640f950db433b54965e550b5657ffa36340188dd3549c73683347984369",
+        "current_sha256": "fb9b6640f950db433b54965e550b5657ffa36340188dd3549c73683347984369"
+      }
+    ]
+  }
+}

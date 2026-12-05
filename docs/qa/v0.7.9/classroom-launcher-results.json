@@ -1,0 +1,90 @@
+{
+  "release": "0.7.9",
+  "suite": "classroom-launcher-v079",
+  "scope": "Real shell launcher; native PHP owner-demo profile creation and verification; mocked Docker discovery, resources and CLI outcome.",
+  "limitations": "No native Docker daemon, real container execution, MySQL service, real email delivery or deployed-site update was exercised.",
+  "checks": [
+    {
+      "name": "Required username, explicit acknowledgment and target options fail before Docker",
+      "pass": true
+    },
+    {
+      "name": "Help needs no configured installation and performs no Docker call",
+      "pass": true
+    },
+    {
+      "name": "Incomplete current profiles are refused without starting or recreating anything",
+      "pass": true
+    },
+    {
+      "name": "Mismatched current-project markers cannot select another installation",
+      "pass": true
+    },
+    {
+      "name": "Linked current configuration and completion markers are refused",
+      "pass": true
+    },
+    {
+      "name": "Missing current database volume is refused and never recreated",
+      "pass": true
+    },
+    {
+      "name": "Unavailable Docker stops at the readiness check",
+      "pass": true
+    },
+    {
+      "name": "Missing, stopped, ambiguous and malformed app discoveries never reach exec",
+      "pass": true
+    },
+    {
+      "name": "Old running version and failed version reads stop before sample loading",
+      "pass": true
+    },
+    {
+      "name": "Current LAN and saved remote profiles use only their exact running app despite Compose overrides",
+      "pass": true
+    },
+    {
+      "name": "Mocked data-loader failure propagates its exit status without printing success",
+      "pass": true
+    },
+    {
+      "name": "Default and named owner demos select their exact app and preserve the existing remote caf\u00e9",
+      "pass": true
+    },
+    {
+      "name": "Documented explicit default name and equals-style values are accepted",
+      "pass": true
+    },
+    {
+      "name": "A missing owner-demo profile never falls back to the current caf\u00e9",
+      "pass": true
+    },
+    {
+      "name": "Missing, wrong and linked owner-demo initialization markers fail before Docker",
+      "pass": true
+    },
+    {
+      "name": "Tampered owner-demo target configuration cannot redirect to the current caf\u00e9",
+      "pass": true
+    },
+    {
+      "name": "Real PHP profile verification rejects changed owner-demo identity before app discovery",
+      "pass": true
+    },
+    {
+      "name": "Owner-demo image, database, mail and network ownership mismatches prevent loading",
+      "pass": true
+    },
+    {
+      "name": "Missing owner-demo database is refused without creating an empty replacement",
+      "pass": true
+    },
+    {
+      "name": "An old owner-demo app is refused even when the current caf\u00e9 has the right version",
+      "pass": true
+    }
+  ],
+  "passed": 20,
+  "failed": 0
+}

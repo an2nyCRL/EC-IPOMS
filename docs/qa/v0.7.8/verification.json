@@ -1,0 +1,68 @@
+{
+  "release": "0.7.8",
+  "generated_at_utc": "2026-12-05T02:28:16.470013+00:00",
+  "runtime_source_sha256": "f1b1f89bd97e7c84c75e16eab585cb45ec0e33a15def63797b9d6f149e570819",
+  "current_acceptance_suites_pass": true,
+  "automated_totals": {
+    "assets": {
+      "suites": 1,
+      "passed": 3,
+      "failed": 0
+    },
+    "control-inventory": {
+      "suites": 1,
+      "passed": 1,
+      "failed": 0
+    },
+    "css": {
+      "suites": 1,
+      "passed": 15,
+      "failed": 0
+    },
+    "maintained-dom": {
+      "suites": 9,
+      "passed": 165,
+      "failed": 0
+    },
+    "new-dom": {
+      "suites": 6,
+      "passed": 45,
+      "failed": 0
+    },
+    "php": {
+      "suites": 20,
+      "passed": 319,
+      "failed": 0
+    },
+    "syntax": {
+      "suites": 1,
+      "passed": 9,
+      "failed": 0
+    }
+  },
+  "counting_note": "Maintained DOM totals include one PHP inventory filter case also present in the Composer gate; subtract one when presenting a combined distinct-check total.",
+  "controls": {
+    "screen_count": 104,
+    "unique_role_view_count": 103,
+    "button_instances": 2660,
+    "field_instances": 361,
+    "enumeration_instances": 117,
+    "executed_interaction_count": 129
+  },
+  "live_review": {
+    "url": "https://ec-ipoms-fresh-host.tail647e8c.ts.net/",
+    "observed_frontend_release": "0.7.6",
+    "authenticated_role": "Business Owner",
+    "live_business_records_modified": false,
+    "v078_deployed_by_this_review": false
+  },
+  "schema_migrations_added": false,
+  "supplied_qr_sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f",
+  "preserved_sdd_sha256": "61427cec77f19e91a6b4617a93f86fc89b8c128ca0d1ea62dcf562ef137e56d6",
+  "limitations": [
+    "Native browser observations concern the deployed older frontend, not staged v0.7.8.",
+    "Staged UI tests use jsdom/CSS contracts; native phone/tablet geometry and assistive technology were not certified.",
+    "Service tests use isolated SQLite; MySQL concurrency and the hosting Mac update require host verification.",
+    "No live financial/stock/account mutations, real email delivery, QR payment settlement, physical printing or GitHub push were performed."
+  ]
+}

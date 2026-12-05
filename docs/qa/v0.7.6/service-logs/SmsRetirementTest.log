@@ -1,0 +1,14 @@
+PASS Active application and account contracts are email-only despite obsolete or broken SMS settings
+PASS All former SMS HTTP operations are unavailable and cannot change retained records
+PASS Compatibility implementations never send, recover an account, read provider files or mutate history
+PASS Migration 014 remains byte-identical and populated v0.7.5 SMS history survives preflight and migration
+PASS First owner still requires the installer-selected email link and public setup closes after completion
+PASS Employee self-registration uses email and still requires owner role approval
+PASS An unfinished SMS-era registration can complete by email without attaching its old phone proof
+PASS Pending employees can recover enrollment by email without an SMS gate or automatic activation
+PASS Password recovery uses a five-minute email link and revokes sessions without reading old SMS history
+PASS Additional owner accounts require a current owner invitation and the final active owner stays protected
+PASS Legacy code-recovery and invitation routes remain retired after removing SMS
+PASS Old worker and check CLI commands exit disabled before opening any configuration or database
+PASS Live bindings and Composer commands cannot re-enable retired transport or SMS tests
+{"passed":13,"failed":0}

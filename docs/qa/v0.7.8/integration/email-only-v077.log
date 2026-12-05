@@ -1,0 +1,17 @@
+(node:176) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS Sign-in remains email-era username/password access despite stale SMS-enabled options
+PASS Employee self-registration sends the email-link request without a mobile number or SMS proof
+PASS Stale unavailable SMS configuration cannot block email-only employee or first-owner registration
+PASS First-owner setup stays a distinct installer-authorized flow with no employee role or phone requirement
+PASS Retiring SMS does not expose public owner setup when the server disallows it
+PASS Registration email resend retains its draft after five minutes without requiring a retired phone proof
+PASS Forgot password offers only the email recovery link even when stale options advertise SMS
+PASS Employee and first-owner email completion ignore stale SMS and browser-binding requirements
+PASS Email password reset retains confirmation and reveal controls without any mobile verification stage
+PASS A new invited owner creates an account directly from its email invitation with explicit full-access acknowledgment
+PASS An existing employee still proves the current password to accept an owner invitation
+PASS An expired owner invitation cannot fall through to public owner setup
+PASS My Account removes SMS recovery enrollment while preserving optional contact and emergency details
+PASS Account email changes continue to use the current password and a five-minute email link
+{"passed":14,"failed":0}

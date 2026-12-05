@@ -1,0 +1,44 @@
+{
+  "release": "0.7.10",
+  "generated_at_utc": "2026-12-05T05:41:03.741166+00:00",
+  "runtime_source_sha256": "73bd40ebf2fea7da22bd73622f713dca9616469df7217dee5260cb5e1d92204a",
+  "focused_acceptance_checks_pass": true,
+  "automated_totals": {
+    "assets": {
+      "suites": 1,
+      "passed": 3,
+      "failed": 0
+    },
+    "cli": {
+      "suites": 1,
+      "passed": 2,
+      "failed": 0
+    },
+    "dom": {
+      "suites": 6,
+      "passed": 78,
+      "failed": 0
+    },
+    "php": {
+      "suites": 7,
+      "passed": 123,
+      "failed": 0
+    },
+    "source": {
+      "suites": 1,
+      "passed": 9,
+      "failed": 0
+    }
+  },
+  "evidence": "integration/summary.json",
+  "runtime_delta": "runtime-delta.json",
+  "live_data_modified": false,
+  "deployed_by_this_work": false,
+  "limitations": [
+    "PHP services, actual CLI and POST-login dispatch use disposable SQLite, not a running MySQL server.",
+    "Search tests verify connected input identity, selection/composition and delayed focus using jsdom; no native mobile keyboard or browser geometry claim.",
+    "The hosting Mac, Docker containers, email inbox delivery and external deployment were not operated.",
+    "No GitHub connector, commit or push was performed.",
+    "Samples affect reports in supported development/demo databases; existing loaded samples and later edits are retained."
+  ]
+}

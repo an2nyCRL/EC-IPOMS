@@ -1,0 +1,64 @@
+{
+    "generated_at": "2026-11-19T00:02:52+00:00",
+    "passed": 14,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Owner recovery: email proof alone cannot reset an owner password",
+            "status": "PASS"
+        },
+        {
+            "name": "Employee recovery: verified email resets password without rewriting retained authenticators or role",
+            "status": "PASS"
+        },
+        {
+            "name": "Recovery: disabled account cannot be reactivated by an earlier proof",
+            "status": "PASS"
+        },
+        {
+            "name": "Email change: old and new proofs must belong to the same request",
+            "status": "PASS"
+        },
+        {
+            "name": "Email change: verified pair changes address and revokes access",
+            "status": "PASS"
+        },
+        {
+            "name": "Governance: changed signer access invalidates prior consent",
+            "status": "PASS"
+        },
+        {
+            "name": "Assisted recovery: queued notice is not a completed notification hold",
+            "status": "PASS"
+        },
+        {
+            "name": "Assisted recovery: two owners and accepted notice plus 24 hours create restricted case",
+            "status": "PASS"
+        },
+        {
+            "name": "Maintenance: expiry uses actual schema and leaves table release separate",
+            "status": "PASS"
+        },
+        {
+            "name": "Migration: repeated initial migration is non-destructive and MySQL foreign keys are explicit",
+            "status": "PASS"
+        },
+        {
+            "name": "Backup: authenticated streaming round trip, wrong key and truncation rejected",
+            "status": "PASS"
+        },
+        {
+            "name": "Closing: day selectors contain metadata and Leads may explicitly review operational totals",
+            "status": "PASS"
+        },
+        {
+            "name": "Governance: protected financial corrections require a different owner approval",
+            "status": "PASS"
+        },
+        {
+            "name": "Closing: immutable snapshot reopens unchanged and rejects tampering",
+            "status": "PASS"
+        }
+    ],
+    "scope": "Actual identity/approval/SQL/crypto/maintenance code; SQLite and test factor provider. Backup encryption uses a synthetic dump subprocess, NOT a live MySQL restore."
+}

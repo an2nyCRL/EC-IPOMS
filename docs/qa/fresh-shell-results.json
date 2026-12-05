@@ -1,0 +1,160 @@
+{
+  "suite": "Fresh shell orchestration and guards",
+  "scope": "Execute the real fresh shell scripts against a disposable fake Docker CLI.\n\nNo Docker daemon, image build, PHP service, database, SMTP, device or certificate\ntrust is exercised. Native PHP helper and Compose model checks are separate.",
+  "passed": 38,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "isolated default setup, ordering, controls, readiness and harmless completed repeat",
+      "pass": true
+    },
+    {
+      "name": "explicit no-controls setup and custom port",
+      "pass": true
+    },
+    {
+      "name": "refuses existing labeled project",
+      "pass": true
+    },
+    {
+      "name": "refuses existing unlabeled expected volume",
+      "pass": true
+    },
+    {
+      "name": "refuses existing other project volume suffix",
+      "pass": true
+    },
+    {
+      "name": "refuses existing fresh network",
+      "pass": true
+    },
+    {
+      "name": "refuses exact subnet collision",
+      "pass": true
+    },
+    {
+      "name": "refuses enclosing subnet collision",
+      "pass": true
+    },
+    {
+      "name": "refuses contained subnet collision",
+      "pass": true
+    },
+    {
+      "name": "refuses Docker published port collision",
+      "pass": true
+    },
+    {
+      "name": "refuses host listener collision",
+      "pass": true
+    },
+    {
+      "name": "refuses Docker unavailable",
+      "pass": true
+    },
+    {
+      "name": "rejects options []",
+      "pass": true
+    },
+    {
+      "name": "rejects options ['--host=8.8.8.8']",
+      "pass": true
+    },
+    {
+      "name": "rejects options ['--host=127.0.0.1']",
+      "pass": true
+    },
+    {
+      "name": "rejects options ['--host=https://192.168.1.50']",
+      "pass": true
+    },
+    {
+      "name": "rejects options ['--host=192.168.01.2']",
+      "pass": true
+    },
+    {
+      "name": "rejects options ['--host=192.168.1.500']",
+      "pass": true
+    },
+    {
+      "name": "rejects options ['--host=192.168.1.5', '--port=08444']",
+      "pass": true
+    },
+    {
+      "name": "rejects options ['--host=192.168.1.5', '--port=65536']",
+      "pass": true
+    },
+    {
+      "name": "rejects options ['--host=192.168.1.5', '--port=abc']",
+      "pass": true
+    },
+    {
+      "name": "rejects options ['--host=192.168.1.5', '--controls=2']",
+      "pass": true
+    },
+    {
+      "name": "rejects options ['--host=192.168.1.5', '--reset']",
+      "pass": true
+    },
+    {
+      "name": "preserves preexisting .env",
+      "pass": true
+    },
+    {
+      "name": "preserves preexisting storage/private/worker.env",
+      "pass": true
+    },
+    {
+      "name": "refuses linked storage",
+      "pass": true
+    },
+    {
+      "name": "invalid completion marker does not claim completed setup",
+      "pass": true
+    },
+    {
+      "name": "halts without reset after composer install",
+      "pass": true
+    },
+    {
+      "name": "halts without reset after bin/console.php migrate",
+      "pass": true
+    },
+    {
+      "name": "halts without reset after exec -T db",
+      "pass": true
+    },
+    {
+      "name": "halts without reset after bin/console.php doctor",
+      "pass": true
+    },
+    {
+      "name": "halts without reset after up -d --build",
+      "pass": true
+    },
+    {
+      "name": "bounded CA retry preserves completed data on failure",
+      "pass": true
+    },
+    {
+      "name": "daily launcher preserves profile values and status is read-only",
+      "pass": true
+    },
+    {
+      "name": "daily launcher refuses invalid volume",
+      "pass": true
+    },
+    {
+      "name": "daily launcher refuses invalid control",
+      "pass": true
+    },
+    {
+      "name": "daily launcher refuses invalid proxy",
+      "pass": true
+    },
+    {
+      "name": "daily launcher refuses invalid project",
+      "pass": true
+    }
+  ]
+}

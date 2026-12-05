@@ -1,0 +1,33 @@
+EC-IPOMS v0.6.1 — START HERE
+
+UPDATING YOUR CURRENT SYSTEM
+Read UPDATING_v0.6.1.md. Merge the update files into the EXISTING project folder.
+Preserve .env, storage/private, the current Docker project and database volume.
+Finish active service and close the business day. Keep Docker Desktop running.
+
+Windows PowerShell, from that same folder:
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\upgrade-system.ps1 -Check
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\upgrade-system.ps1
+
+macOS/Linux:
+  sh upgrade-system.sh --check
+  sh upgrade-system.sh
+
+The updater targets the completed ec-ipoms-clean-demo installation. It backs up,
+verifies and applies migration 008. Do not run setup-fresh, reseed, regenerate keys,
+or delete volumes to update. The saved HTTPS address and accounts remain.
+
+A SEPARATE NEW INSTALLATION
+Use the complete source ZIP and CLEAN_INSTALL.md. Fresh setup refuses an existing
+project. For remote classmates follow REMOTE_ACCESS.md after local setup completes.
+The host and Docker must be on. A private Docker container IP is not the phone URL.
+
+The supplied cafe menu and payment-summary details are prepared automatically.
+No menu import/defaults button is needed. See START_HERE.md for the current screens.
+
+Credentials are generated locally: storage/private/demo-owner-access.json and
+storage/private/demo-access.json. They are private; no universal password is shipped.
+One business Gmail sender can handle invitations and recovery. Existing updates
+preserve worker settings; fresh installs need docs/MAIL_SETUP.md for actual Gmail.
+
+Current evidence and outstanding host checks: docs/VERIFICATION_v0.6.1.md.

@@ -1,0 +1,306 @@
+[
+  {
+    "name": "HTTP: protected routes reject anonymous callers",
+    "pass": true
+  },
+  {
+    "name": "HTTP: incorrect Origin rejected",
+    "pass": true
+  },
+  {
+    "name": "HTTP: missing CSRF rejected",
+    "pass": true
+  },
+  {
+    "name": "HTTP: password and MFA login complete",
+    "pass": true
+  },
+  {
+    "name": "HTTP: denied admin route does not trust a forged browser role",
+    "pass": true
+  },
+  {
+    "name": "HTTP read /state",
+    "pass": true
+  },
+  {
+    "name": "HTTP read /dashboard",
+    "pass": true
+  },
+  {
+    "name": "HTTP read /menu",
+    "pass": true
+  },
+  {
+    "name": "HTTP read /orders",
+    "pass": true
+  },
+  {
+    "name": "HTTP read /sessions",
+    "pass": true
+  },
+  {
+    "name": "HTTP read /refills",
+    "pass": true
+  },
+  {
+    "name": "HTTP read /penalties",
+    "pass": true
+  },
+  {
+    "name": "HTTP read /account/sessions",
+    "pass": true
+  },
+  {
+    "name": "HTTP: cash sale returns invoice after committed payment",
+    "pass": true
+  },
+  {
+    "name": "HTTP: repeated payment returns original payment ID",
+    "pass": true
+  },
+  {
+    "name": "HTTP: a cash payment posts only the net due as revenue",
+    "pass": true
+  },
+  {
+    "name": "admin HTTP /dashboard",
+    "pass": true
+  },
+  {
+    "name": "admin HTTP /inventory",
+    "pass": true
+  },
+  {
+    "name": "admin HTTP /menu",
+    "pass": true
+  },
+  {
+    "name": "admin HTTP /flavors",
+    "pass": true
+  },
+  {
+    "name": "admin HTTP /approvals",
+    "pass": true
+  },
+  {
+    "name": "admin HTTP /users",
+    "pass": true
+  },
+  {
+    "name": "admin HTTP /adjustments",
+    "pass": true
+  },
+  {
+    "name": "HTTP report: sales",
+    "pass": true
+  },
+  {
+    "name": "HTTP report: inventory",
+    "pass": true
+  },
+  {
+    "name": "HTTP report: session",
+    "pass": true
+  },
+  {
+    "name": "HTTP report: flavor_demand",
+    "pass": true
+  },
+  {
+    "name": "lead HTTP /dashboard",
+    "pass": true
+  },
+  {
+    "name": "lead HTTP /sessions",
+    "pass": true
+  },
+  {
+    "name": "lead HTTP /refills",
+    "pass": true
+  },
+  {
+    "name": "lead HTTP /penalties",
+    "pass": true
+  },
+  {
+    "name": "lead HTTP /approvals",
+    "pass": true
+  },
+  {
+    "name": "kitchen HTTP /dashboard",
+    "pass": true
+  },
+  {
+    "name": "kitchen HTTP /sessions",
+    "pass": true
+  },
+  {
+    "name": "kitchen HTTP /refills",
+    "pass": true
+  },
+  {
+    "name": "kitchen HTTP /flavors",
+    "pass": true
+  },
+  {
+    "name": "HTTP corrective: order lists return explicit pagination",
+    "pass": true
+  },
+  {
+    "name": "HTTP corrective: session active/history views are individually paged",
+    "pass": true
+  },
+  {
+    "name": "HTTP corrective: refill active/history views are individually paged",
+    "pass": true
+  },
+  {
+    "name": "HTTP corrective: original order key resolves saved order",
+    "pass": true
+  },
+  {
+    "name": "HTTP corrective: original payment key resolves saved settlement",
+    "pass": true
+  },
+  {
+    "name": "HTTP corrective: unknown payment lookup creates no settlement",
+    "pass": true
+  },
+  {
+    "name": "HTTP corrective: passive state polling does not extend idle",
+    "pass": true
+  },
+  {
+    "name": "HTTP corrective: real 428 followed by explicit reauth preserves settlement",
+    "pass": true
+  },
+  {
+    "name": "HTTP: logout invalidates protected access",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: unenrolled browser cannot list staff",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: enrollment clears management session",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: device cookie is HttpOnly and SameSite Strict",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: roster exposes no email or PIN hash",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: PIN creates pos scope, not normal",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies GET /inventory",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies GET /users",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies GET /security",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies GET /terminals",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies GET /account",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies GET /days",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies GET /adjustments",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies POST /terminals/enroll",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies POST /account/pin-request",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies POST /account/password-request",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies POST /account/email-request",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies POST /account/key-revoke",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies POST /payments/edit",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies POST /adjustments",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies POST /days/close",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies POST /approvals/decide",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: denies POST /governance/execute",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: factor assertion alone cannot upgrade PIN scope",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: operator session requires matching device cookie",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: PIN cashier can complete normal payment and invoice",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: Lock preserves device but clears staff login",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: operator switch rotates session cookie",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: kitchen PIN cannot create cashier orders",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: PIN idle limit enforced server-side",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: revoked terminal stops existing PIN login",
+    "pass": true
+  },
+  {
+    "name": "POS HTTP: revoked terminal cannot unlock again",
+    "pass": true
+  }
+]

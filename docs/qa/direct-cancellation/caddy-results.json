@@ -1,0 +1,20 @@
+{
+  "scope": "Native Caddy binary validation/parsing in the isolated development workspace, without opening the public website, starting a proxy, or testing Docker routing.",
+  "runtime": "v2.11.9 h1:bhZtcRKQOq0fuLvEgCdPYvUxXyGn9kzjG4lh2332DTE=",
+  "checks": [
+    {
+      "name": "Remote Caddyfile validates with configured host",
+      "command": "caddy validate --config deploy/remote/Caddyfile --adapter caddyfile",
+      "passed": true
+    },
+    {
+      "name": "LAN Caddyfile parses with a synthetic private-host fixture",
+      "command": "caddy adapt --config deploy/lan/Caddyfile --adapter caddyfile",
+      "passed": true
+    }
+  ],
+  "configuration_sha256": {
+    "deploy/remote/Caddyfile": "d82262bde0d4a7ce7fd1dd9480f8f115af67001c23f5fb86e67cdb12519fc4c4",
+    "deploy/lan/Caddyfile": "260ce95a63ecaaa3e34eb6a38c6d5c78a3eff2b379551a727cdc3eec1fff7143"
+  }
+}

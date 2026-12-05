@@ -1,0 +1,14 @@
+# Retired control route compatibility: all requests use the normal application.
+{
+    auto_https disable_redirects
+    admin off
+}
+
+https://{$ECIPOMS_LAN_HOST}:8443 {
+    tls internal
+    encode zstd gzip
+    reverse_proxy app:8080 {
+        header_up X-Forwarded-Proto https
+        header_up X-ECIPOMS-Client-IP {http.request.remote.host}
+    }
+}

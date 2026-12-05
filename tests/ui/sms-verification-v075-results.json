@@ -1,0 +1,173 @@
+{
+  "suite": "sms-verification-v075",
+  "executed_at": "2026-12-04T02:00:30.384Z",
+  "command": "ECIPOMS_DOM_MODULES=<jsdom-directory> node --experimental-vm-modules tests/ui/sms-verification-v075.cjs",
+  "runtime": {
+    "node": "v24.22.3",
+    "jsdom": "31.0.1"
+  },
+  "source_sha256": {
+    "public/assets/auth-v064.js": "010fb83d0707cb86bb4db4feef6465d4b8b6f95196cb98752811b6b6427b26d0",
+    "public/assets/auth-v064.css": "63058300b6bdf691ded3c737e65ed4196e70990d2ab6687ea8dffdfce81560bf",
+    "tests/ui/sms-verification-v075.cjs": "dd349f483ae21d4d70bbcd55a24063a774a92017533776cc989ed3ccf0250465"
+  },
+  "limitations": [
+    "Actual account UI module in jsdom with synthetic API data; no live SMS, email, backend, browser layout, autofill integration or carrier delivery tested."
+  ],
+  "passed": 38,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Required registration has uniform inline errors, valid labels, and no native required popups",
+      "pass": true
+    },
+    {
+      "name": "Registration validates Philippine mobile numbers and sends only allowed identity fields after SMS verification",
+      "pass": true
+    },
+    {
+      "name": "First-owner registration also verifies a phone and never sends an employee role",
+      "pass": true
+    },
+    {
+      "name": "SMS-backed employee and first-owner email instructions require the same browser",
+      "pass": true
+    },
+    {
+      "name": "Password completion shows same-browser guidance from the actual SMS binding even when SMS is later disabled",
+      "pass": true
+    },
+    {
+      "name": "A signup browser-context mismatch restarts verification with public identity drafts and no password",
+      "pass": true
+    },
+    {
+      "name": "An unavailable required SMS configuration blocks account creation while email recovery remains usable",
+      "pass": true
+    },
+    {
+      "name": "Missing SMS options retain the email-only registration and account contracts",
+      "pass": true
+    },
+    {
+      "name": "Incomplete or nonnumeric codes stay inline and never invoke verification",
+      "pass": true
+    },
+    {
+      "name": "A rejected code is cleared with a focused server error and permits a corrected code",
+      "pass": true
+    },
+    {
+      "name": "Uniform public code errors keep the same retry controls and preserve email recovery without revealing attempts",
+      "pass": true
+    },
+    {
+      "name": "Opaque public registration requests show identical conditional instructions without assuming delivery",
+      "pass": true
+    },
+    {
+      "name": "Resend waits 60 seconds, is deliberate, and verification uses the replacement challenge",
+      "pass": true
+    },
+    {
+      "name": "Pending verification freezes code and navigation across timer ticks and duplicate submits",
+      "pass": true
+    },
+    {
+      "name": "A slow resend stays disabled after cooldown ticks and cannot send duplicate requests",
+      "pass": true
+    },
+    {
+      "name": "Five-minute code expiry clears the input and keeps editable registration drafts",
+      "pass": true
+    },
+    {
+      "name": "Expired registration proof on email resend restarts SMS while keeping only nonsecret drafts",
+      "pass": true
+    },
+    {
+      "name": "Server proof expiry also returns registration to verification without losing its draft",
+      "pass": true
+    },
+    {
+      "name": "A non-proof registration failure can retry the same unexpired proof without sending another SMS",
+      "pass": true
+    },
+    {
+      "name": "Editing a verified registration identity requires a fresh phone proof before its new email request",
+      "pass": true
+    },
+    {
+      "name": "SMS recovery keeps recipient details generic and resets through labeled password/reveal controls",
+      "pass": true
+    },
+    {
+      "name": "Expired reset proof discards passwords and returns to SMS request with the identifier preserved",
+      "pass": true
+    },
+    {
+      "name": "Server reset-proof rejection recovers to a new SMS request without automatic replay",
+      "pass": true
+    },
+    {
+      "name": "Replacing the auth mount ignores late SMS requests and late verification success",
+      "pass": true
+    },
+    {
+      "name": "SMS timers clean up on editing, canceling, remounting and detached views",
+      "pass": true
+    },
+    {
+      "name": "New invited owners verify their bound email and mobile before choosing a password",
+      "pass": true
+    },
+    {
+      "name": "Existing employees accept owner promotion with their current password and no new SMS enrollment",
+      "pass": true
+    },
+    {
+      "name": "Changing an invited owner mobile number keeps names, discards passwords and retains the original invitation",
+      "pass": true
+    },
+    {
+      "name": "An invitation expiring during SMS verification routes only to owner-invitation recovery",
+      "pass": true
+    },
+    {
+      "name": "An invited owner proof rejection keeps names and asks for mobile verification again",
+      "pass": true
+    },
+    {
+      "name": "My Account separates verified SMS recovery from optional contact and emergency numbers",
+      "pass": true
+    },
+    {
+      "name": "Recovery enrollment clears the current password, verifies the challenge and completes deferred sign-out",
+      "pass": true
+    },
+    {
+      "name": "Authenticated account-code exhaustion still uses its precise cooldown and disables further verification",
+      "pass": true
+    },
+    {
+      "name": "Enrollment request failures keep the number and require re-entering the current password",
+      "pass": true
+    },
+    {
+      "name": "Account resend asks for the current password again and does not store or automatically replay it",
+      "pass": true
+    },
+    {
+      "name": "Account code cancellation preserves other forms and closes only recovery settings",
+      "pass": true
+    },
+    {
+      "name": "A successful recovery-number verification still signs out when the old account view detaches",
+      "pass": true
+    },
+    {
+      "name": "A stale account enrollment request cannot replace a newer account view",
+      "pass": true
+    }
+  ]
+}

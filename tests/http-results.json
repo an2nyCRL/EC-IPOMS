@@ -1,0 +1,316 @@
+{
+  "generated_at": "2026-11-18T11:25:18.487250+00:00",
+  "scope": "Actual PHP HTTP kernel, CSRF/cookies/routes and real PDF renderer; isolated SQLite PDO data and explicit test hardware-factor provider. No real SMTP, government verification or physical tablet.",
+  "passed": 77,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Anonymous caller cannot read menu or submit an order",
+      "pass": true
+    },
+    {
+      "name": "Mutation rejects an incorrect Origin",
+      "pass": true
+    },
+    {
+      "name": "Mutation rejects missing CSRF token",
+      "pass": true
+    },
+    {
+      "name": "Ordinary staff sign in directly to Lead Operator profile",
+      "pass": true
+    },
+    {
+      "name": "Lead cannot read owner staff or terminal administration",
+      "pass": true
+    },
+    {
+      "name": "Routine category CRUD rejects forged owner fields",
+      "pass": true
+    },
+    {
+      "name": "Owner password remains in preauthenticated scope",
+      "pass": true
+    },
+    {
+      "name": "Preauthenticated owner cannot read owner data",
+      "pass": true
+    },
+    {
+      "name": "Explicit fixture hardware proof completes owner HTTP authentication",
+      "pass": true
+    },
+    {
+      "name": "Owner obtains read-only supplied-menu preview",
+      "pass": true
+    },
+    {
+      "name": "Reviewed 91-item catalog import succeeds over existing stock",
+      "pass": true
+    },
+    {
+      "name": "Catalog import replay does not add duplicates",
+      "pass": true
+    },
+    {
+      "name": "Menu HTTP response includes category hierarchy and serving options",
+      "pass": true
+    },
+    {
+      "name": "Wrong food-family flavor is rejected by HTTP server",
+      "pass": true
+    },
+    {
+      "name": "Basket order saves selected wing flavor",
+      "pass": true
+    },
+    {
+      "name": "Buyer particulars are captured before payment",
+      "pass": true
+    },
+    {
+      "name": "Cash payment produces invoice and correct basket change",
+      "pass": true
+    },
+    {
+      "name": "Repeated HTTP payment returns original settlement",
+      "pass": true
+    },
+    {
+      "name": "Invoice HTML data preserves original buyer and flavor",
+      "pass": true
+    },
+    {
+      "name": "Authenticated download returns actual PDF bytes and attachment header",
+      "pass": true
+    },
+    {
+      "name": "Anonymous direct invoice download is denied",
+      "pass": true
+    },
+    {
+      "name": "Public receipt token returns privacy-reduced snapshot",
+      "pass": true
+    },
+    {
+      "name": "Public token PDF download uses the protected POST route",
+      "pass": true
+    },
+    {
+      "name": "Random public PDF token is rejected",
+      "pass": true
+    },
+    {
+      "name": "Two paid Unli groups share one table with independent identities",
+      "pass": true
+    },
+    {
+      "name": "Payment response requests the paid named roster",
+      "pass": true
+    },
+    {
+      "name": "Refills are blocked before diner registration",
+      "pass": true
+    },
+    {
+      "name": "Lead registers names against exactly the paid package slots",
+      "pass": true
+    },
+    {
+      "name": "Session ID filter isolates the selected shared-table group",
+      "pass": true
+    },
+    {
+      "name": "First handoff starts only its own paid group clock",
+      "pass": true
+    },
+    {
+      "name": "Group without fries cannot borrow the other group entitlement",
+      "pass": true
+    },
+    {
+      "name": "Included rice round can queue pending measured recipe",
+      "pass": true
+    },
+    {
+      "name": "Unconfirmed side recipe blocks stock preparation",
+      "pass": true
+    },
+    {
+      "name": "Another group cannot lend its named diner to a refill",
+      "pass": true
+    },
+    {
+      "name": "Individual deadline is exactly two hours from first serving",
+      "pass": true
+    },
+    {
+      "name": "Inventory response separates count pages and recipe coverage",
+      "pass": true
+    },
+    {
+      "name": "Repeated report generation leaves financial totals and rows identical",
+      "pass": true
+    },
+    {
+      "name": "Sales report has readable column metadata and one event per payment",
+      "pass": true
+    },
+    {
+      "name": "Operational inventory report route returns scoped columns",
+      "pass": true
+    },
+    {
+      "name": "Operational session report route returns scoped columns",
+      "pass": true
+    },
+    {
+      "name": "Operational flavor_demand report route returns scoped columns",
+      "pass": true
+    },
+    {
+      "name": "Terminal enrollment clears owner login but retains enrolled device",
+      "pass": true
+    },
+    {
+      "name": "Terminal roster omits emails and secret hashes",
+      "pass": true
+    },
+    {
+      "name": "Individual PIN enters limited Lead Operator POS scope",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN can read routine /inventory",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN can read routine /days",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN can read routine /sessions",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN can read routine /menu",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN cannot read protected /users",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN cannot read protected /security",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN cannot read protected /terminals",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN cannot read protected /account",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN cannot read protected /adjustments",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN can download an authorized invoice PDF",
+      "pass": true
+    },
+    {
+      "name": "PIN cannot change billing profile",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN creates a routine inventory category",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN creates a named item with zero opening balance",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN cannot overwrite balance through item CRUD",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN can rename its zero-stock item",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN can read official verification guidance without a government API claim",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN cannot load owner-only defense billing or menu samples",
+      "pass": true
+    },
+    {
+      "name": "Lead PIN can correct a diner name without resetting its clock",
+      "pass": true
+    },
+    {
+      "name": "Copied session without terminal device credential is rejected",
+      "pass": true
+    },
+    {
+      "name": "Register lock clears employee and preserves enrolled browser",
+      "pass": true
+    },
+    {
+      "name": "Another employee PIN switches the audited personal identity",
+      "pass": true
+    },
+    {
+      "name": "PIN idle limit is enforced by HTTP server",
+      "pass": true
+    },
+    {
+      "name": "Owner deployment screen returns the configured origin without device-test claim",
+      "pass": true
+    },
+    {
+      "name": "Lead cannot read owner deployment controls",
+      "pass": true
+    },
+    {
+      "name": "Owner loads clearly fictional defense registration",
+      "pass": true
+    },
+    {
+      "name": "Owner explicitly applies the reviewed defense menu and separate sample stock",
+      "pass": true
+    },
+    {
+      "name": "Sample setup replay preserves original stock and adds just three priced pitchers",
+      "pass": true
+    },
+    {
+      "name": "Unresolved ID evidence enters review without changing checkout totals",
+      "pass": true
+    },
+    {
+      "name": "Review preserves truthful unchecked holder evidence",
+      "pass": true
+    },
+    {
+      "name": "Approval without explicit independent evidence confirmation is rejected",
+      "pass": true
+    },
+    {
+      "name": "Independent owner approves after explicit review and fixture factor",
+      "pass": true
+    },
+    {
+      "name": "Original requester applies only the approved unchanged evidence",
+      "pass": true
+    },
+    {
+      "name": "Logout invalidates normal protected access",
+      "pass": true
+    }
+  ]
+}

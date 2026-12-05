@@ -1,0 +1,48 @@
+{
+    "generated_at": "2026-11-19T00:04:01+00:00",
+    "scope": "Actual read-only preflight and migration code plus CLI subprocesses, using isolated synthetic SQLite databases. Mutation-denying driver proves guards run before DDL. No real backup restoration, private deployment keys or target-host update was tested.",
+    "passed": 10,
+    "failed": 0,
+    "tests": [
+        {
+            "name": "Read-only preflight verifies preserved epoch, audit and ciphertext without changing any table",
+            "pass": true
+        },
+        {
+            "name": "Wrong epoch or missing/invalid private keys are rejected before any DDL or row mutation",
+            "pass": true
+        },
+        {
+            "name": "Wrong audit key and an altered audit head fail before the upgrade can change data",
+            "pass": true
+        },
+        {
+            "name": "A well-formed replacement encryption key cannot silently upgrade protected legacy records",
+            "pass": true
+        },
+        {
+            "name": "Changed migration checksums and a future release marker are rejected without mutations",
+            "pass": true
+        },
+        {
+            "name": "An applied-but-missing table and untracked nonempty database cannot be adopted automatically",
+            "pass": true
+        },
+        {
+            "name": "Interrupted 003 DDL resumes once; a later rerun leaves new sessions and records untouched",
+            "pass": true
+        },
+        {
+            "name": "Preflight explicitly reports absent historic key evidence instead of asserting every key matches",
+            "pass": true
+        },
+        {
+            "name": "CLI uses original app secrets with separate DB connection and refuses empty upgrade targets",
+            "pass": true
+        },
+        {
+            "name": "Out-of-order applied migration history is rejected before any mutation",
+            "pass": true
+        }
+    ]
+}

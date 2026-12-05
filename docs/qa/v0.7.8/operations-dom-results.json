@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-05T02:26:35.198Z",
+  "passed": 4,
+  "failed": 0,
+  "scope": "Actual application modules in jsdom with synthetic HTTP. No rendered-browser layout or live payment assertion.",
+  "sha256": {
+    "public/assets/payment-qr-v064.js": "61ad677395f878b72a17a6496600430ce0bbf5f32f11cbc321290d789ce43e5d",
+    "public/assets/reports-v064.js": "9f203bf49f7495bc702610a29d773d1d15c27cc46b02cdb40677070d1027b629",
+    "tests/ui/operations-v078.cjs": "85aa06ede4eabf646ca48a7c48a6e024b7126ab7a6dcd87e5094a7b35891ad2c"
+  },
+  "checks": [
+    {
+      "name": "Reports staff selector displays Business Owner and preserves the non-owner administrator label",
+      "pass": true
+    },
+    {
+      "name": "A committed QR save survives a failed preview refresh without stale resubmission",
+      "pass": true
+    },
+    {
+      "name": "A committed QR removal hides the obsolete receiving image and retries only its read",
+      "pass": true
+    },
+    {
+      "name": "Card payment labels are consistent while report CSV preserves the stored method",
+      "pass": true
+    }
+  ]
+}

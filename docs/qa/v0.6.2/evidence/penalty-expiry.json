@@ -1,0 +1,91 @@
+{
+    "suite": "v0.6.2 leftover checkout after timer expiry",
+    "passed": 19,
+    "failed": 0,
+    "total": 19,
+    "environment": {
+        "php": "8.4.27",
+        "database": "native PDO SQLite",
+        "data": "isolated synthetic paid groups, diners and observations",
+        "factor_provider": "test double"
+    },
+    "scope": "Actual PHP services, exact deadline and Maintenance expiry, separate payment, shared-table release, stale forms and replay. Does not test target-host MySQL concurrency or the physical tablet browser.",
+    "results": [
+        {
+            "name": "Candidate query identifies served paid groups by table, order and diner without changing records",
+            "status": "PASS"
+        },
+        {
+            "name": "Exact 7200-second deadline blocks a new refill but retains leftover eligibility before expiry worker runs",
+            "status": "PASS"
+        },
+        {
+            "name": "Maintenance expiry ends named timers without releasing groups or removing them from checkout candidates",
+            "status": "PASS"
+        },
+        {
+            "name": "Staff can assess actual leftovers after two hours without adding service time, stock use or payment",
+            "status": "PASS"
+        },
+        {
+            "name": "Same-table groups keep separate assessments and pending penalty blocks only the assessed group release",
+            "status": "PASS"
+        },
+        {
+            "name": "Penalty collection is separate, exact and repeat-safe; it does not change the original paid order",
+            "status": "PASS"
+        },
+        {
+            "name": "Settled ended group can release and cannot receive a new late assessment",
+            "status": "PASS"
+        },
+        {
+            "name": "A lost successful response replays its original amount after release without a duplicate charge",
+            "status": "PASS"
+        },
+        {
+            "name": "Unstarted groups and cancelled initial service are excluded from assessment",
+            "status": "PASS"
+        },
+        {
+            "name": "One expired named diner remains assessable while another paid diner awaits first service",
+            "status": "PASS"
+        },
+        {
+            "name": "Held or no-longer-paid orders cannot be selected or charged by a stale client",
+            "status": "PASS"
+        },
+        {
+            "name": "A second stale assessment form cannot create a second charge after another operator records leftovers",
+            "status": "PASS"
+        },
+        {
+            "name": "Warning-only observation records no receivable or penalty payment",
+            "status": "PASS"
+        },
+        {
+            "name": "An expired legacy group retains assessment access without rewriting its original clock",
+            "status": "PASS"
+        },
+        {
+            "name": "Candidate pagination is bounded and session filter cannot select a different shared-table group",
+            "status": "PASS"
+        },
+        {
+            "name": "Candidate reads and assessment writes reject incomplete or revoked authentication",
+            "status": "PASS"
+        },
+        {
+            "name": "Explicit observed pieces and confirmation are required; timer expiry creates no automatic assessment",
+            "status": "PASS"
+        },
+        {
+            "name": "Closed-day stale forms refuse new assessments while a previously successful request still replays",
+            "status": "PASS"
+        },
+        {
+            "name": "Penalty flow leaves the retained audit chain valid",
+            "status": "PASS"
+        }
+    ]
+}

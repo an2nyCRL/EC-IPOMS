@@ -1,0 +1,7 @@
+PASS Open preview exposes current workflow metadata without mutating the business day or audit
+PASS A second operator sees closed state even when their cached list and historical day say open
+PASS Refreshing a closed preview never changes its stored snapshot, report log or integrity hashes
+PASS A ledger change still rejects a stale close and requires refreshed figures
+PASS A stale operator cannot close the same day twice or rewrite its snapshot
+PASS Current metadata does not bypass stored snapshot integrity or report authorization
+{"passed":6,"failed":0}

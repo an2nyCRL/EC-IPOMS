@@ -1,0 +1,53 @@
+{
+  "executed_at_utc": "2026-11-25T01:50:42.960032+00:00",
+  "suites": [
+    {
+      "suite": "frontend-baseline",
+      "exit_code": 0,
+      "log": "docs/qa/v0.7.1/frontend-baseline.log",
+      "tail": " see a leftover-assessment action reserved for the lead\n{\"passed\":19,\"failed\":0}\n(node:7) ExperimentalWarning: VM Modules is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+    },
+    {
+      "suite": "auth-ux",
+      "exit_code": 0,
+      "log": "docs/qa/v0.7.1/auth-ux.log",
+      "tail": "s cancel and reports a failed password beside the form\n{\"passed\":16,\"failed\":0}\n(node:11) ExperimentalWarning: VM Modules is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+    },
+    {
+      "suite": "inventory-reports-ux",
+      "exit_code": 0,
+      "log": "docs/qa/v0.7.1/inventory-reports-ux.log",
+      "tail": "apse with focus retained, while CSV includes every row\n{\"passed\":13,\"failed\":0}\n(node:12) ExperimentalWarning: VM Modules is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+    },
+    {
+      "suite": "workspace-ux",
+      "exit_code": 0,
+      "log": "docs/qa/v0.7.1/workspace-ux.log",
+      "tail": "inks clear the URL and show a focused recovery message\n{\"passed\":26,\"failed\":0}\n(node:13) ExperimentalWarning: VM Modules is an experimental feature and might change at any time\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+    },
+    {
+      "suite": "csv-export",
+      "exit_code": 0,
+      "log": "docs/qa/v0.7.1/csv-export.log",
+      "tail": "PASS CSV exports all rows/sections, correct units, generator/filter metadata, and neutralizes formula injection without corrupting numeric refunds.\nPASS Stock CSV preserves historical/current labels, reorder quantities, batch usability and real review/application fields.\n"
+    },
+    {
+      "suite": "upgrade-orchestration",
+      "exit_code": 0,
+      "log": "docs/qa/v0.7.1/upgrade-orchestration.log",
+      "tail": " after backup blocks migration\",\n      \"pass\": true\n    },\n    {\n      \"name\": \"real shell dump wrapper uses private defaults, byte output, hash and no overwrite with mock mysqldump\",\n      \"pass\": true\n    }\n  ],\n  \"scope\": \"Executed shell with a fake Docker adapter, actual native PHP private-profile/snapshot/verification helper, byte-preserving copy fixtures and failure injection. Actual mysqldump invocation is mocked; no Docker engine, real MySQL backup/restore, Windows PowerShell 5.1/NTFS, SMTP delivery or physical device was exercised.\"\n}\n",
+      "modes_exercised": [
+        "sh"
+      ],
+      "powershell": "not available"
+    },
+    {
+      "suite": "source",
+      "exit_code": 0,
+      "log": "docs/qa/v0.7.1/source.log",
+      "tail": "ain only the expected placeholder\nPASS Real factory requires production dependency lock\nPASS Runtime does not select the injected test-factor provider\nPASS Public directory does not expose tests/configuration\nPASS Authored browser source is readable\n"
+    }
+  ],
+  "all_exit_zero": true,
+  "completed_at_utc": "2026-11-25T01:53:31.871017+00:00"
+}

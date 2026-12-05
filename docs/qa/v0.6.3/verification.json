@@ -1,0 +1,201 @@
+{
+  "release": "0.6.3",
+  "checked_at": "2026-11-19T10:27:36.898115+08:00",
+  "runtime_source_sha256": "41a0acc655cc23edf85f19ed10f1ac07cde024fdf57ec2d27f4572f46196a27f",
+  "all_listed_suites_pass": true,
+  "grand_total": null,
+  "count_policy": "Per-suite results; do not count repeated finalization/parser checks as independent deployments.",
+  "suites": [
+    {
+      "name": "fresh-shell",
+      "path": "tests/v063-deployment/fresh-shell.json",
+      "passed": 38,
+      "failed": 0,
+      "sha256": "b677aa6f98879f6e51d1117640216b496b6c0880188272a7f9b3601702ad525e",
+      "scope": "Native Linux PHP, POSIX shell, PowerShell and Compose parsing with disposable files and mocked Docker/provider calls. No Docker daemon, image build, Windows/macOS filesystem, real Tailscale sign-in or network, SMTP delivery, mobile device or certificate-trust verification."
+    },
+    {
+      "name": "fresh-powershell",
+      "path": "tests/v063-deployment/fresh-powershell.json",
+      "passed": 37,
+      "failed": 0,
+      "sha256": "8e3e26788b635bdfd051e862dbbed3f873ed0829b7dcc28523b377775b986c6d",
+      "scope": "Native Linux PHP, POSIX shell, PowerShell and Compose parsing with disposable files and mocked Docker/provider calls. No Docker daemon, image build, Windows/macOS filesystem, real Tailscale sign-in or network, SMTP delivery, mobile device or certificate-trust verification."
+    },
+    {
+      "name": "fresh-config",
+      "path": "tests/v063-deployment/fresh-config.json",
+      "passed": 28,
+      "failed": 0,
+      "sha256": "2fc648cda805dc8bc84f4feb07673a87a8c4984b7539affa4c49d6e99bb63649",
+      "scope": "Native Linux PHP, POSIX shell, PowerShell and Compose parsing with disposable files and mocked Docker/provider calls. No Docker daemon, image build, Windows/macOS filesystem, real Tailscale sign-in or network, SMTP delivery, mobile device or certificate-trust verification."
+    },
+    {
+      "name": "fresh-compose",
+      "path": "tests/v063-deployment/fresh-compose.json",
+      "passed": 25,
+      "failed": 0,
+      "sha256": "55e1d5db164f57ee7cfc0c3e2f68da0a6535554fffad2ce3cbf5fe8c666f0848",
+      "scope": "Native Linux PHP, POSIX shell, PowerShell and Compose parsing with disposable files and mocked Docker/provider calls. No Docker daemon, image build, Windows/macOS filesystem, real Tailscale sign-in or network, SMTP delivery, mobile device or certificate-trust verification."
+    },
+    {
+      "name": "remote-compose",
+      "path": "tests/v063-deployment/remote-compose.json",
+      "passed": 28,
+      "failed": 0,
+      "sha256": "a6ce63d14ad132d20d258ed49be28b8aefc7128c1fa7bd23e84c4f020a966eb2",
+      "scope": "Native Linux PHP, POSIX shell, PowerShell and Compose parsing with disposable files and mocked Docker/provider calls. No Docker daemon, image build, Windows/macOS filesystem, real Tailscale sign-in or network, SMTP delivery, mobile device or certificate-trust verification."
+    },
+    {
+      "name": "remote-config",
+      "path": "tests/v063-deployment/remote-config.json",
+      "passed": 58,
+      "failed": 0,
+      "sha256": "7de2b35b1ddb1cf03a1c26bdc175d86a902ad856d00d0ee2e8bd86333621f6f9",
+      "scope": "Native Linux PHP, POSIX shell, PowerShell and Compose parsing with disposable files and mocked Docker/provider calls. No Docker daemon, image build, Windows/macOS filesystem, real Tailscale sign-in or network, SMTP delivery, mobile device or certificate-trust verification."
+    },
+    {
+      "name": "remote-launchers",
+      "path": "tests/v063-deployment/remote-launchers.json",
+      "passed": 47,
+      "failed": 0,
+      "sha256": "e783a541bcf2be5b899295592e2e3af1baa9a8f17d65d1c01802094102fb34bf",
+      "scope": "Native Linux PHP, POSIX shell, PowerShell and Compose parsing with disposable files and mocked Docker/provider calls. No Docker daemon, image build, Windows/macOS filesystem, real Tailscale sign-in or network, SMTP delivery, mobile device or certificate-trust verification."
+    },
+    {
+      "name": "upgrade-orchestration",
+      "path": "tests/v063-deployment/upgrade-orchestration.json",
+      "passed": 49,
+      "failed": 0,
+      "sha256": "a29901c413615e3a8e26a6e1e160431cf80a0948704899a00aae3e1fa6510d71",
+      "scope": "Native Linux PHP, POSIX shell, PowerShell and Compose parsing with disposable files and mocked Docker/provider calls. No Docker daemon, image build, Windows/macOS filesystem, real Tailscale sign-in or network, SMTP delivery, mobile device or certificate-trust verification."
+    },
+    {
+      "name": "Fresh CLI initialization",
+      "path": "tests/fresh-initialization-v063-results.json",
+      "passed": 19,
+      "failed": 0,
+      "sha256": "2a8dede952d9901f67b0b53abbc36183f5bdfbfc5ab4e51614c8a78b97ae8eb8",
+      "scope": "Actual CLI keys → migrate → seed-demo → seed-demo-owner → prepare-cafe in disposable copied runtimes; private generated credentials, empty transaction history, 91 supplied variants plus 3 previously authorized pitchers, 19 flavors, 101 zero-stock purchased definitions, non-VAT customer summaries, owner/password/PIN direct cancellation, ordinary sale, idempotent preservation and seed filesystem/commit failures."
+    },
+    {
+      "name": "Existing showcase-owner regressions",
+      "path": "tests/demo-owner-results.json",
+      "passed": 9,
+      "failed": 0,
+      "sha256": "c9bdb66202b6a731368bee38d24a378534997420fd8a08de3f09579231685e88",
+      "scope": "Actual synthetic demo-owner and personal terminal/PIN workflows in an isolated SQLite database. Random passwords are private temporary test credentials, removed after this run. No real owner hardware, SMTP, Docker daemon or physical tablet was used."
+    },
+    {
+      "name": "Direct operational cancellation",
+      "path": "tests/direct-cancellation-results.json",
+      "passed": 13,
+      "failed": 0,
+      "sha256": "f12c9e3e8ae3430de395e441a0f170bd09e94429047a29e146877ce4bd43827e",
+      "scope": "Direct Lead Operator and Owner cancellation, terminal access, strict confirmation/reason/version/state validation, integrity guards, byte-preserved financial and inventory history, audit atomicity, replay rejection, unchanged governed editing and day/payment constraints."
+    },
+    {
+      "name": "Cancellation UI",
+      "path": "tests/ui/direct-cancellation-results.json",
+      "passed": 13,
+      "failed": 0,
+      "sha256": "0c214270bb92f291873a320011f6f974ed0b6f237a9b96ea3dfa96e6c6ff2ead",
+      "scope": "Complete production app.js executed in jsdom with synthetic API replies. Actual DOM/forms/event dispatch/routes, stale and interrupted-response behavior; not real browser, server authorization, Docker, network or physical-device verification."
+    },
+    {
+      "name": "PHP asset versions",
+      "path": "tests/ui/asset-versions-results.json",
+      "passed": 3,
+      "failed": 0,
+      "sha256": "674b2a2ef4383b0965b1914e46cad6948fc1f5830210e62fb2dbc04edd62e0f5",
+      "scope": "Native PHP renders the actual shell and isolated copies with changed asset bytes. Does not claim a real browser cache or deployed proxy test."
+    },
+    {
+      "name": "Source syntax and structure",
+      "path": "docs/qa/v0.6.3/source-check-results.json",
+      "passed": 9,
+      "failed": 0,
+      "sha256": "2f967dbbfba8c8efa7652835eee5b4fa5c8bc7b35a05bba7eac715764b750f7a",
+      "scope": "Syntax and structural source checks only. Not static type analysis, dependency resolution, MySQL, real-factor or SMTP verification."
+    },
+    {
+      "name": "Individual terminal/PIN access",
+      "path": "tests/terminal-results.json",
+      "passed": 31,
+      "failed": 0,
+      "sha256": "22e27ab77572a89131bcc2dd03e18b7a087bcee9f57bf3203cf77cbed807a0e4",
+      "scope": "Actual PHP services on isolated SQLite adapter; factors injected only in tests; not MySQL, real MFA or SMTP verification."
+    }
+  ],
+  "additional_deployment_checks": [
+    {
+      "report": "syntax-and-caddy.json",
+      "passed": 11,
+      "failed": 0,
+      "scope": "Real Linux shell/PHP/PowerShell parsers and Caddy config validation/adaptation. No server startup, public route, mobile access, Windows/macOS filesystem or SMTP claim."
+    },
+    {
+      "report": "completion-and-old-project.json",
+      "passed": 5,
+      "failed": 0,
+      "scope": "Ran the success and alongside_failed_old_project assertions from the supplied test sources with actual POSIX shell/PowerShell/PHP and mocked Docker. Only test definitions were loaded to avoid rerunning unrelated failure-injection cases. No live Docker, Tailscale, Windows/macOS filesystem or SMTP test."
+    },
+    {
+      "report": "final-release-lint.json",
+      "passed": 3,
+      "failed": 0,
+      "scope": "Native shell, PowerShell and PHP syntax parsers after release/display update to 0.6.3."
+    }
+  ],
+  "deployment_evidence_notes": [
+    "The initial upgrade orchestration report uses the previous suite title. It exercised the new project and network; the follow-up completion checks exercised the final 0.6.3 display/completion release fields.",
+    "The initial PowerShell report retains one old test description mentioning 8444. Its executed fixture used the retained ec-ipoms-clean-demo project, subnet 172.30.87.0/24 and port 8445; the final coexistence check reran that same fixture with the corrected description.",
+    "The additional completion checks repeat selected successful orchestration cases and should not be presented as extra independent end-to-end deployment tests."
+  ],
+  "visual_review": {
+    "type": "jsdom synthetic API + static WeasyPrint rendering, inspected by agent and parent",
+    "widths": [
+      390,
+      800,
+      1000
+    ],
+    "renders": 4,
+    "report": "tests/ui/direct-cancellation-preview/render-results.json",
+    "native_browser": false,
+    "physical_device": false
+  },
+  "fresh_contents": {
+    "transaction_history": "empty before test transactions",
+    "business_days": 0,
+    "orders": 0,
+    "payments": 0,
+    "approval_requests": 0,
+    "dining_sessions": 0,
+    "supplied_menu_variants": 91,
+    "previously_authorized_pitcher_assumptions": 3,
+    "flavor_choices": 19,
+    "zero_stock_purchased_item_definitions": 101,
+    "generated_usernames": [
+      "demoowner",
+      "employee1",
+      "employee2"
+    ]
+  },
+  "not_executed_here": [
+    "Docker daemon/image build/container deployment",
+    "Target MySQL migrations, concurrency or restore",
+    "Native macOS or Windows filesystem setup",
+    "Real Tailscale account sign-in, Funnel permission or outside-network access",
+    "Native browser cache/touch/scroll and physical phone/tablet tests",
+    "Real SMTP authentication or Gmail inbox delivery",
+    "Physical owner hardware authentication",
+    "Business fiscal registration verification"
+  ],
+  "package_rules": [
+    "No installed .env or storage/private",
+    "No generated account credentials, database, mail or user uploads",
+    "Old pending-order repair installers excluded; runtime fix is integrated",
+    "Historical QA remains versioned and is not counted as a new run"
+  ],
+  "source_checker_note": "The structural checker now validates the six exact non-executable retired POS Controls placeholders separately from active PSR-4 classes. No production control code was re-enabled."
+}

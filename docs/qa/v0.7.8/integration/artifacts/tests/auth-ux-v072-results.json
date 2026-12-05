@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-05T02:26:23.196Z",
+  "passed": 13,
+  "failed": 0,
+  "scope": "Focused v0.7.2 auth/account/staff DOM and request-state tests against the actual ES module with synthetic API responses. No rendered browser, production authentication or email delivery claim.",
+  "sources": {
+    "auth-v064.js": "5b7ab08f96f38068efc244b04d3ac379f9f4deb8f312d3d3741eba0ef2101e98",
+    "auth-v064.css": "b2fa8301081aa36589e0b2af5bfc9fd247fb5b82d1d59d8c9c7ee116bba6f139"
+  },
+  "checks": [
+    {
+      "name": "staff_signup expired during submission returns directly to a populated verification-request form",
+      "pass": true
+    },
+    {
+      "name": "owner_setup expired during submission returns directly to a populated verification-request form",
+      "pass": true
+    },
+    {
+      "name": "Expired reset and email-change links offer their own recovery paths without dead-token retries",
+      "pass": true
+    },
+    {
+      "name": "Ordinary password validation retains the current link and password draft",
+      "pass": true
+    },
+    {
+      "name": "Conflicting account details are reviewed in place, preserving edits and untouched remote updates",
+      "pass": true
+    },
+    {
+      "name": "Conflict review can retry a failed read and accept a saved value without losing another draft",
+      "pass": true
+    },
+    {
+      "name": "A delayed security error reopens the collapsed setting and focuses its visible field",
+      "pass": true
+    },
+    {
+      "name": "Editing a saved or sent account form clears obsolete success feedback; blank PIN errors stay specific",
+      "pass": true
+    },
+    {
+      "name": "Scoped staff search explains an empty result and finds matching accounts with one recovery action",
+      "pass": true
+    },
+    {
+      "name": "Staff primary controls precede real contact disclosures, which retain their open state",
+      "pass": true
+    },
+    {
+      "name": "Approving an employee keeps focus on the next pending account",
+      "pass": true
+    },
+    {
+      "name": "Reauthentication describes deactivation accurately and still requires an explicit second action",
+      "pass": true
+    },
+    {
+      "name": "Existing uniform login validation, password toggles and busy protections remain available",
+      "pass": true
+    }
+  ]
+}

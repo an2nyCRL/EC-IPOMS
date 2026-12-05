@@ -1,0 +1,77 @@
+{
+  "scope": "Actual v0.3 frontend with controlled route responses; not vendor/database integration.",
+  "tests": [
+    {
+      "name": "PIN layout 1440x1000",
+      "pass": true
+    },
+    {
+      "name": "PIN layout 1366x600",
+      "pass": true
+    },
+    {
+      "name": "PIN layout 768x1024",
+      "pass": true
+    },
+    {
+      "name": "PIN layout 390x844",
+      "pass": true
+    },
+    {
+      "name": "PIN keypad supports touch, backspace and clear",
+      "pass": true
+    },
+    {
+      "name": "PIN submits only personal identity/code and opens role-scoped workspace",
+      "pass": true
+    },
+    {
+      "name": "PIN navigation excludes management, reports and credential controls",
+      "pass": true
+    },
+    {
+      "name": "PIN invoice access remains while sensitive financial buttons are hidden",
+      "pass": true
+    },
+    {
+      "name": "Lock clears staff data without forgetting terminal",
+      "pass": true
+    },
+    {
+      "name": "Back Office always opens full password login, not an elevation of PIN",
+      "pass": true
+    },
+    {
+      "name": "Wrong PIN clears secret input and keeps controlled retry screen",
+      "pass": true
+    },
+    {
+      "name": "Two-minute idle expiry returns to terminal PIN lock screen",
+      "pass": true
+    },
+    {
+      "name": "Management terminal enrollment has named dialog and explicit consent",
+      "pass": true
+    },
+    {
+      "name": "Own PIN setup has no other-person selector or admin setter",
+      "pass": true
+    },
+    {
+      "name": "Delayed roster cannot replace a newer full login screen",
+      "pass": true
+    },
+    {
+      "name": "Other-tab account change clears local operator state",
+      "pass": true
+    },
+    {
+      "name": "PIN kitchen polls current queues without sending human activity",
+      "pass": true
+    },
+    {
+      "name": "Administrator account has no operational PIN setup shortcut",
+      "pass": true
+    }
+  ]
+}

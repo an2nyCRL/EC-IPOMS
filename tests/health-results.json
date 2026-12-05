@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-11-18T11:24:53.395597+00:00",
+  "passed": 7,
+  "failed": 0,
+  "scope": "Actual public/health.php over PHP HTTP with synthetic PDO SQLite data and private disposable configuration. Does not execute Docker healthcheck scheduling or containers.",
+  "tests": [
+    {
+      "name": "Actual readiness endpoint returns only ready:true without auth session or HTTPS loop",
+      "pass": true
+    },
+    {
+      "name": "Non-GET readiness request returns405 and ready:false",
+      "pass": true
+    },
+    {
+      "name": "Closed sales admission does not prevent startup readiness",
+      "pass": true
+    },
+    {
+      "name": "Wrong preserved epoch yields503 with no configuration details",
+      "pass": true
+    },
+    {
+      "name": "Incomplete007 migration cannot report healthy",
+      "pass": true
+    },
+    {
+      "name": "Invalid application key yields only503 readiness failure",
+      "pass": true
+    },
+    {
+      "name": "Restoring the matched configuration recovers readiness without a sale mutation",
+      "pass": true
+    }
+  ]
+}

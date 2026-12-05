@@ -1,0 +1,11 @@
+PASS Anonymous callers cannot list or invite owners
+PASS A signed-in Lead cannot obtain owner access through owner routes
+PASS Owner mutations reject a foreign Origin and missing CSRF without creating an invitation
+PASS GET and unsupported methods cannot create owners or invitations
+PASS A correctly authorized owner request queues an invitation without granting ownership
+PASS Public invitation inspection uses CSRF and never consumes or accepts the link
+PASS Public acceptance requires CSRF, grants once, records the recipient and rejects replay
+PASS Deactivation preserves identity and revokes the affected owner HTTP session
+PASS An owner stepping down is signed out immediately at the HTTP boundary
+PASS The final usable owner is protected and public first-owner setup stays sealed
+{"suite": "v0.7.3 actual owner HTTP boundary", "passed": 10, "failed": 0}

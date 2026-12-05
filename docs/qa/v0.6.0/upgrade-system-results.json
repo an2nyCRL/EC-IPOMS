@@ -1,0 +1,199 @@
+{
+  "suite": "v0.6.0 safe upgrade orchestration",
+  "platform": "Linux",
+  "powershell": "7.7.0",
+  "passed": 47,
+  "failed": 0,
+  "total": 47,
+  "checks": [
+    {
+      "name": "sh: preserved LAN upgrade with controls=False",
+      "pass": true
+    },
+    {
+      "name": "sh: preserved LAN upgrade with controls=True",
+      "pass": true
+    },
+    {
+      "name": "sh: preserved remote upgrade with controls=False",
+      "pass": true
+    },
+    {
+      "name": "sh: preserved remote upgrade with controls=True",
+      "pass": true
+    },
+    {
+      "name": "ps: preserved LAN upgrade with controls=False",
+      "pass": true
+    },
+    {
+      "name": "ps: preserved LAN upgrade with controls=True",
+      "pass": true
+    },
+    {
+      "name": "ps: preserved remote upgrade with controls=False",
+      "pass": true
+    },
+    {
+      "name": "ps: preserved remote upgrade with controls=True",
+      "pass": true
+    },
+    {
+      "name": "sh: check-only leaves services and saved data alone",
+      "pass": true
+    },
+    {
+      "name": "ps: check-only leaves services and saved data alone",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at missing-volume",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at build",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at check-files",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at upgrade-check",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at check-database",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at snapshot",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at dump",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at verify-backup",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at migrate",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at prepare-cafe",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at audit-check",
+      "pass": true
+    },
+    {
+      "name": "sh: fail safely at restart",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at missing-volume",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at build",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at check-files",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at upgrade-check",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at check-database",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at snapshot",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at dump",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at verify-backup",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at migrate",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at prepare-cafe",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at audit-check",
+      "pass": true
+    },
+    {
+      "name": "ps: fail safely at restart",
+      "pass": true
+    },
+    {
+      "name": "sh: truncated transferred dump cannot trigger migration",
+      "pass": true
+    },
+    {
+      "name": "ps: truncated transferred dump cannot trigger migration",
+      "pass": true
+    },
+    {
+      "name": "sh: existing container with wrong volume is refused",
+      "pass": true
+    },
+    {
+      "name": "ps: existing container with wrong volume is refused",
+      "pass": true
+    },
+    {
+      "name": "sh: real private-profile helper refuses changed keys",
+      "pass": true
+    },
+    {
+      "name": "ps: real private-profile helper refuses changed keys",
+      "pass": true
+    },
+    {
+      "name": "sh: linked private backup source is refused",
+      "pass": true
+    },
+    {
+      "name": "ps: linked private backup source is refused",
+      "pass": true
+    },
+    {
+      "name": "sh: concurrent new-file after snapshot blocks migration",
+      "pass": true
+    },
+    {
+      "name": "sh: concurrent changed-file after snapshot blocks migration",
+      "pass": true
+    },
+    {
+      "name": "ps: concurrent new-file after snapshot blocks migration",
+      "pass": true
+    },
+    {
+      "name": "ps: concurrent changed-file after snapshot blocks migration",
+      "pass": true
+    },
+    {
+      "name": "real shell dump wrapper uses private defaults, byte output, hash and no overwrite with mock mysqldump",
+      "pass": true
+    }
+  ],
+  "scope": "Executed shell and PowerShell with a fake Docker adapter, actual native PHP private-profile/snapshot/verification helper, byte-preserving copy fixtures and failure injection. Actual mysqldump invocation is mocked; no Docker engine, real MySQL backup/restore, Windows PowerShell 5.1/NTFS, SMTP delivery or physical device was exercised."
+}

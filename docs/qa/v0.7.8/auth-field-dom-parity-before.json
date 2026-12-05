@@ -1,0 +1,57 @@
+{
+  "scope": "Actual account module in jsdom, synthetic API interception. No live server or native browser claim; only lengths and submission booleans are recorded.",
+  "observations": [
+    {
+      "flow": "employee",
+      "field": "full_name",
+      "characters": 51,
+      "utf8_bytes": 102,
+      "client_submitted": true
+    },
+    {
+      "flow": "owner_setup",
+      "field": "full_name",
+      "characters": 51,
+      "utf8_bytes": 102,
+      "client_submitted": true
+    },
+    {
+      "flow": "owner_invite",
+      "field": "full_name",
+      "characters": 51,
+      "utf8_bytes": 102,
+      "client_submitted": true
+    },
+    {
+      "flow": "profile",
+      "field": "full_name",
+      "characters": 51,
+      "utf8_bytes": 102,
+      "client_submitted": true
+    },
+    {
+      "flow": "profile",
+      "field": "emergency_name",
+      "characters": 51,
+      "utf8_bytes": 102,
+      "client_submitted": true,
+      "submitted_value_trimmed": true
+    },
+    {
+      "flow": "profile",
+      "field": "emergency_relationship",
+      "characters": 21,
+      "utf8_bytes": 63,
+      "client_submitted": true,
+      "submitted_value_trimmed": true
+    },
+    {
+      "flow": "profile",
+      "field": "phone",
+      "characters": 12,
+      "utf8_bytes": 13,
+      "client_submitted": true,
+      "submitted_value_trimmed": false
+    }
+  ]
+}

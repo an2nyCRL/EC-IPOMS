@@ -1,0 +1,550 @@
+{
+  "release": "0.7.7",
+  "generated_at": "2026-12-04T16:27:59.018Z",
+  "scope": "Actual application DOM generated in jsdom with synthetic mocked HTTP and fresh disposable PHP fixtures. All six current stylesheets are embedded in shell order. No browser layout, native UI, live accounts, SMTP or payment claim.",
+  "styles_in_order": [
+    "app.css",
+    "auth-v064.css",
+    "inventory-v064.css",
+    "reports-v064.css",
+    "payment-qr-v064.css",
+    "service-v064.css"
+  ],
+  "source_sha256": {
+    "app.css": "7a928c32761c0f69882e31633f8572b85d87fb8598b7ccb0606922867f4379b7",
+    "auth-v064.css": "b2fa8301081aa36589e0b2af5bfc9fd247fb5b82d1d59d8c9c7ee116bba6f139",
+    "inventory-v064.css": "a8d72360d98c1132f22ef82e979e3a428a31fb96a0bea081369547908398fde9",
+    "reports-v064.css": "64b94fd7359eecb9d28256ad25d8e000614bd18700cba5a416344b4a33d065c0",
+    "payment-qr-v064.css": "2025ec8708da791f8f810e327ee25fb853c231a3e77839efb3f3e18fd0a5d74d",
+    "service-v064.css": "d5e6a146fc3a11ea9eba8952633d390353580d4d9daaf8e221d507ec79b0c193",
+    "app.js": "a6447361b1aba070fbedc9dc73ebe1c9843bdb09d5e4ff344e7bf7a0cc1f2aab",
+    "auth-v064.js": "29a58fda448e351d7e62587b72d8ee673578ca34f761e23b2be1a81a7e6b4848",
+    "inventory-v064.js": "8979f6160015bc1153e2d7fd5bd2728a41a21b00f47ddd196566c09d4bdbb291",
+    "reports-v064.js": "c840dbc998e6bcb466146c53e7c681d2dbe7c6c146e987227383a9a09f5433f3",
+    "payment-qr-v064.js": "42d4566e1590f5c447f8f7c2b6bdf0f7a52fa5c82f483b93854f2a493c1efcf2",
+    "service-v064.js": "4b860f794839a1fe84330600874121825340efbbbb593d2847137b0f524b4a3a",
+    "flavor-picker-v072.js": "d823924e98628ea0714dc1aca2c6345d4605a7561f8fd54595229051d38f481a"
+  },
+  "source_changed_during_capture": [],
+  "snapshot_count": 37,
+  "snapshots": [
+    {
+      "file": "01-login.html",
+      "title": "Sign in",
+      "bytes": 128872,
+      "sha256": "97c8b2fc1957fc86a3aea16f6981af491b6b81c076b1bd861fc1c8abbef62069",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "02-login-errors.html",
+      "title": "Sign in — both fields empty",
+      "bytes": 129006,
+      "sha256": "285d0a1b4f07ec6e4e0462af32a486eb32dcc6b886a324c7de1eb198acd3b77d",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "03-pos-cart.html",
+      "title": "Point of sale — a populated cart",
+      "bytes": 136515,
+      "sha256": "4375f013dd7cde9cd7b235a601ff6b68511b708ad5b2f0f884e97edb6f6fb63f",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": [
+        "Additional synthetic menu rows populate the real menu grid. First flavors are saved only in the local cart draft."
+      ]
+    },
+    {
+      "file": "04-tables.html",
+      "title": "Tables and dining",
+      "bytes": 132705,
+      "sha256": "5163895be44529da68dbf41d5204772d437c994e95cd4b6edef9ee4d014d9468",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "05-first-serving-flavors.html",
+      "title": "First serving — two selected flavors",
+      "bytes": 143444,
+      "sha256": "423d7dc28353d1bff4eece4d8a5867929be8cb5aec9b573c67d4d6e3e0bce203",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [
+        "Choose first-serving flavors"
+      ],
+      "notes": [
+        "Actual cart flavor dialog; synthetic menu adds six extra available flavors. No order or payment is submitted."
+      ]
+    },
+    {
+      "file": "06-refill-flavors.html",
+      "title": "Refill — one three-piece portion",
+      "bytes": 138609,
+      "sha256": "c4fdbabd84b2af2ab9c337511dd111de4f8aeb997f52f9a24a01b5ac71fb79b5",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [
+        "Refill flavors"
+      ],
+      "notes": [
+        "Active diner/session state is synthetic because the base fixture starts before first serving. Actual refill chooser and flavor module are used; no refill request is submitted."
+      ]
+    },
+    {
+      "file": "07-kitchen.html",
+      "title": "Kitchen queue",
+      "bytes": 131383,
+      "sha256": "7b6a496303053934cbcdd2ff4075719b1595d6f6c55bdd6a7a6d24733319e0dd",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "08-inventory-stock.html",
+      "title": "Inventory — stock levels",
+      "bytes": 137128,
+      "sha256": "41c8b713791879cec97ac0ed8d54a262c4272052440eb17e5d6b7463f6ab6a94",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": [
+        "Three additional synthetic stock rows show low stock, different units, and an empty item. No inventory mutations are submitted."
+      ]
+    },
+    {
+      "file": "09-sales-report.html",
+      "title": "Reports — generated sales summary",
+      "bytes": 139847,
+      "sha256": "d69d24428a4a41e25670e2450fd97873823a76e3851309e7157cad0754108af7",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "10-my-account.html",
+      "title": "My account — personal details and password settings",
+      "bytes": 139480,
+      "sha256": "771d666e8c2fe4cd51d2598fbbe47e629a859b5dde136e5ea51fc8286e545ea2",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "11-staff-access.html",
+      "title": "Staff access — all employees",
+      "bytes": 148403,
+      "sha256": "a20b1be86b2826276ac74d14e58c1382721b6b6189938b55c695de8b19268d52",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "12-owners.html",
+      "title": "Business Owners — list and invitation form",
+      "bytes": 154081,
+      "sha256": "6d880d985cf0b1b0753eca985e7fe3bef5ec2e30f0ef6a724773abdc09fae359",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": [
+        "The existing PHP fixture supplies two synthetic owners; invitation statuses and owner permission flags are synthetic additions through mocked /api/owners. No invite, access change, or email is sent."
+      ]
+    },
+    {
+      "file": "13-register-employee.html",
+      "title": "Create employee account",
+      "bytes": 129368,
+      "sha256": "95b5bf312821c0345a6deb3c16267c7509bfc07f0a3d9212d5142d603487e298",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "14-first-owner.html",
+      "title": "First Business Owner setup",
+      "bytes": 128743,
+      "sha256": "f1ef700d828494fb644d35f667a83dbce63f3e56a02e16ca104f9c6502e28f93",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "15-forgot-password.html",
+      "title": "Password recovery email link",
+      "bytes": 127983,
+      "sha256": "76e79bf07bd590d6b41009e220e02830e25cc9e96641f15fc67216931542abc0",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "16-reports-initial.html",
+      "title": "Reports — before generating a report",
+      "bytes": 139850,
+      "sha256": "e046485e2b55cd180fcbf512d1cfceb8ddba937253bc104e77fb5fe9b1ebf046",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "17-staff-pending.html",
+      "title": "Staff access — pending registration with a long name and email",
+      "bytes": 134882,
+      "sha256": "5417881021dd6ab78e555e36f63ed594384b02bccfcf9f2b527a90ceb8fda7ad",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "18-staff-private-contacts.html",
+      "title": "Staff access — private contacts expanded",
+      "bytes": 134868,
+      "sha256": "c5d53db48ee7f9169a33e94d0a28bb909258c2bda6df55263d157326950ddb11",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "19-staff-active.html",
+      "title": "Staff access — active employees",
+      "bytes": 143560,
+      "sha256": "c85d3836daf8874a7532080653db8a792b328b8fa84ffef63c2de5a52d7a787d",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "20-staff-inactive.html",
+      "title": "Staff access — inactive employee",
+      "bytes": 134269,
+      "sha256": "0cfb509079da9dd407c4a0af9cda37c10e37e115d7e77e34499987e6ab1fe4d4",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "21-staff-rejected.html",
+      "title": "Staff access — unapproved registration",
+      "bytes": 133227,
+      "sha256": "446b809ae2802161076cdd6cbe61ef55bf1dfdbc460bc44a8121b67922bd49bc",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "22-staff-empty-search.html",
+      "title": "Staff access — no search matches",
+      "bytes": 132641,
+      "sha256": "a827162ea15a823fb99b86c4cf34fe1591ad6d9aadc5286348466968a7a9a9af",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "23-owner-change.html",
+      "title": "Business Owners — change access editor",
+      "bytes": 156532,
+      "sha256": "3279cb90910aae74721a110e53f613018ebfecffc941f9d116bab753a6941d95",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "24-payment-empty.html",
+      "title": "Payment QR — no image uploaded",
+      "bytes": 132917,
+      "sha256": "d671a276e436861e8dd68093d3a1802a57c019848b3d75f036cc48aca7cfa8f2",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "25-payment-configured.html",
+      "title": "Payment QR — configured synthetic preview",
+      "bytes": 133582,
+      "sha256": "67ec3b1ab215ff3a59c256a592c11462c221c3dd75b4cda0d03fea069ce5b844",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": [
+        "The illustration is explicitly not a real or scannable payment QR. No real owner image, payee or bank information is used."
+      ]
+    },
+    {
+      "file": "26-payment-expanded.html",
+      "title": "Payment QR — enlarged synthetic preview",
+      "bytes": 134642,
+      "sha256": "bef85599c9004da8892431c5c1eb0241e63ddb93fc098712f12ab77768f8129f",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [
+        "Scan to pay"
+      ],
+      "notes": []
+    },
+    {
+      "file": "27-inventory-batches.html",
+      "title": "Inventory — batches and expiry",
+      "bytes": 133095,
+      "sha256": "14cd8a772be1d27b92789df08d5f71bc2de83c7744ea9b2b6e9dae0062de237a",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "28-inventory-purchasing.html",
+      "title": "Inventory — purchase orders",
+      "bytes": 133257,
+      "sha256": "612fae67504634afb62ce2a2cbd7bc0f28719cddfb4f511311a65b911bd9a5bd",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "29-inventory-order-detail.html",
+      "title": "Inventory — purchase order details",
+      "bytes": 137145,
+      "sha256": "25b5758048a395142940fa2671034c81acaebb4db1d9fabe0c45a5e8019e9556",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [
+        "Purchase order PO-SYNTHETIC-000091"
+      ],
+      "notes": []
+    },
+    {
+      "file": "30-inventory-receive.html",
+      "title": "Inventory — delivery receiving and batch expiry",
+      "bytes": 136109,
+      "sha256": "786298100c60f12113c193e1390f30cd5c4a0c091117280df2489aae5e0a8b05",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [
+        "Receive purchase order"
+      ],
+      "notes": []
+    },
+    {
+      "file": "31-inventory-request.html",
+      "title": "Inventory — new purchase request",
+      "bytes": 136092,
+      "sha256": "a6a125cb15d7572796b046bdb4a3a74497d24003240629fd0067c9e0f42686af",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [
+        "New purchase request"
+      ],
+      "notes": []
+    },
+    {
+      "file": "32-inventory-count-detail.html",
+      "title": "Inventory — physical stock count details",
+      "bytes": 133734,
+      "sha256": "a384672c76128b106452a755155370bd33ac9950b6497e5ef579be5b1459be22",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [
+        "Stock count details"
+      ],
+      "notes": []
+    },
+    {
+      "file": "33-overview.html",
+      "title": "Overview — shortcuts and operations",
+      "bytes": 132682,
+      "sha256": "90e98d2d1c90019791ccd710c35decc0f49dab695e036e844411b09be5dd99ce",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "34-order-pending.html",
+      "title": "Order detail — pending payment",
+      "bytes": 132284,
+      "sha256": "69c38549f851dce760c6eb246592bc79d99a0f4e940b4321d3168e1d297c2458",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "35-order-paid.html",
+      "title": "Order detail — paid with employee attribution",
+      "bytes": 132250,
+      "sha256": "9233509583fe99ba71556d847f6a3da6f9a9b12d9cb69db46468a77bf9c217ca",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": [
+        "Payment status and attribution are synthetic presentation data. No payment is submitted."
+      ]
+    },
+    {
+      "file": "36-order-cancelled.html",
+      "title": "Order detail — cancelled",
+      "bytes": 131740,
+      "sha256": "5d40ddf86d0c5333f1bd768b215ffd529873332555a17ec5c8279c9067840366",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [],
+      "notes": []
+    },
+    {
+      "file": "37-proposal-detail.html",
+      "title": "Approval — grouped proposed values",
+      "bytes": 134603,
+      "sha256": "603e3a03ff58169ff1fc58949fd6631e98d79acf9f2ad32859887e41cf3c0669",
+      "suggested_widths": [
+        1440,
+        900,
+        390
+      ],
+      "open_dialogs": [
+        "Review proposal #91"
+      ],
+      "notes": []
+    }
+  ],
+  "limitations": [
+    "Static HTML contains no application scripts; controls are captured visual states, not interactive demos.",
+    "jsdom does not measure layout, mobile overflow, native dialog top-layer placement, or backdrop rendering. Offline document rendering may differ from browsers.",
+    "Suggested widths are inspection targets only. No width-specific rendering is performed by this helper.",
+    "Sparse synthetic fixture data does not represent production scale; per-view additions are listed with each snapshot.",
+    "Payment settings use an explicitly marked synthetic illustration, not a real QR. Payment scanning and receipt verification are not tested."
+  ]
+}

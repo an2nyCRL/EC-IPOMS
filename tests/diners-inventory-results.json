@@ -1,0 +1,139 @@
+{
+    "suite": "v0.6.2 named diners and independent inventory",
+    "passed": 31,
+    "failed": 0,
+    "total": 31,
+    "environment": {
+        "php": "8.4.27",
+        "database": "native PDO SQLite",
+        "data": "isolated synthetic diners and inventory",
+        "factor_provider": "test double; no hardware evidence"
+    },
+    "scope": "Named timer and API behavior, additive SQLite schema preservation, operator permissions. Native concurrency, actual cafe device/network, SMTP, government ID authenticity and business recipes require separate evidence.",
+    "results": [
+        {
+            "name": "New paid cohorts have a required roster policy and no invented diner names",
+            "status": "PASS"
+        },
+        {
+            "name": "Missing roster blocks first handoff without changing prepared stock or clocks",
+            "status": "PASS"
+        },
+        {
+            "name": "Roster requires exactly paid pax and exact saved package counts",
+            "status": "PASS"
+        },
+        {
+            "name": "Blank, overlong and cross-group package names reject before roster mutation",
+            "status": "PASS"
+        },
+        {
+            "name": "First names and matching nicknames register with distinct stable diner IDs",
+            "status": "PASS"
+        },
+        {
+            "name": "Session lookup filters one paid group without leaking other active or historical groups",
+            "status": "PASS"
+        },
+        {
+            "name": "Registered waiting diners cannot refill before actual first handoff",
+            "status": "PASS"
+        },
+        {
+            "name": "Selective first handoff starts exactly two hours for only the chosen diner",
+            "status": "PASS"
+        },
+        {
+            "name": "Another diner handoff has its own clock and cannot reset the first diner",
+            "status": "PASS"
+        },
+        {
+            "name": "Named refills require selected active diners and reject duplicate and foreign IDs",
+            "status": "PASS"
+        },
+        {
+            "name": "Different named diners can queue the same service kind independently",
+            "status": "PASS"
+        },
+        {
+            "name": "One outstanding round per selected diner and kind prevents overlapping requests",
+            "status": "PASS"
+        },
+        {
+            "name": "Name correction retains both the timer and the accepted refill identity snapshot",
+            "status": "PASS"
+        },
+        {
+            "name": "Early individual completion cannot reset or reopen that paid slot",
+            "status": "PASS"
+        },
+        {
+            "name": "Expiry is per diner and leaves unserved paid diners and physical table intact",
+            "status": "PASS"
+        },
+        {
+            "name": "Scheduled CLI expiry keeps an unserved named diner open after all other deadlines",
+            "status": "PASS"
+        },
+        {
+            "name": "An accepted pre-expiry refill may finish once without granting another round",
+            "status": "PASS"
+        },
+        {
+            "name": "Last late handoff starts only that diner and finishes the original batch",
+            "status": "PASS"
+        },
+        {
+            "name": "Side requests use only selected live diner package entitlements and portion count",
+            "status": "PASS"
+        },
+        {
+            "name": "Diner roster cannot be replaced after service and names never enter audit payloads",
+            "status": "PASS"
+        },
+        {
+            "name": "Public receipt copies contain no named diner roster or service nickname",
+            "status": "PASS"
+        },
+        {
+            "name": "Ending a named cohort closes every remaining clock but preserves another table group",
+            "status": "PASS"
+        },
+        {
+            "name": "Cancelling a partially handed initial batch cancels only the unserved named slots",
+            "status": "PASS"
+        },
+        {
+            "name": "An active diner cannot borrow fries from another paid package in the same group",
+            "status": "PASS"
+        },
+        {
+            "name": "006 adds empty tables while all 65 existing tables and migration markers remain unchanged",
+            "status": "PASS"
+        },
+        {
+            "name": "Lead creates category supplier and custom stock items with zero opening balance",
+            "status": "PASS"
+        },
+        {
+            "name": "Operator item CRUD cannot supply opening stock or rewrite a recorded stock balance",
+            "status": "PASS"
+        },
+        {
+            "name": "Operator edits and archives a zero-stock unreferenced item then reactivates the same ID",
+            "status": "PASS"
+        },
+        {
+            "name": "Receiving and counts remain audited movements and observations with owner-only adjustments",
+            "status": "PASS"
+        },
+        {
+            "name": "Lead cannot approve menu stock recipes or bypass revoked operational identity",
+            "status": "PASS"
+        },
+        {
+            "name": "Final named-diner stock reconciliation and complete audit chain verify",
+            "status": "PASS"
+        }
+    ]
+}

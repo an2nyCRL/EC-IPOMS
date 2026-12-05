@@ -1,0 +1,12 @@
+{
+  "release": "0.7.6",
+  "generated_at_utc": "2026-12-04T10:07:03.306617+00:00",
+  "checks_pass": true,
+  "runtime_source_sha256": "11d9b8cfac9c80b925f1d378d72a28648fcd23064d386b62fe45b76fd6e3b918",
+  "runtime_file_count": 201,
+  "current_evidence_source_hashes_match": true,
+  "private_runtime_files_excluded": true,
+  "current_guide_links_valid": true,
+  "historical_migration_retained": true,
+  "scope": "Exact source, current evidence, migration continuity, guide links and private-file exclusions; archive bytes/CRC/manifest hashes checked after writing."
+}

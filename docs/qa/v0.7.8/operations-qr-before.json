@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-12-05T02:13:44.481Z",
+  "passed": 1,
+  "failed": 2,
+  "scope": "Actual application modules in jsdom with synthetic HTTP. No rendered-browser layout or live payment assertion.",
+  "sha256": {
+    "public/assets/payment-qr-v064.js": "42d4566e1590f5c447f8f7c2b6bdf0f7a52fa5c82f483b93854f2a493c1efcf2",
+    "public/assets/reports-v064.js": "9f203bf49f7495bc702610a29d773d1d15c27cc46b02cdb40677070d1027b629",
+    "tests/ui/operations-v078.cjs": "94b168e3835350bdfd65fb46e60eab770ee8782aae0784091faa0b3943aaae4d"
+  },
+  "checks": [
+    {
+      "name": "A committed QR save survives a failed preview refresh without stale resubmission",
+      "pass": false,
+      "error": "The input did not match the regular expression /changes were saved/i. Input:\n\n'Latest settings temporarily unavailable.'\n"
+    },
+    {
+      "name": "A committed QR removal hides the obsolete receiving image and retries only its read",
+      "pass": false,
+      "error": "The input did not match the regular expression /changes were saved/i. Input:\n\n'Latest settings temporarily unavailable.'\n"
+    },
+    {
+      "name": "Card payment labels are consistent while report CSV preserves the stored method",
+      "pass": true
+    }
+  ]
+}

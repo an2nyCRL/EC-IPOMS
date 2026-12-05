@@ -1,0 +1,150 @@
+{
+  "bundle": "EC-IPOMS v0.5.2 clean-install revision1",
+  "verified_date": "2026-11-18",
+  "display_timezone": "Asia/Manila",
+  "generated_at_utc": "2026-11-18T13:44:02.622719+00:00",
+  "source_zip": "EC-IPOMS_v0.5.2_Clean_Install.zip",
+  "passed": 266,
+  "failed": 0,
+  "suites": [
+    {
+      "suite": "Fresh Compose model validation",
+      "report": "docs/qa/clean-install/fresh-compose-results.json",
+      "passed": 25,
+      "failed": 0,
+      "scope": "Actual Compose parser and merged model assertions; no Docker daemon, image build, live container or network traffic.",
+      "sha256": "546b44fc084eccbce54bd3be14c6d362fc6ee120a4d2e8ca177f0c889fe4a77e"
+    },
+    {
+      "suite": "Remote Compose models",
+      "report": "docs/qa/clean-install/remote-compose-results.json",
+      "passed": 29,
+      "failed": 0,
+      "scope": "Actual Compose parser checks; no daemon, account, image or internet deployment.",
+      "sha256": "bdb975d5ad2aefc79deff8471f4d3bc422702ec6783c4920ef1006add0734eda"
+    },
+    {
+      "suite": "Native PHP fresh configuration contracts",
+      "report": "docs/qa/clean-install/fresh-config-results.json",
+      "passed": 28,
+      "failed": 0,
+      "scope": "Run the fresh configuration helper with real PHP in disposable source copies.\n\nUses real Installer::keys and LanSetup::prepare, with no database connection.\nGenerated keys remain inside temporary directories and are never included in\nthe report. This does not test Docker, SMTP, browser access or certificate trust.\nRequires PHP 8.4+ with sodium; use --php or ECIPOMS_TEST_PHP for its executable.",
+      "sha256": "58fa40ef996f59a76e37ebfab703562f70d05fa3c8d0c1f7cd1d504a628f2bf0"
+    },
+    {
+      "suite": "Remote configuration, provider status and data preservation",
+      "report": "docs/qa/clean-install/remote-config-results.json",
+      "passed": 56,
+      "failed": 0,
+      "scope": "Actual PHP helper/services and native PDO SQLite read-only queries with disposable synthetic owner records, real sodium keys and synthetic provider JSON. No Docker, MySQL server, provider authentication, public URL, SMTP or device test.",
+      "sha256": "f2065be495406ce2086e2ea05a579931b006efbb2c6e4b0e7d2ef20211d2be22"
+    },
+    {
+      "suite": "Fresh shell orchestration and guards",
+      "report": "docs/qa/clean-install/fresh-shell-results.json",
+      "passed": 39,
+      "failed": 0,
+      "scope": "Execute the real fresh shell scripts against a disposable fake Docker CLI.\n\nNo Docker daemon, image build, PHP service, database, SMTP, device or certificate\ntrust is exercised. Native PHP helper and Compose model checks are separate.",
+      "sha256": "3b24ce05583914b65ab7fb879d7b79b243e7bff4a7130cd5d2bb50676f457f94"
+    },
+    {
+      "suite": "Fresh PowerShell orchestration and guards",
+      "report": "docs/qa/clean-install/fresh-powershell-results.json",
+      "passed": 38,
+      "failed": 0,
+      "scope": "Execute native PowerShell scripts against disposable fake Docker fixtures.\n\nSet ECIPOMS_PWSH to a PowerShell executable. The executed runtime/platform is\nreported. This does not run Windows/NTFS when executed on Linux, build Docker\nimages, start MySQL, trust certificates, or send email.",
+      "sha256": "0919fbb936a975d42aadf66567cc2dd57ac18f2121efc8edbba92085430a0cb2"
+    },
+    {
+      "suite": "Remote launcher orchestration",
+      "report": "docs/qa/clean-install/remote-launchers-results.json",
+      "passed": 47,
+      "failed": 0,
+      "scope": "Run the shipped remote launchers against a disposable fake Docker executable.\n\nThis checks actual SH/PowerShell orchestration and refusal/failure behavior. The\nDocker, PHP helper, database, Tailscale authentication and Funnel operations are\ntest doubles. It does not establish a live deployment or public internet access.\nUse ECIPOMS_PWSH_BIN to add actual PowerShell execution (Linux runtime is enough\nfor script logic, but does not prove native Windows/Docker Desktop behavior).",
+      "sha256": "e783a541bcf2be5b899295592e2e3af1baa9a8f17d65d1c01802094102fb34bf"
+    },
+    {
+      "suite": "Native Apache startup defect reproduction and correction",
+      "report": "docs/qa/clean-install/apache-startup-results.json",
+      "passed": 4,
+      "failed": 0,
+      "scope": "Actual official Debian Apache 2.4.68 in an extracted disposable runtime: old missing Include fails, corrected empty ports.conf passes and retains8080, duplicate listener fails. No Docker/PHP module/database test.",
+      "sha256": "2bc7118b8bf1f24276277532427e5be9ab8146023dbb86f42312be4084281341"
+    }
+  ],
+  "new_project": "ec-ipoms-clean-demo",
+  "new_database_volume": "ec-ipoms-clean-demo_ec_ipoms_mysql",
+  "previous_failed_project": "ec-ipoms-fresh-demo",
+  "previous_failed_volume_selected": false,
+  "new_private_subnet": "172.30.87.0/24",
+  "new_local_https_port": 8445,
+  "new_installation_accounts_and_keys_generated_on_host": true,
+  "preservation": {
+    "parent_remote_zip_sha256": "6f802eba3b38d278b185c4e5f05e29b8ac0084b541a41a8d97fc6eb228106585",
+    "parent_file_count": 319,
+    "missing_parent_files": [],
+    "changed_parent_files_before_release_metadata": [
+      "00_START_HERE_FRESH.txt",
+      "00_START_HERE_REMOTE.txt",
+      "Dockerfile.lan",
+      "FRESH_START.md",
+      "README.md",
+      "REMOTE_ACCESS.md",
+      "START_HERE.md",
+      "app/Tools/RemoteSetup.php",
+      "compose.fresh.yaml",
+      "compose.remote.yaml",
+      "deploy/fresh/bootstrap.yaml",
+      "deploy/fresh/configure.php",
+      "deploy/remote/launch-common.ps1",
+      "deploy/remote/launch-common.sh",
+      "deploy/remote/tunnel-bootstrap.yaml",
+      "docs/REMOTE_DESIGN.md",
+      "setup-fresh.ps1",
+      "setup-fresh.sh",
+      "start-fresh.ps1",
+      "start-fresh.sh",
+      "tests/fresh-compose.py",
+      "tests/fresh-config.py",
+      "tests/fresh-install.py",
+      "tests/fresh-powershell.py",
+      "tests/remote-compose.py",
+      "tests/remote-config.php",
+      "tests/remote-launchers.py"
+    ],
+    "operational_engine_or_ui_changes": false,
+    "app_file_changed": "app/Tools/RemoteSetup.php: only reviewed clean project and proxy constants",
+    "database_sources_byte_identical": true,
+    "old_host_installation_deleted_or_modified_here": false
+  },
+  "syntax": {
+    "shell_scripts_checked": [
+      "deploy/lan/entrypoint.sh",
+      "deploy/remote/launch-common.sh",
+      "setup-fresh.sh",
+      "setup-remote.sh",
+      "start-development.sh",
+      "start-fresh.sh",
+      "start-lan.sh",
+      "start-remote.sh",
+      "stop-remote.sh"
+    ],
+    "php": "Changed helper and tests executed by native PHP8.4.27 configuration suites.",
+    "powershell": "Fresh and remote launchers executed under PowerShell7.7.0 on Linux using fake Docker/provider fixtures."
+  },
+  "historical_reports": [
+    "docs/qa/v0.5.2-verification.json",
+    "docs/qa/fresh-start-verification.json",
+    "docs/qa/remote-access-verification.json"
+  ],
+  "historical_note": "Historical report totals are not added to this bundle's current266focused checks. Current fake Docker/provider fixtures test script orchestration, not live deployment.",
+  "not_tested": [
+    "Actual Docker image build/run and MySQL server readiness on the user host",
+    "Native Windows PowerShell5.1, NTFS/ACL, macOS and Docker Desktop integration",
+    "Tailscale account sign-in/Funnel permission/public endpoint or outside-network browser reachability",
+    "Physical Android/iOS/Windows/Mac UI, local CA trust, QR camera and native PDF saving",
+    "SMTP login, transmission or actual inbox delivery from the new installation",
+    "Real owner hardware authentication, live tax invoice status, host power and backup restore"
+  ],
+  "activation": "Run setup-fresh in the new folder on the chosen host, then setup-remote with a real provider account. Verify from another internet connection. See CLEAN_INSTALL.md."
+}

@@ -1,0 +1,50 @@
+{
+  "suite": "direct unpaid-order cancellation UI",
+  "passed": 10,
+  "failed": 0,
+  "total": 10,
+  "source_sha256": "9fe66ab9ee71466615d5fee25a6ff7a3450cea8812fb4346e89a23b95039436b",
+  "scope": "Complete production app.js executed in jsdom with synthetic API replies. Actual DOM/forms/event dispatch/routes, stale and interrupted-response behavior; not real browser, server authorization, Docker, network or physical-device verification.",
+  "checks": [
+    {
+      "name": "Pending order shows a direct cancellation action; opening it records nothing",
+      "pass": true
+    },
+    {
+      "name": "Empty or whitespace reason and unchecked confirmation do not submit",
+      "pass": true
+    },
+    {
+      "name": "Owner, demo owner, Lead Operator and staff PIN scope submit the same direct version-bound contract",
+      "pass": true
+    },
+    {
+      "name": "Keep order closes without a cancellation or approval request",
+      "pass": true
+    },
+    {
+      "name": "Stale-version response is shown without automatic retry or false success",
+      "pass": true
+    },
+    {
+      "name": "Interrupted response stays uncertain; explicit retry reads saved state and avoids cancelling twice",
+      "pass": true
+    },
+    {
+      "name": "A second submit while the first is in flight sends only one cancellation",
+      "pass": true
+    },
+    {
+      "name": "Paid orders hide cancellation and a direct stale action cannot submit it",
+      "pass": true
+    },
+    {
+      "name": "Old cancellation proposal Review opens the new direct form without password or approval API",
+      "pass": true
+    },
+    {
+      "name": "Old cancellation proposal Execute also requires fresh direct confirmation and reason",
+      "pass": true
+    }
+  ]
+}

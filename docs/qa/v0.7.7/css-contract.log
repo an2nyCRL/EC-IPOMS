@@ -1,0 +1,16 @@
+PASS All six stylesheets and their raw declarations parse without recovery errors
+PASS The value validator rejects invalid dimensions and unknown display keywords
+PASS Every declaration has a valid value after resolving custom properties
+PASS All referenced palette, spacing and typography variables are defined
+PASS All selectors are supported or isolated vendor compatibility selectors
+PASS Components use flat fills and compact radii, with shadows limited to overlays
+PASS The PHP shell loads exactly these six stylesheets in order with matching SHA-256 URLs
+PASS Combined hidden/error rules keep private editors and unused batch/QR/flavor fields hidden
+PASS Invalid controls retain a visible border and keyboard focus remains identifiable
+PASS Selected navigation, filters, flavor and reveal controls keep their cues on hover
+PASS Desktop and mobile navigation/cart states retain their intended visibility and positioning
+PASS Phone/tablet/coarse controls retain readable text, touch targets and full-row mobile inventory search
+PASS Financial tables retain numeric alignment, scroll boundaries and sticky headings
+PASS QR images preserve their proportions, white background and uncropped source
+PASS Print isolates the report and removes table scrolling without suppressing data rows
+{"passed":15,"failed":0,"declarations":3848,"rules":1223}

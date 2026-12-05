@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-11-18T11:14:54Z",
+  "scope": "Real PHP HTTP kernel, synthetic isolated SQLite data, real PDF/QR libraries. Server token authorization, redaction, integrity, rotation, expiry and read-only behavior verified. No physical QR camera, native browser download, Android/iOS device, Docker routing or live customer data tested.",
+  "passed": 18,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Customer receipt shell loads with no-store and no-referrer headers",
+      "pass": true
+    },
+    {
+      "name": "Fixture contains private buyer, cashier and statutory-ID evidence before redaction",
+      "pass": true
+    },
+    {
+      "name": "Public POST preview redacts private identity and preserves saved financial values",
+      "pass": true
+    },
+    {
+      "name": "Public POST downloads actual PDF bytes with attachment and privacy headers",
+      "pass": true
+    },
+    {
+      "name": "Downloaded customer PDF retains demo watermark and excludes private identity",
+      "pass": true
+    },
+    {
+      "name": "Anonymous invoice-number PDF lookup remains denied",
+      "pass": true
+    },
+    {
+      "name": "Public PDF refuses a missing CSRF token",
+      "pass": true
+    },
+    {
+      "name": "Public PDF refuses an incorrect Origin",
+      "pass": true
+    },
+    {
+      "name": "A token-less GET cannot request a public receipt PDF",
+      "pass": true
+    },
+    {
+      "name": "A random token cannot retrieve receipt data or PDF",
+      "pass": true
+    },
+    {
+      "name": "Repeated receipt previews and PDF downloads preserve invoices, serials, sales and stock",
+      "pass": true
+    },
+    {
+      "name": "Authenticated QR image rendering works and remains unavailable anonymously",
+      "pass": true
+    },
+    {
+      "name": "Replacing a QR invalidates its old preview and PDF capability",
+      "pass": true
+    },
+    {
+      "name": "Replacement code retrieves the same saved receipt without issuing another invoice",
+      "pass": true
+    },
+    {
+      "name": "Expired receipt capability is denied by both public server routes",
+      "pass": true
+    },
+    {
+      "name": "Legitimate receipt requests keep capability tokens out of request URLs",
+      "pass": true
+    },
+    {
+      "name": "Server access/error log does not contain either receipt capability token",
+      "pass": true
+    },
+    {
+      "name": "Expired or unauthorized requests leave immutable billing and stock records unchanged",
+      "pass": true
+    }
+  ]
+}

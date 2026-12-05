@@ -1,0 +1,1804 @@
+{
+  "format_version": 1,
+  "release": "0.6.2",
+  "generated_at": "2026-11-19T00:14:06.880803+00:00",
+  "base_directory": ".",
+  "source_directory": ".",
+  "purpose": "Current executed verification evidence index for the revised existing EC-IPOMS project. Evidence files and final logs are authoritative; no tests are executed by constructing this index.",
+  "count_policy": {
+    "unit": "Each suite reports its own assertions/cases. Suite identities, not feature descriptions, are used for deduplication.",
+    "unique_suite_count": 37,
+    "passing_suite_count": 37,
+    "failing_suite_count": 0,
+    "grand_total": null,
+    "grand_total_reason": "Intentionally not published: domain/service checks, parser assertions, mocked orchestration and DOM assertions are different evidence scopes. Use per-suite counts; group totals overlap.",
+    "shared_suite": {
+      "suite_id": "inventory-receiving",
+      "groups": [
+        "parent_regression_batch",
+        "inventory_153"
+      ],
+      "counted_as_suite_once": true
+    }
+  },
+  "execution_environment": {
+    "host": "Linux isolated workspace",
+    "native_php": "8.4.27",
+    "database": "native PDO SQLite for service/CLI/HTTP fixtures; no target MySQL server",
+    "powershell": "7.7.0 on Linux when explicitly listed; no Windows PowerShell5.1",
+    "compose": "5.8.0 parser only",
+    "caddy": "2.11.9 local routing fixtures",
+    "data": "synthetic records and disposable private credentials",
+    "owner_authentication": "test factor provider where used; vendor APIs checked separately"
+  },
+  "groups": [
+    {
+      "group_id": "parent_main",
+      "suite_ids": [
+        "main"
+      ]
+    },
+    {
+      "group_id": "parent_regression_batch",
+      "suite_ids": [
+        "security-tools",
+        "corrective",
+        "terminal-access",
+        "small-cafe",
+        "upgrade-preflight",
+        "mail-worker",
+        "billing-invoice",
+        "lan-security",
+        "defense-billing",
+        "demo-owner",
+        "inventory-receiving",
+        "nonvat-confirmation",
+        "customer-summaries",
+        "vendor-smoke"
+      ],
+      "note": "Current individual logs supersede earlier failed batch entries."
+    },
+    {
+      "group_id": "parent_routes",
+      "suite_ids": [
+        "routes"
+      ]
+    },
+    {
+      "group_id": "parent_closing",
+      "suite_ids": [
+        "closing"
+      ]
+    },
+    {
+      "group_id": "parent_readiness",
+      "suite_ids": [
+        "readiness-cli"
+      ]
+    },
+    {
+      "group_id": "parent_upgrade",
+      "suite_ids": [
+        "upgrade-orchestration"
+      ]
+    },
+    {
+      "group_id": "parent_upgrade_cli",
+      "suite_ids": [
+        "upgrade-cli"
+      ]
+    },
+    {
+      "group_id": "penalties_control_310",
+      "suite_ids": [
+        "penalty-expiry",
+        "control-retirement",
+        "control-retirement-http",
+        "lan-launcher",
+        "remote-config",
+        "fresh-compose",
+        "remote-compose",
+        "fresh-shell",
+        "fresh-powershell",
+        "remote-launchers",
+        "remote-caddy"
+      ],
+      "reference_passed": 310,
+      "reference_failed": 0,
+      "aggregate_evidence": "docs/qa/v0.6.2/evidence/penalties-control-aggregate.json",
+      "count_aggregate_again": false
+    },
+    {
+      "group_id": "inventory_153",
+      "suite_ids": [
+        "inventory-manual",
+        "inventory-receiving",
+        "catalog-cohorts",
+        "named-diners",
+        "display-defaults",
+        "simple-catalog"
+      ],
+      "reference_passed": 153,
+      "reference_failed": 0,
+      "shared_with_parent": [
+        "inventory-receiving"
+      ],
+      "count_aggregate_again": false
+    },
+    {
+      "group_id": "ui_51",
+      "suite_ids": [
+        "ui-dom"
+      ],
+      "reference_passed": 51,
+      "reference_failed": 0
+    }
+  ],
+  "suites": [
+    {
+      "suite_id": "main",
+      "name": "Main domain regression",
+      "entrypoint": "tests/run.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 45,
+        "failed": 0,
+        "total": 45
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "private_local_mail_sink"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual PHP domain services, isolated native PDO SQLite, synthetic owner factors, encrypted outbox and private local mail sink. No target MySQL, hardware factor or live SMTP evidence.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/main.json",
+          "role": "result",
+          "sha256": "156b2aadf54cf206d8d710edb2d816d43f31cf52524b5cb7c988c2c2a1c19bb1",
+          "bytes": 6568
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/main-execution.log",
+          "role": "final_execution_log",
+          "sha256": "138a1ac3fe44f2b77e86f2ecc6ff2cf45a2d625842aa5a875bf3bb19000b5a17",
+          "bytes": 3259
+        }
+      ],
+      "coverage_groups": [
+        "parent_main"
+      ],
+      "recorded_execution_time": "2026-11-18T22:49:09+00:00"
+    },
+    {
+      "suite_id": "security-tools",
+      "name": "Security, tools and encrypted backup",
+      "entrypoint": "tests/security-and-tools.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 14,
+        "failed": 0,
+        "total": 14
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "native_php_cli_subprocesses",
+        "synthetic_dump_subprocess"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual identity/approval/SQL/crypto/maintenance code; SQLite and test factor provider. Backup encryption uses a synthetic dump subprocess, NOT a live MySQL restore.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/security-tools.json",
+          "role": "result",
+          "sha256": "135f68a40cdfd0e0c0104eba60bff8fa5cd0b137bf8aa5695d13c11f92f29f8f",
+          "bytes": 2371
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/security-tools-execution.log",
+          "role": "final_execution_log",
+          "sha256": "40fd60d6df5ef93e9bb499a6c2e6bf67e7a058d64f3dc758bc4f52fb30516eb5",
+          "bytes": 1146
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ],
+      "recorded_execution_time": "2026-11-19T00:02:52+00:00"
+    },
+    {
+      "suite_id": "corrective",
+      "name": "Corrective regressions",
+      "entrypoint": "tests/corrective.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 21,
+        "failed": 0,
+        "total": 21
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual PHP modules with isolated SQLite adapter and explicit test factor provider. No MySQL concurrency, physical keys or SMTP.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/corrective.json",
+          "role": "result",
+          "sha256": "9d90f9ac2383bce25a665d1d6a11cd2f1734226fa859284b996607084e71d881",
+          "bytes": 3072
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/corrective-execution.log",
+          "role": "final_execution_log",
+          "sha256": "687a5551f056c5c569f90188450e7154033589e1c97011af132c91a663feaf1e",
+          "bytes": 1493
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ],
+      "recorded_execution_time": "2026-11-19T00:02:49+00:00"
+    },
+    {
+      "suite_id": "terminal-access",
+      "name": "Individual terminal and PIN access",
+      "entrypoint": "tests/terminal-access.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 31,
+        "failed": 0,
+        "total": 31
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual PHP services on isolated SQLite adapter; factors injected only in tests; not MySQL, real MFA or SMTP verification.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/terminal-access.json",
+          "role": "result",
+          "sha256": "c474a028d55736a65000877a2ec5a2c80572232e8e8d4774b0908402f2c7acf8",
+          "bytes": 4315
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/terminal-access-execution.log",
+          "role": "final_execution_log",
+          "sha256": "d3cad913914611b3f0ff2c323d535d1a6ce4a548abc387da61240e21b0b9db21",
+          "bytes": 2182
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ]
+    },
+    {
+      "suite_id": "small-cafe",
+      "name": "Two-profile small-cafe and onboarding",
+      "entrypoint": "tests/small-cafe.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 21,
+        "failed": 0,
+        "total": 21
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual PHP services with isolated SQLite adapter and test-only WebAuthn factor provider. No real Gmail, MySQL concurrency, hardware key, or production installation is asserted.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/small-cafe.json",
+          "role": "result",
+          "sha256": "5862f107913035a372ca7c4356031a653d629c0a29929dc4775055bdcd3d9148",
+          "bytes": 3636
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/small-cafe-execution.log",
+          "role": "final_execution_log",
+          "sha256": "cc372c5a7f09a795e23e1cbb8bab32100787155a03851b6c18763ce2d04b2007",
+          "bytes": 2005
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ],
+      "recorded_execution_time": "2026-11-19T00:05:28+00:00",
+      "notes": [
+        "Latest final individual log/results supersede the earlier failed entry in qa/parent-suite-runs.json."
+      ]
+    },
+    {
+      "suite_id": "upgrade-preflight",
+      "name": "Read-only migration preflight",
+      "entrypoint": "tests/upgrade-preflight.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 10,
+        "failed": 0,
+        "total": 10
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "native_php_cli_subprocesses",
+        "mutation_denying_driver"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual read-only preflight and migration code plus CLI subprocesses, using isolated synthetic SQLite databases. Mutation-denying driver proves guards run before DDL. No real backup restoration, private deployment keys or target-host update was tested.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/upgrade-preflight.json",
+          "role": "result",
+          "sha256": "58941d11f8aea6138be2a3ba33940cbc46642393636597a8c33c053bf188434b",
+          "bytes": 1949
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/upgrade-preflight-execution.log",
+          "role": "final_execution_log",
+          "sha256": "40d73cc515898d02f6240cd3c369e3810cb607176e2b1f587628096dd5b4eeb7",
+          "bytes": 947
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ],
+      "recorded_execution_time": "2026-11-19T00:04:01+00:00",
+      "notes": [
+        "Latest final individual log/results supersede the earlier failed entry in qa/parent-suite-runs.json."
+      ]
+    },
+    {
+      "suite_id": "mail-worker",
+      "name": "Encrypted mail worker and file transport",
+      "entrypoint": "tests/mail-worker.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 17,
+        "failed": 0,
+        "total": 17
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "private_local_mail_sink",
+        "smtp_configuration_only"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Real mail worker, encrypted queue, SQLite driver and private local .eml sink. Gmail transport settings checked without SMTP. No Google credentials, SMTP authentication, real email delivery, Windows Task Scheduler, Linux systemd/cron installation or host reboot was tested.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/mail-worker.json",
+          "role": "result",
+          "sha256": "bb33064ab0b55544281fdc12c3a59f5d78dd98ca9d7d56cddb469d20718c6aa9",
+          "bytes": 2821
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/mail-worker-execution.log",
+          "role": "final_execution_log",
+          "sha256": "ff3d32a699dcdfcc50f1d5833601331145c108a39456d07a42c0dd1ab0e1d038",
+          "bytes": 1283
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ],
+      "recorded_execution_time": "2026-11-19T00:02:56+00:00"
+    },
+    {
+      "suite_id": "billing-invoice",
+      "name": "Billing, preserved invoices and PDF rendering",
+      "entrypoint": "tests/billing-invoice.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 28,
+        "failed": 0,
+        "total": 28
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "real_dompdf_pdf"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Real billing/settings/Pos/report services and pinned Dompdf PDF generation; manual identity and noncash merchant checks represented by synthetic fixture attestations; owner approval uses the explicit TestFactors provider. No genuine identity documents, real payment-provider settlement, BIR registration, tax return acceptance, EIS/PTI, real owner hardware, production records, SMTP or physical printer were tested. MySQL concurrency is a separate suite.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/billing-invoice.json",
+          "role": "result",
+          "sha256": "4f1134739d7ad55bc55134869546cdeb88dae1695ce6a0809d73249a582ab70a",
+          "bytes": 5163
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/billing-invoice-execution.log",
+          "role": "final_execution_log",
+          "sha256": "0c123fdce8037e36860f8b029b95f334fa443f43e4cf99cb5a8118cb4577f05b",
+          "bytes": 2614
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ],
+      "recorded_execution_time": "2026-11-19T00:05:22+00:00",
+      "notes": [
+        "Latest final individual log/results supersede the earlier failed entry in qa/parent-suite-runs.json."
+      ]
+    },
+    {
+      "suite_id": "lan-security",
+      "name": "LAN configuration and proxy trust guards",
+      "entrypoint": "tests/lan-security.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 14,
+        "failed": 0,
+        "total": 14
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "native_php_config_io"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual private LAN-profile generator and owner demo guards with disposable synthetic configuration. Does not start Docker, change the router or test a physical Android device.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/lan-security.json",
+          "role": "result",
+          "sha256": "46f1d5ec982cc2443245399dc157bc5a78c1f7e9d154cb1bbfda96824eb7c893",
+          "bytes": 2182
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/lan-security-execution.log",
+          "role": "final_execution_log",
+          "sha256": "eac5782b88b5a3b163e5108d710c4039966bbae6cf841d28e41d913945cba994",
+          "bytes": 1001
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ],
+      "recorded_execution_time": "2026-11-19T00:02:56+00:00"
+    },
+    {
+      "suite_id": "defense-billing",
+      "name": "Configured billing and identity review",
+      "entrypoint": "tests/defense-billing.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 20,
+        "failed": 0,
+        "total": 20
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "real_dompdf_pdf"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual BillingSettings, DiscountVerification, Pos, Governance, PIN access and pinned Dompdf on isolated SQLite. Government observations, buyer IDs and owner factor proofs are synthetic fixture assertions. No government API/real credential/SMTP/BIR registration/Android/device/physical printer tested.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/defense-billing.json",
+          "role": "result",
+          "sha256": "cacbbeefa3408dd627e9deafe204f84641718ab11cd7739d88d08afe8e39ba0d",
+          "bytes": 3695
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/defense-billing-execution.log",
+          "role": "final_execution_log",
+          "sha256": "cdaf28c7f331e67c9de7d7608db9bc11cb093323cefc22e82dc517676f2b9405",
+          "bytes": 1821
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ],
+      "recorded_execution_time": "2026-11-19T00:03:04+00:00"
+    },
+    {
+      "suite_id": "demo-owner",
+      "name": "Synthetic owner and individual PIN workflow",
+      "entrypoint": "tests/demo-owner.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 9,
+        "failed": 0,
+        "total": 9
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual synthetic demo-owner and personal terminal/PIN workflows in an isolated SQLite database. Random passwords are private temporary test credentials, removed after this run. No real owner hardware, SMTP, Docker daemon or physical tablet was used.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/demo-owner.json",
+          "role": "result",
+          "sha256": "58d72a432dd92eff3cc9ce75ba08222ad67945ad1505295faa0f4d9c97da9957",
+          "bytes": 1755
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/demo-owner-execution.log",
+          "role": "final_execution_log",
+          "sha256": "5c903b0300aaaddeb5a789e88657398ad09e819c71bb324a17eb7eb515ef35da",
+          "bytes": 854
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ],
+      "recorded_execution_time": "2026-11-19T00:03:07+00:00"
+    },
+    {
+      "suite_id": "inventory-receiving",
+      "name": "Receiving, suppliers and private receipt photos",
+      "entrypoint": "tests/inventory-v060.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 24,
+        "failed": 0,
+        "total": 24
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "real_image_validation"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual inventory service, private raster validation/read, SQLite persistence and immutable historical receiving. Synthetic suppliers and images only. HTTP routing, browser upload/camera, MySQL parallel locking and encrypted mysqldump restore require separate integration checks.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/inventory-receiving.json",
+          "role": "result",
+          "sha256": "45cda29c3fab62bae296d3e4b242e7547bd8981b61f13590467b8bebbc494780",
+          "bytes": 3909
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/inventory-receiving-execution.log",
+          "role": "final_execution_log",
+          "sha256": "196d8eb3eb48f967ffdd693be26e83a4a13149cfa7c9a54f75bb4b92b6d2ec2a",
+          "bytes": 3910
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch",
+        "inventory_153"
+      ]
+    },
+    {
+      "suite_id": "nonvat-confirmation",
+      "name": "Owner-reported non-VAT confirmation",
+      "entrypoint": "tests/nonvat-confirmation.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 16,
+        "failed": 0,
+        "total": 16
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "real_dompdf_pdf"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual native PHP billing/POS/report services with native PDO SQLite and synthetic records; owner-reported tax status and preserved historical VAT/unknown snapshots, private PDF summaries. No tax registration, tax return or government verification claim.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/nonvat-confirmation-execution.log",
+          "role": "final_execution_log",
+          "sha256": "13286c6627f1607f8c3952c4d36c4b492dc49278664e634030b53947b5b2cd40",
+          "bytes": 1460
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ]
+    },
+    {
+      "suite_id": "customer-summaries",
+      "name": "Downloadable customer summaries",
+      "entrypoint": "tests/customer-summaries.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 17,
+        "failed": 0,
+        "total": 17
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "real_dompdf_pdf"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual native PHP summary, buyer-details, refund-deferral and pinned Dompdf behavior on isolated native PDO SQLite fixtures. No native browser download, QR camera, printer, tax registration, live payment or SMTP claim.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/customer-summaries-execution.log",
+          "role": "final_execution_log",
+          "sha256": "4464a72793b8c326320042d1cf219a8abceba04c28146b3928b0aa130194616f",
+          "bytes": 1500
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ]
+    },
+    {
+      "suite_id": "vendor-smoke",
+      "name": "Locked dependency API compatibility",
+      "entrypoint": "tests/vendor-smoke.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 6,
+        "failed": 0,
+        "total": 6
+      },
+      "execution_tags": [
+        "native_php",
+        "real_dependency_api",
+        "no_external_connection"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "libraries": "locked installed dependencies; no remote connections"
+      },
+      "scope": "This checks installed API compatibility, NOT real hardware assertions, live SMTP, S3 retention or MySQL races.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/vendor-smoke.json",
+          "role": "result",
+          "sha256": "dd48f972033d53c976c94cdd9ec4a5602a5d3aa82212c2dba8d656700b6090da",
+          "bytes": 953
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/vendor-smoke-execution.log",
+          "role": "final_execution_log",
+          "sha256": "191ac3ec2ee69eef152e09e6181af4768c4590f98f0aeee13d37f192fe037e48",
+          "bytes": 955
+        }
+      ],
+      "coverage_groups": [
+        "parent_regression_batch"
+      ],
+      "recorded_execution_time": "2026-11-19T00:03:10+00:00"
+    },
+    {
+      "suite_id": "routes",
+      "name": "Authenticated route dispatch",
+      "entrypoint": "tests/simple-routes.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 13,
+        "failed": 0,
+        "total": 13
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "direct_kernel_dispatch_no_http"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual Kernel dispatch, SQLite services, password and PIN sessions with synthetic owner factors. No socket/HTTP, CSRF transport, native browser, live device, SMTP or deployment assertion.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/routes.json",
+          "role": "result",
+          "sha256": "bb7df4a1fa8297b284a8d10fa921bdd7d0081ab2bfa96d8d23fff89c07e46132",
+          "bytes": 2141
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/routes-execution.log",
+          "role": "final_execution_log",
+          "sha256": "fb9b556e6625c9db1a527c875543ea74db81126af15af5ae22430d1dc276f943",
+          "bytes": 3137
+        }
+      ],
+      "coverage_groups": [
+        "parent_routes"
+      ]
+    },
+    {
+      "suite_id": "closing",
+      "name": "Closing operational blockers",
+      "entrypoint": "tests/closing-v062.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 7,
+        "failed": 0,
+        "total": 7
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Native PHP services with PDO SQLite, synthetic actors and clock. Not a MySQL concurrency or device test.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/closing.json",
+          "role": "result",
+          "sha256": "17e5f1023ca6163978cbb15f5fa334dae61ab80821f79d86aac3e75cb69c4494",
+          "bytes": 1289
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/closing-execution.log",
+          "role": "final_execution_log",
+          "sha256": "948ceae74f1eb199b58cab17986f33d283af4543ad33ede806c456c29917fd6e",
+          "bytes": 1876
+        }
+      ],
+      "coverage_groups": [
+        "parent_closing"
+      ]
+    },
+    {
+      "suite_id": "readiness-cli",
+      "name": "Readiness response and migration 009 gate",
+      "entrypoint": "tests/health-cli.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 9,
+        "failed": 0,
+        "total": 9
+      },
+      "execution_tags": [
+        "native_php_cli_subprocesses",
+        "pdo_sqlite",
+        "readiness_body_status_no_http"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual public/health.php included by isolated native PHP child processes with PDO SQLite and disposable configuration. Captures status and exact JSON body and verifies no database mutations. No HTTP socket, actual HTTP headers, Docker healthcheck scheduler, Windows host, physical device or external service is tested.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/readiness-cli.json",
+          "role": "result",
+          "sha256": "3e0c0f07da0e31fcec20f78cd66753cf1d81f6ea6e220db9b038e9ef8e2e7e6c",
+          "bytes": 1696
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/readiness-cli-execution.log",
+          "role": "final_execution_log",
+          "sha256": "8faf271f20b18134759cc50686aa67f8dc85a21bbbc68d084628f29fe06f8eae",
+          "bytes": 643
+        }
+      ],
+      "coverage_groups": [
+        "parent_readiness"
+      ]
+    },
+    {
+      "suite_id": "upgrade-orchestration",
+      "name": "Data-preserving upgrade orchestration",
+      "entrypoint": "tests/upgrade-system.py",
+      "status": "PASS",
+      "counts": {
+        "passed": 49,
+        "failed": 0,
+        "total": 49
+      },
+      "execution_tags": [
+        "mock_docker_posix_shell",
+        "mock_docker_powershell_linux",
+        "native_php_config_io",
+        "failure_injection",
+        "mock_mysqldump"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "powershell": "7.7.0",
+        "php": "8.4.27",
+        "docker": "test adapter; no daemon",
+        "mysqldump": "mock"
+      },
+      "scope": "Executed shell and PowerShell with a fake Docker adapter, actual native PHP private-profile/snapshot/verification helper, byte-preserving copy fixtures and failure injection. Actual mysqldump invocation is mocked; no Docker engine, real MySQL backup/restore, Windows PowerShell 5.1/NTFS, SMTP delivery or physical device was exercised.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/upgrade-orchestration.json",
+          "role": "result",
+          "sha256": "a29901c413615e3a8e26a6e1e160431cf80a0948704899a00aae3e1fa6510d71",
+          "bytes": 5021
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/upgrade-orchestration-execution.log",
+          "role": "final_execution_log",
+          "sha256": "a29901c413615e3a8e26a6e1e160431cf80a0948704899a00aae3e1fa6510d71",
+          "bytes": 5021
+        }
+      ],
+      "coverage_groups": [
+        "parent_upgrade"
+      ]
+    },
+    {
+      "suite_id": "upgrade-cli",
+      "name": "Actual CLI 007/008 upgrade and summary retention",
+      "entrypoint": "tests/upgrade-nonvat.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 9,
+        "failed": 0,
+        "total": 9
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "native_php_cli_subprocesses",
+        "static_source_assertions"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual upgrade-check, migrate, prepare-cafe and audit-check child processes against 007-shaped and current 008 SQLite fixtures. Paid VAT invoices and unconfirmed summaries, numbering, credentials, private profile/key bytes and replay behavior are checked. Owner authentication during fixture creation uses TestFactors. Fresh setup ordering is source inspection. No Docker/MySQL engine, Windows filesystem, SMTP delivery or registered tax status is tested.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/upgrade-cli.json",
+          "role": "result",
+          "sha256": "cbc66c10c680db11e0a7410cc786ccf5390c25051ae8d99c90bd200a5f8ba2fb",
+          "bytes": 2048
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/upgrade-cli-execution.log",
+          "role": "final_execution_log",
+          "sha256": "81e4b3aa311ad33090386e4e2512ee13a00abc7ee01440a7fcd6e95285398283",
+          "bytes": 797
+        }
+      ],
+      "coverage_groups": [
+        "parent_upgrade_cli"
+      ],
+      "notes": [
+        "The suite retains its historical v0.6.1 label; current executed checks include additive migration009 and current prepare-cafe.",
+        "qa/upgrade-nonvat/prepare-cafe-contract-results.json contains subordinate CLI outputs, not another passing suite."
+      ]
+    },
+    {
+      "suite_id": "penalty-expiry",
+      "name": "v0.6.2 leftover checkout after timer expiry",
+      "entrypoint": "tests/penalties-v062.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 19,
+        "failed": 0,
+        "total": 19
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual PHP services, exact deadline and Maintenance expiry, separate payment, shared-table release, stale forms and replay. Does not test target-host MySQL concurrency or the physical tablet browser.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/penalty-expiry.json",
+          "role": "result",
+          "sha256": "138eeffb01a220c52c82f889d5b104d4ba67fcbc105dd52777fbc3f0d1bbd3c9",
+          "bytes": 3654
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ]
+    },
+    {
+      "suite_id": "control-retirement",
+      "name": "v0.6.2 POS Controls retirement",
+      "entrypoint": "tests/control-retirement.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 8,
+        "failed": 0,
+        "total": 8
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "native_php_cli_subprocesses",
+        "static_source_assertions"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual PHP construction, migration checksums, retained state, operational blockers and retired CLI execution; source assertions for inert compatibility assets and setup. Real Docker lifecycle and devices are not exercised.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/control-retirement.json",
+          "role": "result",
+          "sha256": "c56cf0ba25483cbc2e84e91c8b9b92600df0fb3a7c893f8cd481f24750a457db",
+          "bytes": 1667
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ]
+    },
+    {
+      "suite_id": "control-retirement-http",
+      "name": "v0.6.2 retired control HTTP boundary",
+      "entrypoint": "tests/http/control-retirement.py",
+      "status": "PASS",
+      "counts": {
+        "passed": 7,
+        "failed": 0,
+        "total": 7
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "native_php_http_loopback"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Real PHP HTTP regression for removing control routes and the old admission latch.\n\nUses a disposable SQLite database, synthetic staff and the fixture factor provider.\nNo Docker daemon, real host shutdown, email delivery or physical tablet is tested.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/control-retirement-http.json",
+          "role": "result",
+          "sha256": "66651aa2edd6f4bfeda0dcbe9b6ab1dff3a36499ce751b8a7cbfb4f1f18fbe48",
+          "bytes": 1175
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ]
+    },
+    {
+      "suite_id": "lan-launcher",
+      "name": "start-lan-results",
+      "entrypoint": "tests/start-lan.py",
+      "status": "PASS",
+      "counts": {
+        "passed": 24,
+        "failed": 0,
+        "total": 24
+      },
+      "execution_tags": [
+        "mock_docker_posix_shell",
+        "static_powershell_assertions"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "shell": "POSIX sh",
+        "docker": "test adapter",
+        "powershell": "not executed by this suite; one source inspection check"
+      },
+      "scope": "Actual POSIX shell helper executed against a fake Docker executable and disposable synthetic profiles. No real Docker daemon, Compose parsing, build, volume, restart, private configuration, LAN, SSH, Wake-on-LAN or Android/browser/device tested. PowerShell guard checks are source inspection only.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/lan-launcher.json",
+          "role": "result",
+          "sha256": "d68aa20c580cf890a63cea855e75b1dd7214083eea95542d8d488dca2dfb5b93",
+          "bytes": 4345
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ],
+      "recorded_execution_time": "2026-11-19T00:08:11.949957+00:00"
+    },
+    {
+      "suite_id": "remote-config",
+      "name": "Remote configuration, provider status and data preservation",
+      "entrypoint": "tests/remote-config.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 58,
+        "failed": 0,
+        "total": 58
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors",
+        "native_php_config_io",
+        "synthetic_provider_json"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual PHP helper/services and native PDO SQLite read-only queries with disposable synthetic owner records, real sodium keys and synthetic provider JSON. No Docker, MySQL server, provider authentication, public URL, SMTP or device test.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/remote-config.json",
+          "role": "result",
+          "sha256": "2bf82be57c4561b24037498af265d776c556c0fa73cb70ad8e0d04338c7aeb53",
+          "bytes": 7760
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ]
+    },
+    {
+      "suite_id": "fresh-compose",
+      "name": "Fresh Compose model validation",
+      "entrypoint": "tests/fresh-compose.py",
+      "status": "PASS",
+      "counts": {
+        "passed": 24,
+        "failed": 0,
+        "total": 24
+      },
+      "execution_tags": [
+        "actual_compose_parser",
+        "static_model_assertions"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "compose": "5.8.0",
+        "docker_daemon": false
+      },
+      "scope": "Actual Compose parser and merged model assertions; no Docker daemon, image build, live container or network traffic.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/fresh-compose.json",
+          "role": "result",
+          "sha256": "2520eaf943983ebb082fd4a49206aa6f20abc044d0e675063762658fc005fe07",
+          "bytes": 2778
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ]
+    },
+    {
+      "suite_id": "remote-compose",
+      "name": "Remote Compose models",
+      "entrypoint": "tests/remote-compose.py",
+      "status": "PASS",
+      "counts": {
+        "passed": 28,
+        "failed": 0,
+        "total": 28
+      },
+      "execution_tags": [
+        "actual_compose_parser",
+        "static_model_assertions"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "compose": "5.8.0",
+        "docker_daemon": false
+      },
+      "scope": "Actual Compose parser checks; no daemon, account, image or internet deployment.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/remote-compose.json",
+          "role": "result",
+          "sha256": "a6ce63d14ad132d20d258ed49be28b8aefc7128c1fa7bd23e84c4f020a966eb2",
+          "bytes": 3223
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ]
+    },
+    {
+      "suite_id": "fresh-shell",
+      "name": "Fresh shell orchestration and guards",
+      "entrypoint": "tests/fresh-install.py",
+      "status": "PASS",
+      "counts": {
+        "passed": 38,
+        "failed": 0,
+        "total": 38
+      },
+      "execution_tags": [
+        "mock_docker_posix_shell",
+        "failure_injection"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "shell": "POSIX sh",
+        "docker": "test adapter"
+      },
+      "scope": "Execute the real fresh shell scripts against a disposable fake Docker CLI.\n\nNo Docker daemon, image build, PHP service, database, SMTP, device or certificate\ntrust is exercised. Native PHP helper and Compose model checks are separate.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/fresh-shell.json",
+          "role": "result",
+          "sha256": "69932559dc9a970902cc4435fc065864ef84091ce9ce7ec74ddc3651bcee2d88",
+          "bytes": 3920
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ]
+    },
+    {
+      "suite_id": "fresh-powershell",
+      "name": "Fresh PowerShell orchestration and guards",
+      "entrypoint": "tests/fresh-powershell.py",
+      "status": "PASS",
+      "counts": {
+        "passed": 37,
+        "failed": 0,
+        "total": 37
+      },
+      "execution_tags": [
+        "mock_docker_powershell_linux",
+        "failure_injection"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "powershell": "7.7.0",
+        "docker": "test adapter",
+        "native_windows": false
+      },
+      "scope": "Execute native PowerShell scripts against disposable fake Docker fixtures.\n\nSet ECIPOMS_PWSH to a PowerShell executable. The executed runtime/platform is\nreported. This does not run Windows/NTFS when executed on Linux, build Docker\nimages, start MySQL, trust certificates, or send email.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/fresh-powershell.json",
+          "role": "result",
+          "sha256": "4290b09044dbfe9264beeba94e5f67e4157a49e05b3bbd15da690566bd540283",
+          "bytes": 4268
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ]
+    },
+    {
+      "suite_id": "remote-launchers",
+      "name": "Remote launcher orchestration",
+      "entrypoint": "tests/remote-launchers.py",
+      "status": "PASS",
+      "counts": {
+        "passed": 47,
+        "failed": 0,
+        "total": 47
+      },
+      "execution_tags": [
+        "mock_docker_posix_shell",
+        "mock_docker_powershell_linux",
+        "synthetic_provider_json",
+        "failure_injection"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "shell": "POSIX sh",
+        "powershell": "7.7.0",
+        "docker": "test adapter",
+        "provider": "test double"
+      },
+      "scope": "Run the shipped remote launchers against a disposable fake Docker executable.\n\nThis checks actual SH/PowerShell orchestration and refusal/failure behavior. The\nDocker, PHP helper, database, Tailscale authentication and Funnel operations are\ntest doubles. It does not establish a live deployment or public internet access.\nUse ECIPOMS_PWSH_BIN to add actual PowerShell execution (Linux runtime is enough\nfor script logic, but does not prove native Windows/Docker Desktop behavior).",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/remote-launchers.json",
+          "role": "result",
+          "sha256": "e783a541bcf2be5b899295592e2e3af1baa9a8f17d65d1c01802094102fb34bf",
+          "bytes": 6671
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ]
+    },
+    {
+      "suite_id": "remote-caddy",
+      "name": "Remote Caddy routing and headers",
+      "entrypoint": "tests/remote-proxy.py",
+      "status": "PASS",
+      "counts": {
+        "passed": 20,
+        "failed": 0,
+        "total": 20
+      },
+      "execution_tags": [
+        "actual_caddy_loopback",
+        "http_upstream_fixtures",
+        "synthetic_forwarded_headers"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "caddy": "2.11.9",
+        "upstreams": "local HTTP fixtures; no live PHP/provider in this suite"
+      },
+      "scope": "Execute actual Caddy routes against local HTTP fixtures.\n\nOnly upstream addresses and the listener port are substituted. The supplied\nFunnel headers are synthetic. No provider, Docker, public TLS, PHP or device is\nexercised; application authentication is tested separately.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/remote-caddy.json",
+          "role": "result",
+          "sha256": "1cc24e4f59f575218c768f828dcb9b32ebe865564c09f5305ae6fc506e801d48",
+          "bytes": 2636
+        }
+      ],
+      "coverage_groups": [
+        "penalties_control_310"
+      ]
+    },
+    {
+      "suite_id": "inventory-manual",
+      "name": "Manual stock use, waste and definitions",
+      "entrypoint": "tests/inventory-v062.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 24,
+        "failed": 0,
+        "total": 24
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Actual native PHP manual stock service, additive009 schema, starter definitions, explicit use/waste and preservation assertions on isolated native PDO SQLite. Synthetic fixtures, clocks and owner factors; no target MySQL locking, actual stock measurements or device deployment claim.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/inventory-manual.json",
+          "role": "result",
+          "sha256": "82482518353a9abd76d78f4fca8b202bbec12c10f43c10df3705806b5ce9c1cd",
+          "bytes": 4091
+        }
+      ],
+      "coverage_groups": [
+        "inventory_153"
+      ]
+    },
+    {
+      "suite_id": "catalog-cohorts",
+      "name": "Cafe catalog, cohorts and serving labels",
+      "entrypoint": "tests/cafe-catalog.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 32,
+        "failed": 0,
+        "total": 32
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "No live menu deployment, measured cafe recipe, SMTP delivery or printer output is claimed.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/catalog-cohorts.json",
+          "role": "result",
+          "sha256": "36ba9e1fac26c3c2956bc24ff9111cf8bd1f5afa1bd9ff996d355ff360f0ec38",
+          "bytes": 5338
+        }
+      ],
+      "coverage_groups": [
+        "inventory_153"
+      ]
+    },
+    {
+      "suite_id": "named-diners",
+      "name": "Named diner timers and independent inventory",
+      "entrypoint": "tests/diners-inventory.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 31,
+        "failed": 0,
+        "total": 31
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Named timer and API behavior, additive SQLite schema preservation, operator permissions. Native concurrency, actual cafe device/network, SMTP, government ID authenticity and business recipes require separate evidence.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/named-diners.json",
+          "role": "result",
+          "sha256": "e387c8a33b252b7281d73283d45e1f4f448176049e38e11d6736cd0a934f5cd1",
+          "bytes": 5278
+        }
+      ],
+      "coverage_groups": [
+        "inventory_153"
+      ]
+    },
+    {
+      "suite_id": "display-defaults",
+      "name": "Classroom display settings and preserved inventory",
+      "entrypoint": "tests/defense-setup.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 19,
+        "failed": 0,
+        "total": 19
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Isolated SQLite service execution. Fictional fixtures only; no deployment, real stock or SMTP.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/display-defaults.json",
+          "role": "result",
+          "sha256": "517d083573965cb3564f4ece554297c8feeaf42ee80c4aaa353d64de61fd3d9c",
+          "bytes": 3024
+        }
+      ],
+      "coverage_groups": [
+        "inventory_153"
+      ],
+      "recorded_execution_time": "2026-11-19T00:03:53+00:00"
+    },
+    {
+      "suite_id": "simple-catalog",
+      "name": "Simple menu editing and manual availability",
+      "entrypoint": "tests/simple-catalog.php",
+      "status": "PASS",
+      "counts": {
+        "passed": 23,
+        "failed": 0,
+        "total": 23
+      },
+      "execution_tags": [
+        "native_php_services",
+        "pdo_sqlite",
+        "synthetic_records",
+        "synthetic_owner_factors"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "php": "8.4.27",
+        "database": "native PDO SQLite synthetic fixtures",
+        "owner_factors": "TestFactors where required; no physical owner hardware"
+      },
+      "scope": "Native PHP 8.4 with SQLite fixtures and synthetic authentication factors. No browser, hardware, SMTP, deployed database or physical stock claims.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/simple-catalog.json",
+          "role": "result",
+          "sha256": "b4dd50fede02079bc2d619492fbf52daf9f64882f7acdfc693497b8771547106",
+          "bytes": 3890
+        }
+      ],
+      "coverage_groups": [
+        "inventory_153"
+      ]
+    },
+    {
+      "suite_id": "ui-dom",
+      "name": "Changed frontend and dialog behavior",
+      "entrypoint": "tests/ui/simple-ui.cjs",
+      "status": "PASS",
+      "counts": {
+        "passed": 51,
+        "failed": 0,
+        "total": 51
+      },
+      "execution_tags": [
+        "dom_jsdom",
+        "actual_shipped_frontend",
+        "service_generated_php_sqlite_responses",
+        "intercepted_write_requests",
+        "deterministic_test_shims"
+      ],
+      "execution_environment": {
+        "platform": "Linux",
+        "dom": "jsdom, not a native browser",
+        "response_fixtures": "actual native PHP/PDO SQLite service output",
+        "writes": "intercepted payload/retry assertions"
+      },
+      "scope": "Actual shipped frontend executed in jsdom against actual native PHP/SQLite service-generated synthetic response fixtures. Writes are intercepted to verify request contracts and retries; no native browser, network, Docker, SMTP, physical device or end-to-end authenticated HTTP claim.",
+      "evidence": [
+        {
+          "path": "docs/qa/v0.6.2/evidence/ui-dom.json",
+          "role": "result",
+          "sha256": "1e9876b1b5e9593c4fdb1813404e49f2090723c9216d2c6a7d528ae541fcaef5",
+          "bytes": 7041
+        },
+        {
+          "path": "docs/qa/v0.6.2/evidence/ui-dom-execution.log",
+          "role": "final_execution_log",
+          "sha256": "1e9876b1b5e9593c4fdb1813404e49f2090723c9216d2c6a7d528ae541fcaef5",
+          "bytes": 7041
+        }
+      ],
+      "coverage_groups": [
+        "ui_51"
+      ]
+    }
+  ],
+  "superseded_runs": [
+    {
+      "aggregate_path": "docs/qa/v0.6.2/evidence/superseded-parent-batch.json",
+      "entry": "small-cafe.php",
+      "previous_exit": 1,
+      "current_suite_id": "small-cafe",
+      "current_result": "docs/qa/v0.6.2/evidence/small-cafe.json",
+      "current_final_log": "docs/qa/v0.6.2/evidence/small-cafe-execution.log",
+      "resolution": "Current individual result and final log both show every assertion passing. The stale batch record is retained, not silently edited."
+    },
+    {
+      "aggregate_path": "docs/qa/v0.6.2/evidence/superseded-parent-batch.json",
+      "entry": "billing-invoice.php",
+      "previous_exit": 1,
+      "current_suite_id": "billing-invoice",
+      "current_result": "docs/qa/v0.6.2/evidence/billing-invoice.json",
+      "current_final_log": "docs/qa/v0.6.2/evidence/billing-invoice-execution.log",
+      "resolution": "Current individual result and final log both show every assertion passing. The stale batch record is retained, not silently edited."
+    },
+    {
+      "aggregate_path": "docs/qa/v0.6.2/evidence/superseded-parent-batch.json",
+      "entry": "upgrade-preflight.php",
+      "previous_exit": 1,
+      "current_suite_id": "upgrade-preflight",
+      "current_result": "docs/qa/v0.6.2/evidence/upgrade-preflight.json",
+      "current_final_log": "docs/qa/v0.6.2/evidence/upgrade-preflight-execution.log",
+      "resolution": "Current individual result and final log both show every assertion passing. The stale batch record is retained, not silently edited."
+    }
+  ],
+  "visual_inspection": {
+    "status": "STATIC_RENDERED_VIEWS_REVIEWED",
+    "executed_tags": [
+      "static_weasyprint",
+      "actual_dom_css_snapshots",
+      "phone_tablet_desktop_widths",
+      "human_image_inspection"
+    ],
+    "evidence": [
+      {
+        "path": "docs/qa/v0.6.2/evidence/ui-ui-visual-review.json",
+        "role": "result",
+        "sha256": "8575b5c2f6b08e220406842d71d233ce086afe2068e384fd0daddd8cde7a03f9",
+        "bytes": 1903
+      },
+      {
+        "path": "docs/qa/v0.6.2/evidence/ui-simple-static-layout-results.json",
+        "role": "result",
+        "sha256": "25622defd4e282e20a856063e05cea095dc9b3a6a6383d91a24e05fb194dc365",
+        "bytes": 3815
+      },
+      {
+        "path": "docs/qa/v0.6.2/evidence/ui-verified-static-render.log",
+        "role": "render_log",
+        "sha256": "86f905d3d1e899d0dd52458a677ceaaf8ddbd18e7c805048324154882c1ee162",
+        "bytes": 298
+      }
+    ],
+    "reviewed_view_count": 14,
+    "widths_px": [
+      390,
+      768,
+      1200
+    ],
+    "pass_count": null,
+    "note": "Visual review and static rendering are supporting evidence, not another 51 DOM assertions and not native browser, touch or scroll validation. The earlier 34-view render is not added to the final 14-view count."
+  },
+  "native_browser_attempt": {
+    "status": "BLOCKED",
+    "executed_interactions": false,
+    "evidence": {
+      "path": "docs/qa/v0.6.2/evidence/native-browser-attempt.json",
+      "role": "result",
+      "sha256": "c53bd51a7a8c23803a6845e517fc4926ed5db74c7f575eb9f1ec4b2653ffd5e1",
+      "bytes": 588
+    },
+    "reason": "Chromium failed at process-singleton socket creation with Operation not permitted; jsdom and static rendering are fallback evidence only."
+  },
+  "not_exercised": [
+    {
+      "capability": "native_browser_or_physical_phone_tablet",
+      "status": "NOT_VERIFIED"
+    },
+    {
+      "capability": "gmail_smtp_connection_authentication_inbox_delivery",
+      "status": "NOT_TESTED"
+    },
+    {
+      "capability": "target_mysql_server_migration_grants_concurrency",
+      "status": "NOT_TESTED"
+    },
+    {
+      "capability": "live_docker_daemon_image_build_container_lifecycle",
+      "status": "NOT_TESTED"
+    },
+    {
+      "capability": "native_windows_powershell51_ntfs_docker_desktop",
+      "status": "NOT_TESTED"
+    },
+    {
+      "capability": "live_tailscale_authentication_public_url_or_cafe_network",
+      "status": "NOT_TESTED"
+    },
+    {
+      "capability": "real_mysql_backup_restore_drill",
+      "status": "NOT_TESTED"
+    },
+    {
+      "capability": "physical_owner_hardware_factor",
+      "status": "NOT_TESTED"
+    },
+    {
+      "capability": "government_identity_or_tax_registration_verification",
+      "status": "NOT_TESTED"
+    }
+  ],
+  "excluded_inherited_result_files": [
+    {
+      "path": "tests/browser-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/compose-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/control-dom-results.json",
+      "reason": "Retired POS Controls feature: historical evidence only; not current verification."
+    },
+    {
+      "path": "tests/control-https-results.json",
+      "reason": "Retired POS Controls feature: historical evidence only; not current verification."
+    },
+    {
+      "path": "tests/control-surface-http-results.json",
+      "reason": "Retired POS Controls feature: historical evidence only; not current verification."
+    },
+    {
+      "path": "tests/docker-control-protocol-results.json",
+      "reason": "Retired POS Controls feature: historical evidence only; not current verification."
+    },
+    {
+      "path": "tests/dom-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/health-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/http-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/https-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/mysql-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/mysql-v050-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/mysql-v051-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/mysql-v052-results.json",
+      "reason": "Retired POS Controls feature: historical evidence only; not current verification."
+    },
+    {
+      "path": "tests/receipt-dom-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/receipt-http-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    },
+    {
+      "path": "tests/service-control-results.json",
+      "reason": "Retired POS Controls feature: historical evidence only; not current verification."
+    },
+    {
+      "path": "tests/source-check-results.json",
+      "reason": "Inherited evidence from an earlier revision or run; not executed as part of the indexed current verification. No current deployment/browser/MySQL claim."
+    }
+  ],
+  "supporting_evidence_not_counted": [
+    {
+      "path": "docs/qa/v0.6.2/evidence/penalty-baseline-reproduction.json",
+      "reason": "Untouched v0.6.1 reproduction: expired groups remained eligible in the old picker and assessment worked. User-host disappearance was not reproduced. It is baseline analysis, not another current passing suite."
+    },
+    {
+      "path": "docs/qa/v0.6.2/evidence/prepare-cafe-contract-results.json",
+      "reason": "Subordinate outputs of the indexed 9-check actual CLI upgrade suite."
+    },
+    {
+      "path": "docs/qa/v0.6.2/evidence/penalties-control-aggregate.json",
+      "reason": "Aggregate index of 11 already indexed suites, not an additional suite."
+    },
+    {
+      "path": "docs/qa/CONTROL_TESTS_HISTORY.md",
+      "reason": "Documents retired historical evidence and its exclusion."
+    }
+  ],
+  "provenance_notes": [
+    "Checksums describe the evidence files at index assembly, not a claim that all suites executed simultaneously against one packaged-source hash.",
+    "No inherited browser, MySQL, old HTTP, retired-controls or older static-source totals are counted as current execution.",
+    "Inventory receiving is present in both the parent and inventory coverage groups but appears exactly once in suites."
+  ],
+  "final_penalty_rerun": {
+    "passed": 19,
+    "failed": 0,
+    "reason": "Rerun after the final unpaid-assessment/refund message correction; no new suite is added.",
+    "evidence": "docs/qa/v0.6.2/evidence/penalty-expiry.json"
+  },
+  "source_gate": {
+    "path": "docs/qa/v0.6.2/release-source-check-results.json",
+    "counted_as_domain_suite": false
+  }
+}

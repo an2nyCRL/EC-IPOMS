@@ -1,0 +1,61 @@
+{
+  "suite": "v0.7.1 supplied payment QR, owner overrides and upgrade removal continuity",
+  "passed": 13,
+  "failed": 0,
+  "supplied_image_sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f",
+  "scope": "Native PHP/PDO SQLite service behavior using the exact supplied WebP and a synthetic one-pixel override. Recipient mask is compared with the independently decoded expected label. No live GCash scan/payment, browser, SMTP, or MySQL concurrency is asserted.",
+  "checks": [
+    {
+      "name": "Bundled image is byte-exact to the supplied WebP, with the expected raster type",
+      "pass": true
+    },
+    {
+      "name": "Owner, lead and cashier can read the exact bundled default without any database write",
+      "pass": true
+    },
+    {
+      "name": "An owner can save the bundled image from version zero without re-uploading it",
+      "pass": true
+    },
+    {
+      "name": "A saved owner upload takes precedence over the new bundled image after application reconstruction",
+      "pass": true
+    },
+    {
+      "name": "Stale concurrent saves and stale removals leave the current image and audit untouched",
+      "pass": true
+    },
+    {
+      "name": "Non-owner flags and role fields cannot authorize QR replacement or removal",
+      "pass": true
+    },
+    {
+      "name": "Kitchen and inventory roles cannot read the payment QR through forged client labels",
+      "pass": true
+    },
+    {
+      "name": "An expired password confirmation blocks writes until actual password reauthentication",
+      "pass": true
+    },
+    {
+      "name": "Revoked owner access cannot alter QR settings with an earlier authenticated actor",
+      "pass": true
+    },
+    {
+      "name": "Removing the bundled default creates a persistent versioned tombstone",
+      "pass": true
+    },
+    {
+      "name": "Removing a saved override does not fall back to the bundled QR",
+      "pass": true
+    },
+    {
+      "name": "Legacy v0.7.0 removal audit with no settings row suppresses the default without migration writes",
+      "pass": true
+    },
+    {
+      "name": "An explicit owner upload restores service after either current or legacy removal",
+      "pass": true
+    }
+  ]
+}

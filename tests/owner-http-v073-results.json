@@ -1,0 +1,58 @@
+{
+  "suite": "v0.7.3 actual owner HTTP boundary",
+  "passed": 10,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Anonymous callers cannot list or invite owners",
+      "pass": true
+    },
+    {
+      "name": "A signed-in Lead cannot obtain owner access through owner routes",
+      "pass": true
+    },
+    {
+      "name": "Owner mutations reject a foreign Origin and missing CSRF without creating an invitation",
+      "pass": true
+    },
+    {
+      "name": "GET and unsupported methods cannot create owners or invitations",
+      "pass": true
+    },
+    {
+      "name": "A correctly authorized owner request queues an invitation without granting ownership",
+      "pass": true
+    },
+    {
+      "name": "Public invitation inspection uses CSRF and never consumes or accepts the link",
+      "pass": true
+    },
+    {
+      "name": "Public acceptance requires CSRF, grants once, records the recipient and rejects replay",
+      "pass": true
+    },
+    {
+      "name": "Deactivation preserves identity and revokes the affected owner HTTP session",
+      "pass": true
+    },
+    {
+      "name": "An owner stepping down is signed out immediately at the HTTP boundary",
+      "pass": true
+    },
+    {
+      "name": "The final usable owner is protected and public first-owner setup stays sealed",
+      "pass": true
+    }
+  ],
+  "scope": "Actual PHP Kernel and services over a loopback HTTP server, disposable PDO SQLite database, synthetic accounts and isolated PHP session storage. No browser, live SMTP, target MySQL or installed cafe data.",
+  "sources": {
+    "app/Http/Kernel.php": "cb71761ea17f17bf852dfb2c9ba093c5010624aac28c3eb4992669914e794d4b",
+    "app/Security/OwnerAccess.php": "42d951b3a8be88fa73a8ddcc47bb283b4bc8932fff255ffa9f062a407bc5e8b2",
+    "app/Security/Onboarding.php": "b7fb86598ee5b71d0d79d15fe0ae1aa39c1121c871da80ed393cba93937e87e2",
+    "app/Security/MailProofs.php": "17abb0da884e43e7a8e4b11eab233d20681964db63bc75f9f02dd476739113ee",
+    "app/Security/Identity.php": "03e48ed74bab505157bd1b9462cb90146067e58a4ba17c3c64d0b72c88e0b7e8",
+    "app/Security/Gate.php": "e7d2a2cb901d5c0fa3c4d0f495f3dccc0367d0cc614ddeb8e766792058ec8198",
+    "tests/owner-http-fixture-v073.php": "bdddb84d828e7c80e5a5c233b69e57de8daeaebb6cd0e1315fdf13edd71e221b",
+    "tests/owner-http-v073.py": "adec4d7955a4cbbf0d225309ec991d623dae19778147f1211b5aa94b556dec30"
+  }
+}

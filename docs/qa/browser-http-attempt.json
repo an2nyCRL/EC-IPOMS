@@ -1,0 +1,14 @@
+{
+  "scope": "Attempted browser -> local PHP HTTP test fixture. Browser navigation was blocked by administrator policy before any workflow ran. No bypass attempted. Not included in passing totals.",
+  "passed": 0,
+  "failed": 1,
+  "tests": [
+    {
+      "name": "Browser/HTTP setup",
+      "pass": false,
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:54355/\nCall log:\n  - navigating to \"http://127.0.0.1:54355/\", waiting until \"networkidle\"\n"
+    }
+  ],
+  "status": "blocked_at_navigation",
+  "executed_browser_http_workflows": 0
+}

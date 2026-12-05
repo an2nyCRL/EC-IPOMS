@@ -1,0 +1,43 @@
+{
+  "suite": "v0.7.8 account field UI parity",
+  "passed": 8,
+  "failed": 0,
+  "scope": "Actual account module in jsdom using synthetic API responses. Tests normalized text limits, optional contacts, owner reasons and expired-link drafts. No native browser, live account, real email, stored password or production-authentication claim.",
+  "sources": {
+    "public/assets/auth-v064.js": "5b7ab08f96f38068efc244b04d3ac379f9f4deb8f312d3d3741eba0ef2101e98"
+  },
+  "checks": [
+    {
+      "name": "employee: identity limits count normalized Unicode and reject overlong names before a request",
+      "pass": true
+    },
+    {
+      "name": "first_owner: identity limits count normalized Unicode and reject overlong names before a request",
+      "pass": true
+    },
+    {
+      "name": "invited_owner: identity limits count normalized Unicode and reject overlong names before a request",
+      "pass": true
+    },
+    {
+      "name": "Profile optional details submit trimmed phones, Unicode names and normalized relationships",
+      "pass": true
+    },
+    {
+      "name": "Each overlong profile field reports an inline error without submitting or truncating the draft",
+      "pass": true
+    },
+    {
+      "name": "Blank optional Unicode contacts stay optional; a blank name and invalid control text remain rejected",
+      "pass": true
+    },
+    {
+      "name": "Owner-action reasons accept 255 Unicode characters and block 256 without losing acknowledgment",
+      "pass": true
+    },
+    {
+      "name": "An expired registration link retains escaped identity details and clears password fields before requesting another link",
+      "pass": true
+    }
+  ]
+}

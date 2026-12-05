@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-11-18T11:24:31.859Z",
+  "scope": "Actual control.js executed in jsdom with synthetic fetch/session/hardware-credential stubs, deterministic polling callbacks and BroadcastChannel spies. Checks DOM safety and client requests; no real security key, Docker worker, native browser, back-forward cache implementation or physical device claimed.",
+  "passed": 26,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "Anonymous control page offers individual account sign-in without service action buttons",
+      "pass": true
+    },
+    {
+      "name": "Enrolled PIN form keeps staff names escaped and submits the selected individual identity",
+      "pass": true
+    },
+    {
+      "name": "Owner password stage exposes only registered hardware-key completion and cancellation",
+      "pass": true
+    },
+    {
+      "name": "Unsupported owner-key browser does not submit MFA or bypass owner authentication",
+      "pass": true
+    },
+    {
+      "name": "A cancelled owner security key leaves authentication incomplete",
+      "pass": true
+    },
+    {
+      "name": "Hardware-key UI forwards an assertion for login and waits for normal owner scope",
+      "pass": true
+    },
+    {
+      "name": "Running and stopped observations expose only their server-authorized actions",
+      "pass": true
+    },
+    {
+      "name": "Disabled or stale-controller states cannot send hidden service actions",
+      "pass": true
+    },
+    {
+      "name": "Open-day and kitchen blockers explain why stop and restart are unavailable",
+      "pass": true
+    },
+    {
+      "name": "Operator names, controller errors and recent result messages render as escaped text",
+      "pass": true
+    },
+    {
+      "name": "Start, Stop and Restart each require explicit confirmation and send exact action/version payloads",
+      "pass": true
+    },
+    {
+      "name": "Double taps cannot queue a second command while the first response is pending",
+      "pass": true
+    },
+    {
+      "name": "Uncertain network submission preserves the same request key and version for retry",
+      "pass": true
+    },
+    {
+      "name": "A matching request in server status resolves uncertainty without sending it again",
+      "pass": true
+    },
+    {
+      "name": "Server command rejection displays escaped error and clears uncertain retry state",
+      "pass": true
+    },
+    {
+      "name": "Expired authentication during confirmation returns to sign-in and clears command state",
+      "pass": true
+    },
+    {
+      "name": "Sign-out clears the visible operator and notifies other tabs",
+      "pass": true
+    },
+    {
+      "name": "Uncertain logout immediately locks controls, suppresses polling and retries with fresh CSRF",
+      "pass": true
+    },
+    {
+      "name": "Malformed logout response leaves a local lock without claiming server revocation",
+      "pass": true
+    },
+    {
+      "name": "Reloading a locally locked page remains locked even when the state request fails",
+      "pass": true
+    },
+    {
+      "name": "Operator change from another tab discards an uncertain command and reloads access",
+      "pass": true
+    },
+    {
+      "name": "A stale status response cannot restore the previous operator after an access change",
+      "pass": true
+    },
+    {
+      "name": "Automatic refresh only polls status and never starts or stops the service",
+      "pass": true
+    },
+    {
+      "name": "Legacy receipt fragments forward to the customer page without any control API call",
+      "pass": true
+    },
+    {
+      "name": "History restoration reloads only persisted pages after releasing polling and cross-tab resources",
+      "pass": true
+    },
+    {
+      "name": "Control UI has no uncaught DOM errors across the exercised flows",
+      "pass": true
+    }
+  ]
+}

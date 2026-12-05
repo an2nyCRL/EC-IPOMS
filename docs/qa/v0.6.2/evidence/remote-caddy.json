@@ -1,0 +1,89 @@
+{
+  "suite": "Remote Caddy routing and headers",
+  "runtime": "v2.11.9 h1:bhZtcRKQOq0fuLvEgCdPYvUxXyGn9kzjG4lh2332DTE=",
+  "scope": "Execute actual Caddy routes against local HTTP fixtures.\n\nOnly upstream addresses and the listener port are substituted. The supplied\nFunnel headers are synthetic. No provider, Docker, public TLS, PHP or device is\nexercised; application authentication is tested separately.",
+  "passed": 20,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "basic actual Caddy configuration validates",
+      "pass": true
+    },
+    {
+      "name": "basic wrong canonical host is refused",
+      "pass": true
+    },
+    {
+      "name": "basic request without trusted TLS marker is refused",
+      "pass": true
+    },
+    {
+      "name": "basic HTTP marker is refused",
+      "pass": true
+    },
+    {
+      "name": "basic forwards canonical host, TLS and single source IP",
+      "pass": true
+    },
+    {
+      "name": "basic removes CGI header aliases without altering CSRF token",
+      "pass": true
+    },
+    {
+      "name": "basic public IPv6 source remains intact",
+      "pass": true
+    },
+    {
+      "name": "basic all paths reach the normal application, never a retired controller",
+      "pass": true
+    },
+    {
+      "name": "basic stopped app returns unavailable instead of a control redirect",
+      "pass": true
+    },
+    {
+      "name": "basic receipt retrieval requires the running application",
+      "pass": true
+    },
+    {
+      "name": "retired-compatibility actual Caddy configuration validates",
+      "pass": true
+    },
+    {
+      "name": "retired-compatibility wrong canonical host is refused",
+      "pass": true
+    },
+    {
+      "name": "retired-compatibility request without trusted TLS marker is refused",
+      "pass": true
+    },
+    {
+      "name": "retired-compatibility HTTP marker is refused",
+      "pass": true
+    },
+    {
+      "name": "retired-compatibility forwards canonical host, TLS and single source IP",
+      "pass": true
+    },
+    {
+      "name": "retired-compatibility removes CGI header aliases without altering CSRF token",
+      "pass": true
+    },
+    {
+      "name": "retired-compatibility public IPv6 source remains intact",
+      "pass": true
+    },
+    {
+      "name": "retired-compatibility all paths reach the normal application, never a retired controller",
+      "pass": true
+    },
+    {
+      "name": "retired-compatibility stopped app returns unavailable instead of a control redirect",
+      "pass": true
+    },
+    {
+      "name": "retired-compatibility receipt retrieval requires the running application",
+      "pass": true
+    }
+  ]
+}

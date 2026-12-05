@@ -1,0 +1,63 @@
+{
+  "scope": "Presentation cleanup regression checks in private synthetic fixtures. No real operational records or credentials were used.",
+  "javascript_dom": {
+    "current_ui": {
+      "passed": 26,
+      "failed": 0
+    },
+    "receipt_download": {
+      "passed": 18,
+      "failed": 0
+    },
+    "presentation_context": {
+      "passed": 8,
+      "failed": 0
+    }
+  },
+  "native_php": [
+    {
+      "suite": "defense-setup",
+      "exit_code": 0,
+      "passed": 18,
+      "failed": 0,
+      "scope": "Isolated SQLite service execution. Fictional fixtures only; no deployment, real stock or SMTP.",
+      "error_tail": ""
+    },
+    {
+      "suite": "demo-owner",
+      "exit_code": 0,
+      "passed": 9,
+      "failed": 0,
+      "scope": "Actual synthetic demo-owner and personal terminal/PIN workflows in an isolated SQLite database. Random passwords are private temporary test credentials, removed after this run. No real owner hardware, SMTP, Docker daemon or physical tablet was used.",
+      "error_tail": ""
+    },
+    {
+      "suite": "defense-billing",
+      "exit_code": 0,
+      "passed": 20,
+      "failed": 0,
+      "scope": "Actual BillingSettings, DiscountVerification, Pos, Governance, PIN access and pinned Dompdf on isolated SQLite. Government observations, buyer IDs and owner factor proofs are synthetic fixture assertions. No government API/real credential/SMTP/BIR registration/Android/device/physical printer tested.",
+      "error_tail": ""
+    },
+    {
+      "suite": "billing-invoice",
+      "exit_code": 0,
+      "passed": 28,
+      "failed": 0,
+      "scope": "Real billing/settings/Pos/report services and pinned Dompdf PDF generation; manual identity and noncash merchant checks represented by synthetic fixture attestations; owner approval uses the explicit TestFactors provider. No genuine identity documents, real payment-provider settlement, BIR registration, tax return acceptance, EIS/PTI, real owner hardware, production records, SMTP or physical printer were tested. MySQL concurrency is a separate suite.",
+      "error_tail": ""
+    }
+  ],
+  "source_files_changed_by_qa": [
+    "tests/ui/dom-current.cjs",
+    "tests/ui/receipt-download.cjs"
+  ],
+  "source_change_scope": "Adjusted expected presentation copy and added optional report destination environment variables. Retained functional, privacy and security assertions. Historic result files were not overwritten.",
+  "visual_evidence": "presentation-static-layout-results.json; private images in static-visuals. Actual Dompdf evidence is in dompdf.",
+  "limitations": [
+    "Chromium launch blocked by runtime socket policy; no native browser cases passed.",
+    "Static paged rendering is not a responsive browser-layout certification.",
+    "No Docker daemon, MySQL integration, physical phone/tablet, native file download, Gmail delivery, real owner hardware key or government identity verification was tested."
+  ],
+  "completed": true
+}

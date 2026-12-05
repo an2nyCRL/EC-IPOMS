@@ -1,0 +1,83 @@
+{
+  "review_date": "2026-12-05",
+  "review_timezone": "Asia/Manila",
+  "url": "https://ec-ipoms-fresh-host.tail647e8c.ts.net/",
+  "browser": "Cloud Chrome native desktop",
+  "viewport_css_pixels": {
+    "width": 1363,
+    "height": 936
+  },
+  "authenticated_role": "Business Owner",
+  "credential_handling": "Existing account through secure browser authentication; credential values not inspected or recorded.",
+  "observed_frontend_release": "0.7.6",
+  "version_basis": "Observed public asset version digests match the retained v0.7.6 release; this does not independently establish the live backend version.",
+  "asset_sha256": {
+    "app.js": "5efe14b02f09cbb987c14ba448bc7ace84201d0c71e1831e5beb3764d88fb7ed",
+    "app.css": "078730d17550bebcbbee4275d4b0e5477c81f5b90edcba33225bee271bd843a0",
+    "auth-v064.css": "99671d144d51a3d355045e398c71c9b18cd36a54a23d8460f7789a291f400afa",
+    "inventory-v064.css": "0f36bd15b9ecd7f5d4cfe4b0de3d8c1f92c4f2a70fdd5f240873add4f2fca41a",
+    "reports-v064.css": "0fb03101fb17645b410c5db4a1ff6fbaae76c705ce6567e428033096d1c17d3d",
+    "payment-qr-v064.css": "e95154ab5b5a36588af9357020895b514bd44190d615f36e38d2a0b118cc4ce3",
+    "service-v064.css": "b8bee1ef725c33f40e80a8b11e62fae370189b8f0a3e60825ff2b1c2e9b94d48"
+  },
+  "sections_opened": [
+    "Overview",
+    "Point of sale",
+    "Order history",
+    "Tables & dining",
+    "Kitchen queue",
+    "Inventory",
+    "Menu",
+    "Leftover charges",
+    "Approvals",
+    "Reports & closing",
+    "Payment corrections",
+    "Staff access",
+    "Receipt settings",
+    "GCash QR",
+    "My account"
+  ],
+  "subviews_checked": [
+    "Employee pending application presentation",
+    "Owners and last-owner protection",
+    "Unsaved Unli first-serving flavor picker",
+    "Dining sessions",
+    "Stock",
+    "Batches & expiry",
+    "Purchasing and unsaved new request",
+    "Suppliers",
+    "Inventory history",
+    "Paid order details",
+    "Saved payment summary",
+    "Sales summary and Staff activity report structure",
+    "QR enlargement",
+    "Menu item form",
+    "Flavors",
+    "Refill portions",
+    "Dining table administration"
+  ],
+  "specific_checks": {
+    "single_flavor_pieces": 3,
+    "two_flavor_first_serving_pieces": 6,
+    "unselected_flavors_disabled_at_limit": true,
+    "temporary_cart_cleared_without_save": true,
+    "qr_natural_dimensions": [
+      497,
+      493
+    ],
+    "qr_enlargement_opened_and_closed": true,
+    "existing_owner_safeguard_visible": true
+  },
+  "business_mutations_submitted": [],
+  "may_create_ordinary_session_or_audit_activity": true,
+  "final_page": "Overview",
+  "v078_deployed": false,
+  "limitations": [
+    "Only the existing Business Owner account was used live; six-role permissions are tested separately in fixtures.",
+    "No live order, payment, stock, supplier, table, menu, account or business-day write was submitted.",
+    "Observed older frontend; staged v0.7.8 native geometry remains a host/device check.",
+    "No live email, receipt download/physical print, phone QR scan or payment settlement test.",
+    "One desktop viewport; no claim of native phone/tablet rendering."
+  ],
+  "personal_data_exported": false
+}

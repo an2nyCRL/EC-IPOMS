@@ -1,0 +1,22 @@
+PASS Login blank fields use matching inline errors with no native required popup
+PASS Password reveal toggles masking, accessible labels and pressed state
+PASS Password reveal changes the eye icon as requested
+PASS Homepage employee and owner registration render correct role choices
+PASS Email reset link removes token from URL and retains completion message
+PASS owner mounts its permitted navigation and account forms
+PASS lead mounts its permitted navigation and account forms
+PASS cashier mounts its permitted navigation and account forms
+PASS kitchen mounts its permitted navigation and account forms
+PASS inventory mounts its permitted navigation and account forms
+PASS inventory_viewer mounts its permitted navigation and account forms
+PASS Existing table Add order keeps the visit in the POS context
+PASS Saved unpaid order flavor buttons submit two three-piece portions
+PASS GCash checkout displays configured image and requires merchant proof
+PASS Owner QR settings preserve draft after password confirmation without replaying save
+PASS Inventory receiving dialog sends expiry, supplier and quantity using shared form helpers
+PASS Repeated report mount runs one closing preview handler
+PASS Automatic kitchen refresh also refreshes regular food tickets
+PASS Cashier cannot see a leftover-assessment action reserved for the lead
+{"passed":19,"failed":0}
+(node:6) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

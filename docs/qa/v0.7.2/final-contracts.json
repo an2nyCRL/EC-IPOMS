@@ -1,0 +1,161 @@
+{
+  "release": "0.7.2",
+  "generated_at": "2026-11-25T09:14:54.951909+00:00",
+  "passed": 4,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Shell syntax",
+      "pass": true,
+      "files": 11,
+      "failures": []
+    },
+    {
+      "name": "Static module cache versions",
+      "pass": true,
+      "imports": [
+        {
+          "source": "app.js",
+          "url": "./auth-v064.js?v=0.7.2"
+        },
+        {
+          "source": "app.js",
+          "url": "./inventory-v064.js?v=0.7.2"
+        },
+        {
+          "source": "app.js",
+          "url": "./reports-v064.js?v=0.7.2"
+        },
+        {
+          "source": "app.js",
+          "url": "./payment-qr-v064.js?v=0.7.2"
+        },
+        {
+          "source": "app.js",
+          "url": "./service-v064.js?v=0.7.2"
+        },
+        {
+          "source": "service-v064.js",
+          "url": "./flavor-picker-v072.js?v=0.7.2"
+        }
+      ]
+    },
+    {
+      "name": "Database source retained from v0.7.1",
+      "pass": true,
+      "files": 26,
+      "comparisons": [
+        {
+          "file": "database/001_initial.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/002_pos_access.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/002_pos_access.php",
+          "identical": true
+        },
+        {
+          "file": "database/003_small_cafe.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/003_small_cafe.php",
+          "identical": true
+        },
+        {
+          "file": "database/004_cafe_catalog.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/004_cafe_catalog.php",
+          "identical": true
+        },
+        {
+          "file": "database/005_billing_invoice.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/005_billing_invoice.php",
+          "identical": true
+        },
+        {
+          "file": "database/006_named_diners.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/006_named_diners.php",
+          "identical": true
+        },
+        {
+          "file": "database/007_service_control.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/007_service_control.php",
+          "identical": true
+        },
+        {
+          "file": "database/008_simple_operations.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/008_simple_operations.php",
+          "identical": true
+        },
+        {
+          "file": "database/009_manual_inventory.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/009_manual_inventory.php",
+          "identical": true
+        },
+        {
+          "file": "database/010_staff_access.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/010_staff_access.php",
+          "identical": true
+        },
+        {
+          "file": "database/011_inventory_operations.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/011_inventory_operations.php",
+          "identical": true
+        },
+        {
+          "file": "database/012_table_service.mysql.sql",
+          "identical": true
+        },
+        {
+          "file": "database/012_table_service.php",
+          "identical": true
+        },
+        {
+          "file": "database/cafe_inventory.json",
+          "identical": true
+        },
+        {
+          "file": "database/cafe_menu.json",
+          "identical": true
+        },
+        {
+          "file": "database/schema.php",
+          "identical": true
+        }
+      ]
+    },
+    {
+      "name": "Supplied payment QR retained exactly",
+      "pass": true,
+      "sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f",
+      "size_bytes": 61858
+    }
+  ]
+}

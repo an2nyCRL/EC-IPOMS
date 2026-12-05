@@ -1,0 +1,33 @@
+{
+  "suite": "Remote connection dialog action",
+  "runtime": "v24.22.3",
+  "scope": "Actual shipped action and escape helper in Node VM with synthetic API and captured dialog adapters. No browser layout, live endpoint, QR camera or device.",
+  "passed": 6,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "remote dialog shows shared internet access without LAN certificate instructions",
+      "pass": true
+    },
+    {
+      "name": "LAN dialog retains network and local certificate instructions",
+      "pass": true
+    },
+    {
+      "name": "local-only dialog explains host configuration",
+      "pass": true
+    },
+    {
+      "name": "dialog fetches settings read-only and does not claim a connection test",
+      "pass": true
+    },
+    {
+      "name": "configured URL, steps and startup content are escaped by the real source helper",
+      "pass": true
+    },
+    {
+      "name": "configured QR remains available with its accessible label",
+      "pass": true
+    }
+  ]
+}

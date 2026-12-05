@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-04T16:27:52.412Z",
+  "passed": 13,
+  "failed": 0,
+  "scope": "Focused source/DOM runtime and one disposable PHP service regression. Synthetic data only; no rendered-browser layout claim.",
+  "checks": [
+    {
+      "name": "Receive-stock item changes preserve each item draft and do not transfer quantities between units",
+      "pass": true
+    },
+    {
+      "name": "Archived preferred supplier stays visible until deliberately replaced and stocking item cannot be archived",
+      "pass": true
+    },
+    {
+      "name": "Rejected purchase editor keeps archived supplier and item instead of substituting another record",
+      "pass": true
+    },
+    {
+      "name": "Zero-stock row offers receiving for that item; expired-only stock cannot default to preparation",
+      "pass": true
+    },
+    {
+      "name": "Count history exposes saved notes and offers a fresh count when the observed stock version is stale",
+      "pass": true
+    },
+    {
+      "name": "Expiry review filter includes no-expiry batches when the item now requires dates",
+      "pass": true
+    },
+    {
+      "name": "Batch and stock warnings match current expiry policy and avoid listing unrelated unknown stock under Expired",
+      "pass": true
+    },
+    {
+      "name": "Purchase approval confirmation shows its actual item quantities and cost, and lead self-approval is explained",
+      "pass": true
+    },
+    {
+      "name": "Uncertain purchase edit checks stored contents and does not repeat a committed edit",
+      "pass": true
+    },
+    {
+      "name": "Inventory next-page failure keeps old records labeled and retries that page instead of skipping it",
+      "pass": true
+    },
+    {
+      "name": "Business-day retry requests the failed destination page instead of returning to the old page",
+      "pass": true
+    },
+    {
+      "name": "Report shortcuts expose the selected range and staff-filter help explains inventory snapshots",
+      "pass": true
+    },
+    {
+      "name": "Report enum labels are readable on screen while CSV preserves machine values and all sections",
+      "pass": true
+    }
+  ]
+}

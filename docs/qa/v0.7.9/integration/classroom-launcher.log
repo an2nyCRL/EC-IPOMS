@@ -1,0 +1,21 @@
+PASS Required username, explicit acknowledgment and target options fail before Docker
+PASS Help needs no configured installation and performs no Docker call
+PASS Incomplete current profiles are refused without starting or recreating anything
+PASS Mismatched current-project markers cannot select another installation
+PASS Linked current configuration and completion markers are refused
+PASS Missing current database volume is refused and never recreated
+PASS Unavailable Docker stops at the readiness check
+PASS Missing, stopped, ambiguous and malformed app discoveries never reach exec
+PASS Old running version and failed version reads stop before sample loading
+PASS Current LAN and saved remote profiles use only their exact running app despite Compose overrides
+PASS Mocked data-loader failure propagates its exit status without printing success
+PASS Default and named owner demos select their exact app and preserve the existing remote café
+PASS Documented explicit default name and equals-style values are accepted
+PASS A missing owner-demo profile never falls back to the current café
+PASS Missing, wrong and linked owner-demo initialization markers fail before Docker
+PASS Tampered owner-demo target configuration cannot redirect to the current café
+PASS Real PHP profile verification rejects changed owner-demo identity before app discovery
+PASS Owner-demo image, database, mail and network ownership mismatches prevent loading
+PASS Missing owner-demo database is refused without creating an empty replacement
+PASS An old owner-demo app is refused even when the current café has the right version
+{"passed": 20, "failed": 0, "report": "/workspace/scratch/000208be0394/ec-ipoms-v079/EC-IPOMS-v0.7.9/docs/qa/v0.7.9/classroom-launcher-results.json"}

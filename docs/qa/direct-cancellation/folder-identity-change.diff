@@ -1,0 +1,48 @@
+--- repair-v2/fix-upgrade-pending-order.sh
++++ repair-v3/fix-upgrade-pending-order.sh
+@@ -37,17 +37,31 @@
+ ecipoms_bootstrap() { docker compose -p ec-ipoms-clean-demo -f deploy/fresh/bootstrap.yaml "$@"; }
+ ecipoms_host() { ecipoms_bootstrap run --rm --no-deps -T --user "$(id -u):$(id -g)" setup php deploy/hotfix/pending-order.php "$1" /app host; }
+ ecipoms_live() { docker exec -i "$ecipoms_app" php /dev/stdin "$1" /app live < deploy/hotfix/pending-order.php; }
++ecipoms_same_directory() {
++  # Let the host filesystem resolve case and aliases; never lowercase a path.
++  case "$1" in /*) ;; *) return 1 ;; esac
++  [ -d "$1" ] && [ -d "$2" ] && [ "$1" -ef "$2" ]
++}
++ecipoms_directory_for_service() {
++  # The identical DB/tunnel models may retain their original bootstrap labels.
++  case "$1" in
++    app|proxy) ecipoms_same_directory "$2" "$ecipoms_dir" ;;
++    db) ecipoms_same_directory "$2" "$ecipoms_dir" || ecipoms_same_directory "$2" "$ecipoms_dir/deploy/fresh" ;;
++    remote-tunnel) ecipoms_same_directory "$2" "$ecipoms_dir" || ecipoms_same_directory "$2" "$ecipoms_dir/deploy/remote" ;;
++    *) return 1 ;;
++  esac
++}
++ecipoms_same_config_file() {
++  case "$1" in /*) ;; *) return 1 ;; esac
++  [ -f "$1" ] && [ ! -L "$1" ] && [ -f "$2" ] && [ ! -L "$2" ] && [ "$1" -ef "$2" ]
++}
+ ecipoms_identity() {
+   ecipoms_identity_value=$(docker inspect --format '{{.Id}}|{{.State.Running}}|{{index .Config.Labels "com.docker.compose.project"}}|{{index .Config.Labels "com.docker.compose.service"}}' "ec-ipoms-clean-demo-$1-1")
+   ecipoms_identity_id=${ecipoms_identity_value%%|*}
+   case "$ecipoms_identity_id" in ''|*[!a-f0-9]*) ecipoms_fail "An unambiguous existing $1 container is required." ;; esac
+   [ "${#ecipoms_identity_id}" -eq 64 ] && [ "${ecipoms_identity_value#*|}" = "true|ec-ipoms-clean-demo|$1" ] || ecipoms_fail "The expected existing $1 container is not running."
+   ecipoms_workdir=$(docker inspect --format '{{index .Config.Labels "com.docker.compose.project.working_dir"}}' "$ecipoms_identity_id")
+-  # The identical DB/tunnel models may retain their original bootstrap labels.
+-  case "$1|$ecipoms_workdir" in
+-    "app|$ecipoms_dir"|"proxy|$ecipoms_dir"|"db|$ecipoms_dir"|"db|$ecipoms_dir/deploy/fresh"|"remote-tunnel|$ecipoms_dir"|"remote-tunnel|$ecipoms_dir/deploy/remote") ;;
+-    *) ecipoms_fail "The $1 container belongs to another installation folder. Use its original project folder." ;;
+-  esac
++  ecipoms_directory_for_service "$1" "$ecipoms_workdir" || ecipoms_fail "The recorded $1 folder does not resolve to this installation or its allowed setup folder: $ecipoms_workdir"
+   printf '%s' "$ecipoms_identity_id"
+ }
+ [ ! -e storage/private/upgrade.lock ] && [ ! -L storage/private/upgrade.lock ] || ecipoms_fail 'An upgrade or bridge is running, or an interrupted lock needs review. Nothing was reset.'
+@@ -142,7 +156,7 @@
+ ecipoms_phase='checking the recreated proxy and retained services'
+ ecipoms_proxy=$(ecipoms_identity proxy)
+ ecipoms_proxy_source=$(docker inspect --format '{{range .Mounts}}{{if eq .Destination "/etc/caddy/Caddyfile"}}{{.Source}}|{{.RW}}{{end}}{{end}}' "$ecipoms_proxy")
+-[ "$ecipoms_proxy_source" = "$ecipoms_dir/$ecipoms_caddy|false" ] || ecipoms_fail 'The proxy configuration mount differs from the validated host file.'
++[ "${ecipoms_proxy_source##*|}" = false ] && ecipoms_same_config_file "${ecipoms_proxy_source%|*}" "$ecipoms_dir/$ecipoms_caddy" || ecipoms_fail 'The proxy configuration mount must be read-only and resolve to the validated host file.'
+ docker exec "$ecipoms_proxy" caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile
+ if [ "$ecipoms_profile" = remote ]; then
+   ecipoms_network=$(docker inspect --format '{{.HostConfig.NetworkMode}}' "$ecipoms_proxy")

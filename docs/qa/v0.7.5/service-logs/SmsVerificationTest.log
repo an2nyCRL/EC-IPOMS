@@ -1,0 +1,33 @@
+PASS Disabled is the default; broken configured SMS fails closed and status sends nothing
+PASS Only correctly normalized Philippine mobile numbers are accepted
+PASS Requests only queue encrypted delivery; dispatch sends once outside a transaction and purges payloads
+PASS Codes expire at exactly five minutes and a successful code is single-use
+PASS Wrong attempts commit, survive resends and browser changes, and block paid resends after five
+PASS Context, purpose and deployment epoch cannot be exchanged between verification paths
+PASS Registration proof binds one signup and email, supports identical retry, and expires after five minutes
+PASS A rolled-back signup does not consume proof; phone verification alone grants no employee access
+PASS Employee registration still requires email and independent approval after the phone proof
+PASS Pending employees can repeat phone and email setup without replacing trusted phone early
+PASS Fresh owner creation remains bound to the installer mailbox and the email link
+PASS New invited owners need phone proof; existing employee promotions retain separate invitation authorization
+PASS Ordinary profile and emergency contacts never become trusted recovery destinations
+PASS Unknown, dormant, unverified and quarantined recovery requests use the same public response and decoys
+PASS Every failed public verification has one response even for absent, exhausted, expired and aliased accounts
+PASS Candidate-phone probes have equal public responses in both reset and registration directions
+PASS SMS-backed employee links reject another browser and roll back account, link, audit and phone changes
+PASS First-owner phone binding remains browser-bound even if SMS is disabled before email completion
+PASS Another browser cannot replace a pending employee phone or password through a restarted email signup
+PASS Email-only registration remains usable in another browser when no SMS proof was attached
+PASS SMS password reset requires a verified destination, preserves role/status and revokes every session and stale proof
+PASS Recovery grants expire and become invalid after access or verified-phone changes
+PASS Phone changes require normal-session password proof and cannot be verified by another account or public endpoint
+PASS A verified phone belongs to one staff account and failed changes leave the old number intact
+PASS Provider failures are redacted, consume committed allowance and never retry automatically
+PASS Expired, superseded and interrupted delivery jobs are purged without duplicate sends
+PASS Queued recovery is cancelled if account eligibility changes before delivery
+PASS Hourly and daily global caps remain effective across different IPs, accounts and numbers
+PASS IP, account, number and one-minute cooldown limits cannot be bypassed by varying the other dimensions
+PASS Phone and recovery mutations take the shared system-state lock before account or SMS row locks
+PASS Request and worker APIs reject nested transactions so send budgets cannot be rolled back
+PASS The new migration is additive, contains unique phone/proof constraints and translates to MySQL
+{"passed":32,"failed":0}

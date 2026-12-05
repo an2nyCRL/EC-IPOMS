@@ -1,0 +1,9 @@
+PASS Account text uses normalized character limits and rejects invalid/control text without weakening required fields
+PASS Employee identity accepts 100 Unicode characters but rejects 101, bad usernames and owner-role injection
+PASS First-owner Unicode identity still requires the configured mailbox and seals the one-time setup
+PASS Invited-owner name validation preserves its link and existing accounts; Unicode action reasons retain their limit
+PASS Optional contact details preserve Unicode names, trim pasted whitespace and stay encrypted and absent from audit payloads
+PASS Overlong optional fields reject atomically; blank optional Unicode fields save as empty
+PASS Expired and replaced registration links cannot create an account from stale identity details
+PASS Profile conflicts and changed owner authority remain protected after account-field normalization
+{"passed":8,"failed":0}

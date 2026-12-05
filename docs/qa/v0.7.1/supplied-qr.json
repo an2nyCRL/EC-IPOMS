@@ -1,0 +1,32 @@
+{
+  "decoded": true,
+  "decoder": "zbar",
+  "attempts": [
+    {
+      "analysis": "original",
+      "symbols": 0
+    },
+    {
+      "analysis": "analysis-upscale",
+      "symbols": 0
+    },
+    {
+      "analysis": "analysis-binary",
+      "symbols": 1
+    }
+  ],
+  "asset_altered": false,
+  "pixel_dimensions": [
+    497,
+    493
+  ],
+  "payload_length": 173,
+  "crc_valid": true,
+  "initiation_method": "11",
+  "currency": "608",
+  "country": "PH",
+  "recipient_label": "AN****Y CA*L C.",
+  "amount_embedded": false,
+  "asset_sha256": "d626925442e3f20eee70690158d6ef734749febafe76bdd69f520508acde818f",
+  "live_provider_checked": false
+}
